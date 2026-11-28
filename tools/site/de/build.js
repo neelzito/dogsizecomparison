@@ -17,6 +17,7 @@ const { n, name, cap, pron, listDe, H, W, H1, W1, cm, kg, num, life, pct, SIZE_D
 const SC = { lang: "de", nameOf: n };
 const CONTENT = path.join(ROOT, "content/de");
 const { vsWolf } = require("../wild");
+const SPEED = require("../speed");
 
 module.exports = function buildDe(ctx) {
   const { PAIRS, PAIRS_BY_BREED, ogJob, ogDog, refFor, today, REPO, AIRLINES, spread, sizeLifeAvg } = ctx;
@@ -533,6 +534,31 @@ ${letters.map((l) => `<section id="${l}" class="az-sec"><h2 class="sec-h">${l}</
   }
 
   // blocks usable inside content/de/*.md as {{name}}
+  // Ein Satz zu jeder Rasse in der Tempo-Rangliste (content/de/articles/schnellste-hunderassen.md).
+  const SPEED_NOTES = {
+    "greyhound": "Für die Hasenhatz gezüchtet und auf der Rennbahn verfeinert. Viele Greyhounds im Fast CAT sind ehemalige Rennhunde.",
+    "whippet": "In Nordengland als kleiner Renn- und Kaninchenhund gezüchtet, das „Rennpferd des kleinen Mannes“. Fast so schnell wie der Greyhound bei etwa halbem Gewicht.",
+    "borzoi": "Der russische Windhund, gezüchtet für die Hetzjagd auf Wolf, Fuchs und Hase im offenen Gelände.",
+    "saluki": "Einer der ältesten Windhundtypen, im Nahen Osten für die Jagd auf Gazelle und Hase gezüchtet. Ebenso auf Ausdauer wie auf Tempo gebaut.",
+    "belgian-malinois": "Die schnellste Rasse der Liste, die kein Windhund ist. Ein Arbeitshund bei Polizei und Militär.",
+    "ibizan-hound": "Ein Jagdhund aus dem Mittelmeerraum, gezüchtet für die Kaninchenjagd in rauem Gelände, und für seine Sprungkraft ebenso bekannt wie für sein Tempo.",
+    "border-collie": "Gezüchtet, um Schafe in den Hügeln an der schottischen Grenze zusammenzutreiben. Dort zählt die Beschleunigung so viel wie das Spitzentempo.",
+    "afghan-hound": "Unter dem langen Fell steckt ein klassischer Windhund, gezüchtet für die Jagd in den Bergen Afghanistans.",
+    "silken-windhound": "Eine junge amerikanische Windhundrasse. Es sind nur wenige Hunde gewertet, daher ist der Wert unsicherer als bei den meisten anderen.",
+    "dutch-shepherd": "Ein niederländischer Hof- und Polizeihund, eng verwandt mit dem Malinois.",
+    "german-shepherd-dog": "Deutschlands bekanntester Arbeitshund, über 100 Yards etwa so schnell wie ein Labrador.",
+    "labrador-retriever": "Die Überraschung der Liste: Die schnellsten Labradore halten mit Schäferhunden und Vizslas mit.",
+    "vizsla": "Ein ungarischer Vorstehhund für die ganztägige Feldarbeit. Im Netz liest man oft von 60 km/h und mehr, gemessen wurde weniger.",
+    "australian-shepherd": "Ein Hütehund von den Ranches im Westen der USA und eine der Rassen mit den meisten Startern im Fast CAT.",
+    "xoloitzcuintli-standard": "Der mexikanische Nackthund. Die Standardgröße ist schlank, leicht und hochbeinig.",
+    "german-shorthaired-pointer": "Ein deutscher Allround-Jagdhund, gezüchtet, um offene Felder im Galopp abzusuchen.",
+    "dalmatian": "Einst ein Kutschenhund, der neben Pferdekutschen herlief, auf Ausdauer ebenso gebaut wie auf Tempo.",
+    "rhodesian-ridgeback": "Im südlichen Afrika gezüchtet, um Wild aufzuspüren und Löwen für die Jäger zu stellen.",
+    "golden-retriever": "Nur einen Schritt hinter seinem Vetter, dem Labrador.",
+    "belgian-tervuren": "Der langhaarige Verwandte des Malinois aus derselben belgischen Schäferhundfamilie.",
+  };
+  const speedItemTextDe = (r) => SPEED_NOTES[r.b.id] || `${cap(n(r.b))} ${groupIn(r.b)}.`;
+
   function contentBlocks() {
     const cabinYes = BREEDS.filter((b) => cabin(b) === "yes").sort((a, b) => a.wAvg - b.wAvg);
     const cabinSome = BREEDS.filter((b) => cabin(b) === "some").sort((a, b) => a.wAvg - b.wAvg);
@@ -548,6 +574,19 @@ ${letters.map((l) => `<section id="${l}" class="az-sec"><h2 class="sec-h">${l}</
       group_table: `<div class="table-scroll"><table class="data-table"><thead><tr><th>Gruppe</th><th>Rassen</th><th>Gezüchtet für</th></tr></thead><tbody>${GROUPS.map((g) => `<tr><td><a href="${groupUrl(g)}">${esc(groupName(g))}</a></td><td>${BREEDS.filter((b) => b.group === g).length}</td><td>${esc(GROUP_DE[g].text.split(". ")[0])}.</td></tr>`).join("")}</tbody></table></div><p class="table-note">${D.GROUP_NOTE}</p>`,
       measure_diagram: measureDiagram(),
       breed_count: String(N),
+      ...SPEED.blocks({
+        nameOf: n, urlOf: breedUrl, num,
+        t: {
+          chartTitle: "Die 20 schnellsten Rassen, gemessen im Sprint",
+          chartNote: "Balken: Durchschnitt der zehn schnellsten Hunde jeder Rasse. Strich: der schnellste einzelne Hund.",
+          fastestDog: "Schnellster Hund der Rasse",
+          boltPeak: "Usain Bolt, Spitzentempo",
+          top10Label: "Top-10-Schnitt", fastestLabel: "schnellster Hund",
+          thBreed: "Rasse", thFastest: "Schnellster Hund", thTop10: "Top-10-Schnitt", thN: "Hunde in der Wertung",
+          tableNote: SPEED.DATA ? `Quelle: <a href="${SPEED.DATA.url}" rel="noopener nofollow">AKC-Fast-CAT-Rangliste</a> ${SPEED.DATA.year}, abgerufen am ${deDate(SPEED.DATA.retrieved)}. Der Wert eines Hundes ist der Durchschnitt seiner drei schnellsten Läufe über 100 Yards (91,4 m) im Jahr. Den Top-10-Schnitt zeigen wir nur für Rassen mit mindestens zehn Hunden in der Wertung. Rassen, die der AKC nicht führt oder für die im Jahr kein Hund gewertet wurde, fehlen.` : "",
+          itemText: (r) => speedItemTextDe(r),
+        },
+      }),
     };
   }
   function measureDiagram() {
