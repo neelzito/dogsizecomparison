@@ -17,7 +17,7 @@ Beim Fast CAT (Coursing Ability Test) laufen die Hunde einzeln eine gerade 100-Y
 
 - **Das Tempo eines Hundes** ist der Durchschnitt seiner drei schnellsten Läufe im Jahr. Ein einzelner Glückslauf zählt also nicht.
 - **Das Tempo einer Rasse** ist hier der Durchschnitt ihrer zehn schnellsten Hunde. Das ist verlässlicher als ein einzelner Rekordhund. Rassen mit weniger als zehn gewerteten Hunden stehen nur in der [vollständigen Tabelle](#alle-gemessenen-rassen).
-- **Die Werte sind Durchschnitte über 100 Yards,** einschließlich der Beschleunigung. Das echte Spitzentempo eines Hundes liegt etwas höher.
+- **Die Werte sind Durchschnitte über 100 Yards.** Die Zeitmessung beginnt, wenn der Hund die Startlinie überquert, ein paar Sprünge nach dem Loslassen. Der größte Teil der Beschleunigung ist also enthalten. Das echte Spitzentempo eines Hundes liegt etwas höher.
 
 > Gemessen wurden Familien- und Sporthunde bei AKC-Veranstaltungen in den USA, keine trainierten Rennhunde. Bei beliebten Rassen starten außerdem mehr Hunde, ihre zehn schnellsten kommen also aus einer größeren Auswahl. Eine seltene Rasse mit nur ein paar Dutzend Startern ist womöglich schneller, als es hier aussieht.
 
