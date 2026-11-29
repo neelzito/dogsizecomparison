@@ -19,6 +19,7 @@ const { fs, path, ROOT, esc, avg, round, list, pct, aName, H, W, H1, W1, FT, cm,
 const { PAIRS_CURATED, PAIRS_KEEP, GROUP_TEXT, COUNTRY_ADJ } = require("./site/content-data");
 const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
 const { vsWolf } = require("./site/wild");
+const SPEED = require("./site/speed");
 
 const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "suggest-a-breed", "breed-finder", "photo-credits", "posters", "wolves", "de"];
 const REPO = "neelzito/dogsizecomparison";
@@ -590,6 +591,33 @@ function articlesIndex() {
   emit(url, page({ url, current: url, title: "Dog Size Articles & Guides", description: "Smallest, tallest and heaviest dog breeds, airline rules for flying with a dog, and how to measure your dog.", body, ld: [cr.ld] }), 0.8);
 }
 
+// One line on each breed in the speed ranking (content/articles/fastest-dog-breeds.md).
+const SPEED_NOTES = {
+  "greyhound": "Bred to course hares and refined on the race track. Many Greyhounds in Fast CAT are retired racers.",
+  "whippet": "Bred in northern England as a small racing and rabbiting dog, the \"poor man's racehorse\". Almost as fast as the Greyhound at around half the weight.",
+  "borzoi": "The Russian wolfhound, bred to course wolves, foxes and hares across open country.",
+  "saluki": "One of the oldest sighthound types, bred in the Middle East to hunt gazelle and hare. Built for stamina as much as speed.",
+  "belgian-malinois": "The fastest breed in the list that isn't a sighthound. A working shepherd used by police and the military.",
+  "ibizan-hound": "A Mediterranean hound bred to chase rabbits over rough ground, as known for its jumping as for its speed.",
+  "border-collie": "Bred to gather sheep on the hills of the Scottish borders, where quick acceleration matters as much as top speed.",
+  "afghan-hound": "Under the long coat is a classic sighthound, bred to hunt in the mountains of Afghanistan.",
+  "silken-windhound": "A young American sighthound breed. Few dogs are ranked, so its figure is less certain than most.",
+  "dutch-shepherd": "A Dutch farm and police dog, a close relative of the Belgian Malinois.",
+  "german-shepherd-dog": "Germany's best-known working dog, about as fast as a Labrador over 100 yards.",
+  "labrador-retriever": "The surprise of the list: the fastest Labradors keep pace with German Shepherds and Vizslas.",
+  "vizsla": "A Hungarian pointer bred to work all day in the field. Online lists often claim 60 km/h or more; the measured figures are lower.",
+  "australian-shepherd": "A ranch herding dog developed in the American West, and one of the most-entered breeds in Fast CAT.",
+  "xoloitzcuintli-standard": "The Mexican hairless dog. The standard size is lean, light and long-legged.",
+  "german-shorthaired-pointer": "A German all-round gundog bred to quarter open fields at speed.",
+  "dalmatian": "Once a carriage dog that ran beside horse-drawn coaches, built for distance as much as speed.",
+  "rhodesian-ridgeback": "Bred in southern Africa to track game and hold lions at bay for hunters.",
+  "golden-retriever": "Only a step behind its Labrador cousin.",
+  "belgian-tervuren": "The long-coated relative of the Malinois, from the same Belgian shepherd family.",
+};
+function speedItemText(r, i) {
+  return SPEED_NOTES[r.b.id] || `${L.article(sizeWord(r.b)).replace(/^a/, "A")} ${sizeWord(r.b)} breed in ${groupLabel(r.b.group)}, from ${place(r.b.origin)}.`;
+}
+
 // blocks usable inside content/*.md as {{name}}
 function contentBlocks() {
   const cabinYes = BREEDS.filter((b) => cabin(b) === "yes").sort((a, b) => a.wAvg - b.wAvg);
@@ -603,6 +631,19 @@ function contentBlocks() {
     group_table: `<div class="table-scroll"><table class="data-table"><thead><tr><th>Group</th><th>Breeds</th><th>Bred for</th></tr></thead><tbody>${GROUPS.map((g) => `<tr><td><a href="${groupUrl(g)}">${esc(g)}</a></td><td>${BREEDS.filter((b) => b.group === g).length}</td><td>${esc(GROUP_TEXT[g].split(". ")[0])}.</td></tr>`).join("")}</tbody></table></div>`,
     measure_diagram: measureDiagram(),
     breed_count: String(N),
+    ...SPEED.blocks({
+      nameOf: (b) => b.name, urlOf: (b) => b.url, num: (v) => String(v),
+      t: {
+        chartTitle: "Top 20 breeds by measured sprint speed",
+        chartNote: "Bar: average of each breed's ten fastest dogs. Tick: the single fastest dog.",
+        fastestDog: "Fastest dog of the breed",
+        boltPeak: "Usain Bolt, top speed",
+        top10Label: "Top-10 average", fastestLabel: "fastest dog",
+        thBreed: "Breed", thFastest: "Fastest dog", thTop10: "Top-10 average", thN: "Dogs ranked",
+        tableNote: `Source: <a href="${SPEED.DATA ? SPEED.DATA.url : ""}" rel="noopener nofollow">AKC Fast CAT rankings</a> for ${SPEED.DATA ? SPEED.DATA.year : ""}, retrieved ${SPEED.DATA ? SPEED.DATA.retrieved : ""}. Each dog's figure is the average of its three fastest 100-yard runs that year. The top-10 average is shown only for breeds with at least ten ranked dogs. Breeds the AKC doesn't rank, or with no ranked dogs that year, are not listed.`,
+        itemText: (r, i) => speedItemText(r, i),
+      },
+    }),
   };
 }
 function measureDiagram() {

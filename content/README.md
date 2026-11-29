@@ -31,6 +31,12 @@ Ranked lists (smallest, tallest, heaviest, longest-living) are written in
 `tools/site/content-data.js`; every breed also gets a pair with its closest
 same-group neighbour automatically.
 
+## Running speeds (fastest dog breeds)
+
+`content/speed.json` holds measured sprint speeds from the AKC Fast CAT rankings (timed 100-yard dash; each dog's average of its three fastest runs in the year). `tools/fetch_fastcat.py` writes it: `python3 tools/fetch_fastcat.py --year 2025` (about half an hour; the AKC pages are slow). Breeds whose names differ from the AKC's are mapped in `AKC_NAME` in that script.
+
+The article text is `content/articles/fastest-dog-breeds.md` and `content/de/articles/schnellste-hunderassen.md`. The chart, ranking and table come from the blocks `{{speed_chart}}`, `{{speed_ranking}}` and `{{speed_table}}` (`tools/site/speed.js`); the one-line notes on the top 20 are `SPEED_NOTES` in `tools/build_site.js` and `tools/site/de/build.js`. The prose quotes a few figures directly (the Greyhound's and Weimaraner's speeds, the Usain Bolt counts, the slowest breeds), so check them after fetching a new year.
+
 ## Adding a breed
 
 1. Add a row to `BREED_ROWS` and its source to `BREED_SOURCES` in `js/breeds.js`.

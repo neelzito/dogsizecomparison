@@ -1,0 +1,1288 @@
+{
+ "source": "AKC Fast CAT rankings",
+ "url": "https://www.apps.akc.org/apps/fastcat_ranking/index.cfm",
+ "year": 2025,
+ "retrieved": "2026-11-28",
+ "method": "Timed 100-yard sprint; each ranked dog's average of its three fastest runs in the year.",
+ "breeds": {
+  "affenpinscher": {
+   "akc": "Affenpinscher",
+   "top": 18.69,
+   "n": 4
+  },
+  "afghan-hound": {
+   "akc": "Afghan Hound",
+   "top": 32.06,
+   "n": 97,
+   "top10": 29.53
+  },
+  "airedale-terrier": {
+   "akc": "Airedale Terrier",
+   "top": 26.81,
+   "n": 56,
+   "top10": 26.22
+  },
+  "akita-american": {
+   "akc": "Akita",
+   "top": 25.75,
+   "n": 36,
+   "top10": 24.62
+  },
+  "akita-inu-japanese": {
+   "akc": "Japanese Akitainu",
+   "top": 25.33,
+   "n": 16,
+   "top10": 23.54
+  },
+  "alaskan-klee-kai": {
+   "akc": "Alaskan Klee Kai",
+   "top": 24.6,
+   "n": 28,
+   "top10": 23.45
+  },
+  "alaskan-malamute": {
+   "akc": "Alaskan Malamute",
+   "top": 26.5,
+   "n": 69,
+   "top10": 25.45
+  },
+  "american-cocker-spaniel": {
+   "akc": "Cocker Spaniel",
+   "top": 23.89,
+   "n": 109,
+   "top10": 21.8
+  },
+  "american-english-coonhound": {
+   "akc": "American English Coonhound",
+   "top": 23.81,
+   "n": 4
+  },
+  "american-eskimo-dog": {
+   "akc": "American Eskimo Dog",
+   "top": 25.59,
+   "n": 87,
+   "top10": 24.88
+  },
+  "american-foxhound": {
+   "akc": "American Foxhound",
+   "top": 24.88,
+   "n": 8
+  },
+  "american-hairless-terrier": {
+   "akc": "American Hairless Terrier",
+   "top": 28.59,
+   "n": 94,
+   "top10": 27.16
+  },
+  "american-staffordshire-terrier": {
+   "akc": "American Staffordshire Terrier",
+   "top": 28.84,
+   "n": 62,
+   "top10": 27.47
+  },
+  "american-water-spaniel": {
+   "akc": "American Water Spaniel",
+   "top": 22.46,
+   "n": 2
+  },
+  "anatolian-shepherd-dog": {
+   "akc": "Anatolian Shepherd Dog",
+   "top": 26.04,
+   "n": 7
+  },
+  "australian-cattle-dog": {
+   "akc": "Australian Cattle Dog",
+   "top": 29.22,
+   "n": 185,
+   "top10": 28.44
+  },
+  "australian-kelpie": {
+   "akc": "Australian Kelpie",
+   "top": 28.07,
+   "n": 6
+  },
+  "australian-shepherd": {
+   "akc": "Australian Shepherd",
+   "top": 29.72,
+   "n": 917,
+   "top10": 29.13
+  },
+  "australian-terrier": {
+   "akc": "Australian Terrier",
+   "top": 22.38,
+   "n": 19,
+   "top10": 20.27
+  },
+  "azawakh": {
+   "akc": "Azawakh",
+   "top": 29.04,
+   "n": 7
+  },
+  "barbet": {
+   "akc": "Barbet",
+   "top": 26.46,
+   "n": 18,
+   "top10": 24.3
+  },
+  "basenji": {
+   "akc": "Basenji",
+   "top": 28.57,
+   "n": 156,
+   "top10": 26.84
+  },
+  "basset-fauve-de-bretagne": {
+   "akc": "Basset Fauve de Bretagne",
+   "top": 21.71,
+   "n": 14,
+   "top10": 19.68
+  },
+  "basset-hound": {
+   "akc": "Basset Hound",
+   "top": 20.01,
+   "n": 45,
+   "top10": 18.23
+  },
+  "bavarian-mountain-scent-hound": {
+   "akc": "Bavarian Mountain Scent Hound",
+   "top": 24.62,
+   "n": 1
+  },
+  "beagle": {
+   "akc": "Beagle",
+   "top": 26.68,
+   "n": 186,
+   "top10": 24.95
+  },
+  "bearded-collie": {
+   "akc": "Bearded Collie",
+   "top": 25.9,
+   "n": 70,
+   "top10": 25.13
+  },
+  "beauceron": {
+   "akc": "Beauceron",
+   "top": 28.24,
+   "n": 105,
+   "top10": 27.35
+  },
+  "bedlington-terrier": {
+   "akc": "Bedlington Terrier",
+   "top": 26.76,
+   "n": 28,
+   "top10": 25.54
+  },
+  "belgian-laekenois": {
+   "akc": "Belgian Laekenois",
+   "top": 28.27,
+   "n": 9
+  },
+  "belgian-malinois": {
+   "akc": "Belgian Malinois",
+   "top": 31.28,
+   "n": 355,
+   "top10": 30.58
+  },
+  "belgian-sheepdog-groenendael": {
+   "akc": "Belgian Sheepdog",
+   "top": 28.92,
+   "n": 87,
+   "top10": 27.95
+  },
+  "belgian-tervuren": {
+   "akc": "Belgian Tervuren",
+   "top": 29.19,
+   "n": 130,
+   "top10": 28.59
+  },
+  "bergamasco-sheepdog": {
+   "akc": "Bergamasco Sheepdog",
+   "top": 25.83,
+   "n": 3
+  },
+  "berger-picard": {
+   "akc": "Berger Picard",
+   "top": 28.96,
+   "n": 48,
+   "top10": 27.09
+  },
+  "bernese-mountain-dog": {
+   "akc": "Bernese Mountain Dog",
+   "top": 26.91,
+   "n": 86,
+   "top10": 25.72
+  },
+  "bichon-frise": {
+   "akc": "Bichon Frise",
+   "top": 21.39,
+   "n": 29,
+   "top10": 18.87
+  },
+  "biewer-terrier": {
+   "akc": "Biewer Terrier",
+   "top": 20.12,
+   "n": 30,
+   "top10": 18.55
+  },
+  "black-and-tan-coonhound": {
+   "akc": "Black and Tan Coonhound",
+   "top": 24.3,
+   "n": 21,
+   "top10": 22.57
+  },
+  "black-russian-terrier": {
+   "akc": "Black Russian Terrier",
+   "top": 23.97,
+   "n": 6
+  },
+  "bloodhound": {
+   "akc": "Bloodhound",
+   "top": 23.34,
+   "n": 20,
+   "top10": 21.12
+  },
+  "bluetick-coonhound": {
+   "akc": "Bluetick Coonhound",
+   "top": 27.59,
+   "n": 5
+  },
+  "boerboel": {
+   "akc": "Boerboel",
+   "top": 27.54,
+   "n": 18,
+   "top10": 25.77
+  },
+  "bolognese": {
+   "akc": "Bolognese",
+   "top": 14.98,
+   "n": 1
+  },
+  "border-collie": {
+   "akc": "Border Collie",
+   "top": 30.52,
+   "n": 785,
+   "top10": 30.09
+  },
+  "border-terrier": {
+   "akc": "Border Terrier",
+   "top": 26.28,
+   "n": 206,
+   "top10": 24.94
+  },
+  "borzoi": {
+   "akc": "Borzoi",
+   "top": 33.53,
+   "n": 127,
+   "top10": 32.08
+  },
+  "boston-terrier": {
+   "akc": "Boston Terrier",
+   "top": 27.72,
+   "n": 159,
+   "top10": 26.18
+  },
+  "bouvier-des-flandres": {
+   "akc": "Bouvier des Flandres",
+   "top": 26.94,
+   "n": 29,
+   "top10": 25.75
+  },
+  "boxer": {
+   "akc": "Boxer",
+   "top": 28.95,
+   "n": 237,
+   "top10": 28.57
+  },
+  "boykin-spaniel": {
+   "akc": "Boykin Spaniel",
+   "top": 27.12,
+   "n": 34,
+   "top10": 25.09
+  },
+  "bracco-italiano": {
+   "akc": "Bracco Italiano",
+   "top": 24.08,
+   "n": 4
+  },
+  "briard": {
+   "akc": "Briard",
+   "top": 26.24,
+   "n": 18,
+   "top10": 24.27
+  },
+  "brittany": {
+   "akc": "Brittany",
+   "top": 28.33,
+   "n": 109,
+   "top10": 27.31
+  },
+  "brussels-griffon": {
+   "akc": "Brussels Griffon",
+   "top": 22.97,
+   "n": 24,
+   "top10": 20.17
+  },
+  "bull-terrier": {
+   "akc": "Bull Terrier",
+   "top": 27.42,
+   "n": 46,
+   "top10": 24.4
+  },
+  "bulldog-english": {
+   "akc": "Bulldog",
+   "top": 22.94,
+   "n": 26,
+   "top10": 21.38
+  },
+  "bullmastiff": {
+   "akc": "Bullmastiff",
+   "top": 26.13,
+   "n": 34,
+   "top10": 24.01
+  },
+  "cairn-terrier": {
+   "akc": "Cairn Terrier",
+   "top": 22.19,
+   "n": 79,
+   "top10": 21.25
+  },
+  "canaan-dog": {
+   "akc": "Canaan Dog",
+   "top": 27.74,
+   "n": 21,
+   "top10": 26.94
+  },
+  "cane-corso": {
+   "akc": "Cane Corso",
+   "top": 27.87,
+   "n": 86,
+   "top10": 27.02
+  },
+  "cardigan-welsh-corgi": {
+   "akc": "Cardigan Welsh Corgi",
+   "top": 21.36,
+   "n": 201,
+   "top10": 20.54
+  },
+  "catahoula-leopard-dog": {
+   "akc": "Catahoula Leopard Dog",
+   "top": 28.1,
+   "n": 23,
+   "top10": 26.93
+  },
+  "caucasian-shepherd-dog": {
+   "akc": "Caucasian Shepherd Dog",
+   "top": 12.66,
+   "n": 1
+  },
+  "cavalier-king-charles-spaniel": {
+   "akc": "Cavalier King Charles Spaniel",
+   "top": 23.45,
+   "n": 227,
+   "top10": 22.49
+  },
+  "cesky-terrier": {
+   "akc": "Cesky Terrier",
+   "top": 19.97,
+   "n": 8
+  },
+  "chesapeake-bay-retriever": {
+   "akc": "Chesapeake Bay Retriever",
+   "top": 29.48,
+   "n": 67,
+   "top10": 27.94
+  },
+  "chihuahua": {
+   "akc": "Chihuahua",
+   "top": 22.54,
+   "n": 71,
+   "top10": 19.39
+  },
+  "chinese-crested": {
+   "akc": "Chinese Crested",
+   "top": 24.83,
+   "n": 120,
+   "top10": 24.07
+  },
+  "chinese-shar-pei": {
+   "akc": "Chinese Shar-Pei",
+   "top": 24.47,
+   "n": 21,
+   "top10": 22.39
+  },
+  "chinook": {
+   "akc": "Chinook",
+   "top": 25.41,
+   "n": 3
+  },
+  "chow-chow": {
+   "akc": "Chow Chow",
+   "top": 23.29,
+   "n": 25,
+   "top10": 21.66
+  },
+  "cirneco-dell-etna": {
+   "akc": "Cirneco dell'Etna",
+   "top": 28.68,
+   "n": 29,
+   "top10": 27.68
+  },
+  "clumber-spaniel": {
+   "akc": "Clumber Spaniel",
+   "top": 23.9,
+   "n": 45,
+   "top10": 20.81
+  },
+  "coton-de-tulear": {
+   "akc": "Coton de Tulear",
+   "top": 19.07,
+   "n": 4
+  },
+  "curly-coated-retriever": {
+   "akc": "Curly-Coated Retriever",
+   "top": 27.17,
+   "n": 36,
+   "top10": 25.2
+  },
+  "dachshund-standard": {
+   "akc": "Dachshund",
+   "top": 20.46,
+   "n": 276,
+   "top10": 19.31
+  },
+  "dalmatian": {
+   "akc": "Dalmatian",
+   "top": 29.92,
+   "n": 352,
+   "top10": 28.86
+  },
+  "dandie-dinmont-terrier": {
+   "akc": "Dandie Dinmont Terrier",
+   "top": 19.25,
+   "n": 7
+  },
+  "danish-swedish-farmdog": {
+   "akc": "Danish-Swedish Farmdog",
+   "top": 26.17,
+   "n": 48,
+   "top10": 25.32
+  },
+  "doberman-pinscher": {
+   "akc": "Doberman Pinscher",
+   "top": 28.66,
+   "n": 440,
+   "top10": 27.9
+  },
+  "dogo-argentino": {
+   "akc": "Dogo Argentino",
+   "top": 29.32,
+   "n": 21,
+   "top10": 26.28
+  },
+  "dogue-de-bordeaux": {
+   "akc": "Dogue de Bordeaux",
+   "top": 26.71,
+   "n": 3
+  },
+  "dutch-shepherd": {
+   "akc": "Dutch Shepherd",
+   "top": 30.73,
+   "n": 61,
+   "top10": 29.32
+  },
+  "english-cocker-spaniel": {
+   "akc": "English Cocker Spaniel",
+   "top": 27.12,
+   "n": 127,
+   "top10": 26.17
+  },
+  "english-foxhound": {
+   "akc": "English Foxhound",
+   "top": 25.15,
+   "n": 2
+  },
+  "english-setter": {
+   "akc": "English Setter",
+   "top": 27.64,
+   "n": 56,
+   "top10": 26.74
+  },
+  "english-springer-spaniel": {
+   "akc": "English Springer Spaniel",
+   "top": 27.58,
+   "n": 179,
+   "top10": 26.54
+  },
+  "english-toy-spaniel": {
+   "akc": "English Toy Spaniel",
+   "top": 16.26,
+   "n": 7
+  },
+  "entlebucher-mountain-dog": {
+   "akc": "Entlebucher Mountain Dog",
+   "top": 25.45,
+   "n": 9
+  },
+  "estrela-mountain-dog": {
+   "akc": "Estrela Mountain Dog",
+   "top": 25.76,
+   "n": 2
+  },
+  "eurasier": {
+   "akc": "Eurasier",
+   "top": 27.08,
+   "n": 8
+  },
+  "field-spaniel": {
+   "akc": "Field Spaniel",
+   "top": 24.96,
+   "n": 32,
+   "top10": 23.71
+  },
+  "finnish-lapphund": {
+   "akc": "Finnish Lapphund",
+   "top": 25.49,
+   "n": 39,
+   "top10": 24.91
+  },
+  "finnish-spitz": {
+   "akc": "Finnish Spitz",
+   "top": 24.48,
+   "n": 1
+  },
+  "flat-coated-retriever": {
+   "akc": "Flat-Coated Retriever",
+   "top": 28.6,
+   "n": 135,
+   "top10": 27.54
+  },
+  "french-bulldog": {
+   "akc": "French Bulldog",
+   "top": 24.36,
+   "n": 188,
+   "top10": 23.63
+  },
+  "german-pinscher": {
+   "akc": "German Pinscher",
+   "top": 27.53,
+   "n": 43,
+   "top10": 25.71
+  },
+  "german-shepherd-dog": {
+   "akc": "German Shepherd Dog",
+   "top": 29.68,
+   "n": 676,
+   "top10": 29.18
+  },
+  "german-shorthaired-pointer": {
+   "akc": "German Shorthaired Pointer",
+   "top": 29.46,
+   "n": 313,
+   "top10": 29.1
+  },
+  "german-wirehaired-pointer": {
+   "akc": "German Wirehaired Pointer",
+   "top": 27.35,
+   "n": 46,
+   "top10": 26.75
+  },
+  "giant-schnauzer": {
+   "akc": "Giant Schnauzer",
+   "top": 29.15,
+   "n": 57,
+   "top10": 26.82
+  },
+  "glen-of-imaal-terrier": {
+   "akc": "Glen of Imaal Terrier",
+   "top": 20.92,
+   "n": 20,
+   "top10": 18.87
+  },
+  "golden-retriever": {
+   "akc": "Golden Retriever",
+   "top": 29.41,
+   "n": 818,
+   "top10": 28.61
+  },
+  "gordon-setter": {
+   "akc": "Gordon Setter",
+   "top": 26.17,
+   "n": 40,
+   "top10": 25.06
+  },
+  "grand-basset-griffon-vendeen": {
+   "akc": "Grand Basset Griffon Vendeen",
+   "top": 19.94,
+   "n": 4
+  },
+  "great-dane": {
+   "akc": "Great Dane",
+   "top": 27.92,
+   "n": 165,
+   "top10": 26.77
+  },
+  "great-pyrenees": {
+   "akc": "Great Pyrenees",
+   "top": 24.97,
+   "n": 29,
+   "top10": 22.18
+  },
+  "greater-swiss-mountain-dog": {
+   "akc": "Greater Swiss Mountain Dog",
+   "top": 26.47,
+   "n": 43,
+   "top10": 24.06
+  },
+  "greyhound": {
+   "akc": "Greyhound",
+   "top": 37.93,
+   "n": 113,
+   "top10": 36.72
+  },
+  "harrier": {
+   "akc": "Harrier",
+   "top": 23.92,
+   "n": 3
+  },
+  "havanese": {
+   "akc": "Havanese",
+   "top": 26.01,
+   "n": 62,
+   "top10": 21.0
+  },
+  "hovawart": {
+   "akc": "Hovawart",
+   "top": 26.63,
+   "n": 4
+  },
+  "ibizan-hound": {
+   "akc": "Ibizan Hound",
+   "top": 32.81,
+   "n": 58,
+   "top10": 30.36
+  },
+  "icelandic-sheepdog": {
+   "akc": "Icelandic Sheepdog",
+   "top": 26.95,
+   "n": 89,
+   "top10": 26.29
+  },
+  "irish-red-and-white-setter": {
+   "akc": "Irish Red and White Setter",
+   "top": 26.12,
+   "n": 14,
+   "top10": 24.72
+  },
+  "irish-setter": {
+   "akc": "Irish Setter",
+   "top": 26.1,
+   "n": 51,
+   "top10": 25.18
+  },
+  "irish-terrier": {
+   "akc": "Irish Terrier",
+   "top": 27.12,
+   "n": 20,
+   "top10": 25.47
+  },
+  "irish-water-spaniel": {
+   "akc": "Irish Water Spaniel",
+   "top": 25.27,
+   "n": 16,
+   "top10": 23.37
+  },
+  "irish-wolfhound": {
+   "akc": "Irish Wolfhound",
+   "top": 28.27,
+   "n": 104,
+   "top10": 26.79
+  },
+  "italian-greyhound": {
+   "akc": "Italian Greyhound",
+   "top": 28.1,
+   "n": 93,
+   "top10": 27.43
+  },
+  "japanese-chin": {
+   "akc": "Japanese Chin",
+   "top": 17.16,
+   "n": 7
+  },
+  "kai-ken": {
+   "akc": "Kai Ken",
+   "top": 26.81,
+   "n": 11,
+   "top10": 25.27
+  },
+  "keeshond": {
+   "akc": "Keeshond",
+   "top": 25.36,
+   "n": 62,
+   "top10": 24.39
+  },
+  "kerry-blue-terrier": {
+   "akc": "Kerry Blue Terrier",
+   "top": 26.92,
+   "n": 25,
+   "top10": 25.2
+  },
+  "korean-jindo": {
+   "akc": "Korean Jindo Dog",
+   "top": 27.11,
+   "n": 1
+  },
+  "kromfohrlander": {
+   "akc": "Kromfohrlander",
+   "top": 25.84,
+   "n": 7
+  },
+  "kuvasz": {
+   "akc": "Kuvasz",
+   "top": 26.14,
+   "n": 5
+  },
+  "labrador-retriever": {
+   "akc": "Labrador Retriever",
+   "top": 29.63,
+   "n": 704,
+   "top10": 29.14
+  },
+  "lagotto-romagnolo": {
+   "akc": "Lagotto Romagnolo",
+   "top": 26.88,
+   "n": 52,
+   "top10": 25.44
+  },
+  "lakeland-terrier": {
+   "akc": "Lakeland Terrier",
+   "top": 22.84,
+   "n": 14,
+   "top10": 21.24
+  },
+  "lancashire-heeler": {
+   "akc": "Lancashire Heeler",
+   "top": 20.29,
+   "n": 12,
+   "top10": 18.49
+  },
+  "large-munsterlander": {
+   "akc": "Large Munsterlander",
+   "top": 26.59,
+   "n": 2
+  },
+  "leonberger": {
+   "akc": "Leonberger",
+   "top": 24.96,
+   "n": 44,
+   "top10": 24.28
+  },
+  "lhasa-apso": {
+   "akc": "Lhasa Apso",
+   "top": 17.86,
+   "n": 4
+  },
+  "lowchen": {
+   "akc": "Lowchen",
+   "top": 24.04,
+   "n": 19,
+   "top10": 22.71
+  },
+  "maltese": {
+   "akc": "Maltese",
+   "top": 17.54,
+   "n": 7
+  },
+  "manchester-terrier": {
+   "akc": "Manchester Terrier",
+   "top": 27.09,
+   "n": 77,
+   "top10": 25.94
+  },
+  "mastiff-english": {
+   "akc": "Mastiff",
+   "top": 25.1,
+   "n": 16,
+   "top10": 18.86
+  },
+  "miniature-american-shepherd": {
+   "akc": "Miniature American Shepherd",
+   "top": 29.04,
+   "n": 457,
+   "top10": 28.01
+  },
+  "miniature-bull-terrier": {
+   "akc": "Miniature Bull Terrier",
+   "top": 24.54,
+   "n": 46,
+   "top10": 23.06
+  },
+  "miniature-pinscher": {
+   "akc": "Miniature Pinscher",
+   "top": 23.13,
+   "n": 31,
+   "top10": 21.18
+  },
+  "miniature-schnauzer": {
+   "akc": "Miniature Schnauzer",
+   "top": 25.8,
+   "n": 171,
+   "top10": 24.17
+  },
+  "mudi": {
+   "akc": "Mudi",
+   "top": 28.21,
+   "n": 105,
+   "top10": 27.44
+  },
+  "nederlandse-kooikerhondje": {
+   "akc": "Nederlandse Kooikerhondje",
+   "top": 26.31,
+   "n": 49,
+   "top10": 25.5
+  },
+  "newfoundland": {
+   "akc": "Newfoundland",
+   "top": 23.77,
+   "n": 18,
+   "top10": 20.96
+  },
+  "norfolk-terrier": {
+   "akc": "Norfolk Terrier",
+   "top": 22.03,
+   "n": 34,
+   "top10": 19.0
+  },
+  "norwegian-buhund": {
+   "akc": "Norwegian Buhund",
+   "top": 27.42,
+   "n": 19,
+   "top10": 25.83
+  },
+  "norwegian-elkhound": {
+   "akc": "Norwegian Elkhound",
+   "top": 25.27,
+   "n": 26,
+   "top10": 23.83
+  },
+  "norwegian-lundehund": {
+   "akc": "Norwegian Lundehund",
+   "top": 20.78,
+   "n": 5
+  },
+  "norwich-terrier": {
+   "akc": "Norwich Terrier",
+   "top": 18.27,
+   "n": 13,
+   "top10": 15.24
+  },
+  "nova-scotia-duck-tolling-retriever": {
+   "akc": "Nova Scotia Duck Tolling Retriever",
+   "top": 28.32,
+   "n": 153,
+   "top10": 27.38
+  },
+  "old-english-sheepdog": {
+   "akc": "Old English Sheepdog",
+   "top": 30.47,
+   "n": 38,
+   "top10": 26.32
+  },
+  "otterhound": {
+   "akc": "Otterhound",
+   "top": 21.25,
+   "n": 7
+  },
+  "papillon": {
+   "akc": "Papillon",
+   "top": 24.1,
+   "n": 177,
+   "top10": 22.54
+  },
+  "parson-russell-terrier": {
+   "akc": "Parson Russell Terrier",
+   "top": 26.95,
+   "n": 78,
+   "top10": 25.58
+  },
+  "pekingese": {
+   "akc": "Pekingese",
+   "top": 16.67,
+   "n": 6
+  },
+  "pembroke-welsh-corgi": {
+   "akc": "Pembroke Welsh Corgi",
+   "top": 25.41,
+   "n": 378,
+   "top10": 23.79
+  },
+  "petit-basset-griffon-vendeen": {
+   "akc": "Petit Basset Griffon Vendeen",
+   "top": 21.2,
+   "n": 36,
+   "top10": 20.42
+  },
+  "pharaoh-hound": {
+   "akc": "Pharaoh Hound",
+   "top": 32.08,
+   "n": 21,
+   "top10": 28.5
+  },
+  "plott-hound": {
+   "akc": "Plott Hound",
+   "top": 27.43,
+   "n": 5
+  },
+  "pointer-english": {
+   "akc": "Pointer",
+   "top": 29.01,
+   "n": 38,
+   "top10": 27.67
+  },
+  "polish-lowland-sheepdog": {
+   "akc": "Polish Lowland Sheepdog",
+   "top": 21.25,
+   "n": 7
+  },
+  "pomeranian": {
+   "akc": "Pomeranian",
+   "top": 21.65,
+   "n": 61,
+   "top10": 20.42
+  },
+  "portuguese-podengo-pequeno": {
+   "akc": "Portuguese Podengo Pequeno",
+   "top": 23.75,
+   "n": 40,
+   "top10": 21.91
+  },
+  "portuguese-water-dog": {
+   "akc": "Portuguese Water Dog",
+   "top": 27.01,
+   "n": 92,
+   "top10": 25.81
+  },
+  "pug": {
+   "akc": "Pug",
+   "top": 22.07,
+   "n": 45,
+   "top10": 20.32
+  },
+  "puli": {
+   "akc": "Puli",
+   "top": 21.25,
+   "n": 6
+  },
+  "pumi": {
+   "akc": "Pumi",
+   "top": 28.99,
+   "n": 58,
+   "top10": 27.3
+  },
+  "pyrenean-shepherd": {
+   "akc": "Pyrenean Shepherd",
+   "top": 27.43,
+   "n": 41,
+   "top10": 25.78
+  },
+  "rat-terrier": {
+   "akc": "Rat Terrier",
+   "top": 28.48,
+   "n": 160,
+   "top10": 27.55
+  },
+  "redbone-coonhound": {
+   "akc": "Redbone Coonhound",
+   "top": 26.59,
+   "n": 12,
+   "top10": 25.16
+  },
+  "rhodesian-ridgeback": {
+   "akc": "Rhodesian Ridgeback",
+   "top": 29.58,
+   "n": 271,
+   "top10": 28.77
+  },
+  "rottweiler": {
+   "akc": "Rottweiler",
+   "top": 28.16,
+   "n": 158,
+   "top10": 26.79
+  },
+  "rough-collie": {
+   "akc": "Collie",
+   "top": 27.42,
+   "n": 199,
+   "top10": 26.09
+  },
+  "russell-terrier": {
+   "akc": "Russell Terrier",
+   "top": 23.27,
+   "n": 94,
+   "top10": 22.59
+  },
+  "russian-toy": {
+   "akc": "Russian Toy",
+   "top": 24.02,
+   "n": 34,
+   "top10": 21.15
+  },
+  "russian-tsvetnaya-bolonka": {
+   "akc": "Russian Tsvetnaya Bolonka",
+   "top": 20.08,
+   "n": 5
+  },
+  "saint-bernard": {
+   "akc": "St. Bernard",
+   "top": 25.85,
+   "n": 14,
+   "top10": 20.59
+  },
+  "saluki": {
+   "akc": "Saluki",
+   "top": 33.46,
+   "n": 98,
+   "top10": 31.84
+  },
+  "samoyed": {
+   "akc": "Samoyed",
+   "top": 27.48,
+   "n": 220,
+   "top10": 25.46
+  },
+  "schipperke": {
+   "akc": "Schipperke",
+   "top": 25.17,
+   "n": 117,
+   "top10": 24.22
+  },
+  "scottish-deerhound": {
+   "akc": "Scottish Deerhound",
+   "top": 29.69,
+   "n": 41,
+   "top10": 28.53
+  },
+  "scottish-terrier": {
+   "akc": "Scottish Terrier",
+   "top": 21.02,
+   "n": 40,
+   "top10": 17.98
+  },
+  "sealyham-terrier": {
+   "akc": "Sealyham Terrier",
+   "top": 19.19,
+   "n": 11,
+   "top10": 15.96
+  },
+  "shetland-sheepdog": {
+   "akc": "Shetland Sheepdog",
+   "top": 27.0,
+   "n": 296,
+   "top10": 25.78
+  },
+  "shiba-inu": {
+   "akc": "Shiba Inu",
+   "top": 26.97,
+   "n": 91,
+   "top10": 25.22
+  },
+  "shih-tzu": {
+   "akc": "Shih Tzu",
+   "top": 19.81,
+   "n": 28,
+   "top10": 17.56
+  },
+  "shikoku": {
+   "akc": "Shikoku Ken",
+   "top": 27.3,
+   "n": 23,
+   "top10": 25.98
+  },
+  "siberian-husky": {
+   "akc": "Siberian Husky",
+   "top": 28.53,
+   "n": 272,
+   "top10": 27.55
+  },
+  "silken-windhound": {
+   "akc": "Silken Windhound",
+   "top": 30.17,
+   "n": 13,
+   "top10": 29.35
+  },
+  "silky-terrier": {
+   "akc": "Silky Terrier",
+   "top": 21.72,
+   "n": 16,
+   "top10": 18.28
+  },
+  "skye-terrier": {
+   "akc": "Skye Terrier",
+   "top": 19.02,
+   "n": 7
+  },
+  "sloughi": {
+   "akc": "Sloughi",
+   "top": 30.79,
+   "n": 6
+  },
+  "small-munsterlander": {
+   "akc": "Small Munsterlander",
+   "top": 27.1,
+   "n": 4
+  },
+  "smooth-fox-terrier": {
+   "akc": "Smooth Fox Terrier",
+   "top": 24.98,
+   "n": 54,
+   "top10": 23.56
+  },
+  "soft-coated-wheaten-terrier": {
+   "akc": "Soft Coated Wheaten Terrier",
+   "top": 27.2,
+   "n": 37,
+   "top10": 25.19
+  },
+  "spanish-water-dog": {
+   "akc": "Spanish Water Dog",
+   "top": 26.0,
+   "n": 21,
+   "top10": 25.03
+  },
+  "spinone-italiano": {
+   "akc": "Spinone Italiano",
+   "top": 25.6,
+   "n": 22,
+   "top10": 23.89
+  },
+  "staffordshire-bull-terrier": {
+   "akc": "Staffordshire Bull Terrier",
+   "top": 27.38,
+   "n": 118,
+   "top10": 26.46
+  },
+  "standard-poodle": {
+   "akc": "Poodle",
+   "top": 28.81,
+   "n": 711,
+   "top10": 27.91
+  },
+  "standard-schnauzer": {
+   "akc": "Standard Schnauzer",
+   "top": 27.59,
+   "n": 84,
+   "top10": 26.31
+  },
+  "sussex-spaniel": {
+   "akc": "Sussex Spaniel",
+   "top": 20.27,
+   "n": 19,
+   "top10": 16.12
+  },
+  "swedish-vallhund": {
+   "akc": "Swedish Vallhund",
+   "top": 23.59,
+   "n": 51,
+   "top10": 22.03
+  },
+  "teddy-roosevelt-terrier": {
+   "akc": "Teddy Roosevelt Terrier",
+   "top": 22.06,
+   "n": 28,
+   "top10": 20.38
+  },
+  "tibetan-mastiff": {
+   "akc": "Tibetan Mastiff",
+   "top": 22.29,
+   "n": 7
+  },
+  "tibetan-spaniel": {
+   "akc": "Tibetan Spaniel",
+   "top": 21.4,
+   "n": 33,
+   "top10": 19.29
+  },
+  "tibetan-terrier": {
+   "akc": "Tibetan Terrier",
+   "top": 24.3,
+   "n": 19,
+   "top10": 21.02
+  },
+  "toy-fox-terrier": {
+   "akc": "Toy Fox Terrier",
+   "top": 25.16,
+   "n": 37,
+   "top10": 22.53
+  },
+  "treeing-walker-coonhound": {
+   "akc": "Treeing Walker Coonhound",
+   "top": 28.12,
+   "n": 12,
+   "top10": 24.95
+  },
+  "vizsla": {
+   "akc": "Vizsla",
+   "top": 29.8,
+   "n": 251,
+   "top10": 29.14
+  },
+  "weimaraner": {
+   "akc": "Weimaraner",
+   "top": 28.88,
+   "n": 107,
+   "top10": 27.67
+  },
+  "welsh-springer-spaniel": {
+   "akc": "Welsh Springer Spaniel",
+   "top": 25.38,
+   "n": 29,
+   "top10": 23.92
+  },
+  "welsh-terrier": {
+   "akc": "Welsh Terrier",
+   "top": 24.74,
+   "n": 23,
+   "top10": 23.07
+  },
+  "west-highland-white-terrier": {
+   "akc": "West Highland White Terrier",
+   "top": 22.96,
+   "n": 106,
+   "top10": 20.97
+  },
+  "whippet": {
+   "akc": "Whippet",
+   "top": 36.81,
+   "n": 571,
+   "top10": 36.17
+  },
+  "wire-fox-terrier": {
+   "akc": "Wire Fox Terrier",
+   "top": 24.89,
+   "n": 32,
+   "top10": 22.76
+  },
+  "wirehaired-pointing-griffon": {
+   "akc": "Wirehaired Pointing Griffon",
+   "top": 26.32,
+   "n": 27,
+   "top10": 25.61
+  },
+  "wirehaired-vizsla": {
+   "akc": "Wirehaired Vizsla",
+   "top": 28.1,
+   "n": 21,
+   "top10": 26.48
+  },
+  "xoloitzcuintli-standard": {
+   "akc": "Xoloitzcuintli",
+   "top": 30.58,
+   "n": 93,
+   "top10": 29.12
+  },
+  "yorkshire-terrier": {
+   "akc": "Yorkshire Terrier",
+   "top": 21.57,
+   "n": 31,
+   "top10": 20.18
+  }
+ }
+}
