@@ -998,11 +998,15 @@ const allPages = [...pages, ...DE.pages];
 const LASTMOD_FILE = path.join(ROOT, "tools", "site", "lastmod.json");
 const lastmod = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, "utf8")) : {};
 const seenUrls = new Set();
+// German pages write the date out ("29. November 2026"), so that form is taken out and put back too.
+const { deDate } = require("./site/de/lang");
+const todayDe = deDate(today);
 function stamp(url, html) {
-  const h = require("crypto").createHash("sha1").update(html.split(today).join("")).digest("hex").slice(0, 16);
+  const h = require("crypto").createHash("sha1").update(html.split(today).join("").split(todayDe).join("")).digest("hex").slice(0, 16);
   if (!lastmod[url] || lastmod[url][0] !== h) lastmod[url] = [h, today];
   seenUrls.add(url);
-  return html.split(today).join(lastmod[url][1]);
+  const d = lastmod[url][1];
+  return html.split(today).join(d).split(todayDe).join(deDate(d));
 }
 const isNoindex = (html) => /<meta name="robots" content="noindex"/.test(html);
 const noindexUrls = new Set();
