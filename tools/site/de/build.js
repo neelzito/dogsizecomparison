@@ -156,6 +156,32 @@ module.exports = function buildDe(ctx) {
   }
   const SRC_NAME = { AKC: "des American Kennel Club (AKC)", FCI: "der FCI", UKC: "des United Kennel Club (UKC)", PTCA: "der PTCA", RSCE: "der Real Sociedad Canina de España (RSCE)", Xunta: "der Xunta de Galicia (offizieller galicischer Standard)" };
 
+  // Measured sprint speed (AKC Fast CAT) for a breed page: section, FAQ answer, fact tile, race link.
+  function breedSpeed(b, ref) {
+    const s = SPEED.forBreed(b);
+    if (!s) return null;
+    const K = (v) => num(v.toFixed(1));
+    const race = s.rank ? `/de/hunde-wettrennen/?b=${b.id},${ref.id}` : null;
+    const art = "/de/ratgeber/schnellste-hunderassen/";
+    const platz = s.rank === 1 ? `die schnellste der ${s.of} gemessenen Rassen` : `auf Platz ${s.rank} der ${s.of} gemessenen Rassen`;
+    const nur = s.n === 1 ? "nur ein Hund der Rasse gewertet" : `nur ${s.n} Hunde der Rasse gewertet`;
+    const text = s.rank
+      ? `Beim Fast CAT des AKC, einem gestoppten Sprint über 100 Yards, liefen die zehn schnellsten Hunde der Rasse ${s.year} im Schnitt ${K(s.top10)} km/h, der schnellste einzelne Hund ${K(s.top)} km/h. Damit ${s.rank === 1 ? "ist" : "liegt"} ${name.der(b)} ${platz}. Über 100 Yards ist ${pron(b)} ${s.beatsBolt ? "schneller" : "langsamer"} als Usain Bolt in seinem Weltrekordtempo (37,6 km/h).`
+      : `Beim Fast CAT des AKC, einem gestoppten Sprint über 100 Yards, wurde ${s.year} ${nur}, zu wenige für einen verlässlichen Wert der Rasse. ${s.n === 1 ? "Er" : "Der schnellste"} lief im Schnitt seiner drei besten Läufe ${K(s.top)} km/h.`;
+    return {
+      race,
+      section: `<h2 id="tempo">Wie schnell ist ${esc(name.ein(b))}?</h2>
+  <p>${esc(text)}</p>
+  <p class="inline-links">${race ? `<a href="${race}">${esc(n(b))} gegen ${esc(n(ref))} antreten lassen →</a> · ` : ""}<a href="${art}">Die schnellsten Hunderassen</a></p>`,
+      faq: [`Wie schnell kann ${name.ein(b)} laufen?`, s.rank
+        ? `Die zehn schnellsten Hunde der Rasse liefen in der AKC-Fast-CAT-Rangliste ${s.year} über einen gestoppten Sprint von 100 Yards im Schnitt ${K(s.top10)} km/h, der schnellste einzelne Hund ${K(s.top)} km/h. Damit ${s.rank === 1 ? "ist" : "liegt"} ${name.der(b)} ${platz}.`
+        : `In der AKC-Fast-CAT-Rangliste ${s.year} wurde ${nur}. ${s.n === 1 ? "Er" : "Der schnellste"} lief über 100 Yards im Schnitt ${K(s.top)} km/h.`],
+      fact: ["Sprinttempo", s.rank
+        ? `<a href="#tempo">${K(s.top10)} km/h</a><span class="fact-sub">Platz ${s.rank} von ${s.of}</span>`
+        : `<a href="#tempo">${K(s.top)} km/h</a><span class="fact-sub">schnellster gemessener Hund</span>`],
+    };
+  }
+
   function breedPage(b) {
     const url = breedUrl(b);
     const ref = refFor(b);
@@ -172,6 +198,7 @@ module.exports = function buildDe(ctx) {
     const cu = countryUrl(b.country);
     const rk = heightRank(b);
     const enAlias = n(b) !== b.name ? b.name : "";
+    const sp = breedSpeed(b, ref);
 
     const faq = [
       [`Wie groß wird ${name.ein(b)}?`, b.sameSexes
@@ -182,6 +209,7 @@ module.exports = function buildDe(ctx) {
       [`Darf ${name.ein(b)} in der Flugzeugkabine mitfliegen?`, c === "yes" ? `Meistens ja. ${cabinText(b)} Prüfe vor der Buchung die Regeln und Taschenmaße deiner Airline.`
         : c === "some" ? `Manchmal. ${cabinText(b)} Die Regeln unterscheiden sich je nach Airline, prüfe sie also vor der Buchung.`
         : `Meistens nicht. ${cap(name.ein(b))} wiegt ${W(spanW(b))}, deutlich mehr als die ${CABIN.limitKg} kg, die viele Airlines für Hund und Tasche zusammen erlauben, und passt in keine Tasche unter dem Sitz. Die meisten Airlines befördern Hunde dieser Größe im Frachtraum.`],
+      ...(sp ? [sp.faq] : []),
     ];
     const fq = faqBlock(faq, `${n(b)}: häufige Fragen zur Größe`);
 
@@ -194,6 +222,7 @@ module.exports = function buildDe(ctx) {
       ["Lebenserwartung", life(b.life)],
       ["Flugzeugkabine", c === "yes" ? `<span class="cabin cabin-yes">✈ Passt</span>` : c === "some" ? `<span class="cabin cabin-some">✈ Leichtere Hunde</span>` : `Über ${CABIN.limitKg}-kg-Grenze`],
       ["Größen-Rang", `${byHeight.indexOf(b) + 1}. von ${N}`],
+      ...(sp ? [sp.fact] : []),
     ];
     const srcLine = !b.source ? "" : b.source.src === "Typical"
       ? "Es gibt keinen offiziellen Rassestandard, daher sind dies typische Bereiche."
@@ -224,7 +253,7 @@ module.exports = function buildDe(ctx) {
   ${bPairs.length ? `<p class="inline-links">Direkter Vergleich: ${bPairs.slice(0, 4).map((p) => `<a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a>`).join(" · ")}</p>` : ""}
   <h2>${esc(n(b))} im Größenvergleich mit dem Menschen</h2>
   <p>${esc(humanText(b))}</p>
-  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>
+  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${sp ? `\n  ${sp.section}` : ""}
   ${b.sameSexes ? "" : `<h2>${esc(n(b))}: Rüde und Hündin im Vergleich</h2><p>${esc(sexText(b))}</p>${sexTable}`}
   <h2>${esc(n(b))}-Welpe: Gewichtstabelle nach Alter</h2>
   <p>So viel wiegt ${name.ein(b)} typischerweise im Wachstum. ${b.size === "Large" || b.size === "Giant" ? `Wie die meisten ${SIZE_DE[b.size].dat} legt ${pron(b)} noch bis etwa ${b.size === "Giant" ? "zwei Jahre" : "18 Monate"} zu.` : `Wie die meisten ${SIZE_DE[b.size].dat} hat ${pron(b)} mit etwa ${b.size === "Medium" ? "einem Jahr" : "9 bis 12 Monaten"} fast das Endgewicht erreicht.`}</p>
@@ -236,7 +265,7 @@ module.exports = function buildDe(ctx) {
 <aside class="side">
   ${traitsCard(b)}
   ${bPairs.length || vsWolf.de(b) ? `<div class="card"><h2>${esc(n(b))} im Vergleich</h2><ul class="link-list">${vsWolf.de(b) ? `<li><a href="${vsWolf.de(b)}">${esc(n(b))} vs. Wolf</a></li>` : ""}${bPairs.map((p) => `<li><a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a></li>`).join("")}</ul></div>` : ""}
-  <div class="card"><h2>Rechner für ${esc(name.den(b))}</h2><ul class="link-list">${calcLinks}<li><a href="/de/rechner/hundebox-groesse/?breed=${b.id}">Passende Hundebox</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/de/rechner/flugzeugkabine/?breed=${b.id}">Darf ${esc(pron(b))} in die Kabine?</a></li>` : ""}<li><a href="/de/rechner/hundejahre/?breed=${b.id}">Alter in Menschenjahren</a></li></ul></div>
+  <div class="card"><h2>Rechner für ${esc(name.den(b))}</h2><ul class="link-list">${calcLinks}<li><a href="/de/rechner/hundebox-groesse/?breed=${b.id}">Passende Hundebox</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/de/rechner/flugzeugkabine/?breed=${b.id}">Darf ${esc(pron(b))} in die Kabine?</a></li>` : ""}<li><a href="/de/rechner/hundejahre/?breed=${b.id}">Alter in Menschenjahren</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Wettrennen gegen andere Rassen</a></li>` : ""}</ul></div>
   <div class="card"><h2>Weitere ${esc(groupName(b.group))}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${breedUrl(x)}">${esc(n(x))}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">Alle ${esc(groupName(b.group))} →</a></p></div>
 </aside>
 </div>
@@ -801,7 +830,7 @@ ${faq.html}
     if (!SPEED.DATA) return;
     const url = "/de/hunde-wettrennen/";
     const art = "/de/ratgeber/schnellste-hunderassen/";
-    const cr = crumbs([home, ["/de/rassen/", "Rassen"], [url, "Hunde-Wettrennen"]]);
+    const cr = crumbs([home, ["/de/rechner/", "Rechner"], [url, "Hunde-Wettrennen"]]);
     const SD = SPEED.DATA;
     const kmh1 = (mph) => num(SPEED.kmh(mph).toFixed(1));
     const grey = SPEED.ranked.find((r) => r.b.id === "greyhound");
@@ -848,7 +877,7 @@ ${tool}
 <p>Die vollständige Rangliste, die langsamsten Rassen und warum viele Werte im Netz zu hoch sind, findest du unter <a href="${art}">Die schnellsten Hunderassen</a>.</p></section>
 ${faq.html}`;
     emit(url, page({
-      url, current: url,
+      url, current: "/de/rechner/",
       title: "Hunde-Wettrennen: Welche Rasse ist schneller? Rassen im 100-Yard-Sprint",
       description: `Lass bis zu fünf Hunderassen mit ihrem gemessenen AKC-Fast-CAT-Tempo über 100 Yards gegeneinander laufen, dazu Usain Bolt. ${SPEED.ranked.length} Rassen, echte Zeiten, in km/h.`,
       body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunde-Wettrennen", inLanguage: "de", url: L.SITE + url, applicationCategory: "ReferenceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
@@ -927,7 +956,7 @@ ${extra}`;
     const url = "/de/rechner/";
     const cr = crumbs([home, [url, "Rechner"]]);
     const body = `${cr.html}<header class="page-head"><h1>Rechner rund um die Hundegröße</h1><p class="lede">Schnelle Werkzeuge auf Basis derselben Rassedaten wie das Vergleichstool.</p></header>
-<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/de/rechner/${c.de}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}</div>`;
+<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/de/rechner/${c.de}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}${SPEED.DATA ? `<a class="art-card" href="/de/hunde-wettrennen/"><h2>Hunde-Wettrennen: Welche Rasse ist schneller?</h2><p>Lass bis zu fünf Rassen mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen, und sieh, wie Usain Bolt abschneidet.</p></a>` : ""}</div>`;
     emit(url, page({ url, current: url, title: "Hunde-Rechner: Welpengewicht, Hundebox, Flugzeugkabine, Hundejahre", description: "Kostenlose Hunde-Rechner: Endgewicht deines Welpen schätzen, Hundebox-Größe finden, Kabinengrenzen der Airlines prüfen und Hundejahre umrechnen.", body, ld: [cr.ld] }), 0.8, "/calculators/");
   }
 
