@@ -314,6 +314,21 @@ function analyticsTag() {
 const HREFLANG = "<!--hreflang-->";
 const LANG_ALT = "__LANG_ALT__";
 /** pairs: { enUrl: deUrl } */
+// Scripts and the stylesheet get ?v=<hash of the file> so a browser never pairs a new page with
+// an old cached script (GitHub Pages lets browsers cache files for 10 minutes).
+const ASSET_VER = new Map();
+function assetVersion(rel) {
+  if (!ASSET_VER.has(rel)) {
+    const f = path.join(ROOT, rel);
+    ASSET_VER.set(rel, fs.existsSync(f) ? require("crypto").createHash("sha1").update(fs.readFileSync(f)).digest("hex").slice(0, 8) : null);
+  }
+  return ASSET_VER.get(rel);
+}
+const versionAssets = (html) => html.replace(/(src|href)="(\/?)((?:js|css)\/[^"?#]+\.(?:js|css))(?:\?v=[0-9a-f]+)?"/g, (m, attr, slash, rel) => {
+  const v = assetVersion(rel);
+  return v ? `${attr}="${slash}${rel}?v=${v}"` : m;
+});
+
 function finalizeHtml(html, url, pairs) {
   const en = url.startsWith("/de/") || url === "/de/" ? Object.keys(pairs).find((k) => pairs[k] === url) : url;
   const de = en != null ? pairs[en] : undefined;
@@ -322,7 +337,7 @@ function finalizeHtml(html, url, pairs) {
   const links = en != null && de
     ? `<link rel="alternate" hreflang="en" href="${SITE}${en}" />\n  <link rel="alternate" hreflang="de" href="${SITE}${de}" />\n  <link rel="alternate" hreflang="x-default" href="${SITE}${en}" />`
     : "";
-  return html.split(HREFLANG).join(links).split(LANG_ALT).join(alt);
+  return versionAssets(html.split(HREFLANG).join(links).split(LANG_ALT).join(alt));
 }
 
 // ---------- layout ----------
