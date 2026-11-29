@@ -879,7 +879,7 @@ ${tool}
 <section class="card prose"><h2>Woher das Tempo stammt</h2>
 <p>Das Tempo ist gemessen, nicht geschätzt. Beim <strong>Fast CAT</strong> des AKC sprinten die Hunde einzeln eine gerade 100-Yard-Strecke hinter einem Köder her, Lichtschranken stoppen jeden Lauf. Der Jahreswert eines Hundes ist der Durchschnitt seiner drei schnellsten Läufe.</p>
 <p>Das Rennen nutzt standardmäßig den Top-10-Schnitt jeder Rasse, also den Durchschnitt ihrer zehn schnellsten Hunde. Mit <em>schnellster Hund</em> läuft stattdessen der einzelne schnellste Hund jeder Rasse. Gemessen wurden Familien- und Sporthunde, keine trainierten Rennhunde. Ein gut trainierter Hund deiner Rasse kann also schneller oder langsamer sein.</p>
-<p>Die vollständige Rangliste, die langsamsten Rassen und warum viele Werte im Netz zu hoch sind, findest du unter <a href="${art}">Die schnellsten Hunderassen</a>.</p></section>
+<p>Die vollständige Rangliste, die langsamsten Rassen und warum viele Werte im Netz zu hoch sind, findest du unter <a href="${art}">Die schnellsten Hunderassen</a>. Weitere Vergleiche: <a href="/de/ratgeber/kann-man-einem-hund-davonlaufen/">Kann man einem Hund davonlaufen?</a>, <a href="/de/ratgeber/greyhound-gegen-gepard/">Greyhound gegen Gepard</a> und <a href="/de/ratgeber/ist-ein-hund-schneller-als-ein-baer/">Ist ein Hund schneller als ein Bär?</a></p></section>
 ${faq.html}`;
     emit(url, page({
       url, current: "/de/rechner/",

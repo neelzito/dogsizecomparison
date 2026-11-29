@@ -35,6 +35,8 @@ Usain Bolts Weltrekord über 100 m (9,58 s, Berlin 2009) entspricht einem Schnit
 
 Ein schneller Greyhound legt 100 m in gut sechs Sekunden zurück. Bolt brauchte 9,58.
 
+Weitere Vergleiche: [Kann man einem Hund davonlaufen?](/de/ratgeber/kann-man-einem-hund-davonlaufen/), [Greyhound gegen Gepard](/de/ratgeber/greyhound-gegen-gepard/) und [Ist ein Hund schneller als ein Bär?](/de/ratgeber/ist-ein-hund-schneller-als-ein-baer/)
+
 ## Warum andere Listen dem Weimaraner 55 km/h zuschreiben
 
 Viel geteilte Listen geben dem Weimaraner 55 km/h, Vizsla und Dalmatiner 60 km/h und mehr und dem Jack Russell Terrier sogar bis zu 61 km/h. Keine davon sagt, wie diese Werte gemessen wurden, und die Zeitmessungen bestätigen sie nicht. Der schnellste Weimaraner der Rangliste 2025 lief im Schnitt 46,5 km/h, die zehn schnellsten der Rasse 44,5 km/h. Das ist Platz 32 von 174 Rassen.

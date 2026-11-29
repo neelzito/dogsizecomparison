@@ -888,7 +888,7 @@ ${tool}
 <section class="card prose"><h2>Where the speeds come from</h2>
 <p>The speeds are timed, not estimated. In the AKC's <strong>Fast CAT</strong>, dogs sprint one at a time down a straight 100-yard course after a lure, and light gates time each run. A dog's yearly figure is the average of its three fastest runs.</p>
 <p>The race uses each breed's top-10 average by default: the average of the ten fastest dogs of the breed. Switch to <em>fastest dog</em> to race each breed's single quickest runner instead. These are pet and sport dogs, not trained racing dogs, so a well-conditioned dog of your breed could be faster or slower.</p>
-<p>For the full ranking, the slowest breeds and why many online speeds are too high, read <a href="${art}">the fastest dog breeds</a>.</p></section>
+<p>For the full ranking, the slowest breeds and why many online speeds are too high, read <a href="${art}">the fastest dog breeds</a>. More head-to-heads: <a href="/articles/can-you-outrun-a-dog/">can you outrun a dog?</a>, <a href="/articles/greyhound-vs-cheetah/">Greyhound vs cheetah</a> and <a href="/articles/can-a-dog-outrun-a-bear/">can a dog outrun a bear?</a></p></section>
 ${faq.html}`;
   emit(url, page({
     url, current: "/calculators/",

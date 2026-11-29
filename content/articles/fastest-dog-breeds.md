@@ -34,6 +34,8 @@ Usain Bolt's 100 m world record (9.58 s, Berlin 2009) works out to an average of
 
 A fast Greyhound covers 100 m in a little over six seconds. Bolt needed 9.58.
 
+More head-to-heads: [can you outrun a dog?](/articles/can-you-outrun-a-dog/), [Greyhound vs cheetah](/articles/greyhound-vs-cheetah/) and [can a dog outrun a bear?](/articles/can-a-dog-outrun-a-bear/)
+
 ## Why other lists say a Weimaraner runs 55 km/h
 
 Widely shared lists give the Weimaraner 55 km/h, the Vizsla and Dalmatian 60 km/h or more, and the Jack Russell Terrier as much as 61 km/h. None of them say how those figures were measured, and the timed results don't support them. The fastest Weimaraner in the 2025 rankings averaged 46.5 km/h, and the breed's top ten 44.5 km/h, 32nd of 174 breeds.
