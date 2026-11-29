@@ -1032,7 +1032,7 @@ const seenUrls = new Set();
 const { deDate } = require("./site/de/lang");
 const todayDe = deDate(today);
 function stamp(url, html) {
-  const h = require("crypto").createHash("sha1").update(html.split(today).join("").split(todayDe).join("")).digest("hex").slice(0, 16);
+  const h = require("crypto").createHash("sha1").update(html.split(today).join("").split(todayDe).join("").replace(/\?v=[0-9a-f]{8}"/g, '"')).digest("hex").slice(0, 16);
   if (!lastmod[url] || lastmod[url][0] !== h) lastmod[url] = [h, today];
   seenUrls.add(url);
   const d = lastmod[url][1];
@@ -1041,6 +1041,7 @@ function stamp(url, html) {
 const isNoindex = (html) => /<meta name="robots" content="noindex"/.test(html);
 const noindexUrls = new Set();
 
+require("./site/de/tool").writeI18n(); // before pages, so their ?v= hash is current
 for (const p of allPages) {
   const file = path.join(ROOT, p.url, "index.html");
   fs.mkdirSync(path.dirname(file), { recursive: true });
