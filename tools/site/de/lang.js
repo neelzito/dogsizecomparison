@@ -244,7 +244,11 @@ function breedCard(b, { extra = "", attrs = "" } = {}) {
 const breedGrid = (bs, opts) => `<div class="bgrid">${bs.map((b) => breedCard(b, opts && opts(b))).join("")}</div>`;
 const sortDe = (bs) => [...bs].sort((a, b) => n(a).localeCompare(n(b), "de"));
 
+/** "2026-11-29" → "29. November 2026" */
+const deDate = (iso) => { const [y, m, d] = iso.split("-"); return `${+d}. ${["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"][+m - 1]} ${y}`; };
+
 module.exports = {
+  deDate,
   NAMES, deSlug, n, name, cap, pron, pronAcc, poss, listDe, gender,
   num, cm, kg, H, W, H1, W1, life, lifeDat, pct, times,
   SIZE_DE, sizeUrl, GROUP_DE, groupUrl, groupName, GROUP_NOTE,

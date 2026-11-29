@@ -12,7 +12,7 @@ const D = require("./lang");
 const { fs, path, ROOT, esc, avg, round, BREEDS, BY_ID, N, GROUPS, SIZES, COUNTRIES, TRAIT_KEYS, CABIN, CABIN_MAX_DOG, cabin,
   share, nearest, scene, markdown, frontMatter, crumbs, faqBlock, spanH, spanW, MALE, FEMALE, COLORS } = L;
 const { n, name, cap, pron, listDe, H, W, H1, W1, cm, kg, num, life, pct, SIZE_DE, sizeUrl, GROUP_DE, groupUrl, groupName,
-  breedUrl, toolLink, breedCard, breedGrid, page, country, originName, ausOrigin, countryUrl, countryAdjList, TRAIT_DE } = D;
+  breedUrl, toolLink, breedCard, breedGrid, page, deDate, country, originName, ausOrigin, countryUrl, countryAdjList, TRAIT_DE } = D;
 
 const SC = { lang: "de", nameOf: n };
 const CONTENT = path.join(ROOT, "content/de");
@@ -468,7 +468,6 @@ ${letters.map((l) => `<section id="${l}" class="az-sec"><h2 class="sec-h">${l}</
     ARTICLES.push({ url, title: h1, description, date: today });
     emit(url, page({ url, current: "/de/ratgeber/", title, description, body, ld: [cr.ld, articleLd(h1, today), { "@type": "ItemList", itemListElement: top.map((b, i) => ({ "@type": "ListItem", position: i + 1, url: L.SITE + breedUrl(b), name: n(b) })) }] }), 0.7, `/articles/${en}/`);
   }
-  const deDate = (iso) => { const [y, m, d] = iso.split("-"); return `${+d}. ${["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"][+m - 1]} ${y}`; };
   const groupIn = (b) => (b.group === "Designer / Mixed" ? "eine Designerrasse" : `zählt zu ${GROUP_DE[b.group].dat}`);
 
   function rankedArticles() {
