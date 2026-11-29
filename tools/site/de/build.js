@@ -849,15 +849,16 @@ ${faq.html}
       t: {
         none: "– keine –", lane: "Bahn", setupLabel: "Läufer auswählen", metricLabel: "Welches Tempo",
         metricTop10: "Top-10-Schnitt", metricFastest: "Schnellster Hund", extrasLabel: "Außerdem am Start",
-        extras: { bolt: "Usain Bolt", cat: "Hauskatze", bear: "Grizzlybär", horse: "Rennpferd", cheetah: "Gepard", elephant: "Asiatischer Elefant" },
+        extras: { bolt: "Usain Bolt", cat: "Hauskatze", bear: "Grizzlybär", cheetah: "Gepard", elephant: "Asiatischer Elefant" },
         random: "Zufällige Auswahl", start: "Rennen starten", trackLabel: "Rennbahn",
         startLine: "Start", finishLine: `Ziel · ${SPEED.RACE_YARDS} Yards`,
+        speedNote: "Jedes Tempo ist der Durchschnitt über den ganzen Sprint einschließlich Start, kein Spitzentempo.",
         noscript: `Das Rennen braucht JavaScript. Das gemessene Tempo jeder Rasse steht in der Tabelle unter <a href="${art}#alle-gemessenen-rassen">Die schnellsten Hunderassen</a>.`,
-        note: `Tempo aus der <a href="${SD.url}" rel="noopener nofollow">AKC-Fast-CAT-Rangliste</a> ${SD.year}, einem gestoppten Sprint über 100 Yards (91,4 m). <strong>Top-10-Schnitt</strong> ist der Durchschnitt der zehn schnellsten Hunde einer Rasse, <strong>schnellster Hund</strong> ihr einzelner schnellster. Der Wert jedes Hundes enthält schon den Start, die Zeiten sind also die gemessenen. Mitlaufen können nur die ${SPEED.ranked.length} Rassen mit mindestens zehn gewerteten Hunden.</p><p class="table-note">Weitere Läufer: Usain Bolt in seinem Weltrekordtempo über 100 m (9,58 s, 2009), die Gepardin Sarah mit 100 m in 5,95 s im Zoo von Cincinnati (Guinness-Weltrekord, 2012), das Rennpferd Winning Brew mit einer Viertelmeile in 20,57 s (Guinness-Weltrekord, 2008) und Asiatische Elefanten, gefilmt mit bis zu etwa 24 km/h (Hutchinson und andere, <em>Nature</em>, 2003). Hauskatze (etwa 48 km/h) und Grizzlybär (etwa 56 km/h, US-Nationalparkverwaltung) sind grobe Schätzungen des Spitzentempos, keine gestoppten Läufe. Im Rennen halten sie dieses Tempo die ganze Strecke, sie wirken also schneller, als sie wären.`,
+        note: `Tempo aus der <a href="${SD.url}" rel="noopener nofollow">AKC-Fast-CAT-Rangliste</a> ${SD.year}, einem gestoppten Sprint über 100 Yards (91,4 m). <strong>Top-10-Schnitt</strong> ist der Durchschnitt der zehn schnellsten Hunde einer Rasse, <strong>schnellster Hund</strong> ihr einzelner schnellster. Der Wert jedes Hundes enthält schon den Start, die Zeiten sind also die gemessenen. Mitlaufen können nur die ${SPEED.ranked.length} Rassen mit mindestens zehn gewerteten Hunden.</p><p class="table-note">Weitere Läufer: Usain Bolt in seinem Weltrekordtempo über 100 m (9,58 s, 2009), die Gepardin Sarah mit 100 m in 5,95 s im Zoo von Cincinnati (Guinness-Weltrekord, 2012) und Asiatische Elefanten, gefilmt mit bis zu etwa 24 km/h (Hutchinson und andere, <em>Nature</em>, 2003). Hauskatze (etwa 48 km/h) und Grizzlybär (etwa 56 km/h, US-Nationalparkverwaltung) sind grobe Schätzungen des Spitzentempos, keine gestoppten Läufe. Im Rennen halten sie dieses Tempo die ganze Strecke, sie wirken also schneller, als sie wären.`,
         presetsTitle: "Beliebte Rennen",
         js: {
           start: "Rennen starten", again: "Noch einmal", est: "Schätzung",
-          place: "Platz", runner: "Läufer", time: "100 Yards", speed: "Tempo", behind: "Rückstand",
+          place: "Platz", runner: "Läufer", time: "100 Yards", speed: "Durchschnittstempo", behind: "Rückstand",
           wins: "<strong>{w}</strong> gewinnt. {r} liegt im Ziel {m} m zurück.",
         },
       },
@@ -866,12 +867,13 @@ ${faq.html}
     const faq = faqBlock([
       ["Wie schnell ist ein Greyhound?", `In der AKC-Fast-CAT-Rangliste ${SD.year} liefen die zehn schnellsten Greyhounds über 100 Yards im Schnitt ${kmh1(grey.top10)} km/h, der schnellste einzelne Greyhound ${kmh1(grey.top)} km/h. Renn-Greyhounds werden auf der Bahn mit 60–70 km/h gemessen.`],
       ["Kann ein Hund Usain Bolt schlagen?", `Die meisten schon. Bolts Weltrekord über 100 m entspricht einem Schnitt von 37,6 km/h, und ${faster} der ${SPEED.ranked.length} gewerteten Rassen sind über 100 Yards im Schnitt schneller. Selbst in seinem Spitzentempo von etwa 44,7 km/h würde er gegen jeden Windhund verlieren.`],
-      ["Ist ein Hund schneller als ein Gepard oder ein Pferd?", `Nicht ganz. Der Rekord der Gepardin Sarah über 100 m (5,95 s) entspricht 60,5 km/h, die zehn schnellsten Greyhounds liefen über 100 Yards ${kmh1(grey.top10)} km/h. Ein schnelles Rennpferd ist mit etwa 70 km/h über eine Viertelmeile noch schneller. Geparden halten ihren Sprint allerdings nur ein paar hundert Meter durch.`],
+      ["Sind Geparden nicht viel schneller als 60 km/h?", "Im Spitzentempo ja. Bei ihrem Rekordlauf über 100 m maß ein Radar die Gepardin Sarah mit etwa 98 km/h, und wilde Geparden mit Sender-Halsbändern wurden mit bis zu etwa 93 km/h gemessen. Das Rennen nutzt einen anderen Wert: das Durchschnittstempo über den ganzen Sprint aus dem Stand, denn daraus ergibt sich die echte Zielzeit. Sarah lief 100 m in 5,95 s, im Schnitt 60,5 km/h, weil sie die ersten Sprünge zum Beschleunigen braucht. Alle Läufer hier werden so gemessen: Usain Bolt erreichte etwa 44,7 km/h, lief im Schnitt aber 37,6 km/h, und auch die Werte der Hunde sind Durchschnitte über 100 Yards."],
+      ["Ist ein Hund schneller als ein Gepard?", `Über 100 Yards wäre es knapp. Die zehn schnellsten Greyhounds liefen über 100 Yards im Schnitt ${kmh1(grey.top10)} km/h, die Gepardin Sarah bei ihrem Rekord über 100 m 60,5 km/h. Auf einer längeren Strecke dürfte sich der Gepard mit seinem viel höheren Spitzentempo absetzen, allerdings hält er einen Sprint nur ein paar hundert Meter durch.`],
       ["Warum ist das Tempo niedriger als in anderen Listen?", "Viele Listen wiederholen Zahlen ohne Quelle. Hier sind es gestoppte Läufe: das Durchschnittstempo über 100 Yards, einschließlich Start. Das Spitzentempo eines Hundes liegt ein paar km/h höher, aber nicht 10–20 km/h, wie manche Listen behaupten."],
       ["Warum laufen nicht alle Rassen mit?", `Für einen fairen Top-10-Schnitt braucht eine Rasse mindestens zehn gewertete Hunde. Seltenere Rassen und Rassen, die der AKC nicht führt, fehlen im Rennen. Die Tabelle im Ratgeber nennt den schnellsten Hund aller ${SPEED.all.length} Rassen mit Messwerten.`],
     ], "Hunde-Wettrennen: häufige Fragen");
     const body = `${cr.html}
-<header class="page-head"><h1>Hunde-Wettrennen: Welche Rasse ist schneller?</h1><p class="lede">Wähle bis zu fünf Rassen und lass sie in Echtzeit mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen. Usain Bolt, ein Gepard, ein Rennpferd und andere Tiere können mitlaufen.</p></header>
+<header class="page-head"><h1>Hunde-Wettrennen: Welche Rasse ist schneller?</h1><p class="lede">Wähle bis zu fünf Rassen und lass sie in Echtzeit mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen. Usain Bolt, ein Gepard und andere Tiere können mitlaufen.</p></header>
 ${tool}
 <section class="card prose"><h2>Woher das Tempo stammt</h2>
 <p>Das Tempo ist gemessen, nicht geschätzt. Beim <strong>Fast CAT</strong> des AKC sprinten die Hunde einzeln eine gerade 100-Yard-Strecke hinter einem Köder her, Lichtschranken stoppen jeden Lauf. Der Jahreswert eines Hundes ist der Durchschnitt seiner drei schnellsten Läufe.</p>
@@ -881,7 +883,7 @@ ${faq.html}`;
     emit(url, page({
       url, current: "/de/rechner/",
       title: "Hunde-Wettrennen: Welche Rasse ist schneller? Rassen im 100-Yard-Sprint",
-      description: `Lass bis zu fünf Hunderassen mit ihrem gemessenen AKC-Fast-CAT-Tempo über 100 Yards gegeneinander laufen, gegen Usain Bolt, einen Geparden, ein Rennpferd und mehr. ${SPEED.ranked.length} Rassen, echte Zeiten, in km/h.`,
+      description: `Lass bis zu fünf Hunderassen mit ihrem gemessenen AKC-Fast-CAT-Tempo über 100 Yards gegeneinander laufen, gegen Usain Bolt, einen Geparden und andere Tiere. ${SPEED.ranked.length} Rassen, echte Zeiten, in km/h.`,
       body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunde-Wettrennen", inLanguage: "de", url: L.SITE + url, applicationCategory: "ReferenceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
     }), 0.7, "/speed/");
   }
@@ -958,7 +960,7 @@ ${extra}`;
     const url = "/de/rechner/";
     const cr = crumbs([home, [url, "Rechner"]]);
     const body = `${cr.html}<header class="page-head"><h1>Rechner rund um die Hundegröße</h1><p class="lede">Schnelle Werkzeuge auf Basis derselben Rassedaten wie das Vergleichstool.</p></header>
-<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/de/rechner/${c.de}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}${SPEED.DATA ? `<a class="art-card" href="/de/hunde-wettrennen/"><h2>Hunde-Wettrennen: Welche Rasse ist schneller?</h2><p>Lass bis zu fünf Rassen mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen, gegen Usain Bolt, einen Geparden oder ein Rennpferd.</p></a>` : ""}</div>`;
+<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/de/rechner/${c.de}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}${SPEED.DATA ? `<a class="art-card" href="/de/hunde-wettrennen/"><h2>Hunde-Wettrennen: Welche Rasse ist schneller?</h2><p>Lass bis zu fünf Rassen mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen, gegen Usain Bolt, einen Geparden oder einen Grizzlybären.</p></a>` : ""}</div>`;
     emit(url, page({ url, current: url, title: "Hunde-Rechner: Welpengewicht, Hundebox, Flugzeugkabine, Hundejahre", description: "Kostenlose Hunde-Rechner: Endgewicht deines Welpen schätzen, Hundebox-Größe finden, Kabinengrenzen der Airlines prüfen und Hundejahre umrechnen.", body, ld: [cr.ld] }), 0.8, "/calculators/");
   }
 

@@ -39,7 +39,7 @@ The article text is `content/articles/fastest-dog-breeds.md` and `content/de/art
 
 The dog race at `/speed/` and `/de/hunde-wettrennen/` uses the same data: `raceTool()` in `tools/site/speed.js` writes the page's breed list as JSON, and `js/race.js` runs the race in the browser. Only breeds with at least ten ranked dogs can race. The page text, preset races and FAQ are in `racePage()` in `tools/build_site.js` and `tools/site/de/build.js`; the build stops if a preset or default breed has no top-10 speed.
 
-Other runners (Usain Bolt, house cat, grizzly bear, racehorse, cheetah, Asian elephant) are `RACE_EXTRAS` in `tools/site/speed.js`, with a source comment on each; their names and the sources note are in the `racePage()` strings. Mark a figure `est: true` when it is a rough top-speed estimate rather than a timed run.
+Other runners (Usain Bolt, house cat, grizzly bear, cheetah, Asian elephant) are `RACE_EXTRAS` in `tools/site/speed.js`, with a source comment on each; their names and the sources note are in the `racePage()` strings. Mark a figure `est: true` when it is a rough top-speed estimate rather than a timed run. Timed figures should be averages over about 100 m from a standing start, like the dogs'; the racehorse was taken out because its only timed figure is over a quarter mile.
 
 Breed pages show the same figures (a fact tile, a "How fast is …?" section, an FAQ answer and a race link) through `breedSpeed()` in `tools/build_site.js` and `tools/site/de/build.js`, which read `forBreed()` in `tools/site/speed.js`. Breeds with no ranked dogs show nothing; breeds with fewer than ten show only their fastest dog.
 
