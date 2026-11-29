@@ -211,6 +211,7 @@ const CALC_NAV = [
   ["/de/rechner/hundebox-groesse/", "Hundebox-Größe"],
   ["/de/rechner/flugzeugkabine/", "Flugzeugkabine"],
   ["/de/rechner/hundejahre/", "Hundejahre in Menschenjahre"],
+  ["/de/hunde-wettrennen/", "Hunde-Wettrennen"],
 ];
 function siteFooter() {
   const col = (title, links) => `<div><h3>${title}</h3><ul>${links.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ul></div>`;
