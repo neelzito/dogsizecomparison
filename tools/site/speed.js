@@ -33,6 +33,22 @@ const ranked = rows.filter((r) => r.top10 != null).sort((a, b) => b.top10 - a.to
 /** Every breed with data, by its fastest dog. */
 const all = [...rows].sort((a, b) => b.top - a.top);
 
+const RANK = new Map(ranked.map((r, i) => [r.b.id, i + 1]));
+const ROW = new Map(rows.map((r) => [r.b.id, r]));
+/**
+ * Speed facts for a breed page, or null if the AKC has no ranked dogs of the breed.
+ * top10/top in km/h, *Mph in mph; rank (1 = fastest) only for breeds with ten or more dogs.
+ */
+function forBreed(b) {
+  const r = ROW.get(b.id);
+  if (!r) return null;
+  return {
+    top10: r.top10 != null ? kmh(r.top10) : null, top10Mph: r.top10, top: kmh(r.top), topMph: r.top,
+    n: r.n, rank: RANK.get(b.id) || null, of: ranked.length, year: DATA.year,
+    beatsBolt: r.top10 != null && kmh(r.top10) > BOLT.avgKmh,
+  };
+}
+
 /**
  * Content blocks for the speed article, in either language.
  * T: { nameOf(b), urlOf(b), num(v) → string, t: { ...strings } }
@@ -120,4 +136,4 @@ function raceTool(T) {
 <script src="/js/race.js" defer></script>`;
 }
 
-module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks, raceTool, RACE_YARDS };
+module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks, raceTool, RACE_YARDS, forBreed };

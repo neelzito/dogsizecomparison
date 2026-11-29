@@ -193,6 +193,31 @@ function traitsCard(b) {
   <p><a href="/breed-finder/?size=${b.size.toLowerCase()}&amp;energy=${t.energy}">Find breeds like this in the breed finder →</a></p></div>`;
 }
 
+// Measured sprint speed (AKC Fast CAT) for a breed page: section, FAQ answer, fact tile, race link.
+function breedSpeed(b, ref) {
+  const s = SPEED.forBreed(b);
+  if (!s) return null;
+  const K = (v) => v.toFixed(1);
+  const race = s.rank ? `/speed/?b=${b.id},${ref.id}` : null;
+  const art = "/articles/fastest-dog-breeds/";
+  const fast = s.rank === 1 ? "the fastest" : `the ${ordinal(s.rank)} fastest`;
+  const text = s.rank
+    ? `In the AKC's Fast CAT, a timed 100-yard sprint, the breed's ten fastest dogs averaged ${K(s.top10)} km/h (${K(s.top10Mph)} mph) in ${s.year}, and the fastest single dog ${K(s.top)} km/h. That makes the ${b.name} ${fast} of the ${s.of} breeds measured, and ${s.beatsBolt ? "faster" : "slower"} over 100 yards than Usain Bolt at his world-record pace (37.6 km/h).`
+    : `Only ${s.n === 1 ? "one dog" : `${s.n} dogs`} of the breed ${s.n === 1 ? "was" : "were"} ranked in the AKC's Fast CAT, a timed 100-yard sprint, in ${s.year}: too few for a reliable breed average. ${s.n === 1 ? "That dog" : "The fastest"} averaged ${K(s.top)} km/h (${K(s.topMph)} mph) over its three best runs.`;
+  return {
+    race,
+    section: `<h2 id="speed">How fast is ${aName(b)}?</h2>
+  <p>${esc(text)}</p>
+  <p class="inline-links">${race ? `<a href="${race}">Race the ${esc(b.name)} against the ${esc(ref.name)} →</a> · ` : ""}<a href="${art}">The fastest dog breeds</a></p>`,
+    faq: [`How fast can ${aName(b)} run?`, s.rank
+      ? `The breed's ten fastest dogs in the ${s.year} AKC Fast CAT rankings averaged ${K(s.top10)} km/h (${K(s.top10Mph)} mph) over a timed 100-yard sprint, and the fastest single dog ${K(s.top)} km/h. That is ${fast} of the ${s.of} breeds measured.`
+      : `Only ${s.n === 1 ? "one dog" : `${s.n} dogs`} of the breed ${s.n === 1 ? "was" : "were"} timed in the ${s.year} AKC Fast CAT rankings. ${s.n === 1 ? "That dog" : "The fastest"} averaged ${K(s.top)} km/h (${K(s.topMph)} mph) over 100 yards.`],
+    fact: ["Sprint speed", s.rank
+      ? `<a href="#speed">${K(s.top10)} km/h</a><span class="fact-sub">${ordinal(s.rank)} of ${s.of}</span>`
+      : `<a href="#speed">${K(s.top)} km/h</a><span class="fact-sub">fastest dog timed</span>`],
+  };
+}
+
 function breedPage(b) {
   const url = b.url;
   const ref = refFor(b);
@@ -207,6 +232,7 @@ function breedPage(b) {
   const cr = crumbs([["/", "Home"], ["/breeds/", "Breeds"], [sizeUrl(b.size), `${b.size} dogs`], [url, b.name]]);
   const c = cabin(b);
   const cu = countryUrl(b.country);
+  const sp = breedSpeed(b, ref);
 
   const faq = [
     [`How big does ${aName(b)} get?`, b.sameSexes
@@ -220,6 +246,7 @@ function breedPage(b) {
     [`Can ${aName(b)} fly in the airplane cabin?`, c === "yes" ? `Usually yes. ${cabinText(b)} Check your airline's rules and carrier size limits before booking.`
       : c === "some" ? `Sometimes. ${cabinText(b)} Rules vary by airline, so check before booking.`
       : `Usually not. A ${b.name} weighs ${W(spanW(b))}, well over the ${CABIN.limitKg} kg (17.6 lb) cabin limit many airlines set for dog and carrier, and is too big for an under-seat carrier. Most airlines fly dogs this size in the hold (cargo).`],
+    ...(sp ? [sp.faq] : []),
   ];
   const fq = faqBlock(faq, `${b.name} size: common questions`);
 
@@ -232,6 +259,7 @@ function breedPage(b) {
     ["Life span", life(b.life)],
     ["Airplane cabin", c === "yes" ? `<span class="cabin cabin-yes">✈ Fits</span>` : c === "some" ? `<span class="cabin cabin-some">✈ Lighter dogs</span>` : `Over ${CABIN.limitKg} kg limit`],
     ["Height rank", `${ordinal(byHeight.indexOf(b) + 1)} of ${N}`],
+    ...(sp ? [sp.fact] : []),
   ];
   const SRC_NAME = { AKC: "American Kennel Club (AKC)", FCI: "FCI", UKC: "United Kennel Club (UKC)", PTCA: "PTCA", RSCE: "Real Sociedad Canina de España (RSCE)", Xunta: "official Galician (Xunta de Galicia)" };
   const srcLine = !b.source ? "" : b.source.src === "Typical"
@@ -264,7 +292,7 @@ function breedPage(b) {
   ${pairs.length ? `<p class="inline-links">Head to head: ${pairs.slice(0, 4).map((p) => `<a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a>`).join(" · ")}</p>` : ""}
   <h2>${esc(b.name)} compared to a human</h2>
   <p>${esc(humanText(b))}</p>
-  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>
+  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${sp ? `\n  ${sp.section}` : ""}
   ${b.sameSexes ? "" : `<h2>Male vs female ${esc(b.name)}</h2><p>${esc(sexText(b))}</p>${sexTable}`}
   <h2>${esc(b.name)} growth chart: weight by age</h2>
   <p>How heavy ${aName(b)} puppy typically is as it grows. ${b.size === "Large" || b.size === "Giant" ? `Like most ${b.size.toLowerCase()} breeds, it keeps filling out until about ${b.size === "Giant" ? "two years" : "18 months"}.` : `Like most ${b.size.toLowerCase()} breeds, it is close to adult weight by about ${b.size === "Medium" ? "a year" : "9 to 12 months"}.`}</p>
@@ -276,7 +304,7 @@ function breedPage(b) {
 <aside class="side">
   ${traitsCard(b)}
   ${pairs.length || vsWolf.en(b) ? `<div class="card"><h2>${esc(b.name)} comparisons</h2><ul class="link-list">${vsWolf.en(b) ? `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>` : ""}${pairs.map((p) => `<li><a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a></li>`).join("")}</ul></div>` : ""}
-  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/?breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/crate-size/?breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/?breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/?breed=${b.id}">${esc(b.name)} age in human years</a></li></ul></div>
+  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/?breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/crate-size/?breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/?breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/?breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
   <div class="card"><h2>More ${esc(b.group === "Designer / Mixed" ? "designer breeds" : `${b.group} breeds`)}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">All ${esc(b.group === "Designer / Mixed" ? "designer & mixed" : b.group)} breeds →</a></p></div>
 </aside>
 </div>
@@ -814,7 +842,7 @@ function racePage() {
   if (!SPEED.DATA) return;
   const url = "/speed/";
   const art = "/articles/fastest-dog-breeds/";
-  const cr = crumbs([["/", "Home"], ["/breeds/", "Breeds"], [url, "Dog race"]]);
+  const cr = crumbs([["/", "Home"], ["/calculators/", "Calculators"], [url, "Dog race"]]);
   const D = SPEED.DATA;
   const tool = SPEED.raceTool({
     lang: "en", nameOf: (b) => b.name, urlOf: (b) => b.url,
@@ -858,7 +886,7 @@ ${tool}
 <p>For the full ranking, the slowest breeds and why many online speeds are too high, read <a href="${art}">the fastest dog breeds</a>.</p></section>
 ${faq.html}`;
   emit(url, page({
-    url, current: url,
+    url, current: "/calculators/",
     title: "Dog Race: Which Breed Is Faster? Race Dog Breeds Over 100 Yards",
     description: `Race up to five dog breeds over 100 yards at their measured AKC Fast CAT speeds, plus Usain Bolt. ${SPEED.ranked.length} breeds, real times, in km/h.`,
     body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog race", url: L.SITE + url, applicationCategory: "ReferenceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
@@ -958,7 +986,7 @@ ${extra}`;
   const url = "/calculators/";
   const cr = crumbs([["/", "Home"], [url, "Calculators"]]);
   const body = `${cr.html}<header class="page-head"><h1>Dog size calculators</h1><p class="lede">Quick tools built on the same breed data as the comparison tool.</p></header>
-<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/calculators/${c.slug}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}</div>`;
+<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/calculators/${c.slug}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}${SPEED.DATA ? `<a class="art-card" href="/speed/"><h2>Dog race: which breed is faster?</h2><p>Race up to five breeds over 100 yards at their measured sprint speeds, and see how Usain Bolt compares.</p></a>` : ""}</div>`;
   emit(url, page({ url, current: url, title: "Dog Size Calculators: Puppy Weight, Crate Size, Airline Cabin, Dog Years", description: "Free dog calculators: predict your puppy's adult weight, pick a crate size, check airline cabin limits and convert dog years.", body, ld: [cr.ld] }), 0.8);
 }
 

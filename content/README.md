@@ -39,6 +39,8 @@ The article text is `content/articles/fastest-dog-breeds.md` and `content/de/art
 
 The dog race at `/speed/` and `/de/hunde-wettrennen/` uses the same data: `raceTool()` in `tools/site/speed.js` writes the page's breed list as JSON, and `js/race.js` runs the race in the browser. Only breeds with at least ten ranked dogs can race. The page text, preset races and FAQ are in `racePage()` in `tools/build_site.js` and `tools/site/de/build.js`; the build stops if a preset or default breed has no top-10 speed.
 
+Breed pages show the same figures (a fact tile, a "How fast is …?" section, an FAQ answer and a race link) through `breedSpeed()` in `tools/build_site.js` and `tools/site/de/build.js`, which read `forBreed()` in `tools/site/speed.js`. Breeds with no ranked dogs show nothing; breeds with fewer than ten show only their fastest dog.
+
 ## Adding a breed
 
 1. Add a row to `BREED_ROWS` and its source to `BREED_SOURCES` in `js/breeds.js`.
