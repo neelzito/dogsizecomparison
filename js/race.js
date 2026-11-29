@@ -1,7 +1,7 @@
 /* Dog race (/speed/, /de/hunde-wettrennen/): races up to five breeds over 100 yards at
  * their measured AKC Fast CAT speeds, in real time. The page ships the breeds and the
  * strings as JSON (#race-data). The lineup lives in the URL (?b=greyhound,whippet&m=f&x=bolt,cheetah)
- * so a race can be shared. Other runners (Usain Bolt, cheetah, horse…) are the x checkboxes. */
+ * so a race can be shared. Other runners (Usain Bolt, cheetah, cat…) are the x checkboxes. */
 (function () {
   var el = document.getElementById("race-data");
   var form = document.getElementById("race-form");

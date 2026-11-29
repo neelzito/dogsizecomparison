@@ -92,14 +92,15 @@ function blocks(T) {
 const RACE_DEFAULT = ["greyhound", "border-collie", "labrador-retriever", "french-bulldog"];
 const RACE_LANES = 5;
 const RACE_YARDS = 100;
-// Other runners besides dogs. kmh is an average speed where a timed run exists; est marks
+// Other runners besides dogs. kmh is an average speed over about 100 m from a standing start
+// where a timed run exists (no racehorse: the only timed figure is over a quarter mile, which
+// would flatter it against 100 m runners); est marks
 // rough top-speed figures (no timed run), which flatter the animal because it holds that
 // speed for the whole race. Sources are named in the page note.
 const RACE_EXTRAS = [
   { id: "bolt", kmh: BOLT.avgKmh, icon: "human" },                   // 100 m in 9.58 s, Berlin 2009
   { id: "cat", kmh: 30 * 1.609344, icon: "\u{1F408}", est: true },   // ~30 mph, widely repeated estimate
   { id: "bear", kmh: 35 * 1.609344, icon: "\u{1F43B}", est: true },  // grizzly ~35 mph, US National Park Service
-  { id: "horse", kmh: 402.336 / 20.57 * 3.6, icon: "\u{1F40E}" },    // Winning Brew, 2 furlongs in 20.57 s (Guinness, 2008)
   { id: "cheetah", kmh: 100 / 5.95 * 3.6, icon: "\u{1F406}" },       // Sarah, Cincinnati Zoo, 100 m in 5.95 s (Guinness, 2012)
   { id: "elephant", kmh: 15 * 1.609344, icon: "\u{1F418}" },         // Asian elephant up to ~15 mph (Hutchinson et al., Nature 2003)
 ];
@@ -139,6 +140,7 @@ function raceTool(T) {
 </section>
 <section class="card race" aria-label="${esc(t.trackLabel)}">
 <div class="race-head"><span>${esc(t.startLine)}</span><span class="race-clock" id="race-clock" aria-hidden="true">0.00 s</span><span>${esc(t.finishLine)}</span></div>
+<p class="race-sub">${esc(t.speedNote)}</p>
 <ol class="race-lanes" id="race-lanes"></ol>
 <noscript><p>${t.noscript}</p></noscript>
 <div class="race-result" id="race-result" aria-live="polite"></div>
