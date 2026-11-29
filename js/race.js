@@ -1,7 +1,7 @@
 /* Dog race (/speed/, /de/hunde-wettrennen/): races up to five breeds over 100 yards at
  * their measured AKC Fast CAT speeds, in real time. The page ships the breeds and the
- * strings as JSON (#race-data). The lineup lives in the URL (?b=greyhound,whippet&m=f&bolt=0)
- * so a race can be shared. */
+ * strings as JSON (#race-data). The lineup lives in the URL (?b=greyhound,whippet&m=f&x=bolt,cheetah)
+ * so a race can be shared. Other runners (Usain Bolt, cheetah, horse…) are the x checkboxes. */
 (function () {
   var el = document.getElementById("race-data");
   var form = document.getElementById("race-form");
@@ -17,6 +17,10 @@
   var goBtn = document.getElementById("race-go");
   var metricEl = document.getElementById("race-metric");
   var selects = Array.prototype.slice.call(form.querySelectorAll("select"));
+  var xBoxes = Array.prototype.slice.call(form.querySelectorAll('input[name="x"]'));
+  var XBY = {};
+  D.extras.forEach(function (x) { XBY[x.id] = x; });
+  var checkedX = function () { return xBoxes.filter(function (c) { return c.checked; }).map(function (c) { return c.value; }); };
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var HUMAN = '<svg class="runner-human" viewBox="0 0 40 48" aria-hidden="true"><circle cx="27" cy="7" r="5"/><g fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M25 15 19 29"/><path d="M24 17l8 4 5-5"/><path d="M24 17l-8 3-6 6"/><path d="M19 29l8 6-2 10"/><path d="M19 29l-7 7H4"/></g></svg>';
 
@@ -31,7 +35,10 @@
       var r = BY[s.value];
       if (r) list.push({ id: r.id, name: r.name, url: r.url, img: r.img, kmh: r[m] });
     });
-    if (form.bolt.checked) list.push({ id: "bolt", name: T.bolt, kmh: D.bolt, human: true });
+    checkedX().forEach(function (id) {
+      var x = XBY[id];
+      list.push({ id: id, name: x.name + (x.est ? " (" + T.est + ")" : ""), kmh: x.kmh, extra: true, icon: x.icon });
+    });
     list.forEach(function (r) { r.time = METERS / (r.kmh / 3.6); });
     return list;
   }
@@ -44,8 +51,8 @@
     goBtn.disabled = runners.length < 1;
     lanesEl.innerHTML = runners.map(function (r) {
       var name = r.url ? '<a href="' + r.url + '">' + esc(r.name) + "</a>" : "<span>" + esc(r.name) + "</span>";
-      var pic = r.human ? HUMAN : '<img src="' + r.img + '" alt="" width="64" height="46" decoding="async">';
-      return '<li class="lane' + (r.human ? " lane-ref" : "") + '"><div class="lane-lbl">' + name + ' <span class="lane-v">' + fmt(r.kmh, 1) + ' km/h</span></div>'
+      var pic = r.icon === "human" ? HUMAN : r.icon ? '<span class="runner-emoji" aria-hidden="true"><span>' + r.icon + "</span></span>" : '<img src="' + r.img + '" alt="" width="64" height="46" decoding="async">';
+      return '<li class="lane' + (r.extra ? " lane-ref" : "") + '"><div class="lane-lbl">' + name + ' <span class="lane-v">' + fmt(r.kmh, 1) + ' km/h</span></div>'
         + '<div class="lane-track"><div class="runner" style="--x:0">' + pic + '</div><span class="lane-time"></span></div></li>';
     }).join("");
     runners.forEach(function (r, i) {
@@ -59,7 +66,8 @@
 
   function save() {
     var ids = selects.map(function (s) { return s.value; }).filter(Boolean);
-    var q = "?b=" + ids.join(",") + (metric() === "f" ? "&m=f" : "") + (form.bolt.checked ? "" : "&bolt=0");
+    var x = checkedX();
+    var q = "?b=" + ids.join(",") + (metric() === "f" ? "&m=f" : "") + (x.join(",") === D.defX.join(",") ? "" : "&x=" + (x.join(",") || "none"));
     try { history.replaceState(null, "", location.pathname + q); } catch (e) { /* file:// or sandbox */ }
   }
 
@@ -69,7 +77,9 @@
     if (!p.has("b")) ids = D.def;
     selects.forEach(function (s, i) { s.value = ids[i] || ""; });
     setMetric(p.get("m") === "f" ? "f" : "a");
-    form.bolt.checked = p.get("bolt") !== "0";
+    // x=bolt,cheetah; older links used bolt=0 to turn Bolt off
+    var x = p.has("x") ? p.get("x").split(",") : p.get("bolt") === "0" ? [] : D.defX;
+    xBoxes.forEach(function (c) { c.checked = x.indexOf(c.value) >= 0; });
   }
 
   function setMetric(m) {
@@ -134,7 +144,7 @@
   function changed() { cancelAnimationFrame(raf); lanesEl.classList.remove("racing"); save(); draw(); }
 
   selects.forEach(function (s) { s.addEventListener("change", changed); });
-  form.bolt.addEventListener("change", changed);
+  xBoxes.forEach(function (c) { c.addEventListener("change", changed); });
   metricEl.addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (!b) return;

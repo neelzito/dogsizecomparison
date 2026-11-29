@@ -161,6 +161,10 @@ button, input, select { font: inherit; color: inherit; }
 .runner { position: absolute; bottom: 4px; left: calc((100% - 70px) * var(--x)); width: 64px; height: 46px; display: flex; align-items: flex-end; justify-content: flex-end; }
 .runner img { width: 64px; height: 46px; object-fit: contain; object-position: right bottom; }
 .runner-human { height: 44px; width: auto; color: var(--ink-2); fill: currentColor; }
+.runner-emoji { display: block; font-size: 38px; line-height: 46px; }
+.runner-emoji > span, .chk-icon { display: inline-block; transform: scaleX(-1); }
+.race-extras { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; padding: 14px 0 0; border: 0; border-top: 1px solid var(--line); min-width: 0; }
+.race-extras legend { float: left; padding: 0; margin-right: 4px; font-size: 12px; font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: .05em; }
 .racing .lane:not(.lane-done) .runner > * { animation: race-gallop .3s ease-in-out infinite; transform-origin: 50% 100%; }
 @keyframes race-gallop { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-5px) rotate(-4deg); } }
 .lane-time { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ink); }

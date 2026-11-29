@@ -92,6 +92,18 @@ function blocks(T) {
 const RACE_DEFAULT = ["greyhound", "border-collie", "labrador-retriever", "french-bulldog"];
 const RACE_LANES = 5;
 const RACE_YARDS = 100;
+// Other runners besides dogs. kmh is an average speed where a timed run exists; est marks
+// rough top-speed figures (no timed run), which flatter the animal because it holds that
+// speed for the whole race. Sources are named in the page note.
+const RACE_EXTRAS = [
+  { id: "bolt", kmh: BOLT.avgKmh, icon: "human" },                   // 100 m in 9.58 s, Berlin 2009
+  { id: "cat", kmh: 30 * 1.609344, icon: "\u{1F408}", est: true },   // ~30 mph, widely repeated estimate
+  { id: "bear", kmh: 35 * 1.609344, icon: "\u{1F43B}", est: true },  // grizzly ~35 mph, US National Park Service
+  { id: "horse", kmh: 402.336 / 20.57 * 3.6, icon: "\u{1F40E}" },    // Winning Brew, 2 furlongs in 20.57 s (Guinness, 2008)
+  { id: "cheetah", kmh: 100 / 5.95 * 3.6, icon: "\u{1F406}" },       // Sarah, Cincinnati Zoo, 100 m in 5.95 s (Guinness, 2012)
+  { id: "elephant", kmh: 15 * 1.609344, icon: "\u{1F418}" },         // Asian elephant up to ~15 mph (Hutchinson et al., Nature 2003)
+];
+const RACE_EXTRAS_DEFAULT = ["bolt"];
 
 /**
  * T: { lang, nameOf(b), urlOf(b), t: { ...strings for the page and js/race.js },
@@ -109,16 +121,17 @@ function raceTool(T) {
   for (const id of [...RACE_DEFAULT, ...T.presets.flatMap((p) => p[1])]) {
     if (!has.has(id)) throw new Error(`race page: "${id}" has no top-10 speed in content/speed.json`);
   }
-  const data = { lang, lanes: RACE_LANES, yards: RACE_YARDS, def: RACE_DEFAULT, bolt: r1(BOLT.avgKmh), runners, t: t.js };
+  const extras = RACE_EXTRAS.map((x) => ({ id: x.id, name: t.extras[x.id], kmh: r1(x.kmh), icon: x.icon, est: !!x.est }));
+  const data = { lang, lanes: RACE_LANES, yards: RACE_YARDS, def: RACE_DEFAULT, defX: RACE_EXTRAS_DEFAULT, extras, runners, t: t.js };
   const opts = `<option value="">${esc(t.none)}</option>` + runners.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join("");
   const selects = Array.from({ length: RACE_LANES }, (_, i) => `<label class="race-pick"><span>${esc(t.lane)} ${i + 1}</span><select name="b${i}">${opts}</select></label>`).join("");
   const presetHref = (ids) => `?b=${ids.join(",")}`;
   return `<section class="card race-setup" aria-label="${esc(t.setupLabel)}">
 <form id="race-form" onsubmit="return false">
 <div class="race-picks">${selects}</div>
+<fieldset class="race-extras"><legend>${esc(t.extrasLabel)}</legend>${extras.map((x) => `<label class="chk"><input type="checkbox" name="x" value="${x.id}"${RACE_EXTRAS_DEFAULT.includes(x.id) ? " checked" : ""}> <span>${x.icon === "human" ? "" : `<span class="chk-icon" aria-hidden="true">${x.icon}</span> `}${esc(x.name)}${x.est ? ` <span class="muted">(${esc(t.js.est)})</span>` : ""}</span></label>`).join("")}</fieldset>
 <div class="race-opts">
   <div class="seg" role="group" aria-label="${esc(t.metricLabel)}" id="race-metric"><button type="button" data-m="a" aria-pressed="true">${esc(t.metricTop10)}</button><button type="button" data-m="f" aria-pressed="false">${esc(t.metricFastest)}</button></div>
-  <label class="chk"><input type="checkbox" name="bolt" checked> <span>${esc(t.boltCheck)}</span></label>
   <button type="button" class="btn-ghost" id="race-random">${esc(t.random)}</button>
   <button type="button" class="btn race-go" id="race-go">${esc(t.start)}</button>
 </div>
@@ -136,4 +149,4 @@ function raceTool(T) {
 <script src="/js/race.js" defer></script>`;
 }
 
-module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks, raceTool, RACE_YARDS, forBreed };
+module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks, raceTool, RACE_YARDS, RACE_EXTRAS, forBreed };
