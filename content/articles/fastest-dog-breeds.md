@@ -16,7 +16,7 @@ In Fast CAT (Coursing Ability Test), dogs run one at a time down a straight 100-
 
 - **Each dog's speed** is the average of its three fastest runs in the year, so one lucky run doesn't count.
 - **Each breed's speed** here is the average of its ten fastest dogs. That is steadier than a single record holder. Breeds with fewer than ten ranked dogs appear only in the [full table](#every-breed-measured).
-- **Speeds are averages over 100 yards,** including the time it takes to accelerate. A dog's true top speed is a little higher.
+- **Speeds are averages over 100 yards.** Timing starts as the dog crosses the start line, a few strides after its release, so most of its acceleration is included. A dog's true top speed is a little higher.
 
 > These are pet and sport dogs at AKC events in the US, not trained racing animals. Popular breeds also have more dogs entered, so their ten fastest come from a bigger pool. A rare breed with only a few dozen runners may be faster than it looks here.
 

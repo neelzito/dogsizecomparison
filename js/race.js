@@ -1,7 +1,8 @@
 /* Dog race (/speed/, /de/hunde-wettrennen/): races up to five breeds over 100 yards at
  * their measured AKC Fast CAT speeds, in real time. The page ships the breeds and the
  * strings as JSON (#race-data). The lineup lives in the URL (?b=greyhound,whippet&m=f&x=bolt,cheetah)
- * so a race can be shared. Other runners (Usain Bolt, cheetah, cat…) are the x checkboxes. */
+ * so a race can be shared. Other runners (Usain Bolt, cheetah, cat…) are the x checkboxes.
+ * Speed modes (m): a = top-10 average, f = fastest dog, t = top speed (dogs estimated, marked ≈). */
 (function () {
   var el = document.getElementById("race-data");
   var form = document.getElementById("race-form");
@@ -14,6 +15,7 @@
   var lanesEl = document.getElementById("race-lanes");
   var clockEl = document.getElementById("race-clock");
   var resultEl = document.getElementById("race-result");
+  var subEl = document.getElementById("race-sub");
   var goBtn = document.getElementById("race-go");
   var metricEl = document.getElementById("race-metric");
   var selects = Array.prototype.slice.call(form.querySelectorAll("select"));
@@ -33,18 +35,29 @@
     var list = [];
     selects.forEach(function (s) {
       var r = BY[s.value];
-      if (r) list.push({ id: r.id, name: r.name, url: r.url, img: r.img, kmh: r[m] });
+      if (r) list.push({ id: r.id, name: r.name, url: r.url, img: r.img, kmh: r[m], approx: m === "t" });
     });
     checkedX().forEach(function (id) {
       var x = XBY[id];
-      list.push({ id: id, name: x.name + (x.est ? " (" + T.est + ")" : ""), kmh: x.kmh, extra: true, icon: x.icon });
+      var v = m === "t" ? x.top : x.avg;
+      if (v == null) return; // the racehorse only has a top speed
+      list.push({ id: id, name: x.name + (x.est ? " (" + T.est + ")" : ""), kmh: v, extra: true, icon: x.icon });
     });
     list.forEach(function (r) { r.time = METERS / (r.kmh / 3.6); });
     return list;
   }
 
+  var speedText = function (r) { return (r.approx ? "≈ " : "") + fmt(r.kmh, 1) + " km/h"; };
+
   var runners = [];
   function draw() {
+    var top = metric() === "t";
+    subEl.textContent = top ? T.subTop : T.subAvg;
+    xBoxes.forEach(function (c) {
+      var off = !top && XBY[c.value].avg == null;
+      c.disabled = off;
+      c.parentNode.classList.toggle("chk-off", off);
+    });
     runners = lineup();
     resultEl.innerHTML = "";
     clockEl.textContent = fmt(0, 2) + " s";
@@ -52,7 +65,7 @@
     lanesEl.innerHTML = runners.map(function (r) {
       var name = r.url ? '<a href="' + r.url + '">' + esc(r.name) + "</a>" : "<span>" + esc(r.name) + "</span>";
       var pic = r.icon === "human" ? HUMAN : r.icon ? '<span class="runner-emoji" aria-hidden="true"><span>' + r.icon + "</span></span>" : '<img src="' + r.img + '" alt="" width="64" height="46" decoding="async">';
-      return '<li class="lane' + (r.extra ? " lane-ref" : "") + '"><div class="lane-lbl">' + name + ' <span class="lane-v">' + fmt(r.kmh, 1) + ' km/h</span></div>'
+      return '<li class="lane' + (r.extra ? " lane-ref" : "") + '"><div class="lane-lbl">' + name +  ' <span class="lane-v">' + speedText(r) + '</span></div>'
         + '<div class="lane-track"><div class="runner" style="--x:0">' + pic + '</div><span class="lane-time"></span></div></li>';
     }).join("");
     runners.forEach(function (r, i) {
@@ -67,7 +80,7 @@
   function save() {
     var ids = selects.map(function (s) { return s.value; }).filter(Boolean);
     var x = checkedX();
-    var q = "?b=" + ids.join(",") + (metric() === "f" ? "&m=f" : "") + (x.join(",") === D.defX.join(",") ? "" : "&x=" + (x.join(",") || "none"));
+    var q = "?b=" + ids.join(",") + (metric() !== "a" ? "&m=" + metric() : "") + (x.join(",") === D.defX.join(",") ? "" : "&x=" + (x.join(",") || "none"));
     try { history.replaceState(null, "", location.pathname + q); } catch (e) { /* file:// or sandbox */ }
   }
 
@@ -76,7 +89,7 @@
     var ids = (p.get("b") || "").split(",").filter(function (id) { return BY[id]; });
     if (!p.has("b")) ids = D.def;
     selects.forEach(function (s, i) { s.value = ids[i] || ""; });
-    setMetric(p.get("m") === "f" ? "f" : "a");
+    setMetric(["f", "t"].indexOf(p.get("m")) >= 0 ? p.get("m") : "a");
     // x=bolt,cheetah; older links used bolt=0 to turn Bolt off
     var x = p.has("x") ? p.get("x").split(",") : p.get("bolt") === "0" ? [] : D.defX;
     xBoxes.forEach(function (c) { c.checked = x.indexOf(c.value) >= 0; });
@@ -99,13 +112,13 @@
     var w = order[0];
     var rows = order.map(function (r, i) {
       var gap = i === 0 ? "–" : "+" + fmt(r.time - w.time, 2) + " s · " + fmt(METERS * (1 - r.kmh / w.kmh), 1) + " m";
-      return "<tr><td>" + (i + 1) + "</td><td class=\"breed\">" + (r.url ? '<a href="' + r.url + '">' + esc(r.name) + "</a>" : esc(r.name)) + "</td><td>" + fmt(r.time, 2) + " s</td><td>" + fmt(r.kmh, 1) + " km/h</td><td>" + gap + "</td></tr>";
+      return "<tr><td>" + (i + 1) + "</td><td class=\"breed\">" + (r.url ? '<a href="' + r.url + '">' + esc(r.name) + "</a>" : esc(r.name)) + "</td><td>" + fmt(r.time, 2) + " s</td><td>" + speedText(r) + "</td><td>" + gap + "</td></tr>";
     }).join("");
     var line = order.length > 1
       ? T.wins.replace("{w}", esc(w.name)).replace("{m}", fmt(METERS * (1 - order[1].kmh / w.kmh), 1)).replace("{r}", esc(order[1].name))
       : "";
     resultEl.innerHTML = (line ? '<p class="race-line">' + line + "</p>" : "")
-      + '<div class="table-scroll"><table class="data-table"><thead><tr><th>' + T.place + "</th><th>" + T.runner + "</th><th>" + T.time + "</th><th>" + T.speed + "</th><th>" + T.behind + "</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
+      + '<div class="table-scroll"><table class="data-table"><thead><tr><th>' + T.place + "</th><th>" + T.runner + "</th><th>" + T.time + "</th><th>" + (metric() === "t" ? T.speedTop : T.speed) + "</th><th>" + T.behind + "</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
   }
 
   function run() {

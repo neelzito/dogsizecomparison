@@ -87,22 +87,34 @@ function blocks(T) {
 
 // ---------- race page (/speed/, /de/hunde-wettrennen/) ----------
 // The page ships the ranked breeds as JSON; js/race.js draws the lanes and runs the race.
-// Each runner holds its measured speed over the whole 100 yards: a Fast CAT figure already
-// includes the start, so the finishing times match the measured ones.
+// Average mode: each runner holds its measured average over 100 yards, so the finishing times
+// match the measured ones. Fast CAT timing starts as the dog crosses the start line, a few strides
+// after its release, so dogs get a short run-up that Bolt and the cheetah (standing starts) don't.
+// Top-speed mode: everyone runs flat out from the first step (a thought experiment).
 const RACE_DEFAULT = ["greyhound", "border-collie", "labrador-retriever", "french-bulldog"];
 const RACE_LANES = 5;
 const RACE_YARDS = 100;
-// Other runners besides dogs. kmh is an average speed over about 100 m from a standing start
-// where a timed run exists (no racehorse: the only timed figure is over a quarter mile, which
-// would flatter it against 100 m runners); est marks
-// rough top-speed figures (no timed run), which flatter the animal because it holds that
-// speed for the whole race. Sources are named in the page note.
+// No dog breed's top speed has been measured. Estimate: top-10 average × this factor, the gap
+// between racing Greyhounds' measured top speed, about 17 m/s (Usherwood & Wilson, Nature 2005;
+// Jayes & Alexander 1982), and the Greyhound's top-10 Fast CAT average.
+const GREYHOUND_TOP_KMH = 17 * 3.6;
+const greyRow = ranked.find((r) => r.b.id === "greyhound");
+const DOG_TOP_FACTOR = greyRow ? GREYHOUND_TOP_KMH / kmh(greyRow.top10) : 1;
+// Other runners. avg: average over about 100 m from a standing start where a timed run exists
+// (null: not in average mode); top: top speed. est marks rough figures with no timed run, which
+// flatter the animal because it holds that speed for the whole race. Sources are in the page note.
 const RACE_EXTRAS = [
-  { id: "bolt", kmh: BOLT.avgKmh, icon: "human" },                   // 100 m in 9.58 s, Berlin 2009
-  { id: "cat", kmh: 30 * 1.609344, icon: "\u{1F408}", est: true },   // ~30 mph, widely repeated estimate
-  { id: "bear", kmh: 35 * 1.609344, icon: "\u{1F43B}", est: true },  // grizzly ~35 mph, US National Park Service
-  { id: "cheetah", kmh: 100 / 5.95 * 3.6, icon: "\u{1F406}" },       // Sarah, Cincinnati Zoo, 100 m in 5.95 s (Guinness, 2012)
-  { id: "elephant", kmh: 15 * 1.609344, icon: "\u{1F418}" },         // Asian elephant up to ~15 mph (Hutchinson et al., Nature 2003)
+  // Bolt: 100 m in 9.58 s; peak = fastest 20 m split (60-80 m, 1.61 s), Berlin 2009
+  { id: "bolt", avg: BOLT.avgKmh, top: BOLT.peakKmh, icon: "human" },
+  { id: "cat", avg: 30 * 1.609344, top: 30 * 1.609344, icon: "\u{1F408}", est: true },   // ~30 mph, widely repeated estimate
+  { id: "bear", avg: 35 * 1.609344, top: 35 * 1.609344, icon: "\u{1F43B}", est: true },  // grizzly ~35 mph, US National Park Service
+  // Winning Brew, 2 furlongs in 20.57 s = 70.76 km/h (Guinness, 2008): an average over a quarter
+  // mile, so not comparable with 100 m averages; used as a (slightly low) top speed only
+  { id: "horse", avg: null, top: 70.76, icon: "\u{1F40E}" },
+  // avg: Sarah, Cincinnati Zoo, 100 m in 5.95 s (Guinness, 2012); top: wild cheetahs, 25.9 m/s (Wilson et al., Nature 2013)
+  { id: "cheetah", avg: 100 / 5.95 * 3.6, top: 25.9 * 3.6, icon: "\u{1F406}" },
+  // Asian elephant up to ~15 mph (Hutchinson et al., Nature 2003): already a top speed
+  { id: "elephant", avg: 15 * 1.609344, top: 15 * 1.609344, icon: "\u{1F418}" },
 ];
 const RACE_EXTRAS_DEFAULT = ["bolt"];
 
@@ -116,13 +128,13 @@ function raceTool(T) {
   const { esc } = L;
   const { lang, nameOf, urlOf, t } = T;
   const runners = ranked
-    .map((r) => ({ id: r.b.id, name: nameOf(r.b), url: urlOf(r.b), img: r.b.img, a: r1(kmh(r.top10)), f: r1(kmh(r.top)) }))
+    .map((r) => ({ id: r.b.id, name: nameOf(r.b), url: urlOf(r.b), img: r.b.img, a: r1(kmh(r.top10)), f: r1(kmh(r.top)), t: r1(kmh(r.top10) * DOG_TOP_FACTOR) }))
     .sort((x, y) => x.name.localeCompare(y.name, lang));
   const has = new Set(runners.map((r) => r.id));
   for (const id of [...RACE_DEFAULT, ...T.presets.flatMap((p) => p[1])]) {
     if (!has.has(id)) throw new Error(`race page: "${id}" has no top-10 speed in content/speed.json`);
   }
-  const extras = RACE_EXTRAS.map((x) => ({ id: x.id, name: t.extras[x.id], kmh: r1(x.kmh), icon: x.icon, est: !!x.est }));
+  const extras = RACE_EXTRAS.map((x) => ({ id: x.id, name: t.extras[x.id], avg: x.avg == null ? null : r1(x.avg), top: r1(x.top), icon: x.icon, est: !!x.est }));
   const data = { lang, lanes: RACE_LANES, yards: RACE_YARDS, def: RACE_DEFAULT, defX: RACE_EXTRAS_DEFAULT, extras, runners, t: t.js };
   const opts = `<option value="">${esc(t.none)}</option>` + runners.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join("");
   const selects = Array.from({ length: RACE_LANES }, (_, i) => `<label class="race-pick"><span>${esc(t.lane)} ${i + 1}</span><select name="b${i}">${opts}</select></label>`).join("");
@@ -130,9 +142,9 @@ function raceTool(T) {
   return `<section class="card race-setup" aria-label="${esc(t.setupLabel)}">
 <form id="race-form" onsubmit="return false">
 <div class="race-picks">${selects}</div>
-<fieldset class="race-extras"><legend>${esc(t.extrasLabel)}</legend>${extras.map((x) => `<label class="chk"><input type="checkbox" name="x" value="${x.id}"${RACE_EXTRAS_DEFAULT.includes(x.id) ? " checked" : ""}> <span>${x.icon === "human" ? "" : `<span class="chk-icon" aria-hidden="true">${x.icon}</span> `}${esc(x.name)}${x.est ? ` <span class="muted">(${esc(t.js.est)})</span>` : ""}</span></label>`).join("")}</fieldset>
+<fieldset class="race-extras"><legend>${esc(t.extrasLabel)}</legend>${extras.map((x) => `<label class="chk"><input type="checkbox" name="x" value="${x.id}"${RACE_EXTRAS_DEFAULT.includes(x.id) ? " checked" : ""}> <span>${x.icon === "human" ? "" : `<span class="chk-icon" aria-hidden="true">${x.icon}</span> `}${esc(x.name)}${x.est ? ` <span class="muted">(${esc(t.js.est)})</span>` : ""}${x.avg == null ? ` <span class="muted">(${esc(t.extrasTopOnly)})</span>` : ""}</span></label>`).join("")}</fieldset>
 <div class="race-opts">
-  <div class="seg" role="group" aria-label="${esc(t.metricLabel)}" id="race-metric"><button type="button" data-m="a" aria-pressed="true">${esc(t.metricTop10)}</button><button type="button" data-m="f" aria-pressed="false">${esc(t.metricFastest)}</button></div>
+  <div class="seg" role="group" aria-label="${esc(t.metricLabel)}" id="race-metric"><button type="button" data-m="a" aria-pressed="true">${esc(t.metricTop10)}</button><button type="button" data-m="f" aria-pressed="false">${esc(t.metricFastest)}</button><button type="button" data-m="t" aria-pressed="false">${esc(t.metricTop)}</button></div>
   <button type="button" class="btn-ghost" id="race-random">${esc(t.random)}</button>
   <button type="button" class="btn race-go" id="race-go">${esc(t.start)}</button>
 </div>
@@ -140,7 +152,7 @@ function raceTool(T) {
 </section>
 <section class="card race" aria-label="${esc(t.trackLabel)}">
 <div class="race-head"><span>${esc(t.startLine)}</span><span class="race-clock" id="race-clock" aria-hidden="true">0.00 s</span><span>${esc(t.finishLine)}</span></div>
-<p class="race-sub">${esc(t.speedNote)}</p>
+<p class="race-sub" id="race-sub">${esc(t.js.subAvg)}</p>
 <ol class="race-lanes" id="race-lanes"></ol>
 <noscript><p>${t.noscript}</p></noscript>
 <div class="race-result" id="race-result" aria-live="polite"></div>
@@ -151,4 +163,4 @@ function raceTool(T) {
 <script src="/js/race.js" defer></script>`;
 }
 
-module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks, raceTool, RACE_YARDS, RACE_EXTRAS, forBreed };
+module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks, raceTool, RACE_YARDS, RACE_EXTRAS, DOG_TOP_FACTOR, forBreed };
