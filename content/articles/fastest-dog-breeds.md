@@ -8,6 +8,8 @@ Most "fastest dog" lists repeat the same numbers from site to site without sayin
 
 {{speed_chart}}
 
+Want to see the gaps? [Race any breeds against each other](/speed/) over 100 yards at these speeds, in real time.
+
 ## How the speeds were measured
 
 In Fast CAT (Coursing Ability Test), dogs run one at a time down a straight 100-yard course, chasing a lure, and an electronic timer clocks the run. The AKC turns the time into miles per hour.

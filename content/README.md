@@ -37,6 +37,8 @@ same-group neighbour automatically.
 
 The article text is `content/articles/fastest-dog-breeds.md` and `content/de/articles/schnellste-hunderassen.md`. The chart, ranking and table come from the blocks `{{speed_chart}}`, `{{speed_ranking}}` and `{{speed_table}}` (`tools/site/speed.js`); the one-line notes on the top 20 are `SPEED_NOTES` in `tools/build_site.js` and `tools/site/de/build.js`. The prose quotes a few figures directly (the Greyhound's and Weimaraner's speeds, the Usain Bolt counts, the slowest breeds), so check them after fetching a new year.
 
+The dog race at `/speed/` and `/de/hunde-wettrennen/` uses the same data: `raceTool()` in `tools/site/speed.js` writes the page's breed list as JSON, and `js/race.js` runs the race in the browser. Only breeds with at least ten ranked dogs can race. The page text, preset races and FAQ are in `racePage()` in `tools/build_site.js` and `tools/site/de/build.js`; the build stops if a preset or default breed has no top-10 speed.
+
 ## Adding a breed
 
 1. Add a row to `BREED_ROWS` and its source to `BREED_SOURCES` in `js/breeds.js`.

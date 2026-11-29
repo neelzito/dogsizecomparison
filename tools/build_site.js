@@ -808,6 +808,66 @@ ${faq.html}
 }
 
 // ======================================================================
+// Dog race (/speed/)
+// ======================================================================
+function racePage() {
+  if (!SPEED.DATA) return;
+  const url = "/speed/";
+  const art = "/articles/fastest-dog-breeds/";
+  const cr = crumbs([["/", "Home"], ["/breeds/", "Breeds"], [url, "Dog race"]]);
+  const D = SPEED.DATA;
+  const tool = SPEED.raceTool({
+    lang: "en", nameOf: (b) => b.name, urlOf: (b) => b.url,
+    presets: [
+      ["Greyhound vs Whippet", ["greyhound", "whippet"]],
+      ["Labrador vs German Shepherd", ["labrador-retriever", "german-shepherd-dog"]],
+      ["Malinois vs Border Collie", ["belgian-malinois", "border-collie"]],
+      ["Husky vs Malamute", ["siberian-husky", "alaskan-malamute"]],
+      ["Golden vs Labrador", ["golden-retriever", "labrador-retriever"]],
+      ["Corgi vs Dachshund vs French Bulldog", ["pembroke-welsh-corgi", "dachshund-standard", "french-bulldog"]],
+      ["Great Dane vs Chihuahua", ["great-dane", "chihuahua"]],
+      ["The four sighthounds", ["greyhound", "whippet", "borzoi", "saluki"]],
+    ],
+    t: {
+      none: "— none —", lane: "Lane", setupLabel: "Choose the runners", metricLabel: "Which speed",
+      metricTop10: "Top-10 average", metricFastest: "Fastest dog", boltCheck: "Race Usain Bolt too",
+      random: "Random lineup", start: "Start the race", trackLabel: "Race track",
+      startLine: "Start", finishLine: `Finish · ${SPEED.RACE_YARDS} yd`,
+      noscript: `The race needs JavaScript. Every breed's measured speed is in the table in <a href="${art}#every-breed-measured">the fastest dog breeds</a>.`,
+      note: `Speeds from the <a href="${D.url}" rel="noopener nofollow">AKC Fast CAT rankings</a> ${D.year}, a timed 100-yard sprint. <strong>Top-10 average</strong> is the average of the breed's ten fastest dogs; <strong>fastest dog</strong> is its single fastest. Each dog's figure already includes the start, so the times are the measured ones. Usain Bolt runs at his world-record pace (9.58 s for 100 m). Only the ${SPEED.ranked.length} breeds with at least ten ranked dogs can race.`,
+      presetsTitle: "Popular races",
+      js: {
+        start: "Start the race", again: "Race again", bolt: "Usain Bolt (world-record pace)",
+        place: "Place", runner: "Runner", time: "100 yd", speed: "Speed", behind: "Behind the winner",
+        wins: "<strong>{w}</strong> wins. {r} is {m} m behind at the finish.",
+      },
+    },
+  });
+  const faq = faqBlock([
+    ["How fast can a Greyhound run?", `In the ${D.year} AKC Fast CAT rankings the ten fastest Greyhounds averaged ${kmh1(BY_ID_SPEED("greyhound").top10)} km/h over 100 yards, and the fastest single Greyhound ${kmh1(BY_ID_SPEED("greyhound").top)} km/h. Racing Greyhounds on the track are timed at 60–70 km/h.`],
+    ["Could a dog beat Usain Bolt?", `Most could. Bolt's 100 m world record works out to 37.6 km/h on average, and ${SPEED.ranked.filter((r) => SPEED.kmh(r.top10) > SPEED.BOLT.avgKmh).length} of the ${SPEED.ranked.length} ranked breeds average faster than that over 100 yards. Even at his top speed, about 44.7 km/h, he'd lose to every sighthound.`],
+    ["Why do these speeds look lower than other lists?", "Many lists repeat figures without a source. These are timed runs: the average speed over 100 yards, start included. A dog's peak speed is a few km/h higher, but not the 10–20 km/h some lists claim."],
+    ["Why can't I race every breed?", `A breed needs at least ten ranked dogs for a fair top-10 average. Rarer breeds, and breeds the AKC doesn't rank, are left out of the race. The full table in the article lists the fastest dog of all ${SPEED.all.length} breeds with data.`],
+  ], "Dog race: common questions");
+  const body = `${cr.html}
+<header class="page-head"><h1>Dog race: which breed is faster?</h1><p class="lede">Pick up to five breeds and race them over 100 yards at their measured sprint speeds, in real time. Add Usain Bolt to see how a human compares.</p></header>
+${tool}
+<section class="card prose"><h2>Where the speeds come from</h2>
+<p>The speeds are timed, not estimated. In the AKC's <strong>Fast CAT</strong>, dogs sprint one at a time down a straight 100-yard course after a lure, and light gates time each run. A dog's yearly figure is the average of its three fastest runs.</p>
+<p>The race uses each breed's top-10 average by default: the average of the ten fastest dogs of the breed. Switch to <em>fastest dog</em> to race each breed's single quickest runner instead. These are pet and sport dogs, not trained racing dogs, so a well-conditioned dog of your breed could be faster or slower.</p>
+<p>For the full ranking, the slowest breeds and why many online speeds are too high, read <a href="${art}">the fastest dog breeds</a>.</p></section>
+${faq.html}`;
+  emit(url, page({
+    url, current: url,
+    title: "Dog Race: Which Breed Is Faster? Race Dog Breeds Over 100 Yards",
+    description: `Race up to five dog breeds over 100 yards at their measured AKC Fast CAT speeds, plus Usain Bolt. ${SPEED.ranked.length} breeds, real times, in km/h.`,
+    body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog race", url: L.SITE + url, applicationCategory: "ReferenceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
+  }), 0.7);
+}
+const BY_ID_SPEED = (id) => SPEED.ranked.find((r) => r.b.id === id);
+const kmh1 = (mph) => SPEED.kmh(mph).toFixed(1);
+
+// ======================================================================
 // Calculators
 // ======================================================================
 const CALC_DISCLAIMER = {
@@ -924,6 +984,7 @@ postersPage();
 calcPages();
 suggestPage();
 finderPage();
+racePage();
 
 // German pages (/de/…), built from the same data; returns its pages and the EN → DE URL pairs
 const DE = require("./site/de/build")({ PAIRS, PAIRS_BY_BREED, ogJob, ogDog, refFor, today, REPO, AIRLINES, spread, sizeLifeAvg });
