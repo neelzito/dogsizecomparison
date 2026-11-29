@@ -9,6 +9,8 @@ Die meisten Listen der „schnellsten Hunderassen“ wiederholen dieselben Zahle
 
 {{speed_chart}}
 
+Du willst die Abstände sehen? [Lass beliebige Rassen gegeneinander laufen](/de/hunde-wettrennen/), in Echtzeit über 100 Yards mit diesem Tempo.
+
 ## So wurde gemessen
 
 Beim Fast CAT (Coursing Ability Test) laufen die Hunde einzeln eine gerade 100-Yard-Strecke hinter einem Köder her, eine elektronische Zeitmessung stoppt den Lauf. Der AKC rechnet die Zeit in Meilen pro Stunde um, wir zusätzlich in km/h.

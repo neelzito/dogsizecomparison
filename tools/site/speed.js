@@ -69,4 +69,55 @@ function blocks(T) {
   return { speed_chart, speed_ranking, speed_table, speed_breed_count: String(all.length), speed_ranked_count: String(ranked.length) };
 }
 
-module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks };
+// ---------- race page (/speed/, /de/hunde-wettrennen/) ----------
+// The page ships the ranked breeds as JSON; js/race.js draws the lanes and runs the race.
+// Each runner holds its measured speed over the whole 100 yards: a Fast CAT figure already
+// includes the start, so the finishing times match the measured ones.
+const RACE_DEFAULT = ["greyhound", "border-collie", "labrador-retriever", "french-bulldog"];
+const RACE_LANES = 5;
+const RACE_YARDS = 100;
+
+/**
+ * T: { lang, nameOf(b), urlOf(b), t: { ...strings for the page and js/race.js },
+ *      presets: [[label, [breed ids]]] }
+ * Returns the tool and preset-race HTML; the caller adds header, text and FAQ.
+ */
+function raceTool(T) {
+  if (!DATA) return "";
+  const { esc } = L;
+  const { lang, nameOf, urlOf, t } = T;
+  const runners = ranked
+    .map((r) => ({ id: r.b.id, name: nameOf(r.b), url: urlOf(r.b), img: r.b.img, a: r1(kmh(r.top10)), f: r1(kmh(r.top)) }))
+    .sort((x, y) => x.name.localeCompare(y.name, lang));
+  const has = new Set(runners.map((r) => r.id));
+  for (const id of [...RACE_DEFAULT, ...T.presets.flatMap((p) => p[1])]) {
+    if (!has.has(id)) throw new Error(`race page: "${id}" has no top-10 speed in content/speed.json`);
+  }
+  const data = { lang, lanes: RACE_LANES, yards: RACE_YARDS, def: RACE_DEFAULT, bolt: r1(BOLT.avgKmh), runners, t: t.js };
+  const opts = `<option value="">${esc(t.none)}</option>` + runners.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join("");
+  const selects = Array.from({ length: RACE_LANES }, (_, i) => `<label class="race-pick"><span>${esc(t.lane)} ${i + 1}</span><select name="b${i}">${opts}</select></label>`).join("");
+  const presetHref = (ids) => `?b=${ids.join(",")}`;
+  return `<section class="card race-setup" aria-label="${esc(t.setupLabel)}">
+<form id="race-form" onsubmit="return false">
+<div class="race-picks">${selects}</div>
+<div class="race-opts">
+  <div class="seg" role="group" aria-label="${esc(t.metricLabel)}" id="race-metric"><button type="button" data-m="a" aria-pressed="true">${esc(t.metricTop10)}</button><button type="button" data-m="f" aria-pressed="false">${esc(t.metricFastest)}</button></div>
+  <label class="chk"><input type="checkbox" name="bolt" checked> <span>${esc(t.boltCheck)}</span></label>
+  <button type="button" class="btn-ghost" id="race-random">${esc(t.random)}</button>
+  <button type="button" class="btn race-go" id="race-go">${esc(t.start)}</button>
+</div>
+</form>
+</section>
+<section class="card race" aria-label="${esc(t.trackLabel)}">
+<div class="race-head"><span>${esc(t.startLine)}</span><span class="race-clock" id="race-clock" aria-hidden="true">0.00 s</span><span>${esc(t.finishLine)}</span></div>
+<ol class="race-lanes" id="race-lanes"></ol>
+<noscript><p>${t.noscript}</p></noscript>
+<div class="race-result" id="race-result" aria-live="polite"></div>
+<p class="table-note">${t.note}</p>
+</section>
+<section class="card"><h2>${esc(t.presetsTitle)}</h2><div class="pill-row">${T.presets.map(([label, ids]) => `<a class="pill-link" href="${presetHref(ids)}">${esc(label)}</a>`).join("")}</div></section>
+<script type="application/json" id="race-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
+<script src="/js/race.js" defer></script>`;
+}
+
+module.exports = { DATA, ranked, all, kmh, r1, BOLT, blocks, raceTool, RACE_YARDS };

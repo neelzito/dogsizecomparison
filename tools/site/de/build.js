@@ -797,6 +797,65 @@ ${faq.html}
   const breedOptions = (placeholder) => `<option value="">${placeholder}</option>` + D.sortDe(BREEDS).map((b) => `<option value="${b.id}">${esc(n(b))}</option>`).join("");
   const sizeOptions = () => SIZES.map((s) => `<option value="${s}"${s === "Medium" ? " selected" : ""}>${SIZE_DE[s].short}</option>`).join("");
 
+  // Dog race
+  function racePage() {
+    if (!SPEED.DATA) return;
+    const url = "/de/hunde-wettrennen/";
+    const art = "/de/ratgeber/schnellste-hunderassen/";
+    const cr = crumbs([home, ["/de/rassen/", "Rassen"], [url, "Hunde-Wettrennen"]]);
+    const SD = SPEED.DATA;
+    const kmh1 = (mph) => num(SPEED.kmh(mph).toFixed(1));
+    const grey = SPEED.ranked.find((r) => r.b.id === "greyhound");
+    const tool = SPEED.raceTool({
+      lang: "de", nameOf: n, urlOf: breedUrl,
+      presets: [
+        ["Greyhound gegen Whippet", ["greyhound", "whippet"]],
+        ["Labrador gegen Schäferhund", ["labrador-retriever", "german-shepherd-dog"]],
+        ["Malinois gegen Border Collie", ["belgian-malinois", "border-collie"]],
+        ["Husky gegen Malamute", ["siberian-husky", "alaskan-malamute"]],
+        ["Golden gegen Labrador", ["golden-retriever", "labrador-retriever"]],
+        ["Corgi, Dackel, Französische Bulldogge", ["pembroke-welsh-corgi", "dachshund-standard", "french-bulldog"]],
+        ["Deutsche Dogge gegen Chihuahua", ["great-dane", "chihuahua"]],
+        ["Vier Windhunde", ["greyhound", "whippet", "borzoi", "saluki"]],
+      ],
+      t: {
+        none: "– keine –", lane: "Bahn", setupLabel: "Läufer auswählen", metricLabel: "Welches Tempo",
+        metricTop10: "Top-10-Schnitt", metricFastest: "Schnellster Hund", boltCheck: "Usain Bolt läuft mit",
+        random: "Zufällige Auswahl", start: "Rennen starten", trackLabel: "Rennbahn",
+        startLine: "Start", finishLine: `Ziel · ${SPEED.RACE_YARDS} Yards`,
+        noscript: `Das Rennen braucht JavaScript. Das gemessene Tempo jeder Rasse steht in der Tabelle unter <a href="${art}#alle-gemessenen-rassen">Die schnellsten Hunderassen</a>.`,
+        note: `Tempo aus der <a href="${SD.url}" rel="noopener nofollow">AKC-Fast-CAT-Rangliste</a> ${SD.year}, einem gestoppten Sprint über 100 Yards (91,4 m). <strong>Top-10-Schnitt</strong> ist der Durchschnitt der zehn schnellsten Hunde einer Rasse, <strong>schnellster Hund</strong> ihr einzelner schnellster. Der Wert jedes Hundes enthält schon den Start, die Zeiten sind also die gemessenen. Usain Bolt läuft in seinem Weltrekordtempo (9,58 s auf 100 m). Mitlaufen können nur die ${SPEED.ranked.length} Rassen mit mindestens zehn gewerteten Hunden.`,
+        presetsTitle: "Beliebte Rennen",
+        js: {
+          start: "Rennen starten", again: "Noch einmal", bolt: "Usain Bolt (Weltrekordtempo)",
+          place: "Platz", runner: "Läufer", time: "100 Yards", speed: "Tempo", behind: "Rückstand",
+          wins: "<strong>{w}</strong> gewinnt. {r} liegt im Ziel {m} m zurück.",
+        },
+      },
+    });
+    const faster = SPEED.ranked.filter((r) => SPEED.kmh(r.top10) > SPEED.BOLT.avgKmh).length;
+    const faq = faqBlock([
+      ["Wie schnell ist ein Greyhound?", `In der AKC-Fast-CAT-Rangliste ${SD.year} liefen die zehn schnellsten Greyhounds über 100 Yards im Schnitt ${kmh1(grey.top10)} km/h, der schnellste einzelne Greyhound ${kmh1(grey.top)} km/h. Renn-Greyhounds werden auf der Bahn mit 60–70 km/h gemessen.`],
+      ["Kann ein Hund Usain Bolt schlagen?", `Die meisten schon. Bolts Weltrekord über 100 m entspricht einem Schnitt von 37,6 km/h, und ${faster} der ${SPEED.ranked.length} gewerteten Rassen sind über 100 Yards im Schnitt schneller. Selbst in seinem Spitzentempo von etwa 44,7 km/h würde er gegen jeden Windhund verlieren.`],
+      ["Warum ist das Tempo niedriger als in anderen Listen?", "Viele Listen wiederholen Zahlen ohne Quelle. Hier sind es gestoppte Läufe: das Durchschnittstempo über 100 Yards, einschließlich Start. Das Spitzentempo eines Hundes liegt ein paar km/h höher, aber nicht 10–20 km/h, wie manche Listen behaupten."],
+      ["Warum laufen nicht alle Rassen mit?", `Für einen fairen Top-10-Schnitt braucht eine Rasse mindestens zehn gewertete Hunde. Seltenere Rassen und Rassen, die der AKC nicht führt, fehlen im Rennen. Die Tabelle im Ratgeber nennt den schnellsten Hund aller ${SPEED.all.length} Rassen mit Messwerten.`],
+    ], "Hunde-Wettrennen: häufige Fragen");
+    const body = `${cr.html}
+<header class="page-head"><h1>Hunde-Wettrennen: Welche Rasse ist schneller?</h1><p class="lede">Wähle bis zu fünf Rassen und lass sie in Echtzeit mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen. Mit Usain Bolt siehst du, wie ein Mensch abschneidet.</p></header>
+${tool}
+<section class="card prose"><h2>Woher das Tempo stammt</h2>
+<p>Das Tempo ist gemessen, nicht geschätzt. Beim <strong>Fast CAT</strong> des AKC sprinten die Hunde einzeln eine gerade 100-Yard-Strecke hinter einem Köder her, Lichtschranken stoppen jeden Lauf. Der Jahreswert eines Hundes ist der Durchschnitt seiner drei schnellsten Läufe.</p>
+<p>Das Rennen nutzt standardmäßig den Top-10-Schnitt jeder Rasse, also den Durchschnitt ihrer zehn schnellsten Hunde. Mit <em>schnellster Hund</em> läuft stattdessen der einzelne schnellste Hund jeder Rasse. Gemessen wurden Familien- und Sporthunde, keine trainierten Rennhunde. Ein gut trainierter Hund deiner Rasse kann also schneller oder langsamer sein.</p>
+<p>Die vollständige Rangliste, die langsamsten Rassen und warum viele Werte im Netz zu hoch sind, findest du unter <a href="${art}">Die schnellsten Hunderassen</a>.</p></section>
+${faq.html}`;
+    emit(url, page({
+      url, current: url,
+      title: "Hunde-Wettrennen: Welche Rasse ist schneller? Rassen im 100-Yard-Sprint",
+      description: `Lass bis zu fünf Hunderassen mit ihrem gemessenen AKC-Fast-CAT-Tempo über 100 Yards gegeneinander laufen, dazu Usain Bolt. ${SPEED.ranked.length} Rassen, echte Zeiten, in km/h.`,
+      body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunde-Wettrennen", inLanguage: "de", url: L.SITE + url, applicationCategory: "ReferenceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
+    }), 0.7, "/speed/");
+  }
+
   function calcBody(c) {
     const sexSeg = `<div class="seg" role="group" aria-label="Geschlecht" data-field="sex"><button type="button" data-v="m" aria-pressed="true">♂ Rüde</button><button type="button" data-v="f" aria-pressed="false">♀ Hündin</button></div>`;
     if (c.slug === "puppy-weight") return {
@@ -893,6 +952,7 @@ ${extra}`;
   calcPages();
   suggestPage();
   finderPage();
+  racePage();
   pairs["/"] = "/de/";
   // Links to English pages (e.g. in content/de/*.md, which may keep English URLs) point to
   // the German page where one exists: /breeds/beagle/ → /de/rassen/beagle/, /#b=… → /de/#b=…
