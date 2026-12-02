@@ -29,13 +29,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/styles.css?v=0b23d51b" />
+  <link rel="stylesheet" href="/css/styles.css?v=b77c5af5" />
+  <script>try{var t=localStorage.getItem("dsc_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a08e06fc6186473584ec211e486c0aa9"}'></script>
 </head>
 <body class="site-page">
   <header class="topbar"><div class="wrap topbar-in">
     <a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 10a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4-3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4 3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM12 11c2.6 0 6 3.6 6 6.4 0 2-1.5 2.9-3 2.9-1.2 0-1.9-.6-3-.6s-1.8.6-3 .6c-1.5 0-3-.9-3-2.9C6 14.6 9.4 11 12 11Z"/></svg>Dog Size Comparison</a>
-    <nav class="topnav" aria-label="Main"><a href="/breeds/" aria-current="page">Breeds</a><a href="/breed-finder/">Breed finder</a><a href="/compare/">Comparisons</a><a href="/calculators/">Calculators</a><a href="/articles/">Articles</a><a href="/posters/">Posters</a><a class="nav-cta" href="/">Compare tool</a><a class="lang-switch" href="/de/rassen/laekenois/" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a></nav>
+    <div class="nav-search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.13l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <input id="nav-search" type="search" placeholder="Find breed…" aria-label="Jump to breed profile" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
+      <ul id="nav-results" class="quick-results" role="listbox" hidden></ul>
+    </div>
+    <nav class="topnav" aria-label="Main"><a href="/breeds/" aria-current="page">Breeds</a><a href="/breed-finder/">Breed finder</a><a href="/compare/">Comparisons</a><a href="/calculators/">Calculators</a><a href="/articles/">Articles</a><a href="/posters/">Posters</a><a class="nav-cta" href="/">Compare tool</a><button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch theme" title="Switch theme"></button><a class="lang-switch" href="/de/rassen/laekenois/" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a></nav>
   </div></header>
   <main class="wrap content">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/breeds/">Breeds</a></li><li><a href="/sizes/large/">Large dogs</a></li><li><span aria-current="page">Belgian Laekenois</span></li></ol></nav>
@@ -75,7 +81,12 @@
   <div class="table-scroll"><table class="data-table"><thead><tr><th>Age</th><th class="sex-m">♂ Male</th><th class="sex-f">♀ Female</th></tr></thead><tbody><tr><td>8 weeks</td><td>3–3.5 kg (6.6–7.8 lb)</td><td>3–3.5 kg (6.6–7.8 lb)</td></tr><tr><td>12 weeks</td><td>5.2–6.2 kg (12–14 lb)</td><td>5.2–6.2 kg (12–14 lb)</td></tr><tr><td>4 months</td><td>7.7–9.1 kg (17–20 lb)</td><td>7.7–9.1 kg (17–20 lb)</td></tr><tr><td>6 months</td><td>14–17 kg (31–37 lb)</td><td>14–17 kg (31–37 lb)</td></tr><tr><td>9 months</td><td>20–24 kg (44–52 lb)</td><td>20–24 kg (44–52 lb)</td></tr><tr><td>12 months</td><td>23–27 kg (51–60 lb)</td><td>23–27 kg (51–60 lb)</td></tr><tr><td>18 months (adult)</td><td>25–30 kg (55–65 lb)</td><td>25–30 kg (55–65 lb)</td></tr></tbody></table></div>
   <p class="muted small">Estimated from typical growth curves for large breeds and the breed-standard adult weight; individual puppies vary. Enter your puppy's age and weight in the <a href="/calculators/puppy-weight/?breed=belgian-laekenois">Belgian Laekenois puppy weight calculator</a> for a personal estimate.</p>
   <p class="src-note">Sizes follow the American Kennel Club (AKC) breed standard.</p>
-  
+  <h2>About the Belgian Laekenois</h2><p>The Belgian Laekenois (pronounced <em>LAH-ken-wah</em>) is the rarest of the four Belgian Shepherd varieties, sharing its build and working heritage with the <a href="/breeds/belgian-malinois/">Belgian Malinois</a>, <a href="/breeds/belgian-tervuren/">Tervuren</a> and <a href="/breeds/belgian-sheepdog-groenendael/">Groenendael</a>. Named after the Royal Castle of Laeken near Brussels, it was historically used both to herd sheep and to guard linen drying in the fields.</p>
+<h3 id="lean-athletic-herding-size">Lean, athletic herding size</h3>
+<p>Males stand <strong>61–66 cm (24–26 in)</strong> at the shoulder and females <strong>56–61 cm (22–24 in)</strong>, with adults typically weighing <strong>24.9–29.5 kg (55–65 lb)</strong>. Square-proportioned and agile rather than heavy-boned, it reaches roughly mid-thigh to hip height on an adult and needs a 42″ (XL) crate; see the <a href="/calculators/crate-size/?breed=belgian-laekenois">crate size calculator</a>.</p>
+<h3 id="rough-wiry-coat-and-intense-drive">Rough, wiry coat and intense drive</h3>
+<p>The Laekenois is immediately recognised by its harsh, tousled fawn-to-mahogany coat with darker shading on the muzzle and tail. The wire coat sheds moderately and should be combed and lightly stripped rather than shaved. Like the Malinois, it is deeply loyal, alert and very high-drive—thriving on structured training, protection or herding work, and experienced handlers who can channel its energy every day.</p>
+<p><em>Sources: AKC breed standard; FCI standard No. 15 (Belgian Shepherd Dog).</em></p>
 </article>
 <aside class="side">
   <div class="card traits"><h2>Belgian Laekenois at a glance</h2><ul class="trait-list"><li><span class="tr-k">Energy</span><span class="tr-v"><span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>High</span></li><li><span class="tr-k">Shedding</span><span class="tr-v"><span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Moderate</span></li><li><span class="tr-k">Grooming</span><span class="tr-v"><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Low</span></li><li><span class="tr-k">With children</span><span class="tr-v"><span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Good</span></li><li><span class="tr-k">First-time owners</span><span class="tr-v"><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Experienced owners</span></li><li><span class="tr-k">Apartment living</span><span class="tr-v"><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Needs space</span></li></ul>
@@ -102,6 +113,7 @@
   </div><div class="wrap foot-note"><p>Heights and weights follow kennel-club breed standards (AKC, FCI, The Kennel Club, UKC, RSCE). Individual dogs can fall outside every range shown. <a href="/about/">How we compile the figures</a>.</p>
     <p>All information on this site is general guidance only. It is not veterinary, medical or travel advice, and airline rules, breed standards and other details can change. Always check with your vet, airline or breeder before making decisions. <a href="/about/#disclaimer">Full disclaimer</a>.</p>
     <p class="copyright">© 2026 <a href="https://milivon.com">MILIVON</a>. All rights reserved. Text, data compilation and illustrations may not be reproduced without permission. Breed photos are by Wikimedia Commons contributors and remain under their own licences (CC BY, CC BY-SA, CC0 or public domain); card thumbnails are cropped. <a href="/photo-credits/">Photo credits</a>.</p></div></footer>
+  <script src="/js/site.js?v=ded034a6" defer></script>
 
 </body>
 </html>

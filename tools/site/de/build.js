@@ -308,6 +308,16 @@ ${fq.html}
       const oth = fits === A ? B : A;
       s.push(`Bei Flugreisen passt ${name.der(fits)} ${cabin(fits) === "yes" ? "" : "manchmal "}unter die Kabinengrenze von ${CABIN.limitKg} kg für Hund und Tasche, ${name.der(oth)} ${cabin(oth) === "no" ? "nicht" : "nur manchmal"}.`.replace("  ", " "));
     }
+    const tNotes = [];
+    if (A.traits.energy !== B.traits.energy) {
+      const hi = A.traits.energy > B.traits.energy ? A : B, lo = hi === A ? B : A;
+      tNotes.push(`${name.der(hi)} hat meist mehr Energie als ${name.der(lo)}`);
+    }
+    if (A.traits.shed !== B.traits.shed) {
+      const lo = A.traits.shed < B.traits.shed ? A : B;
+      tNotes.push(`${name.der(lo)} haart weniger`);
+    }
+    if (tNotes.length) s.push(`Im Alltag: ${tNotes.join(", und ")}.`);
     return s;
   }
 
@@ -322,13 +332,20 @@ ${fq.html}
     const sentences = compareSentences(A, B);
     const row = (k, fa, fb) => `<tr><td>${k}</td><td>${fa}</td><td>${fb}</td></tr>`;
     const cabinLbl = (x) => ({ yes: "✈ Passt", some: "✈ Nur leichtere Hunde", no: `Über ${CABIN.limitKg}-kg-Grenze` }[cabin(x)]);
+    const spA = SPEED.forBreed(A), spB = SPEED.forBreed(B);
+    const spFmt = (sp, x) => !sp ? "—" : sp.rank ? `<a href="${breedUrl(x)}#tempo">${num(sp.top10.toFixed(1))} km/h</a>` : `<a href="${breedUrl(x)}#tempo">${num(sp.top.toFixed(1))} km/h</a> (schnellster Hund)`;
     const table = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th></th><th><a href="${breedUrl(A)}">${esc(n(A))}</a></th><th><a href="${breedUrl(B)}">${esc(n(B))}</a></th></tr></thead><tbody>
     ${row("Größe ♂", H(A.m.h), H(B.m.h))}${row("Größe ♀", H(A.f.h), H(B.f.h))}
     ${row("Gewicht ♂", W(A.m.w), W(B.m.w))}${row("Gewicht ♀", W(A.f.w), W(B.f.w))}
     ${row("Größenklasse", `<a href="${sizeUrl(A.size)}">${SIZE_DE[A.size].short}</a>`, `<a href="${sizeUrl(B.size)}">${SIZE_DE[B.size].short}</a>`)}
     ${row("Gruppe", `<a href="${groupUrl(A.group)}">${esc(groupName(A.group))}</a>`, `<a href="${groupUrl(B.group)}">${esc(groupName(B.group))}</a>`)}
     ${row("Herkunft", esc(originName(A.origin)), esc(originName(B.origin)))}${row("Lebenserwartung", life(A.life), life(B.life))}
-    ${row("Flugzeugkabine", cabinLbl(A), cabinLbl(B))}</tbody></table></div>`;
+    ${row("Flugzeugkabine", cabinLbl(A), cabinLbl(B))}${spA || spB ? row("Sprinttempo", spFmt(spA, A), spFmt(spB, B)) : ""}</tbody></table></div>`;
+    const dots = (v) => `<span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= v ? ' class="on"' : ""}></i>`).join("")}</span>`;
+    const traitCell = (b, k) => `<span class="tr-cell">${dots(b.traits[k])}<span>${TRAIT_DE[k].vals[b.traits[k] - 1]}</span></span>`;
+    const traitsTable = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th>Eigenschaft</th><th><a href="${breedUrl(A)}">${esc(n(A))}</a></th><th><a href="${breedUrl(B)}">${esc(n(B))}</a></th></tr></thead><tbody>
+    ${TRAIT_KEYS.map((k) => row(TRAIT_DE[k].label, traitCell(A, k), traitCell(B, k))).join("")}</tbody></table></div>
+    <p class="muted small">Allgemeine Tendenzen der Rasse; einzelne Hunde sind verschieden. <a href="/de/rassefinder/">Alle Rassen im Rassefinder filtern →</a></p>`;
     const bigger = avg(A.m.h) >= avg(B.m.h) ? A : B, smaller = bigger === A ? B : A;
     const faq = faqBlock([
       [`Wer ist größer: ${name.der(A)} oder ${name.der(B)}?`, sentences[0]],
@@ -351,6 +368,8 @@ ${fq.html}
   ${sentences.map((t) => `<p>${esc(t)}</p>`).join("")}
   <h2>Nebeneinander</h2>
   ${table}
+  <h2>Eigenschaften &amp; Alltag</h2>
+  ${traitsTable}
 </article>
 <aside class="side">
   <div class="card"><h2>Rasseporträts</h2>${breedCard(A)}${breedCard(B)}</div>
@@ -718,8 +737,12 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
   <label class="fld"><span>Herkunftsland</span><input name="origin" maxlength="60" placeholder="z. B. Spanien"></label>
   <label class="fld"><span>Zuchtverband oder Standard, falls bekannt</span><input name="standard" maxlength="200" placeholder="z. B. FCI-Nr. 123, RSCE, Link zum Standard"></label>
   <label class="fld"><span>Sonst noch etwas?</span><textarea name="notes" rows="4" maxlength="1000" placeholder="Größen, Varietäten, andere Namen …"></textarea></label>
-  <div><button class="btn" type="submit">Vorschlag senden</button></div>
-  <p class="muted small">Vorschläge werden als öffentliches Issue auf unserer <a href="https://github.com/${REPO}/issues">GitHub-Seite</a> veröffentlicht; dafür brauchst du ein kostenloses GitHub-Konto. Bitte gib keine persönlichen Daten an.</p>
+  <div class="suggest-actions">
+    <button class="btn" type="submit">Über GitHub senden</button>
+    <button class="btn-ghost" type="button" id="suggest-copy">Vorschlag kopieren</button>
+  </div>
+  <p id="suggest-status" class="muted small" aria-live="polite"></p>
+  <p class="muted small"><strong>Über GitHub senden</strong> öffnet ein öffentliches Issue auf unserer <a href="https://github.com/${REPO}/issues">GitHub-Seite</a> (dafür brauchst du ein kostenloses GitHub-Konto). Kein GitHub-Konto? Nutze <strong>Vorschlag kopieren</strong> und sende ihn über <a href="https://milivon.com" rel="noopener">milivon.com</a>. Bitte gib keine persönlichen Daten an.</p>
 </form>
 </section>
 <script>
@@ -727,7 +750,7 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
   var KNOWN = ${JSON.stringify(known).replace(/</g, "\\u003c")};
   var REPO = ${JSON.stringify(REPO)};
   var slug = function (s) { return s.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); };
-  var f = document.getElementById("suggest-form"), out = document.getElementById("suggest-known");
+  var f = document.getElementById("suggest-form"), out = document.getElementById("suggest-known"), status = document.getElementById("suggest-status");
   var q = new URLSearchParams(location.search).get("breed");
   if (q) f.breed.value = q.slice(0, 80);
   function check() {
@@ -736,13 +759,21 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
     out.hidden = !hits.length;
     out.innerHTML = hits.length ? "Schon auf der Website: " + hits.map(function (k) { return '<a href="' + k[1] + '">' + k[0].replace(/[&<>]/g, "") + "</a>"; }).join(", ") : "";
   }
+  function buildBody() {
+    var b = f.breed.value.trim();
+    if (!b) { f.breed.focus(); return null; }
+    return "**Breed:** " + b + "\\n**Origin:** " + (f.origin.value.trim() || "-") + "\\n**Standard:** " + (f.standard.value.trim() || "-") + "\\n\\n" + (f.notes.value.trim() || "") + "\\n\\n_Sent from dogsizecomparison.com/de/rasse-vorschlagen/_";
+  }
   f.breed.addEventListener("input", check); check();
   f.addEventListener("submit", function (e) {
     e.preventDefault();
-    var b = f.breed.value.trim();
-    if (!b) { f.breed.focus(); return; }
-    var body = "**Breed:** " + b + "\\n**Origin:** " + (f.origin.value.trim() || "-") + "\\n**Standard:** " + (f.standard.value.trim() || "-") + "\\n\\n" + (f.notes.value.trim() || "") + "\\n\\n_Sent from dogsizecomparison.com/de/rasse-vorschlagen/_";
-    window.open("https://github.com/" + REPO + "/issues/new?title=" + encodeURIComponent("Breed suggestion: " + b) + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+    var body = buildBody(); if (!body) return;
+    window.open("https://github.com/" + REPO + "/issues/new?title=" + encodeURIComponent("Breed suggestion: " + f.breed.value.trim()) + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+  document.getElementById("suggest-copy").addEventListener("click", async function () {
+    var body = buildBody(); if (!body) return;
+    try { await navigator.clipboard.writeText("Breed suggestion: " + f.breed.value.trim() + "\\n\\n" + body); status.textContent = "Vorschlag in die Zwischenablage kopiert."; }
+    catch (err) { status.textContent = "Automatisches Kopieren fehlgeschlagen – bitte Text aus dem Formular kopieren."; }
   });
 })();
 </script>`;
@@ -756,41 +787,43 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
     const url = "/de/rassefinder/";
     const cr = crumbs([home, ["/de/rassen/", "Rassen"], [url, "Rassefinder"]]);
     const chips = (nm, opts) => `<div class="chips" role="group" data-f="${nm}">${opts.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="false">${t}</button>`).join("")}</div>`;
-    const check = (nm, label) => `<label class="chk"><input type="checkbox" name="${nm}"> <span>${label}</span></label>`;
     const lvl = ["Niedrig", "Mittel", "Hoch"];
     const card = (b) => {
       const t = b.traits;
-      const attrs = ` data-id="${b.id}" data-size="${b.size.toLowerCase()}" data-group="${L.groupSlug(b.group)}" data-h="${round(b.hAvg, 1)}" data-w="${round(b.wAvg, 1)}" data-cabin="${cabin(b)}" ${TRAIT_KEYS.map((k) => `data-${k}="${t[k]}"`).join(" ")}`;
-      return breedCard(b, { attrs, extra: `${SIZE_DE[b.size].short} · Energie ${lvl[t.energy - 1].toLowerCase()} · haart ${["wenig", "mittel", "stark"][t.shed - 1]}` });
+      const search = [n(b), b.name, ...b.aliases].map((s) => D.deSlug(s)).join(" ");
+      const attrs = ` data-id="${b.id}" data-search="${esc(search)}" data-size="${b.size.toLowerCase()}" data-group="${L.groupSlug(b.group)}" data-h="${round(b.hAvg, 1)}" data-w="${round(b.wAvg, 1)}" data-life="${round(b.lifeAvg, 1)}" data-cabin="${cabin(b)}" ${TRAIT_KEYS.map((k) => `data-${k}="${t[k]}"`).join(" ")}`;
+      const kidsTxt = t.kids === 3 ? " · sehr kinderlieb" : t.kids === 2 ? " · kinderfreundlich" : "";
+      const aptTxt = t.apt === 3 ? " · wohnungsgeeignet" : "";
+      return `<div class="fcard"${attrs}>${breedCard(b, { extra: `${SIZE_DE[b.size].short} · Energie ${lvl[t.energy - 1].toLowerCase()} · haart ${["wenig", "mittel", "stark"][t.shed - 1]}${kidsTxt}${aptTxt}` })}<button type="button" class="fcard-pick" data-pick="${b.id}" aria-pressed="false" title="Für den Vergleich vormerken" aria-label="${esc(n(b))} für den Vergleich vormerken">+</button></div>`;
     };
     const sorted = D.sortDe(BREEDS);
-    const nm = (id) => n(BY_ID[id]);
     const faq = faqBlock([
       ["Welche Hunderassen eignen sich für die Wohnung?", `Kleine, ruhige Rassen kommen meist am besten mit dem Leben in einer Wohnung zurecht, zum Beispiel ${listDe(["cavalier-king-charles-spaniel", "french-bulldog", "shih-tzu", "bichon-frise", "havanese"].map((id) => name.der(BY_ID[id])))}. Auch manche große, aber gelassene Rassen wie der Greyhound kommen gut zurecht. Die Energie zählt mehr als die Größe: Ein gelangweilter Terrier oder Hütehund ist in einer Wohnung schwieriger als ein verschlafener Riese.`],
       ["Welche Hunderassen haaren am wenigsten?", "Rassen mit ständig nachwachsendem Fell wie Pudel, Bichon Frisé, Malteser, Havaneser und die Schnauzer haaren sehr wenig, ebenso Nackthunde wie der Chinesische Schopfhund. Kein Hund ist wirklich hypoallergen: Wenig haarendes Fell muss dafür regelmäßig geschnitten oder gebürstet werden."],
       ["Welche Rassen eignen sich für Anfänger?", `Rassen, die als lernwillig und unkompliziert gelten, etwa ${listDe(["cavalier-king-charles-spaniel", "labrador-retriever", "golden-retriever", "standard-poodle", "papillon"].map((id) => name.der(BY_ID[id])))}. Eigenständige Wachhunde, Windhunde und triebstarke Arbeitsrassen sind bei erfahrenen Haltern besser aufgehoben.`],
       ["Wie kommen die Bewertungen zustande?", "Jede Rasse wird von 1 bis 3 bewertet: Energie, Haaren, Fellpflege, wie sie meist mit Kindern ist und wie gut sie zu Anfängern und zum Wohnungsleben passt. Die Bewertungen fassen Beschreibungen von Rasseclubs und Zuchtverbänden zusammen. Sie beschreiben typische Hunde der Rasse, nicht einen einzelnen Hund. Lerne den Hund also immer kennen und sprich mit Züchtern oder dem Tierschutz."],
     ], "Rassefinder: häufige Fragen");
+    const sel = (nm, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${nm}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
     const body = `${cr.html}
-<header class="page-head"><h1>Rassefinder für Hunde</h1><p class="lede">Filtere ${N} Rassen nach Größe, Energie, Haaren und Lebensstil und finde Hunde, die zu deinem Zuhause passen. Jedes Ergebnis führt zum vollständigen Größenprofil der Rasse.</p></header>
+<header class="page-head"><h1>Rassefinder für Hunde</h1><p class="lede">Filtere ${N} Rassen nach Größe, Energie, Haaren und Lebensstil und merk dir deine Favoriten für den direkten Größenvergleich vor.</p></header>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Rassefilter">
+  <label class="ff"><span class="ff-k">Suche</span><input type="search" name="q" placeholder="Rasse oder anderer Name …" autocomplete="off"></label>
   <div class="ff"><span class="ff-k">Größe</span>${chips("size", SIZES.map((s) => [s.toLowerCase(), SIZE_DE[s].short]))}</div>
+  ${sel("maxw", "Max. Gewicht (erwachsen)", [["", "Beliebig"], ["5", "Bis 5 kg"], ["10", "Bis 10 kg"], ["15", "Bis 15 kg"], ["25", "Bis 25 kg"], ["35", "Bis 35 kg"], ["45", "Bis 45 kg"]])}
   <div class="ff"><span class="ff-k">Energie</span>${chips("energy", lvl.map((t, i) => [i + 1, t]))}</div>
-  <div class="ff"><span class="ff-k">Lebensstil</span>
-    ${check("shed", "Haart wenig")}
-    ${check("groom", "Pflegeleichtes Fell")}
-    ${check("kids", "Sehr gut mit Kindern")}
-    ${check("novice", "Gut für Anfänger")}
-    ${check("apt", "Passt in eine Wohnung")}
-    ${check("cabin", "Darf in die Kabine (8-kg-Grenze)")}
-  </div>
+  ${sel("shed", "Haaren", [["", "Beliebig"], ["1", "Nur wenig"], ["2", "Wenig oder mittel"]])}
+  ${sel("groom", "Fellpflege", [["", "Beliebig"], ["1", "Nur wenig"], ["2", "Wenig oder mittel"]])}
+  ${sel("kids", "Mit Kindern", [["", "Beliebig"], ["3", "Sehr gut mit Kindern"], ["2", "Gut oder sehr gut"]])}
+  ${sel("novice", "Für Anfänger", [["", "Beliebig"], ["3", "Sehr gut für Anfänger"], ["2", "Geht oder sehr gut"]])}
+  ${sel("apt", "Wohnung", [["", "Beliebig"], ["3", "Gut geeignet"], ["2", "Möglich oder gut"]])}
+  <label class="chk"><input type="checkbox" name="cabin"> <span>Darf in die Kabine (8-kg-Grenze)</span></label>
   <label class="ff"><span class="ff-k">Gruppe</span><select name="group"><option value="">Alle Gruppen</option>${GROUPS.map((g) => `<option value="${L.groupSlug(g)}">${esc(groupName(g))}</option>`).join("")}</select></label>
-  <label class="ff"><span class="ff-k">Sortieren</span><select name="sort"><option value="name">Name</option><option value="h-desc">Größte zuerst</option><option value="h-asc">Kleinste zuerst</option><option value="w-desc">Schwerste zuerst</option><option value="w-asc">Leichteste zuerst</option></select></label>
+  <label class="ff"><span class="ff-k">Sortieren</span><select name="sort"><option value="name">Name</option><option value="h-desc">Größte zuerst</option><option value="h-asc">Kleinste zuerst</option><option value="w-desc">Schwerste zuerst</option><option value="w-asc">Leichteste zuerst</option><option value="life-desc">Höchste Lebenserwartung</option></select></label>
   <button type="button" class="btn-link" id="finder-reset">Filter zurücksetzen</button>
 </form>
 <section class="finder-res" aria-live="polite">
-  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> Rassen</p><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Im Tool vergleichen →</a></div>
+  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> Rassen</p><div class="finder-actions"><button type="button" class="btn-link" id="finder-clear-pick" hidden>Auswahl leeren</button><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Im Tool vergleichen →</a></div></div>
   <div class="bgrid" id="finder-grid">${sorted.map(card).join("")}</div>
   <p id="finder-empty" class="card" hidden>Keine Rasse erfüllt alle diese Filter. Entferne einen Filter oder <a href="/de/rasse-vorschlagen/">schlag eine fehlende Rasse vor</a>.</p>
 </section>
@@ -895,7 +928,7 @@ ${faq.html}`;
       form: `<label class="fld"><span>Rasse</span><select name="breed">${breedOptions("Mischling / weiß nicht")}</select></label>
 <label class="fld" data-show="nobreed"><span>Erwartete Größe</span><select name="size">${sizeOptions()}</select></label>
 <div class="fld"><span>Geschlecht</span>${sexSeg}</div>
-<label class="fld"><span>Alter</span><span class="inline"><input name="age" type="number" min="6" max="104" step="1" value="16" inputmode="numeric"><select name="ageUnit"><option value="w">Wochen</option><option value="m">Monate</option></select></span></label>
+<label class="fld"><span>Alter</span><span class="inline"><input name="age" type="number" min="1" max="104" step="1" value="16" inputmode="numeric"><select name="ageUnit"><option value="w">Wochen</option><option value="m">Monate</option></select></span></label>
 <label class="fld"><span>Aktuelles Gewicht</span><span class="inline"><input name="weight" type="number" min="0.2" max="100" step="0.1" value="8" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>`,
       content: `<h2>So funktioniert die Schätzung</h2><p>Welpen wachsen anfangs schnell und dann immer langsamer. Kleine Rassen erreichen ihr Endgewicht mit etwa 9–12 Monaten, sehr große Rassen legen noch bis zum Alter von 18–24 Monaten zu. Der Rechner teilt das aktuelle Gewicht deines Welpen durch den Anteil am Endgewicht, den ein typischer Welpe dieser Größe in diesem Alter erreicht hat.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Alter</th>${SIZES.map((s) => `<th>${SIZE_DE[s].short}</th>`).join("")}</tr></thead><tbody>${[8, 12, 16, 20, 26, 39, 52, 78].map((wk) => `<tr><td>${wk < 26 ? `${wk} Wochen` : `${round(wk / 4.345, 0)} Monate`}</td>${SIZES.map((s) => `<td>${pct(L.growthShare(s, wk))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
@@ -905,6 +938,7 @@ ${faq.html}`;
     };
     if (c.slug === "crate-size") return {
       form: `<div class="fld"><span>Größe nach</span><div class="seg" role="group" data-field="mode"><button type="button" data-v="breed" aria-pressed="true">Rasse</button><button type="button" data-v="measure" aria-pressed="false">Eigenen Maßen</button></div></div>
+<div class="fld"><span>Einsatz</span><div class="seg" role="group" data-field="crateKind"><button type="button" data-v="wire" aria-pressed="true">Drahtbox (zu Hause)</button><button type="button" data-v="iata" aria-pressed="false">Flugbox (IATA)</button></div></div>
 <label class="fld" data-show="breed"><span>Rasse</span><select name="breed">${breedOptions("Rasse wählen")}</select></label>
 <div class="fld" data-show="breed"><span>Geschlecht</span>${sexSeg}</div>
 <label class="fld" data-show="measure"><span>Länge, Nase bis Rutenansatz</span><span class="inline"><input name="len" type="number" min="10" max="200" step="1" value="80"><span class="unit" data-unit="h">cm</span></span></label>
@@ -919,7 +953,8 @@ ${faq.html}`;
 <label class="fld" data-show="breed"><span>Rasse</span><select name="breed">${breedOptions("Rasse wählen")}</select></label>
 <div class="fld" data-show="breed"><span>Geschlecht</span>${sexSeg}</div>
 <label class="fld" data-show="weight"><span>Gewicht des Hundes</span><span class="inline"><input name="weight" type="number" min="0.5" max="100" step="0.1" value="6"><span class="unit" data-unit="w">kg</span></span></label>
-<label class="fld"><span>Gewicht der Tasche</span><span class="inline"><input name="carrier" type="number" min="0" max="10" step="0.1" value="1.5"><span class="unit" data-unit="w">kg</span></span></label>`,
+<label class="fld"><span>Gewicht der Tasche</span><span class="inline"><input name="carrier" type="number" min="0" max="10" step="0.1" value="1.5"><span class="unit" data-unit="w">kg</span></span></label>
+<label class="fld"><span>Region</span><select name="region"><option value="">Alle Airlines</option><option value="eu">Europa</option><option value="na">Nordamerika</option><option value="other">Sonstige</option></select></label>`,
       content: `<h2>So funktionieren die Kabinenregeln</h2><p>Airlines, die Haustiere in der Kabine erlauben, setzen zwei Arten von Grenzen: eine <strong>Gewichtsgrenze</strong>, meist für Hund und Tasche zusammen, und eine <strong>Taschengröße</strong>, die unter den Vordersitz passt. Europäische Airlines begrenzen das Gesamtgewicht meist auf 8 kg; mehrere nordamerikanische Airlines setzen keine Gewichtsgrenze, aber der Hund muss trotzdem in eine Tasche unter dem Sitz passen und darin stehen und sich umdrehen können.</p>
 <p>Weiche Transporttaschen wiegen etwa 1–2 kg. Wiege deine mit der Decke, die du verwenden willst. Alle Regeln findest du unter <a href="/de/ratgeber/mit-hund-in-der-flugzeugkabine/">Mit Hund in der Flugzeugkabine</a>.</p>`,
       faq: [["Wie schwer darf ein Hund in der Flugzeugkabine sein?", "Die meisten europäischen Airlines erlauben 8 kg für Hund und Tasche zusammen. Mehrere US-Airlines setzen keine Gewichtsgrenze, verlangen aber eine Tasche, die unter den Sitz passt. Manche Airlines, darunter British Airways, Ryanair und easyJet, nehmen außer Assistenzhunden gar keine Tiere in der Kabine mit."], ["Welche Hunderassen dürfen in die Kabine?", "Rassen, die unter etwa 6,5 kg bleiben, wie Chihuahua, Yorkshire Terrier, Zwergspitz, Malteser und Toypudel. Kleine Rassen wie Shih Tzu oder Zwergdackel passen oft, wenn der Hund eher leicht ist."]],
@@ -944,10 +979,12 @@ ${faq.html}`;
       const cr = crumbs([home, ["/de/rechner/", "Rechner"], [url, c.h1]]);
       const x = calcBody(c);
       const fq = faqBlock(x.faq, "Häufige Fragen");
-      const extra = c.slug === "crate-size" ? `<script>window.CRATE_BODY=${JSON.stringify(Object.fromEntries(BREEDS.map((b) => { const u = L.bodyUnits(b); return [b.id, [round(u.len, 3), round(u.top, 3)]]; })))};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
-        : c.slug === "airline-cabin" ? `<script>window.AIRLINES=${JSON.stringify(AIRLINES)};</script>`
+      const bodyMap = Object.fromEntries(BREEDS.map((b) => { const u = L.bodyUnits(b); return [b.id, [round(u.len, 3), round(u.top, 3)]]; }));
+      const extra = c.slug === "crate-size" ? `<script>window.CRATE_BODY=${JSON.stringify(bodyMap)};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
+        : c.slug === "airline-cabin" ? `<script>window.AIRLINES=${JSON.stringify(AIRLINES)};window.CRATE_BODY=${JSON.stringify(bodyMap)};</script>`
         : c.slug === "puppy-weight" ? `<script>window.GROWTH=${JSON.stringify(L.GROWTH)};</script>`
         : `<script>window.DOG_YEARS=${JSON.stringify(L.DOG_YEARS)};</script>`;
+      const scripts = c.slug === "crate-size" ? ["/js/breeds.js", "/js/dog-renderer.js", "/js/i18n-de.js", "/js/calc.js"] : ["/js/breeds.js", "/js/i18n-de.js", "/js/calc.js"];
       const body = `${cr.html}
 <header class="page-head"><h1>${esc(c.h1)}</h1><p class="lede">${esc(c.desc)}</p></header>
 <section class="card calc" data-calc="${c.slug}"><form class="calc-form" onsubmit="return false">${x.form}</form><div class="calc-out" aria-live="polite"></div></section>
@@ -956,7 +993,7 @@ ${faq.html}`;
 ${fq.html}
 <section class="card"><h2>Weitere Rechner</h2><ul class="link-list">${CALCS.filter((o) => o !== c).map((o) => `<li><a href="/de/rechner/${o.de}/">${esc(o.h1)}</a></li>`).join("")}</ul></section>
 ${extra}`;
-      emit(url, page({ url, current: "/de/rechner/", title: c.title, description: c.desc, body, ld: [cr.ld, fq.ld, { "@type": "WebApplication", name: c.h1, inLanguage: "de", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }], scripts: ["/js/breeds.js", "/js/i18n-de.js", "/js/calc.js"] }), 0.8, `/calculators/${c.slug}/`);
+      emit(url, page({ url, current: "/de/rechner/", title: c.title, description: c.desc, body, ld: [cr.ld, fq.ld, { "@type": "WebApplication", name: c.h1, inLanguage: "de", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }], scripts }), 0.8, `/calculators/${c.slug}/`);
     }
     const url = "/de/rechner/";
     const cr = crumbs([home, [url, "Rechner"]]);

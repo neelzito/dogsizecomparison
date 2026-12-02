@@ -352,7 +352,12 @@ const NAV = [
 function topbar(current = "") {
   return `<header class="topbar"><div class="wrap topbar-in">
     <a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 10a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4-3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4 3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM12 11c2.6 0 6 3.6 6 6.4 0 2-1.5 2.9-3 2.9-1.2 0-1.9-.6-3-.6s-1.8.6-3 .6c-1.5 0-3-.9-3-2.9C6 14.6 9.4 11 12 11Z"/></svg>Dog Size Comparison</a>
-    <nav class="topnav" aria-label="Main">${NAV.map(([u, t]) => `<a href="${u}"${current.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a class="nav-cta" href="/">Compare tool</a><a class="lang-switch" href="${LANG_ALT}" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a></nav>
+    <div class="nav-search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.13l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <input id="nav-search" type="search" placeholder="Find breed…" aria-label="Jump to breed profile" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
+      <ul id="nav-results" class="quick-results" role="listbox" hidden></ul>
+    </div>
+    <nav class="topnav" aria-label="Main">${NAV.map(([u, t]) => `<a href="${u}"${current.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a class="nav-cta" href="/">Compare tool</a><button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch theme" title="Switch theme"></button><a class="lang-switch" href="${LANG_ALT}" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a></nav>
   </div></header>`;
 }
 function siteFooter() {
@@ -403,6 +408,7 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css" />
+  <script>try{var t=localStorage.getItem("dsc_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
   ${analyticsTag()}
 </head>
 <body class="site-page">
@@ -411,6 +417,7 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
 ${body}
   </main>
   ${footerHtml || siteFooter()}
+  <script src="/js/site.js" defer></script>
 ${scripts.map((s) => `  <script src="${s}"></script>`).join("\n")}
 </body>
 </html>

@@ -21,7 +21,7 @@ const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
 const { vsWolf } = require("./site/wild");
 const SPEED = require("./site/speed");
 
-const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "suggest-a-breed", "breed-finder", "photo-credits", "posters", "wolves", "de"];
+const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "suggest-a-breed", "breed-finder", "photo-credits", "posters", "wolves", "speed", "de"];
 const REPO = "neelzito/dogsizecomparison";
 const pages = []; // { url, html, priority }
 const emit = (url, html, priority = 0.6) => pages.push({ url, html, priority });
@@ -276,7 +276,7 @@ function breedPage(b) {
   const body = `${cr.html}
 <header class="page-head">
   <h1>${esc(b.name)} size compared to a human</h1>
-  <p class="lede">${esc(b.name)}: ${sizeWord(b)} ${esc(b.group === "Designer / Mixed" ? "designer" : b.group.toLowerCase())} dog from ${esc(place(b.origin))}. ${b.aliases.length ? `Also known as ${esc(L.list(b.aliases))}. ` : ""}Height, weight and how it compares, drawn to scale.</p>
+  <p class="lede">${esc(b.name)}: ${b.size === "Toy" && b.group === "Toy" ? "toy dog" : `${sizeWord(b)} ${esc(b.group === "Designer / Mixed" ? "designer" : b.group.toLowerCase())} dog`} from ${esc(place(b.origin))}. ${b.aliases.length ? `Also known as ${esc(L.list(b.aliases))}. ` : ""}Height, weight and how it compares, drawn to scale.</p>
 </header>
 <section class="card">
   ${scene(dogs, { title: `${b.name} drawn to scale next to a 175 cm person and a ${ref.name}` })}
@@ -346,6 +346,16 @@ function compareSentences(A, B) {
     const fits = cA === "yes" ? A : cB === "yes" ? B : cA === "some" ? A : B;
     s.push(`For air travel, the ${fits.name} ${cabin(fits) === "yes" ? "fits" : "can sometimes fit"} the ${CABIN.limitKg} kg cabin limit for dog and carrier; the ${other({ a: A, b: B }, fits).name} ${cabin(other({ a: A, b: B }, fits)) === "no" ? "does not" : "only sometimes does"}.`);
   }
+  const tNotes = [];
+  if (A.traits.energy !== B.traits.energy) {
+    const hi = A.traits.energy > B.traits.energy ? A : B, lo = hi === A ? B : A;
+    tNotes.push(`the ${hi.name} generally has higher energy than the ${lo.name}`);
+  }
+  if (A.traits.shed !== B.traits.shed) {
+    const lo = A.traits.shed < B.traits.shed ? A : B;
+    tNotes.push(`the ${lo.name} sheds less`);
+  }
+  if (tNotes.length) s.push(`In day-to-day life, ${tNotes.join(" and ")}.`);
   return s;
 }
 
@@ -360,13 +370,20 @@ function comparePage(p) {
   const sentences = compareSentences(A, B);
   const row = (k, fa, fb) => `<tr><td>${k}</td><td>${fa}</td><td>${fb}</td></tr>`;
   const cabinLbl = (x) => ({ yes: "✈ Fits", some: "✈ Lighter dogs only", no: `Over ${CABIN.limitKg} kg limit` }[cabin(x)]);
+  const spA = SPEED.forBreed(A), spB = SPEED.forBreed(B);
+  const spFmt = (sp, x) => !sp ? "—" : sp.rank ? `<a href="${x.url}#speed">${sp.top10.toFixed(1)} km/h</a> (${sp.top10Mph.toFixed(1)} mph)` : `<a href="${x.url}#speed">${sp.top.toFixed(1)} km/h</a> (fastest dog)`;
   const table = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th></th><th><a href="${A.url}">${esc(A.name)}</a></th><th><a href="${B.url}">${esc(B.name)}</a></th></tr></thead><tbody>
     ${row("Height ♂", H(A.m.h), H(B.m.h))}${row("Height ♀", H(A.f.h), H(B.f.h))}
     ${row("Weight ♂", W(A.m.w), W(B.m.w))}${row("Weight ♀", W(A.f.w), W(B.f.w))}
     ${row("Size class", `<a href="${sizeUrl(A.size)}">${A.size}</a>`, `<a href="${sizeUrl(B.size)}">${B.size}</a>`)}
     ${row("Group", `<a href="${groupUrl(A.group)}">${esc(A.group)}</a>`, `<a href="${groupUrl(B.group)}">${esc(B.group)}</a>`)}
     ${row("Origin", esc(A.origin), esc(B.origin))}${row("Life span", life(A.life), life(B.life))}
-    ${row("Airplane cabin", cabinLbl(A), cabinLbl(B))}</tbody></table></div>`;
+    ${row("Airplane cabin", cabinLbl(A), cabinLbl(B))}${spA || spB ? row("Sprint speed", spFmt(spA, A), spFmt(spB, B)) : ""}</tbody></table></div>`;
+  const dots = (v) => `<span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= v ? ' class="on"' : ""}></i>`).join("")}</span>`;
+  const traitCell = (b, k) => `<span class="tr-cell">${dots(b.traits[k])}<span>${TRAIT_INFO[k].vals[b.traits[k] - 1]}</span></span>`;
+  const traitsTable = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th>Trait</th><th><a href="${A.url}">${esc(A.name)}</a></th><th><a href="${B.url}">${esc(B.name)}</a></th></tr></thead><tbody>
+    ${TRAIT_KEYS.map((k) => row(TRAIT_INFO[k].label, traitCell(A, k), traitCell(B, k))).join("")}</tbody></table></div>
+    <p class="muted small">General breed tendencies; individual dogs vary. <a href="/breed-finder/">Filter all breeds by traits →</a></p>`;
   const hA = avg(A.m.h), hB = avg(B.m.h);
   const bigger = hA >= hB ? A : B, smaller = bigger === A ? B : A;
   const faq = faqBlock([
@@ -390,6 +407,8 @@ function comparePage(p) {
   ${sentences.map((t) => `<p>${esc(t)}</p>`).join("")}
   <h2>Side by side</h2>
   ${table}
+  <h2>Traits &amp; lifestyle</h2>
+  ${traitsTable}
 </article>
 <aside class="side">
   <div class="card"><h2>Breed pages</h2>${breedCard(A)}${breedCard(B)}</div>
@@ -748,8 +767,12 @@ function suggestPage() {
   <label class="fld"><span>Country of origin</span><input name="origin" maxlength="60" placeholder="e.g. Spain"></label>
   <label class="fld"><span>Kennel club or standard, if you know it</span><input name="standard" maxlength="200" placeholder="e.g. FCI No. 123, RSCE, link to the standard"></label>
   <label class="fld"><span>Anything else?</span><textarea name="notes" rows="4" maxlength="1000" placeholder="Sizes, size varieties, other names…"></textarea></label>
-  <div><button class="btn" type="submit">Send suggestion</button></div>
-  <p class="muted small">Suggestions are posted as a public issue on our <a href="https://github.com/${REPO}/issues">GitHub page</a>, which needs a free GitHub account. Please don't include personal details.</p>
+  <div class="suggest-actions">
+    <button class="btn" type="submit">Send via GitHub</button>
+    <button class="btn-ghost" type="button" id="suggest-copy">Copy suggestion</button>
+  </div>
+  <p id="suggest-status" class="muted small" aria-live="polite"></p>
+  <p class="muted small"><strong>Send via GitHub</strong> opens a public issue on our <a href="https://github.com/${REPO}/issues">GitHub page</a> (requires a free GitHub account). No GitHub account? Use <strong>Copy suggestion</strong> and send it via <a href="https://milivon.com" rel="noopener">milivon.com</a>. Please don't include personal details.</p>
 </form>
 </section>
 <script>
@@ -757,7 +780,7 @@ function suggestPage() {
   var KNOWN = ${JSON.stringify(known)};
   var REPO = ${JSON.stringify(REPO)};
   var slug = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); };
-  var f = document.getElementById("suggest-form"), out = document.getElementById("suggest-known");
+  var f = document.getElementById("suggest-form"), out = document.getElementById("suggest-known"), status = document.getElementById("suggest-status");
   var q = new URLSearchParams(location.search).get("breed");
   if (q) f.breed.value = q.slice(0, 80);
   function check() {
@@ -766,13 +789,21 @@ function suggestPage() {
     out.hidden = !hits.length;
     out.innerHTML = hits.length ? "Already on the site: " + hits.map(function (k) { return '<a href="' + k[1] + '">' + k[0].replace(/[&<>]/g, "") + "</a>"; }).join(", ") : "";
   }
+  function buildBody() {
+    var b = f.breed.value.trim();
+    if (!b) { f.breed.focus(); return null; }
+    return "**Breed:** " + b + "\\n**Origin:** " + (f.origin.value.trim() || "-") + "\\n**Standard:** " + (f.standard.value.trim() || "-") + "\\n\\n" + (f.notes.value.trim() || "") + "\\n\\n_Sent from dogsizecomparison.com/suggest-a-breed/_";
+  }
   f.breed.addEventListener("input", check); check();
   f.addEventListener("submit", function (e) {
     e.preventDefault();
-    var b = f.breed.value.trim();
-    if (!b) { f.breed.focus(); return; }
-    var body = "**Breed:** " + b + "\\n**Origin:** " + (f.origin.value.trim() || "-") + "\\n**Standard:** " + (f.standard.value.trim() || "-") + "\\n\\n" + (f.notes.value.trim() || "") + "\\n\\n_Sent from dogsizecomparison.com/suggest-a-breed/_";
-    window.open("https://github.com/" + REPO + "/issues/new?title=" + encodeURIComponent("Breed suggestion: " + b) + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+    var body = buildBody(); if (!body) return;
+    window.open("https://github.com/" + REPO + "/issues/new?title=" + encodeURIComponent("Breed suggestion: " + f.breed.value.trim()) + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+  document.getElementById("suggest-copy").addEventListener("click", async function () {
+    var body = buildBody(); if (!body) return;
+    try { await navigator.clipboard.writeText("Breed suggestion: " + f.breed.value.trim() + "\\n\\n" + body); status.textContent = "Suggestion copied to clipboard."; }
+    catch (err) { status.textContent = "Couldn't copy automatically — please copy your text from the form."; }
   });
 })();
 </script>`;
@@ -786,12 +817,14 @@ function finderPage() {
   const url = "/breed-finder/";
   const cr = crumbs([["/", "Home"], ["/breeds/", "Breeds"], [url, "Breed finder"]]);
   const chips = (name, opts) => `<div class="chips" role="group" data-f="${name}">${opts.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="false">${t}</button>`).join("")}</div>`;
-  const check = (name, label) => `<label class="chk"><input type="checkbox" name="${name}"> <span>${label}</span></label>`;
   const lvl = ["Low", "Moderate", "High"];
   const card = (b) => {
     const t = b.traits;
-    const attrs = ` data-id="${b.id}" data-size="${b.size.toLowerCase()}" data-group="${groupSlugOf(b.group)}" data-h="${round(b.hAvg, 1)}" data-w="${round(b.wAvg, 1)}" data-cabin="${cabin(b)}" ${TRAIT_KEYS.map((k) => `data-${k}="${t[k]}"`).join(" ")}`;
-    return breedCard(b, { attrs, extra: `${b.size} · energy ${lvl[t.energy - 1].toLowerCase()} · ${["low", "moderate", "high"][t.shed - 1]} shedding` });
+    const search = [b.name, ...b.aliases].map(slug).join(" ");
+    const attrs = ` data-id="${b.id}" data-search="${esc(search)}" data-size="${b.size.toLowerCase()}" data-group="${groupSlugOf(b.group)}" data-h="${round(b.hAvg, 1)}" data-w="${round(b.wAvg, 1)}" data-life="${round(b.lifeAvg, 1)}" data-cabin="${cabin(b)}" ${TRAIT_KEYS.map((k) => `data-${k}="${t[k]}"`).join(" ")}`;
+    const kidsTxt = t.kids === 3 ? " · great w/ kids" : t.kids === 2 ? " · good w/ kids" : "";
+    const aptTxt = t.apt === 3 ? " · apt OK" : "";
+    return `<div class="fcard"${attrs}>${breedCard(b, { extra: `${b.size} · ${lvl[t.energy - 1].toLowerCase()} energy · ${["low", "mod", "high"][t.shed - 1]} shed${kidsTxt}${aptTxt}` })}<button type="button" class="fcard-pick" data-pick="${b.id}" aria-pressed="false" title="Add to comparison shortlist" aria-label="Select ${esc(b.name)} to compare">+</button></div>`;
   };
   const sorted = [...BREEDS].sort((a, b) => a.name.localeCompare(b.name));
   const faq = faqBlock([
@@ -800,26 +833,27 @@ function finderPage() {
     ["Which breeds are good for first-time owners?", `Breeds known for being eager to please and easy-going, such as the ${["cavalier-king-charles-spaniel", "labrador-retriever", "golden-retriever", "standard-poodle", "papillon"].map((id) => BY_ID[id].name).join(", ")}. Strong-willed guardians, sighthounds and high-drive working breeds are better with experienced owners.`],
     ["How are the ratings chosen?", "Each breed is rated 1 to 3 for energy, shedding, grooming, how it usually is with children, how well it suits first-time owners and apartment life. The ratings summarise breed-club and kennel-club descriptions. They describe typical dogs of the breed, not any individual dog, so always meet the dog and talk to breeders or rescues."],
   ], "Breed finder: common questions");
+  const sel = (name, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${name}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
   const body = `${cr.html}
-<header class="page-head"><h1>Dog breed finder</h1><p class="lede">Filter ${N} breeds by size, energy, shedding and lifestyle to find dogs that fit your home. Every result links to the breed's full size profile.</p></header>
+<header class="page-head"><h1>Dog breed finder</h1><p class="lede">Filter ${N} breeds by size, energy, shedding and lifestyle, then shortlist your favourites to compare side by side.</p></header>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Breed filters">
+  <label class="ff"><span class="ff-k">Search</span><input type="search" name="q" placeholder="Breed or other name…" autocomplete="off"></label>
   <div class="ff"><span class="ff-k">Size</span>${chips("size", SIZES.map((s) => [s.toLowerCase(), s]))}</div>
+  ${sel("maxw", "Max adult weight", [["", "Any weight"], ["5", "Up to 5 kg (11 lb)"], ["10", "Up to 10 kg (22 lb)"], ["15", "Up to 15 kg (33 lb)"], ["25", "Up to 25 kg (55 lb)"], ["35", "Up to 35 kg (77 lb)"], ["45", "Up to 45 kg (99 lb)"]])}
   <div class="ff"><span class="ff-k">Energy</span>${chips("energy", lvl.map((t, i) => [i + 1, t]))}</div>
-  <div class="ff"><span class="ff-k">Lifestyle</span>
-    ${check("shed", "Low shedding")}
-    ${check("groom", "Easy grooming")}
-    ${check("kids", "Great with children")}
-    ${check("novice", "Good for first-time owners")}
-    ${check("apt", "Suits apartment living")}
-    ${check("cabin", "Can fly in the cabin (8 kg limit)")}
-  </div>
+  ${sel("shed", "Shedding", [["", "Any"], ["1", "Low only"], ["2", "Low or moderate"]])}
+  ${sel("groom", "Grooming", [["", "Any"], ["1", "Easy only"], ["2", "Easy or moderate"]])}
+  ${sel("kids", "With children", [["", "Any"], ["3", "Great with kids"], ["2", "Good or great"]])}
+  ${sel("novice", "First-time owners", [["", "Any"], ["3", "Great for beginners"], ["2", "OK or great"]])}
+  ${sel("apt", "Apartment living", [["", "Any"], ["3", "Good in apartments"], ["2", "Possible or good"]])}
+  <label class="chk"><input type="checkbox" name="cabin"> <span>Can fly in the cabin (8 kg limit)</span></label>
   <label class="ff"><span class="ff-k">Group</span><select name="group"><option value="">All groups</option>${GROUPS.map((g) => `<option value="${groupSlugOf(g)}">${esc(g === "Designer / Mixed" ? "Designer & mixed" : g)}</option>`).join("")}</select></label>
-  <label class="ff"><span class="ff-k">Sort by</span><select name="sort"><option value="name">Name</option><option value="h-desc">Tallest first</option><option value="h-asc">Smallest first</option><option value="w-desc">Heaviest first</option><option value="w-asc">Lightest first</option></select></label>
+  <label class="ff"><span class="ff-k">Sort by</span><select name="sort"><option value="name">Name</option><option value="h-desc">Tallest first</option><option value="h-asc">Smallest first</option><option value="w-desc">Heaviest first</option><option value="w-asc">Lightest first</option><option value="life-desc">Longest-living first</option></select></label>
   <button type="button" class="btn-link" id="finder-reset">Reset filters</button>
 </form>
 <section class="finder-res" aria-live="polite">
-  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> breeds</p><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Compare in the tool →</a></div>
+  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> breeds</p><div class="finder-actions"><button type="button" class="btn-link" id="finder-clear-pick" hidden>Clear shortlist</button><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Compare in the tool →</a></div></div>
   <div class="bgrid" id="finder-grid">${sorted.map(card).join("")}</div>
   <p id="finder-empty" class="card" hidden>No breed matches all of these filters. Try removing one, or <a href="/suggest-a-breed/">suggest a breed</a> we're missing.</p>
 </section>
@@ -924,7 +958,7 @@ function calcBody(c) {
     form: `<label class="fld"><span>Breed</span><select name="breed">${breedOptions("Mixed breed / not sure")}</select></label>
 <label class="fld" data-show="nobreed"><span>Expected adult size</span><select name="size">${SIZES.map((s) => `<option${s === "Medium" ? " selected" : ""}>${s}</option>`).join("")}</select></label>
 <div class="fld"><span>Sex</span>${sexSeg}</div>
-<label class="fld"><span>Age</span><span class="inline"><input name="age" type="number" min="6" max="104" step="1" value="16" inputmode="numeric"><select name="ageUnit"><option value="w">weeks</option><option value="m">months</option></select></span></label>
+<label class="fld"><span>Age</span><span class="inline"><input name="age" type="number" min="1" max="104" step="1" value="16" inputmode="numeric"><select name="ageUnit"><option value="w">weeks</option><option value="m">months</option></select></span></label>
 <label class="fld"><span>Current weight</span><span class="inline"><input name="weight" type="number" min="0.2" max="100" step="0.1" value="8" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
 <div class="fld"><span>Units</span>${unitSeg}</div>`,
     content: `<h2>How the estimate works</h2><p>Puppies grow fast at first and then level off. Small breeds reach adult weight at around 9–12 months; giant breeds keep filling out until 18–24 months. The calculator divides your puppy's current weight by the share of adult weight a typical puppy of that size has reached at that age.</p>
@@ -935,6 +969,7 @@ function calcBody(c) {
   };
   if (c.slug === "crate-size") return {
     form: `<div class="fld"><span>Size from</span><div class="seg" role="group" data-field="mode"><button type="button" data-v="breed" aria-pressed="true">Breed</button><button type="button" data-v="measure" aria-pressed="false">My measurements</button></div></div>
+<div class="fld"><span>Use</span><div class="seg" role="group" data-field="crateKind"><button type="button" data-v="wire" aria-pressed="true">Home wire crate</button><button type="button" data-v="iata" aria-pressed="false">Air travel (IATA)</button></div></div>
 <label class="fld" data-show="breed"><span>Breed</span><select name="breed">${breedOptions("Choose a breed")}</select></label>
 <div class="fld" data-show="breed"><span>Sex</span>${sexSeg}</div>
 <label class="fld" data-show="measure"><span>Length, nose to base of tail</span><span class="inline"><input name="len" type="number" min="10" max="200" step="1" value="80"><span class="unit" data-unit="h">cm</span></span></label>
@@ -951,6 +986,7 @@ function calcBody(c) {
 <div class="fld" data-show="breed"><span>Sex</span>${sexSeg}</div>
 <label class="fld" data-show="weight"><span>Dog's weight</span><span class="inline"><input name="weight" type="number" min="0.5" max="100" step="0.1" value="6"><span class="unit" data-unit="w">kg</span></span></label>
 <label class="fld"><span>Carrier weight</span><span class="inline"><input name="carrier" type="number" min="0" max="10" step="0.1" value="1.5"><span class="unit" data-unit="w">kg</span></span></label>
+<label class="fld"><span>Region</span><select name="region"><option value="">All airlines</option><option value="eu">Europe</option><option value="na">North America</option><option value="other">Other</option></select></label>
 <div class="fld"><span>Units</span>${unitSeg}</div>`,
     content: `<h2>How cabin rules work</h2><p>Airlines that allow pets in the cabin set two kinds of limit: a <strong>weight limit</strong>, usually for dog and carrier together, and a <strong>carrier size</strong> that fits under the seat in front. European airlines mostly cap the total at 8 kg (17.6 lb); several North American airlines set no weight limit but the dog must still fit in an under-seat carrier and be able to stand and turn around in it.</p>
 <p>Soft carriers weigh about 1–2 kg (2–4 lb). Weigh yours with the bedding you'll use. For the full rules, see <a href="/articles/flying-with-a-dog-in-the-cabin/">flying with a dog in the cabin</a>.</p>`,
@@ -974,10 +1010,12 @@ function calcPages() {
     const cr = crumbs([["/", "Home"], ["/calculators/", "Calculators"], [url, c.h1]]);
     const x = calcBody(c);
     const fq = faqBlock(x.faq);
-    const extra = c.slug === "crate-size" ? `<script>window.CRATE_BODY=${JSON.stringify(Object.fromEntries(BREEDS.map((b) => { const u = bodyUnits(b); return [b.id, [round(u.len, 3), round(u.top, 3)]]; })))};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
-      : c.slug === "airline-cabin" ? `<script>window.AIRLINES=${JSON.stringify(AIRLINES)};</script>`
+    const bodyMap = Object.fromEntries(BREEDS.map((b) => { const u = bodyUnits(b); return [b.id, [round(u.len, 3), round(u.top, 3)]]; }));
+    const extra = c.slug === "crate-size" ? `<script>window.CRATE_BODY=${JSON.stringify(bodyMap)};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
+      : c.slug === "airline-cabin" ? `<script>window.AIRLINES=${JSON.stringify(AIRLINES)};window.CRATE_BODY=${JSON.stringify(bodyMap)};</script>`
       : c.slug === "puppy-weight" ? `<script>window.GROWTH=${JSON.stringify(L.GROWTH)};</script>`
       : `<script>window.DOG_YEARS=${JSON.stringify(L.DOG_YEARS)};</script>`;
+    const scripts = c.slug === "crate-size" ? ["/js/breeds.js", "/js/dog-renderer.js", "/js/calc.js"] : ["/js/breeds.js", "/js/calc.js"];
     const body = `${cr.html}
 <header class="page-head"><h1>${esc(c.h1)}</h1><p class="lede">${esc(c.desc)}</p></header>
 <section class="card calc" data-calc="${c.slug}"><form class="calc-form" onsubmit="return false">${x.form}</form><div class="calc-out" aria-live="polite"></div></section>
@@ -986,7 +1024,7 @@ function calcPages() {
 ${fq.html}
 <section class="card"><h2>More calculators</h2><ul class="link-list">${CALCS.filter((o) => o !== c).map((o) => `<li><a href="/calculators/${o.slug}/">${esc(o.h1)}</a></li>`).join("")}</ul></section>
 ${extra}`;
-    emit(url, page({ url, current: "/calculators/", title: c.title, description: c.desc, body, ld: [cr.ld, fq.ld, { "@type": "WebApplication", name: c.h1, url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }], scripts: ["/js/breeds.js", "/js/calc.js"] }), 0.8);
+    emit(url, page({ url, current: "/calculators/", title: c.title, description: c.desc, body, ld: [cr.ld, fq.ld, { "@type": "WebApplication", name: c.h1, url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }], scripts }), 0.8);
   }
   const url = "/calculators/";
   const cr = crumbs([["/", "Home"], [url, "Calculators"]]);
@@ -1043,6 +1081,17 @@ function stamp(url, html) {
 }
 const isNoindex = (html) => /<meta name="robots" content="noindex"/.test(html);
 const noindexUrls = new Set();
+
+// Write compact trait & speed lookup for the comparison tool before versioning assets.
+{
+  const traits = Object.fromEntries(BREEDS.map((b) => [b.id, TRAIT_KEYS.map((k) => b.traits[k])]));
+  const speed = {};
+  for (const b of BREEDS) {
+    const sp = SPEED.forBreed(b);
+    if (sp) speed[b.id] = [sp.top10Mph, sp.topMph, sp.rank, sp.of, sp.n];
+  }
+  fs.writeFileSync(path.join(ROOT, "js/breed-extras.js"), `// Generated by tools/build_site.js — breed traits and Fast CAT speeds for js/app.js.\nwindow.BREED_TRAITS=${JSON.stringify(traits)};\nwindow.BREED_SPEED=${JSON.stringify(speed)};\n`);
+}
 
 require("./site/de/tool").writeI18n(); // before pages, so their ?v= hash is current
 for (const p of allPages) {

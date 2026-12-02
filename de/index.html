@@ -34,7 +34,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/styles.css?v=0b23d51b" />
+  <link rel="stylesheet" href="/css/styles.css?v=b77c5af5" />
+  <script>try{var t=localStorage.getItem("dsc_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
   <!-- site:analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a08e06fc6186473584ec211e486c0aa9"}'></script>
 <!-- /site:analytics -->
@@ -43,7 +44,12 @@
   <!-- site:topbar -->
 <header class="topbar"><div class="wrap topbar-in">
     <a class="brand" href="/de/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 10a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4-3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4 3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM12 11c2.6 0 6 3.6 6 6.4 0 2-1.5 2.9-3 2.9-1.2 0-1.9-.6-3-.6s-1.8.6-3 .6c-1.5 0-3-.9-3-2.9C6 14.6 9.4 11 12 11Z"/></svg>Hundegrößen-Vergleich</a>
-    <nav class="topnav" aria-label="Hauptmenü"><a href="/de/rassen/">Rassen</a><a href="/de/rassefinder/">Rassefinder</a><a href="/de/vergleich/">Vergleiche</a><a href="/de/rechner/">Rechner</a><a href="/de/ratgeber/">Ratgeber</a><a href="/de/poster/">Poster</a><a class="nav-cta" href="/de/">Vergleichstool</a><a class="lang-switch" href="/" hreflang="en" lang="en" title="This page in English">EN</a></nav>
+    <div class="nav-search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.13l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <input id="nav-search" type="search" placeholder="Rasse suchen…" aria-label="Zum Rasseporträt springen" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
+      <ul id="nav-results" class="quick-results" role="listbox" hidden></ul>
+    </div>
+    <nav class="topnav" aria-label="Hauptmenü"><a href="/de/rassen/">Rassen</a><a href="/de/rassefinder/">Rassefinder</a><a href="/de/vergleich/">Vergleiche</a><a href="/de/rechner/">Rechner</a><a href="/de/ratgeber/">Ratgeber</a><a href="/de/poster/">Poster</a><a class="nav-cta" href="/de/">Vergleichstool</a><button type="button" class="theme-btn" id="theme-toggle" aria-label="Design wechseln" title="Design wechseln"></button><a class="lang-switch" href="/" hreflang="en" lang="en" title="This page in English">EN</a></nav>
   </div></header>
 <!-- /site:topbar -->
   <header class="site-header">
@@ -66,7 +72,9 @@
       </div>
 
       <ul id="chips" class="chips" aria-label="Verglichene Rassen"></ul>
-      <button type="button" id="mydog-toggle" class="btn-ghost" aria-expanded="false" aria-controls="mydog-form">+ Eigenen Hund hinzufügen</button>
+      <div class="mydog-row">
+        <button type="button" id="mydog-toggle" class="btn-ghost" aria-expanded="false" aria-controls="mydog-form">+ Eigenen Hund hinzufügen</button>
+      </div>
       <form id="mydog-form" class="mydog-form" hidden>
         <label>Name<input type="text" name="name" maxlength="24" placeholder="Mein Hund" /></label>
         <label>Schulterhöhe<span><input type="number" name="h" min="5" max="120" step="0.5" required /> <span class="mydog-hu">cm</span></span></label>
@@ -74,6 +82,7 @@
         <label>Sieht am ehesten aus wie<select name="type"></select></label>
         <button type="submit" class="btn">Zum Vergleich hinzufügen</button>
         <button type="button" class="btn-ghost" id="mydog-cancel">Abbrechen</button>
+        <a class="mydog-guide" href="/de/ratgeber/hund-richtig-messen/">Hund richtig messen →</a>
       </form>
 
       <div class="controls">
@@ -102,10 +111,19 @@
             <input type="range" id="human-h" min="90" max="210" step="1" aria-label="Größe des Menschen" />
             <output id="human-h-out"></output>
           </div>
+          <div class="human-presets" id="human-presets" aria-label="Größen-Vorgaben">
+            <button type="button" data-h="175">Erwachsener</button>
+            <button type="button" data-h="120">Kind (7 J.)</button>
+            <button type="button" data-h="90">Küchenzeile</button>
+          </div>
         </div>
         <div class="control">
           <span class="control-label">Bereichsmarken</span>
           <label class="switch"><input type="checkbox" id="ranges-on" aria-label="Größenbereiche anzeigen" /><span></span></label>
+        </div>
+        <div class="control">
+          <span class="control-label">Kopf &amp; Länge</span>
+          <label class="switch"><input type="checkbox" id="dims-on" aria-label="Gesamthöhe bis zum Kopf und Länge von Nase bis Rute zeigen" /><span></span></label>
         </div>
       </div>
     </section>
@@ -138,6 +156,16 @@
       </div>
       <div class="table-scroll">
         <table id="data-table" class="data-table"></table>
+      </div>
+    </section>
+
+    <section class="card" id="traits-card" hidden>
+      <div class="card-head">
+        <h2>Eigenschaften, Alltag &amp; Tempo</h2>
+        <a class="suggest-link" href="/de/rassefinder/">Zum Rassefinder →</a>
+      </div>
+      <div class="table-scroll">
+        <table id="traits-table" class="data-table traits-table"></table>
       </div>
     </section>
 
@@ -465,11 +493,13 @@
     <p class="copyright">© 2026 <a href="https://milivon.com">MILIVON</a>. Alle Rechte vorbehalten. Texte, Datenzusammenstellung und Illustrationen dürfen nicht ohne Erlaubnis vervielfältigt werden. Die Rassefotos stammen von Mitwirkenden auf Wikimedia Commons und stehen weiter unter ihren eigenen Lizenzen (CC BY, CC BY-SA, CC0 oder gemeinfrei); die Vorschaubilder sind zugeschnitten. <a href="/de/bildnachweise/">Bildnachweise</a>.</p></div></footer>
 <!-- /site:footer -->
 
+  <script src="/js/site.js?v=ded034a6" defer></script>
   <script src="/js/i18n-de.js?v=2c895260" defer></script>
   <script src="/js/breeds.js?v=4a7a5cd3" defer></script>
   <script src="/js/wild.js?v=f041f332" defer></script>
+  <script src="/js/breed-extras.js?v=be588e9d" defer></script>
   <script src="/js/dog-renderer.js?v=2315e482" defer></script>
   <script src="/js/dog-images.js?v=704996a8" defer></script>
-  <script src="/js/app.js?v=2c51be26" defer></script>
+  <script src="/js/app.js?v=20028196" defer></script>
 </body>
 </html>

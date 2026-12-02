@@ -145,6 +145,7 @@ function raceTool(T) {
 <fieldset class="race-extras"><legend>${esc(t.extrasLabel)}</legend>${extras.map((x) => `<label class="chk"><input type="checkbox" name="x" value="${x.id}"${RACE_EXTRAS_DEFAULT.includes(x.id) ? " checked" : ""}> <span>${x.icon === "human" ? "" : `<span class="chk-icon" aria-hidden="true">${x.icon}</span> `}${esc(x.name)}${x.est ? ` <span class="muted">(${esc(t.js.est)})</span>` : ""}${x.avg == null ? ` <span class="muted">(${esc(t.extrasTopOnly)})</span>` : ""}</span></label>`).join("")}</fieldset>
 <div class="race-opts">
   <div class="seg" role="group" aria-label="${esc(t.metricLabel)}" id="race-metric"><button type="button" data-m="a" aria-pressed="true">${esc(t.metricTop10)}</button><button type="button" data-m="f" aria-pressed="false">${esc(t.metricFastest)}</button><button type="button" data-m="t" aria-pressed="false">${esc(t.metricTop)}</button></div>
+  <div class="seg" role="group" aria-label="${esc(lang === "de" ? "Einheiten" : "Units")}" id="race-units"><button type="button" data-u="metric" aria-pressed="true">km/h · m</button><button type="button" data-u="imperial" aria-pressed="false">mph · yd</button></div>
   <button type="button" class="btn-ghost" id="race-random">${esc(t.random)}</button>
   <button type="button" class="btn race-go" id="race-go">${esc(t.start)}</button>
 </div>

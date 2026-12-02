@@ -18,6 +18,7 @@
   var subEl = document.getElementById("race-sub");
   var goBtn = document.getElementById("race-go");
   var metricEl = document.getElementById("race-metric");
+  var unitsEl = document.getElementById("race-units");
   var selects = Array.prototype.slice.call(form.querySelectorAll("select"));
   var xBoxes = Array.prototype.slice.call(form.querySelectorAll('input[name="x"]'));
   var XBY = {};
@@ -29,6 +30,7 @@
   var fmt = function (v, d) { return v.toLocaleString(D.lang, { minimumFractionDigits: d, maximumFractionDigits: d }); };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var metric = function () { return metricEl.querySelector('[aria-pressed="true"]').dataset.m; };
+  var unit = function () { return unitsEl ? unitsEl.querySelector('[aria-pressed="true"]').dataset.u : "metric"; };
 
   function lineup() {
     var m = metric();
@@ -40,14 +42,18 @@
     checkedX().forEach(function (id) {
       var x = XBY[id];
       var v = m === "t" ? x.top : x.avg;
-      if (v == null) return; // the racehorse only has a top speed
+      if (v == null) return;
       list.push({ id: id, name: x.name + (x.est ? " (" + T.est + ")" : ""), kmh: v, extra: true, icon: x.icon });
     });
     list.forEach(function (r) { r.time = METERS / (r.kmh / 3.6); });
     return list;
   }
 
-  var speedText = function (r) { return (r.approx ? "≈ " : "") + fmt(r.kmh, 1) + " km/h"; };
+  var speedText = function (r) {
+    var imp = unit() === "imperial";
+    var v = imp ? r.kmh / 1.609344 : r.kmh;
+    return (r.approx ? "≈ " : "") + fmt(v, 1) + (imp ? " mph" : " km/h");
+  };
 
   var runners = [];
   function draw() {
@@ -65,7 +71,7 @@
     lanesEl.innerHTML = runners.map(function (r) {
       var name = r.url ? '<a href="' + r.url + '">' + esc(r.name) + "</a>" : "<span>" + esc(r.name) + "</span>";
       var pic = r.icon === "human" ? HUMAN : r.icon ? '<span class="runner-emoji" aria-hidden="true"><span>' + r.icon + "</span></span>" : '<img src="' + r.img + '" alt="" width="64" height="46" decoding="async">';
-      return '<li class="lane' + (r.extra ? " lane-ref" : "") + '"><div class="lane-lbl">' + name +  ' <span class="lane-v">' + speedText(r) + '</span></div>'
+      return '<li class="lane' + (r.extra ? " lane-ref" : "") + '"><div class="lane-lbl">' + name + ' <span class="lane-v">' + speedText(r) + '</span></div>'
         + '<div class="lane-track"><div class="runner" style="--x:0">' + pic + '</div><span class="lane-time"></span></div></li>';
     }).join("");
     runners.forEach(function (r, i) {
@@ -80,7 +86,7 @@
   function save() {
     var ids = selects.map(function (s) { return s.value; }).filter(Boolean);
     var x = checkedX();
-    var q = "?b=" + ids.join(",") + (metric() !== "a" ? "&m=" + metric() : "") + (x.join(",") === D.defX.join(",") ? "" : "&x=" + (x.join(",") || "none"));
+    var q = "?b=" + ids.join(",") + (metric() !== "a" ? "&m=" + metric() : "") + (unit() === "imperial" ? "&u=imperial" : "") + (x.join(",") === D.defX.join(",") ? "" : "&x=" + (x.join(",") || "none"));
     try { history.replaceState(null, "", location.pathname + q); } catch (e) { /* file:// or sandbox */ }
   }
 
@@ -90,13 +96,18 @@
     if (!p.has("b")) ids = D.def;
     selects.forEach(function (s, i) { s.value = ids[i] || ""; });
     setMetric(["f", "t"].indexOf(p.get("m")) >= 0 ? p.get("m") : "a");
-    // x=bolt,cheetah; older links used bolt=0 to turn Bolt off
+    var u = p.get("u") === "imperial" ? "imperial" : p.get("u") === "metric" ? "metric" : (window.DSC && window.DSC.getUnits()) || "metric";
+    setUnit(u);
     var x = p.has("x") ? p.get("x").split(",") : p.get("bolt") === "0" ? [] : D.defX;
     xBoxes.forEach(function (c) { c.checked = x.indexOf(c.value) >= 0; });
   }
 
   function setMetric(m) {
     Array.prototype.forEach.call(metricEl.children, function (b) { b.setAttribute("aria-pressed", String(b.dataset.m === m)); });
+  }
+  function setUnit(u) {
+    if (!unitsEl) return;
+    Array.prototype.forEach.call(unitsEl.children, function (b) { b.setAttribute("aria-pressed", String(b.dataset.u === u)); });
   }
 
   var raf = 0;
@@ -110,13 +121,20 @@
   function results() {
     var order = runners.slice().sort(function (a, b) { return a.time - b.time; });
     var w = order[0];
+    var imp = unit() === "imperial";
+    var distTotal = imp ? D.yards : METERS;
+    var distUnit = imp ? " yd" : " m";
     var rows = order.map(function (r, i) {
-      var gap = i === 0 ? "–" : "+" + fmt(r.time - w.time, 2) + " s · " + fmt(METERS * (1 - r.kmh / w.kmh), 1) + " m";
+      var gapDist = fmt(distTotal * (1 - r.kmh / w.kmh), 1) + distUnit;
+      var gap = i === 0 ? "–" : "+" + fmt(r.time - w.time, 2) + " s · " + gapDist;
       return "<tr><td>" + (i + 1) + "</td><td class=\"breed\">" + (r.url ? '<a href="' + r.url + '">' + esc(r.name) + "</a>" : esc(r.name)) + "</td><td>" + fmt(r.time, 2) + " s</td><td>" + speedText(r) + "</td><td>" + gap + "</td></tr>";
     }).join("");
-    var line = order.length > 1
-      ? T.wins.replace("{w}", esc(w.name)).replace("{m}", fmt(METERS * (1 - order[1].kmh / w.kmh), 1)).replace("{r}", esc(order[1].name))
-      : "";
+    var line = "";
+    if (order.length > 1) {
+      var margin = fmt(distTotal * (1 - order[1].kmh / w.kmh), 1);
+      line = T.wins.replace("{w}", esc(w.name)).replace("{m}", margin).replace("{r}", esc(order[1].name));
+      if (imp) line = line.replace(" m ", " yd ");
+    }
     resultEl.innerHTML = (line ? '<p class="race-line">' + line + "</p>" : "")
       + '<div class="table-scroll"><table class="data-table"><thead><tr><th>' + T.place + "</th><th>" + T.runner + "</th><th>" + T.time + "</th><th>" + (metric() === "t" ? T.speedTop : T.speed) + "</th><th>" + T.behind + "</th></tr></thead><tbody>" + rows + "</tbody></table></div>";
   }
@@ -164,6 +182,15 @@
     setMetric(b.dataset.m);
     changed();
   });
+  if (unitsEl) {
+    unitsEl.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      setUnit(b.dataset.u);
+      if (window.DSC) window.DSC.setUnits(b.dataset.u);
+      changed();
+    });
+  }
   document.getElementById("race-random").addEventListener("click", function () {
     var pool = D.runners.slice();
     selects.forEach(function (s, i) {

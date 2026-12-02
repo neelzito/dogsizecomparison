@@ -203,7 +203,12 @@ const BRAND_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 10a
 function topbar(current = "") {
   return `<header class="topbar"><div class="wrap topbar-in">
     <a class="brand" href="/de/">${BRAND_SVG}${SITE_NAME_DE}</a>
-    <nav class="topnav" aria-label="Hauptmenü">${NAV.map(([u, t]) => `<a href="${u}"${current.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a class="nav-cta" href="/de/">Vergleichstool</a><a class="lang-switch" href="${L.LANG_ALT}" hreflang="en" lang="en" title="This page in English">EN</a></nav>
+    <div class="nav-search">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.13l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <input id="nav-search" type="search" placeholder="Rasse suchen…" aria-label="Zum Rasseporträt springen" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
+      <ul id="nav-results" class="quick-results" role="listbox" hidden></ul>
+    </div>
+    <nav class="topnav" aria-label="Hauptmenü">${NAV.map(([u, t]) => `<a href="${u}"${current.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a class="nav-cta" href="/de/">Vergleichstool</a><button type="button" class="theme-btn" id="theme-toggle" aria-label="Design wechseln" title="Design wechseln"></button><a class="lang-switch" href="${L.LANG_ALT}" hreflang="en" lang="en" title="This page in English">EN</a></nav>
   </div></header>`;
 }
 const CALC_NAV = [

@@ -72,15 +72,16 @@
     ["longlow", "Dachshund"], ["corgi", "Corgi"], ["nordic", "Husky"], ["mountain", "Mountain dog"], ["mastiff", "Mastiff"], ["shaggy", "Shaggy / sheepdog"],
   ];
   const MY_DEFAULT = tx("My dog", "Mein Hund");
-  function setMyDog(my) {
-    delete shapeCache[MY_ID];
-    if (!my) { delete BY_ID[MY_ID]; return; }
-    const w = my.w;
-    BY_ID[MY_ID] = {
-      id: MY_ID, name: my.name || MY_DEFAULT, dname: my.name || MY_DEFAULT, group: tx("Your dog", "Dein Hund"), origin: "—", type: my.type, custom: true,
-      m: { h: [my.h, my.h], w: [w, w] }, f: { h: [my.h, my.h], w: [w, w] }, life: null, ov: null,
-      size: w < 5 ? "Toy" : w < 10 ? "Small" : w < 25 ? "Medium" : w < 45 ? "Large" : "Giant", hAvg: my.h, wAvg: w,
-    };
+  function syncMyDogs() {
+    for (const k of Object.keys(BY_ID)) if (BY_ID[k].custom) { delete BY_ID[k]; delete shapeCache[k]; }
+    state.customs.forEach((my) => {
+      const w = my.w;
+      BY_ID[my.id] = {
+        id: my.id, name: my.name || MY_DEFAULT, dname: my.name || MY_DEFAULT, group: tx("Your dog", "Dein Hund"), origin: "—", type: my.type, custom: true,
+        m: { h: [my.h, my.h], w: [w, w] }, f: { h: [my.h, my.h], w: [w, w] }, life: null, ov: null,
+        size: w < 5 ? "Toy" : w < 10 ? "Small" : w < 25 ? "Medium" : w < 45 ? "Large" : "Giant", hAvg: my.h, wAvg: w,
+      };
+    });
   }
   const shapeOf = (b) => (shapeCache[b.id] ||= DOG_IMAGES[b.id] ? imageShape(b.id) : DogRenderer.build(b.type, b.ov));
 
@@ -93,8 +94,9 @@
     human: true,
     humanH: 175,
     ranges: true,
+    dims: false,
     lib: { q: "", group: "", size: "", sort: "name", cabin: "" },
-    my: null, // { name, h (cm), w (kg), type }
+    customs: [], // { id, name, h (cm), w (kg), type }
   };
 
   const PRESETS = [
@@ -194,8 +196,19 @@
   }
   function removeBreed(id) {
     state.entries = state.entries.filter((e) => e.id !== id);
-    if (id === MY_ID) { state.my = null; setMyDog(null); }
+    if (id.startsWith(MY_ID)) {
+      state.customs = state.customs.filter((c) => c.id !== id);
+      syncMyDogs();
+    }
     update();
+  }
+  function moveBreed(id, dir) {
+    const idx = state.entries.findIndex((e) => e.id === id);
+    const next = idx + dir;
+    if (idx < 0 || next < 0 || next >= state.entries.length) return;
+    const [item] = state.entries.splice(idx, 1);
+    state.entries.splice(next, 0, item);
+    update({ library: false });
   }
   function toggleBreed(id) {
     state.entries.some((e) => e.id === id) ? removeBreed(id) : addBreed(id);
@@ -250,7 +263,7 @@
       widthCm += o.wCm + o.gapBefore;
     });
 
-    const padL = 46, padR = 16, padT = 34, padB = 58;
+    const padL = 46, padR = 16, padT = state.dims ? 56 : 34, padB = 58;
     const k = Math.min((Wpx - padL - padR) / widthCm, (Hpx - padT - padB) / (maxTopCm * 1.04));
     // When width is the limiting factor, shrink the drawing height to fit the content.
     const usedH = Math.max(220, Math.ceil(maxTopCm * 1.04 * k + padT + padB));
@@ -309,7 +322,14 @@
         }
         // badge above head
         const topY = groundY - o.shape.maxY * o.hCm * k;
-        const by = Math.max(12, topY - 14);
+        if (state.dims) {
+          const headH = o.shape.maxY * o.hCm;
+          const spanCm = o.wCm;
+          const rightX = ox + o.wCm * k + 4;
+          body += `<line class="dim-line" x1="${ox}" x2="${rightX + 6}" y1="${topY}" y2="${topY}"/>`;
+          body += `<text class="dim-label" x="${centerX}" y="${Math.max(10, topY - 26)}" text-anchor="middle">${fmtH(headH)} ↑ · ${fmtH(spanCm)} ↔</text>`;
+        }
+        const by = Math.max(12, topY - (state.dims ? 38 : 14));
         labels += `<circle cx="${centerX}" cy="${by}" r="9" fill="${it.color}"/><text class="badge-text" x="${centerX}" y="${by + 4}" text-anchor="middle">${it.idx + 1}</text>`;
 
         // ground labels, staggered when crowded
@@ -402,6 +422,52 @@
       `<caption style="caption-side:bottom;text-align:left;padding-top:10px;color:var(--ink-3);font-size:12px">${DE ? `Größen in ${hU} am Widerrist, Gewichte in ${wU}. „vs. Nr. 1“ vergleicht die Durchschnittswerte mit der ersten Zeile. ⚠ = die Quelle nennt für einen Teil dieser Zeile keinen genauen Wert; Details beim Darüberfahren.` : `Heights in ${hU} at the withers, weights in ${wU}. “vs #1” compares averages to the first row. ⚠ = the source gives no exact figure for part of this row; hover for details.`}</caption>`;
   }
 
+  // ---------- traits & speed ----------
+  const TRAITS = window.BREED_TRAITS || {};
+  const SPEED = window.BREED_SPEED || {};
+  const TRAIT_META = DE ? [
+    ["Energie", ["Niedrig", "Mittel", "Hoch"]],
+    ["Haaren", ["Wenig", "Mittel", "Stark"]],
+    ["Fellpflege", ["Wenig", "Mittel", "Viel"]],
+    ["Mit Kindern", ["Mit Vorsicht", "Gut", "Sehr gut"]],
+    ["Für Anfänger", ["Erfahrene", "Geht", "Sehr gut"]],
+    ["Wohnung", ["Braucht Platz", "Möglich", "Gut"]],
+  ] : [
+    ["Energy", ["Low", "Moderate", "High"]],
+    ["Shedding", ["Low", "Moderate", "High"]],
+    ["Grooming", ["Low", "Moderate", "High"]],
+    ["With children", ["Needs care", "Good", "Great"]],
+    ["First-time owners", ["Experienced", "OK", "Great"]],
+    ["Apartment living", ["Needs space", "Possible", "Good"]],
+  ];
+
+  function renderTraits() {
+    const card = $("#traits-card"), tbl = $("#traits-table");
+    if (!card || !tbl) return;
+    const breeds = state.entries.map((e, i) => ({ b: BY_ID[e.id], idx: i, color: colorFor(i) })).filter((x) => x.b && TRAITS[x.b.id]);
+    if (!breeds.length) { card.hidden = true; tbl.innerHTML = ""; return; }
+    card.hidden = false;
+    const dots = (v) => `<span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= v ? ' class="on"' : ""}></i>`).join("")}</span>`;
+    const hasSpeed = breeds.some((x) => SPEED[x.b.id]);
+    const head = `<thead><tr><th>#</th><th>${tx("Breed", "Rasse")}</th>${TRAIT_META.map(([lbl]) => `<th>${lbl}</th>`).join("")}${hasSpeed ? `<th>${tx("Sprint speed", "Sprinttempo")}</th>` : ""}</tr></thead>`;
+    const rows = breeds.map(({ b, idx, color }) => {
+      const t = TRAITS[b.id];
+      const sp = SPEED[b.id];
+      let spCell = "";
+      if (hasSpeed) {
+        if (!sp) spCell = `<td class="muted">—</td>`;
+        else {
+          const mph = sp[0] != null ? sp[0] : sp[1];
+          const val = state.units === "metric" ? `${nf(round(mph * 1.609344, 1))} km/h` : `${nf(round(mph, 1))} mph`;
+          const sub = sp[2] ? (DE ? ` (#${sp[2]})` : ` (#${sp[2]})`) : tx(" (1 dog)", " (1 Hund)");
+          spCell = `<td><a href="${breedUrl(b)}#${DE ? "tempo" : "speed"}">${val}</a><span class="muted small">${sub}</span></td>`;
+        }
+      }
+      return `<tr><td><span class="dot" style="background:${color};display:inline-block"></span> ${idx + 1}</td><td class="breed"><a href="${breedUrl(b)}">${esc(b.dname)}</a></td>${t.map((v, i) => `<td><span class="tr-cell">${dots(v)}<span>${TRAIT_META[i][1][v - 1]}</span></span></td>`).join("")}${spCell}</tr>`;
+    }).join("");
+    tbl.innerHTML = head + `<tbody>${rows}</tbody>`;
+  }
+
   // ---------- insight ----------
   function renderInsight() {
     const its = items();
@@ -415,23 +481,42 @@
     const n = (it) => `<strong>${it.b.custom ? esc(it.b.dname) : `<a href="${breedUrl(it.b)}">${esc(it.b.dname)}</a>`}</strong>${sexNote(it)}`;
     // German: "Der <a>Deutsche Schäferhund</a> ist im Schnitt …" (article + weak adjective form from i18n-de.js)
     const nDe = (it, cap) => { if (it.b.custom) return n(it); const [art, weak] = I.der[it.b.id]; return `${cap ? art[0].toUpperCase() + art.slice(1) : art} <strong><a href="${breedUrl(it.b)}">${esc(weak)}</a></strong>${sexNote(it)}`; };
+    let extra = "";
+    if (state.entries.length === 2 && !its[0].b.custom && !its[1].b.custom && its[0].b !== its[1].b) {
+      const a = its[0].b, b = its[1].b;
+      const ta = TRAITS[a.id], tb = TRAITS[b.id];
+      const ca = cabinBreed(a), cb = cabinBreed(b);
+      if (ca !== cb && (ca === "yes" || cb === "yes")) {
+        const fit = ca === "yes" ? a : b;
+        extra = DE ? ` Nur ${I.der[fit.id][0]} ${I.der[fit.id][1]} passt sicher in die 8-kg-Flugzeugkabine.` : ` Only the ${fit.name} fits comfortably under an 8 kg cabin limit.`;
+      } else if (ta && tb && Math.abs(ta[1] - tb[1]) >= 2) {
+        const low = ta[1] < tb[1] ? a : b, high = low === a ? b : a;
+        extra = DE ? ` ${I.der[low.id][0][0].toUpperCase() + I.der[low.id][0].slice(1)} ${I.der[low.id][1]} haart deutlich weniger als ${I.der[high.id][0]} ${I.der[high.id][1]}.` : ` The ${low.name} sheds much less than the ${high.name}.`;
+      } else if (a.life && b.life && Math.abs(avg(a.life) - avg(b.life)) >= 2.5) {
+        const lng = avg(a.life) > avg(b.life) ? a : b;
+        extra = DE ? ` ${I.der[lng.id][0][0].toUpperCase() + I.der[lng.id][0].slice(1)} ${I.der[lng.id][1]} lebt typischerweise ${nf(round(Math.abs(avg(a.life) - avg(b.life)), 1))} Jahre länger.` : ` The ${lng.name} typically lives about ${round(Math.abs(avg(a.life) - avg(b.life)), 1)} years longer.`;
+      }
+    }
     el.innerHTML = DE
-      ? `<span class="pill">${nDe(big, true)} ist im Schnitt <strong>${nf(round(hx, 1))}-mal</strong> so groß und etwa <strong>${nf(round(wx, 1))}-mal</strong> so schwer wie ${nDe(small, false)}.</span>`
-      : `<span class="pill">An average ${n(big)} stands <strong>${round(hx, 1)}×</strong> as tall and weighs about <strong>${round(wx, 1)}×</strong> as much as an average ${n(small)}.</span>`;
+      ? `<span class="pill">${nDe(big, true)} ist im Schnitt <strong>${nf(round(hx, 1))}-mal</strong> so groß und etwa <strong>${nf(round(wx, 1))}-mal</strong> so schwer wie ${nDe(small, false)}.${extra}</span>`
+      : `<span class="pill">An average ${n(big)} stands <strong>${round(hx, 1)}×</strong> as tall and weighs about <strong>${round(wx, 1)}×</strong> as much as an average ${n(small)}.${extra}</span>`;
   }
 
   // ---------- chips ----------
   function renderChips() {
     const ul = $("#chips");
     if (!state.entries.length) { ul.innerHTML = `<li class="empty">${tx("No breeds yet — search above, pick a preset, or browse the library below.", "Noch keine Rassen: Suche oben, wähle eine Vorauswahl oder stöbere unten in der Rassenliste.")}</li>`; return; }
+    const multi = state.entries.length > 1;
     ul.innerHTML = state.entries.map((e, i) => {
       const b = BY_ID[e.id];
       const btn = (v, lbl, title) => `<button data-sex="${v}" aria-pressed="${e.sex === v}" title="${title}">${lbl}</button>`;
+      const move = multi ? `<span class="chip-move"><button type="button" data-move="-1" ${i === 0 ? "disabled" : ""} aria-label="${esc(tx(`Move ${b.dname} left`, `${b.dname} nach links`))}" title="${esc(tx("Move left", "Nach links"))}">‹</button><button type="button" data-move="1" ${i === state.entries.length - 1 ? "disabled" : ""} aria-label="${esc(tx(`Move ${b.dname} right`, `${b.dname} nach rechts`))}" title="${esc(tx("Move right", "Nach rechts"))}">›</button></span>` : "";
       return `<li class="chip" data-id="${e.id}">
         <span class="num" style="background:${colorFor(i)}">${i + 1}</span>
         <span class="name" title="${esc(b.dname)}">${esc(b.dname)}</span>
         ${infoLink(b)}
         ${b.custom ? "" : `<span class="mini-seg">${btn("m", "♂", sexWord.m)}${btn("f", "♀", sexWord.f)}${btn("both", "♂♀", tx("Male and female", "Rüde und Hündin"))}</span>`}
+        ${move}
         <button class="x" aria-label="${esc(tx(`Remove ${b.dname}`, `${b.dname} entfernen`))}">×</button></li>`;
     }).join("");
   }
@@ -482,7 +567,11 @@
     $("#human-h").value = state.humanH;
     $("#human-h").disabled = !state.human;
     $("#human-h-out").textContent = state.units === "metric" ? `${state.humanH} cm` : `${Math.floor(cm2in(state.humanH) / 12)}′ ${Math.round(cm2in(state.humanH) % 12)}″`;
+    document.querySelectorAll("#human-presets button").forEach((b) => {
+      b.setAttribute("aria-pressed", String(state.human && state.humanH === +b.dataset.h));
+    });
     $("#ranges-on").checked = state.ranges;
+    if ($("#dims-on")) $("#dims-on").checked = state.dims;
   }
 
   // ---------- URL state ----------
@@ -493,24 +582,44 @@
     if (state.sizeMode !== "avg") p.set("s", state.sizeMode);
     if (!state.human) p.set("h", "0"); else if (state.humanH !== 175) p.set("h", state.humanH);
     if (!state.ranges) p.set("r", "0");
-    if (state.my && state.entries.some((e) => e.id === MY_ID)) p.set("my", [state.my.name, state.my.h, state.my.w, state.my.type].join("~"));
+    if (state.dims) p.set("d", "1");
+    const activeCustoms = state.customs.filter((c) => state.entries.some((e) => e.id === c.id));
+    if (activeCustoms.length) {
+      p.set("my", activeCustoms.map((c) => [c.name.replace(/[;~]/g, " "), round(c.h, 1), round(c.w, 1), c.type].join("~")).join(";"));
+    }
     const h = p.toString();
     history.replaceState(null, "", h ? `#${h}` : location.pathname + location.search);
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
+    state.customs = [];
     if (p.has("my")) {
-      const [name, h, w, type] = p.get("my").split("~");
-      if (+h > 0 && +w > 0) { state.my = { name: (name || MY_DEFAULT).slice(0, 24), h: Math.min(120, +h), w: Math.min(120, +w), type: MY_TYPES.some((t) => t[0] === type) ? type : "retriever" }; setMyDog(state.my); }
+      p.get("my").split(";").forEach((part, idx) => {
+        const [name, h, w, type] = part.split("~");
+        if (+h > 0 && +w > 0) {
+          const id = idx === 0 ? MY_ID : `${MY_ID}-${idx + 1}`;
+          state.customs.push({
+            id,
+            name: (name || MY_DEFAULT).slice(0, 24),
+            h: Math.min(120, +h),
+            w: Math.min(120, +w),
+            type: MY_TYPES.some((t) => t[0] === type) ? type : "retriever",
+          });
+        }
+      });
     }
+    syncMyDogs();
     if (p.has("b")) {
       state.entries = p.get("b").split(",").map((s) => { const [id, sex] = s.split(":"); return { id, sex: ["m", "f", "both"].includes(sex) ? sex : "m" }; })
         .filter((e) => BY_ID[e.id]).slice(0, MAX);
     }
     if (p.get("u") === "imperial") state.units = "imperial";
+    else if (p.get("u") === "metric") state.units = "metric";
+    else if (window.DSC && window.DSC.getUnits()) state.units = window.DSC.getUnits();
     if (["min", "max"].includes(p.get("s"))) state.sizeMode = p.get("s");
     if (p.get("h") === "0") state.human = false; else if (+p.get("h")) state.humanH = Math.min(210, Math.max(90, +p.get("h")));
     if (p.get("r") === "0") state.ranges = false;
+    state.dims = p.get("d") === "1";
     return p.has("b");
   }
 
@@ -522,6 +631,7 @@
     renderInsight();
     renderBars();
     renderTable();
+    renderTraits();
     if (library) renderLibrary();
     writeHash();
   }
@@ -571,11 +681,9 @@
       const metric = state.units === "metric";
       $(".mydog-hu").textContent = metric ? "cm" : "in";
       $(".mydog-wu").textContent = metric ? "kg" : "lb";
-      const m = state.my;
-      form.elements.name.value = m ? m.name : "";
-      form.elements.h.value = m ? round(metric ? m.h : cm2in(m.h), 1) : "";
-      form.elements.w.value = m ? round(metric ? m.w : kg2lb(m.w), 1) : "";
-      if (m) form.elements.type.value = m.type;
+      form.elements.name.value = "";
+      form.elements.h.value = "";
+      form.elements.w.value = "";
       form.elements.h.focus();
     };
     toggle.addEventListener("click", () => open(form.hidden));
@@ -585,12 +693,20 @@
       const metric = state.units === "metric";
       const h = +form.elements.h.value, w = +form.elements.w.value;
       if (!(h > 0) || !(w > 0)) return;
-      state.my = { name: form.elements.name.value.trim().slice(0, 24) || MY_DEFAULT, h: metric ? h : h * 2.54, w: metric ? w : w / 2.20462, type: form.elements.type.value };
-      setMyDog(state.my);
-      if (!state.entries.some((x) => x.id === MY_ID)) {
-        if (state.entries.length >= MAX) state.entries.pop();
-        state.entries.unshift({ id: MY_ID, sex: "m" });
-      }
+      let idx = 1;
+      let id = MY_ID;
+      while (state.customs.some((c) => c.id === id)) { idx++; id = `${MY_ID}-${idx}`; }
+      const entry = {
+        id,
+        name: form.elements.name.value.trim().slice(0, 24) || (idx === 1 ? MY_DEFAULT : `${MY_DEFAULT} ${idx}`),
+        h: Math.min(120, metric ? h : h * 2.54),
+        w: Math.min(120, metric ? w : w / 2.20462),
+        type: form.elements.type.value,
+      };
+      if (state.entries.length >= MAX) { toast(tx(`You can compare up to ${MAX} breeds`, `Du kannst bis zu ${MAX} Rassen vergleichen`)); return; }
+      state.customs.push(entry);
+      syncMyDogs();
+      state.entries.unshift({ id, sex: "m" });
       open(false);
       update();
     });
@@ -618,7 +734,7 @@
       .human{color:${v("--ink-3")};opacity:.45}.dog .far,.dog .ear{filter:brightness(.72)}.dog .eye{fill:${v("--surface")};opacity:.9}.dog.female{opacity:.78}.dog-img.female{opacity:1}
       .dog-key{stroke-width:3;stroke-linecap:round}.dog-key.female{stroke-dasharray:6 4}.label-name{fill:${v("--ink")};font:600 12.5px ${font}}
       .label-sub{fill:${v("--ink-3")};font:11.5px ${font}}.badge-text{fill:#fff;font:700 11px ${font}}.range-bar{stroke:${v("--ink")};stroke-width:2}
-      .range-halo{stroke:${v("--surface")};stroke-width:5;opacity:.85}.withers-line{stroke:${v("--ink-2")};stroke-width:1;stroke-dasharray:3 3;opacity:.7}`;
+      .range-halo{stroke:${v("--surface")};stroke-width:5;opacity:.85}.withers-line{stroke:${v("--ink-2")};stroke-width:1;stroke-dasharray:3 3;opacity:.7}.dim-line{stroke:${v("--accent")};stroke-width:1;stroke-dasharray:2 3;opacity:.75}.dim-label{fill:${v("--accent")};font:600 11px ${font}}`;
     clone.insertBefore(style, clone.firstChild);
     const xml = new XMLSerializer().serializeToString(clone).replace(/var\(--male\)/g, v("--male")).replace(/var\(--female\)/g, v("--female"));
     const url = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml" }));
@@ -681,6 +797,8 @@
       const li = e.target.closest(".chip"); if (!li) return;
       const id = li.dataset.id;
       if (e.target.closest(".x")) { removeBreed(id); return; }
+      const mv = e.target.closest("[data-move]");
+      if (mv) { moveBreed(id, +mv.dataset.move); return; }
       const sb = e.target.closest("[data-sex]");
       if (sb) { state.entries.find((x) => x.id === id).sex = sb.dataset.sex; update({ library: false }); }
     });
@@ -693,7 +811,9 @@
     });
     $("#units").addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
-      state.units = b.dataset.v; update();
+      state.units = b.dataset.v;
+      if (window.DSC) window.DSC.setUnits(state.units);
+      update();
     });
     $("#size-mode").addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
@@ -701,7 +821,12 @@
     });
     $("#human-on").addEventListener("change", (e) => { state.human = e.target.checked; update({ library: false }); });
     $("#human-h").addEventListener("input", (e) => { state.humanH = +e.target.value; update({ library: false }); });
+    $("#human-presets").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.humanH = +b.dataset.h; state.human = true; update({ library: false });
+    });
     $("#ranges-on").addEventListener("change", (e) => { state.ranges = e.target.checked; update({ library: false }); });
+    if ($("#dims-on")) $("#dims-on").addEventListener("change", (e) => { state.dims = e.target.checked; update({ library: false }); });
 
     $("#lib-search").addEventListener("input", (e) => { state.lib.q = e.target.value; renderLibrary(); });
     $("#lib-group").addEventListener("change", (e) => { state.lib.group = e.target.value; renderLibrary(); });
