@@ -2,7 +2,7 @@ Der Bloodhound ist der klassische Spürhund. Er stammt vom Saint-Hubert-Hund ab,
 
 ### Was die Größe eines Bloodhounds im Alltag bedeutet
 
-Ein Bloodhound-Rüde misst etwa 64–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 41–50 kg. Hündinnen messen etwa 59–64 cm und wiegen 36–45 kg. Er ist ein großer, schwerknochiger Hund mit loser Haut, langen Ohren und tiefen Falten. Er braucht ein großes Auto, und wegen seiner Größe und des langen Kopfes empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=bloodhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Rechne mit viel Sabber.
+Ein Bloodhound-Rüde misst etwa 64–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 41–50 kg. Hündinnen messen etwa 59–64 cm und wiegen 36–45 kg. Er ist ein großer, schwerknochiger Hund mit loser Haut, langen Ohren und tiefen Falten. Er braucht ein großes Auto, und wegen seiner Größe und des langen Kopfes empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=bloodhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Rechne mit viel Sabber.
 
 ### Bloodhound, Coonhound und Otterhund
 

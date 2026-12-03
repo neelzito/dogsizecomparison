@@ -98,6 +98,12 @@ const PAIRS_CURATED = [
   ["beagle", "norwegian-lundehund"],
   ["cirneco-dell-etna", "whippet"],
   ["saluki", "sloughi"],
+  ["belgian-sheepdog-groenendael", "belgian-tervuren"],
+  ["jack-russell-terrier", "russell-terrier"],
+  ["border-terrier", "parson-russell-terrier"],
+  ["german-shepherd-dog", "white-swiss-shepherd-dog"],
+  ["golden-retriever", "flat-coated-retriever"],
+  ["american-pit-bull-terrier", "cane-corso"],
 ];
 
 // Automatic pairs (closest same-group neighbour) that a later breed addition displaced.

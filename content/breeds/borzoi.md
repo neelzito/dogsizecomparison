@@ -2,7 +2,7 @@ The Borzoi, also known as the Russian Wolfhound, was the hunting dog of the Russ
 
 ### What a Borzoi's size means at home
 
-The AKC standard sets minimum heights only: 28 in (71 cm) for males and 26 in (66 cm) for females. Most males stand about 71–85 cm at the shoulder, roughly an adult's hip, and weigh about 34–47.5 kg (75–105 lb). Females weigh about 27–38.5 kg (60–85 lb). A Borzoi is tall and narrow, with a long, slim head, and it is surprisingly light for its height. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=borzoi) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard sets minimum heights only: 28 in (71 cm) for males and 26 in (66 cm) for females. Most males stand about 71–85 cm at the shoulder, roughly an adult's hip, and weigh about 34–47.5 kg (75–105 lb). Females weigh about 27–38.5 kg (60–85 lb). A Borzoi is tall and narrow, with a long, slim head, and it is surprisingly light for its height. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=borzoi) suggests a 54″ (137 cm) crate for an average male.
 
 ### Borzoi vs Scottish Deerhound
 

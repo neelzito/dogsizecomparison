@@ -2,7 +2,7 @@ The Norfolk Terrier is one of the smallest working terriers, from East Anglia in
 
 ### What a Norfolk's size means at home
 
-The AKC standard calls for 9–10 in (23–25.5 cm) at the shoulder and about 11–12 lb (5–5.5 kg). A Norfolk reaches around mid-shin on an adult. It's compact, short-legged and sturdy. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=norfolk-terrier). It usually fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=norfolk-terrier).
+The AKC standard calls for 9–10 in (23–25.5 cm) at the shoulder and about 11–12 lb (5–5.5 kg). A Norfolk reaches around mid-shin on an adult. It's compact, short-legged and sturdy. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=norfolk-terrier). It usually fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=norfolk-terrier).
 
 ### Norfolk vs Norwich
 

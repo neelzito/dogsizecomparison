@@ -2,7 +2,7 @@ Der Foxterrier (Drahthaar) entstand im 19. Jahrhundert in England, um bei beritt
 
 ### Was die Größe eines Drahthaar-Foxterriers im Alltag bedeutet
 
-Laut AKC-Standard sollten Rüden 39,5 cm Schulterhöhe nicht überschreiten, bei etwa 8 kg für Rüden und 7–7,5 kg für Hündinnen. Einem Erwachsenen reicht ein Drahthaar-Foxterrier bis knapp unter das Knie. Er ist quadratisch, hochbeinig und sportlich. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=wire-fox-terrier). Die meisten erwachsenen Hunde liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Laut AKC-Standard sollten Rüden 39,5 cm Schulterhöhe nicht überschreiten, bei etwa 8 kg für Rüden und 7–7,5 kg für Hündinnen. Einem Erwachsenen reicht ein Drahthaar-Foxterrier bis knapp unter das Knie. Er ist quadratisch, hochbeinig und sportlich. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=wire-fox-terrier). Die meisten erwachsenen Hunde liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
 
 ### Drahthaar- und Glatthaar-Foxterrier
 

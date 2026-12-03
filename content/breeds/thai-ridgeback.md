@@ -2,7 +2,7 @@ The Thai Ridgeback is an ancient breed from Thailand, especially the east of the
 
 ### What a Thai Ridgeback's size means at home
 
-The breed standard calls for about 56–61 cm at the shoulder for males and 51–56 cm for females. The figures on this page show about 16–34 kg (35–75 lb). A Thai Ridgeback reaches roughly an adult's knee. It's muscular and agile, and its average weight puts it in the large size class on this site. The [crate size calculator](/calculators/crate-size/?breed=thai-ridgeback) suggests a 42″ (107 cm) crate.
+The breed standard calls for about 56–61 cm at the shoulder for males and 51–56 cm for females. The figures on this page show about 16–34 kg (35–75 lb). A Thai Ridgeback reaches roughly an adult's knee. It's muscular and agile, and its average weight puts it in the large size class on this site. The [crate size calculator](/calculators/crate-size/#breed=thai-ridgeback) suggests a 42″ (107 cm) crate.
 
 ### Thai vs Rhodesian Ridgeback and Plott
 

@@ -2,7 +2,7 @@ The Irish Terrier is one of the oldest terrier breeds, used on Irish farms for c
 
 ### What an Irish Terrier's size means at home
 
-The AKC standard calls for about 18 in (45.5 cm) at the shoulder, with weights of about 27 lb (12 kg) for males and 25 lb (11.5 kg) for females. An Irish Terrier reaches roughly an adult's knee. It's lean, racy and leggy for a terrier, longer in the leg than many of its cousins. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=irish-terrier). It's too heavy for an airline cabin.
+The AKC standard calls for about 18 in (45.5 cm) at the shoulder, with weights of about 27 lb (12 kg) for males and 25 lb (11.5 kg) for females. An Irish Terrier reaches roughly an adult's knee. It's lean, racy and leggy for a terrier, longer in the leg than many of its cousins. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=irish-terrier). It's too heavy for an airline cabin.
 
 ### Irish Terrier vs other terriers
 

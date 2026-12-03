@@ -2,7 +2,7 @@ Das Kooikerhondje (gesprochen etwa „Koikerhondje“) ist ein kleiner niederlä
 
 ### Was die Größe eines Kooikerhondjes im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 40,5 cm Schulterhöhe für Rüden und 38 cm für Hündinnen. Kooiker wiegen etwa 9–13,5 kg. Einem Erwachsenen reicht ein Kooiker bis knapp unter das Knie. Er ist kompakt, sportlich und elegant. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=nederlandse-kooikerhondje). Für die meisten Flugzeugkabinen ist er zu schwer.
+Der AKC-Standard verlangt etwa 40,5 cm Schulterhöhe für Rüden und 38 cm für Hündinnen. Kooiker wiegen etwa 9–13,5 kg. Einem Erwachsenen reicht ein Kooiker bis knapp unter das Knie. Er ist kompakt, sportlich und elegant. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=nederlandse-kooikerhondje). Für die meisten Flugzeugkabinen ist er zu schwer.
 
 ### Kooikerhondje, Cocker Spaniel und Toller
 

@@ -2,7 +2,7 @@ The Shiba Inu is the smallest of Japan's six native spitz breeds, an ancient hun
 
 ### What a Shiba's size means at home
 
-A male Shiba stands about 37–42 cm at the shoulder, just below an adult's knee, and weighs around 10.5 kg (23 lb). Females are about 35–40 cm and 7.5–8 kg (17 lb). It is compact, muscular and fox-like, a good size for flats and city life as long as it gets daily exercise. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=shiba-inu). A Shiba is too heavy for most airline cabins.
+A male Shiba stands about 37–42 cm at the shoulder, just below an adult's knee, and weighs around 10.5 kg (23 lb). Females are about 35–40 cm and 7.5–8 kg (17 lb). It is compact, muscular and fox-like, a good size for flats and city life as long as it gets daily exercise. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=shiba-inu). A Shiba is too heavy for most airline cabins.
 
 ### Shiba vs Akita
 

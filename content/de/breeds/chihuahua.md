@@ -2,11 +2,11 @@ Der Chihuahua ist die leichteste Hunderasse der Welt, benannt nach dem mexikanis
 
 ### Was die Größe eines Chihuahuas im Alltag bedeutet
 
-Ein Chihuahua misst etwa 13–20 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knöchel, und wiegt etwa 1,4–2,7 kg. Der AKC-Standard setzt 2,7 kg (6 lb) als Obergrenze. Er passt in eine handtaschengroße Transporttasche, in eine Box von etwa 46 cm Länge (18 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=chihuahua)) und in fast jedes Zuhause. Neben den größten Rassen ist der Unterschied gewaltig: Sieh dir an, wie ein Chihuahua neben einer [Deutschen Dogge](/compare/chihuahua-vs-great-dane/) aussieht.
+Ein Chihuahua misst etwa 13–20 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knöchel, und wiegt etwa 1,4–2,7 kg. Der AKC-Standard setzt 2,7 kg (6 lb) als Obergrenze. Er passt in eine handtaschengroße Transporttasche, in eine Box von etwa 46 cm Länge (18 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chihuahua)) und in fast jedes Zuhause. Neben den größten Rassen ist der Unterschied gewaltig: Sieh dir an, wie ein Chihuahua neben einer [Deutschen Dogge](/compare/chihuahua-vs-great-dane/) aussieht.
 
 ### Fliegen mit einem Chihuahua
 
-Ein Chihuahua hat die ideale Größe für die Flugzeugkabine. Selbst mit Tasche wiegt er weit weniger als die 8 kg, die viele Airlines für Hunde in der Kabine erlauben. Prüfe die Taschenmaße deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=chihuahua).
+Ein Chihuahua hat die ideale Größe für die Flugzeugkabine. Selbst mit Tasche wiegt er weit weniger als die 8 kg, die viele Airlines für Hunde in der Kabine erlauben. Prüfe die Taschenmaße deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=chihuahua).
 
 ### Einen winzigen Hund schützen
 

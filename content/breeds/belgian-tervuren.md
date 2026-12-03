@@ -6,7 +6,7 @@ The FCI treats the Belgian Shepherd as one breed with four coat varieties. The A
 
 ### What a Tervuren's size means at home
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males and 22–24 in (56–61 cm) for females. Tervurens weigh about 25–34 kg (55–75 lb) for males and 20.5–27 kg (45–60 lb) for females. A Tervuren reaches roughly an adult's mid-thigh. It's elegant, square and athletic, and its coat makes it look bigger. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=belgian-tervuren).
+The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males and 22–24 in (56–61 cm) for females. Tervurens weigh about 25–34 kg (55–75 lb) for males and 20.5–27 kg (45–60 lb) for females. A Tervuren reaches roughly an adult's mid-thigh. It's elegant, square and athletic, and its coat makes it look bigger. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=belgian-tervuren).
 
 ### Temperament and exercise
 

@@ -2,7 +2,7 @@ Der Chow-Chow ist eine der ältesten Hunderassen und stammt aus Nordchina, wo er
 
 ### Was die Größe eines Chows im Alltag bedeutet
 
-Ein Chow-Chow misst etwa 43–51 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt etwa 20–32 kg. Sein schweres Fell lässt ihn viel größer wirken, als er ist. Er ist quadratisch und massiv, mit breitem Kopf und geraden, steifen Hinterbeinen. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=chow-chow). Für die Flugzeugkabine sind Chows zu schwer.
+Ein Chow-Chow misst etwa 43–51 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt etwa 20–32 kg. Sein schweres Fell lässt ihn viel größer wirken, als er ist. Er ist quadratisch und massiv, mit breitem Kopf und geraden, steifen Hinterbeinen. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chow-chow). Für die Flugzeugkabine sind Chows zu schwer.
 
 ### Chow-Chow und Shar-Pei
 

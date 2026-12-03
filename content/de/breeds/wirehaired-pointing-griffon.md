@@ -2,7 +2,7 @@ Der Griffon Korthals wurde in den 1870er-Jahren von Eduard Korthals entwickelt, 
 
 ### Was die Größe eines Griffon Korthals im Alltag bedeutet
 
-Der AKC-Standard verlangt 56–61 cm Schulterhöhe für Rüden und 51–56 cm für Hündinnen. Rüden wiegen etwa 22,5–32 kg, Hündinnen 16–22,5 kg. Einem Erwachsenen reicht ein Griffon etwa bis zur Mitte des Oberschenkels. Er ist kräftig und etwas länger als hoch. Der [Hundebox-Rechner](/calculators/crate-size/?breed=wirehaired-pointing-griffon) empfiehlt eine Box von etwa 107 cm Länge (42 Zoll).
+Der AKC-Standard verlangt 56–61 cm Schulterhöhe für Rüden und 51–56 cm für Hündinnen. Rüden wiegen etwa 22,5–32 kg, Hündinnen 16–22,5 kg. Einem Erwachsenen reicht ein Griffon etwa bis zur Mitte des Oberschenkels. Er ist kräftig und etwas länger als hoch. Der [Hundebox-Rechner](/calculators/crate-size/#breed=wirehaired-pointing-griffon) empfiehlt eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Griffon Korthals, Magyar Vizsla und Kleiner Münsterländer
 

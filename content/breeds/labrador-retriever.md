@@ -2,7 +2,7 @@ The Labrador Retriever is the classic family dog: friendly, eager to please and 
 
 ### What a Labrador's size means at home
 
-A Labrador is a solidly built large dog. At about 60 cm at the shoulder, its back is roughly level with an adult's mid-thigh, and its head easily reaches a kitchen counter, so food left at the edge isn't safe. Most Labradors need an estate car or SUV boot, or a 42″ (107 cm) crate. Use the [crate size calculator](/calculators/crate-size/?breed=labrador-retriever) to check against your own dog. It's far too heavy for an airline cabin, so it flies in the hold.
+A Labrador is a solidly built large dog. At about 60 cm at the shoulder, its back is roughly level with an adult's mid-thigh, and its head easily reaches a kitchen counter, so food left at the edge isn't safe. Most Labradors need an estate car or SUV boot, or a 42″ (107 cm) crate. Use the [crate size calculator](/calculators/crate-size/#breed=labrador-retriever) to check against your own dog. It's far too heavy for an airline cabin, so it flies in the hold.
 
 ### Show lines and working lines
 
@@ -10,7 +10,7 @@ Labradors come in two fairly different types. **Show-bred** Labradors (often cal
 
 ### How fast a Labrador puppy grows
 
-Labradors grow fast in their first six months and usually reach their adult height at about 12 months. They then fill out in chest and muscle until about 18 months to 2 years. The [puppy weight calculator](/calculators/puppy-weight/?breed=labrador-retriever) gives an estimate from your puppy's current weight.
+Labradors grow fast in their first six months and usually reach their adult height at about 12 months. They then fill out in chest and muscle until about 18 months to 2 years. The [puppy weight calculator](/calculators/puppy-weight/#breed=labrador-retriever) gives an estimate from your puppy's current weight.
 
 ### Weight and health
 

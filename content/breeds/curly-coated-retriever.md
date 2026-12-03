@@ -2,7 +2,7 @@ The Curly-Coated Retriever is one of the oldest retriever breeds, developed in E
 
 ### What a Curly's size means at home
 
-The AKC standard calls for 25–27 in (63.5–68.5 cm) at the shoulder for males and 23–25 in (58.5–63.5 cm) for females. Curlies weigh about 27–43 kg (60–95 lb). A Curly reaches roughly an adult's mid-thigh. It's tall, athletic and elegant. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=curly-coated-retriever).
+The AKC standard calls for 25–27 in (63.5–68.5 cm) at the shoulder for males and 23–25 in (58.5–63.5 cm) for females. Curlies weigh about 27–43 kg (60–95 lb). A Curly reaches roughly an adult's mid-thigh. It's tall, athletic and elegant. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=curly-coated-retriever).
 
 ### Curly vs Labrador and Weimaraner
 

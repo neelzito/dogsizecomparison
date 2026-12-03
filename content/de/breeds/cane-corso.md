@@ -2,7 +2,7 @@ Der Cane Corso ist ein italienischer Molosser und ein Nachfahre der römischen K
 
 ### Was die Größe eines Cane Corso im Alltag bedeutet
 
-Ein Cane-Corso-Rüde misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, Hündinnen etwa 60–66 cm. Der AKC-Standard sagt nur, dass das Gewicht im Verhältnis zur Größe stehen soll. Typisch sind etwa 45–50 kg für Rüden und 40–45 kg für Hündinnen, und viele Hunde sind schwerer. Das reicht für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=cane-corso). An der Leine hat er beträchtliche Kraft, deshalb ist Erziehung vom Welpenalter an unverzichtbar.
+Ein Cane-Corso-Rüde misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, Hündinnen etwa 60–66 cm. Der AKC-Standard sagt nur, dass das Gewicht im Verhältnis zur Größe stehen soll. Typisch sind etwa 45–50 kg für Rüden und 40–45 kg für Hündinnen, und viele Hunde sind schwerer. Das reicht für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=cane-corso). An der Leine hat er beträchtliche Kraft, deshalb ist Erziehung vom Welpenalter an unverzichtbar.
 
 ### Cane Corso, Rottweiler, Mastiff und Dogo Argentino
 

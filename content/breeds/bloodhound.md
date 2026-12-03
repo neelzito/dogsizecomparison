@@ -2,7 +2,7 @@ The Bloodhound is the classic scent hound. It descends from the St Hubert hound,
 
 ### What a Bloodhound's size means at home
 
-A male Bloodhound stands about 64–69 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 41–50 kg (90–110 lb). Females are about 59–64 cm and 36–45 kg (80–100 lb). It's a big, heavy-boned dog with loose skin, long ears and deep wrinkles. It needs a large vehicle and, because of its height and long head, the [crate size calculator](/calculators/crate-size/?breed=bloodhound) suggests a 54″ (137 cm) crate for an average male. Expect a lot of drool.
+A male Bloodhound stands about 64–69 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 41–50 kg (90–110 lb). Females are about 59–64 cm and 36–45 kg (80–100 lb). It's a big, heavy-boned dog with loose skin, long ears and deep wrinkles. It needs a large vehicle and, because of its height and long head, the [crate size calculator](/calculators/crate-size/#breed=bloodhound) suggests a 54″ (137 cm) crate for an average male. Expect a lot of drool.
 
 ### Bloodhound vs Coonhound and Otterhound
 

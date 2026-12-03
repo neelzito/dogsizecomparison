@@ -2,7 +2,7 @@ The Soft Coated Wheaten Terrier is an Irish farm dog with a history going back c
 
 ### What a Wheaten's size means at home
 
-The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder and 35–40 lb (16–18 kg) for males, and 17–18 in (43–45.5 cm) and 30–35 lb (13.5–16 kg) for females. A Wheaten reaches roughly an adult's knee. It's square, medium-sized and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=soft-coated-wheaten-terrier). It's too heavy for an airline cabin.
+The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder and 35–40 lb (16–18 kg) for males, and 17–18 in (43–45.5 cm) and 30–35 lb (13.5–16 kg) for females. A Wheaten reaches roughly an adult's knee. It's square, medium-sized and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=soft-coated-wheaten-terrier). It's too heavy for an airline cabin.
 
 ### Wheaten vs Kerry Blue
 

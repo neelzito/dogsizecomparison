@@ -2,7 +2,7 @@ The Dandie Dinmont Terrier comes from the Scottish Borders, where it hunted otte
 
 ### What a Dandie's size means at home
 
-The AKC standard calls for 8–11 in (20.5–28 cm) at the shoulder and 18–24 lb (8–11 kg). A Dandie reaches around mid-shin on an adult. It's long, low and sturdy, much longer than it is tall. Because of its length, the [crate size calculator](/calculators/crate-size/?breed=dandie-dinmont-terrier) suggests a 36″ (91 cm) crate for an average adult. Most Dandies are over the cabin limit for dog and carrier.
+The AKC standard calls for 8–11 in (20.5–28 cm) at the shoulder and 18–24 lb (8–11 kg). A Dandie reaches around mid-shin on an adult. It's long, low and sturdy, much longer than it is tall. Because of its length, the [crate size calculator](/calculators/crate-size/#breed=dandie-dinmont-terrier) suggests a 36″ (91 cm) crate for an average adult. Most Dandies are over the cabin limit for dog and carrier.
 
 ### Dandie vs Scottish and Skye Terrier
 

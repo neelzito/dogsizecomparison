@@ -2,7 +2,7 @@ The Newfoundland comes from the island of Newfoundland, off the east coast of Ca
 
 ### What a Newfoundland's size means at home
 
-A male Newfoundland stands about 71 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 59–68 kg (130–150 lb). Females are about 66 cm and 45–55 kg (100–120 lb). With its massive head, broad body and thick coat, a Newfie looks enormous and fills a room. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/?breed=newfoundland)) and plenty of indoor space. Expect drool: on shirts, walls and ceilings.
+A male Newfoundland stands about 71 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 59–68 kg (130–150 lb). Females are about 66 cm and 45–55 kg (100–120 lb). With its massive head, broad body and thick coat, a Newfie looks enormous and fills a room. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=newfoundland)) and plenty of indoor space. Expect drool: on shirts, walls and ceilings.
 
 ### Newfoundland vs Saint Bernard and Leonberger
 

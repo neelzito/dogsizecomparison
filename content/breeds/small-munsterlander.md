@@ -2,7 +2,7 @@ The Small Munsterlander (*Kleiner Münsterländer*) is a German versatile gundog
 
 ### What a Small Munsterlander's size means at home
 
-The FCI standard calls for 50–56 cm at the shoulder, and Small Munsterlanders weigh about 18–27 kg (40–60 lb). One reaches roughly an adult's knee. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=small-munsterlander). It's too heavy for an airline cabin.
+The FCI standard calls for 50–56 cm at the shoulder, and Small Munsterlanders weigh about 18–27 kg (40–60 lb). One reaches roughly an adult's knee. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=small-munsterlander). It's too heavy for an airline cabin.
 
 ### Small Munsterlander vs Wirehaired Pointing Griffon
 

@@ -2,7 +2,7 @@ The Russell Terrier is the AKC's name for the short-legged Russell-type terrier,
 
 ### What a Russell Terrier's size means at home
 
-The AKC standard calls for 10–12 in (25.5–30.5 cm) at the shoulder, and Russell Terriers weigh about 4–7 kg (9–15 lb). One reaches around mid-shin on an adult. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=russell-terrier). Lighter dogs fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=russell-terrier).
+The AKC standard calls for 10–12 in (25.5–30.5 cm) at the shoulder, and Russell Terriers weigh about 4–7 kg (9–15 lb). One reaches around mid-shin on an adult. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=russell-terrier). Lighter dogs fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=russell-terrier).
 
 ### Russell Terrier vs Jack Russell and Parson Russell
 

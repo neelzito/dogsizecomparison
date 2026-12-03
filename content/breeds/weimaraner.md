@@ -2,7 +2,7 @@ The Weimaraner was developed in the early 19th century at the court of Grand Duk
 
 ### What a Weimaraner's size means at home
 
-A male Weimaraner stands about 64–69 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 32–41 kg (70–90 lb). Females are about 59–64 cm and 25–34 kg. It is tall, lean and athletic, with a lot of strength. It needs a large car boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=weimaraner).
+A male Weimaraner stands about 64–69 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 32–41 kg (70–90 lb). Females are about 59–64 cm and 25–34 kg. It is tall, lean and athletic, with a lot of strength. It needs a large car boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=weimaraner).
 
 ### Weimaraner vs Vizsla
 

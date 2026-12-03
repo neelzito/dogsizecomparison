@@ -10,11 +10,11 @@ Im Alltag wird „Jack Russell“ oft für jeden kleinen, überwiegend weißen A
 
 ### Was die Größe eines Jack Russells im Alltag bedeutet
 
-Ein Jack Russell reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins und wiegt etwa 5–6 kg. Er passt in eine Wohnung oder einen Kleinwagen und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=jack-russell-terrier). Lass dich von der Größe aber nicht täuschen: Er ist ein energiegeladener Arbeitsterrier, der jeden Tag viel Bewegung und geistige Beschäftigung braucht.
+Ein Jack Russell reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins und wiegt etwa 5–6 kg. Er passt in eine Wohnung oder einen Kleinwagen und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=jack-russell-terrier). Lass dich von der Größe aber nicht täuschen: Er ist ein energiegeladener Arbeitsterrier, der jeden Tag viel Bewegung und geistige Beschäftigung braucht.
 
 ### Fliegen mit einem Jack Russell
 
-Der Jack Russell ist eine der wenigen aktiven Terrierrassen, die meist in die Flugzeugkabine passen. Mit einer leichten Tasche bleibt er unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=jack-russell-terrier).
+Der Jack Russell ist eine der wenigen aktiven Terrierrassen, die meist in die Flugzeugkabine passen. Mit einer leichten Tasche bleibt er unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=jack-russell-terrier).
 
 ### Leben mit einem Jack Russell
 

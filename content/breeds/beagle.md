@@ -2,7 +2,7 @@ The Beagle is a small English scent hound, bred to hunt rabbits and hares in pac
 
 ### Two sizes in the US
 
-The AKC divides Beagles into two varieties by height at the shoulder: **13 inches (33 cm) and under**, and **over 13 up to 15 inches (38 cm)**. The UK and FCI standards give one range of 33–40 cm. This page shows the AKC range of 33–38 cm. At that size a Beagle reaches just below an adult's knee. That makes it a manageable mid-sized dog for flats and family cars. It usually needs a 30″ (76 cm) crate. See the [crate size calculator](/calculators/crate-size/?breed=beagle).
+The AKC divides Beagles into two varieties by height at the shoulder: **13 inches (33 cm) and under**, and **over 13 up to 15 inches (38 cm)**. The UK and FCI standards give one range of 33–40 cm. This page shows the AKC range of 33–38 cm. At that size a Beagle reaches just below an adult's knee. That makes it a manageable mid-sized dog for flats and family cars. It usually needs a 30″ (76 cm) crate. See the [crate size calculator](/calculators/crate-size/#breed=beagle).
 
 ### Heavier than it looks
 

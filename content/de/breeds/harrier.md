@@ -2,7 +2,7 @@ Der Harrier ist ein englischer Meutehund, gezüchtet, um Hasen zu jagen, gefolgt
 
 ### Was die Größe eines Harriers im Alltag bedeutet
 
-Der AKC-Standard verlangt 48,5–53,5 cm Schulterhöhe, und Harrier wiegen etwa 20,5–27 kg. Einem Erwachsenen reicht ein Harrier etwa bis zum Knie. Er ist robust, muskulös und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/?breed=harrier) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 48,5–53,5 cm Schulterhöhe, und Harrier wiegen etwa 20,5–27 kg. Einem Erwachsenen reicht ein Harrier etwa bis zum Knie. Er ist robust, muskulös und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/#breed=harrier) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Harrier, Beagle und Elchhund
 

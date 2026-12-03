@@ -2,7 +2,7 @@ Der Shiba Inu ist die kleinste der sechs einheimischen Spitzrassen Japans, ein u
 
 ### Was die Größe eines Shibas im Alltag bedeutet
 
-Ein Shiba-Rüde misst etwa 37–42 cm an der Schulter, reicht einem Erwachsenen also bis knapp unter das Knie, und wiegt etwa 10,5 kg. Hündinnen messen etwa 35–40 cm und wiegen 7,5–8 kg. Er ist kompakt, muskulös und fuchsähnlich, eine gute Größe für Wohnung und Stadtleben, solange er täglich Bewegung bekommt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=shiba-inu). Für die meisten Flugzeugkabinen ist ein Shiba zu schwer.
+Ein Shiba-Rüde misst etwa 37–42 cm an der Schulter, reicht einem Erwachsenen also bis knapp unter das Knie, und wiegt etwa 10,5 kg. Hündinnen messen etwa 35–40 cm und wiegen 7,5–8 kg. Er ist kompakt, muskulös und fuchsähnlich, eine gute Größe für Wohnung und Stadtleben, solange er täglich Bewegung bekommt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=shiba-inu). Für die meisten Flugzeugkabinen ist ein Shiba zu schwer.
 
 ### Shiba und Akita
 

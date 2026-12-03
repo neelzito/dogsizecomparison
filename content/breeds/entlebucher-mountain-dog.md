@@ -2,7 +2,7 @@ The Entlebucher Mountain Dog (*Entlebucher Sennenhund*) is the smallest of the f
 
 ### What an Entlebucher's size means at home
 
-The AKC standard calls for 17–21 in (44.5–52 cm) at the shoulder for males and 16–20 in (42–49.5 cm) for females. Entlebuchers weigh about 22.5–29.5 kg (50–65 lb) for males and 18–25 kg (40–55 lb) for females. An Entlebucher reaches roughly an adult's knee. It's compact, muscular and a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=entlebucher-mountain-dog). It's too heavy for an airline cabin.
+The AKC standard calls for 17–21 in (44.5–52 cm) at the shoulder for males and 16–20 in (42–49.5 cm) for females. Entlebuchers weigh about 22.5–29.5 kg (50–65 lb) for males and 18–25 kg (40–55 lb) for females. An Entlebucher reaches roughly an adult's knee. It's compact, muscular and a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=entlebucher-mountain-dog). It's too heavy for an airline cabin.
 
 ### The four Swiss mountain dogs
 

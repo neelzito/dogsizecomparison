@@ -2,7 +2,7 @@ Der Russell Terrier ist der Name, den der AKC dem kurzbeinigen Russell-Terrier g
 
 ### Was die Größe eines Russell Terriers im Alltag bedeutet
 
-Der AKC-Standard verlangt 25,5–30,5 cm Schulterhöhe, und Russell Terrier wiegen etwa 4–7 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=russell-terrier). Leichtere Hunde passen unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=russell-terrier).
+Der AKC-Standard verlangt 25,5–30,5 cm Schulterhöhe, und Russell Terrier wiegen etwa 4–7 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=russell-terrier). Leichtere Hunde passen unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=russell-terrier).
 
 ### Russell Terrier, Jack Russell und Parson Russell
 

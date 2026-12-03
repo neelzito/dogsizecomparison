@@ -2,7 +2,7 @@ Der Laekenois (gesprochen *Lakenoa*) ist die seltenste der vier Varietäten des 
 
 ### Schlanker, athletischer Hütehund
 
-Rüden messen **61–66 cm** an der Schulter und Hündinnen **56–61 cm**, bei einem typischen Gewicht von **24,9–29,5 kg**. Quadratisch gebaut und wendig statt schwerfällig, reicht er einem Erwachsenen etwa bis zur Mitte des Oberschenkels oder zur Hüfte und braucht meist eine XL-Box (etwa 107 cm); siehe [Hundebox-Rechner](/calculators/crate-size/?breed=belgian-laekenois).
+Rüden messen **61–66 cm** an der Schulter und Hündinnen **56–61 cm**, bei einem typischen Gewicht von **24,9–29,5 kg**. Quadratisch gebaut und wendig statt schwerfällig, reicht er einem Erwachsenen etwa bis zur Mitte des Oberschenkels oder zur Hüfte und braucht meist eine XL-Box (etwa 107 cm); siehe [Hundebox-Rechner](/calculators/crate-size/#breed=belgian-laekenois).
 
 ### Rauhhaariges Fell und hoher Arbeitstrieb
 

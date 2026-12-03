@@ -2,7 +2,7 @@ Der Pomsky ist eine Kreuzung aus Zwergspitz und Siberian Husky und eine der neue
 
 ### Wie groß wird ein Pomsky?
 
-Die meisten Pomskys messen etwa 25–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 7–14 kg. Pomskys der ersten Generation (je 50 % von jedem Elternteil) werden meist größer. Mehrgenerationen-Pomskys, also Pomsky mit Pomsky verpaart, sind oft vorhersehbarer. Anzeigen für „Teacup“- oder „Toy“-Pomskys versprechen meist zu viel. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=pomsky) als grobe Orientierung.
+Die meisten Pomskys messen etwa 25–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 7–14 kg. Pomskys der ersten Generation (je 50 % von jedem Elternteil) werden meist größer. Mehrgenerationen-Pomskys, also Pomsky mit Pomsky verpaart, sind oft vorhersehbarer. Anzeigen für „Teacup“- oder „Toy“-Pomskys versprechen meist zu viel. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=pomsky) als grobe Orientierung.
 
 ### Pomsky, Zwergspitz und Husky
 
@@ -10,7 +10,7 @@ Ein Pomsky ist [viel größer als ein Zwergspitz](/compare/pomsky-vs-pomeranian/
 
 ### Was die Größe eines Pomskys im Alltag bedeutet
 
-Ein Pomsky passt in Wohnungen und Häuser und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=pomsky). Die meisten liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Ein Pomsky passt in Wohnungen und Häuser und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pomsky). Die meisten liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
 
 ### Wesen und Pflege
 

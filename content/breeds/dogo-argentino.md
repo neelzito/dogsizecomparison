@@ -2,7 +2,7 @@ The Dogo Argentino was developed in the 1920s in Córdoba, Argentina, by Dr Anto
 
 ### What a Dogo's size means at home
 
-The AKC standard calls for 24–26.5 in (61–67.5 cm) at the shoulder for males and 24–25.5 in (61–65 cm) for females. Dogos weigh about 36.5–45.5 kg (80–100 lb). A Dogo reaches roughly an adult's mid-thigh. It's muscular, athletic and very strong. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=dogo-argentino).
+The AKC standard calls for 24–26.5 in (61–67.5 cm) at the shoulder for males and 24–25.5 in (61–65 cm) for females. Dogos weigh about 36.5–45.5 kg (80–100 lb). A Dogo reaches roughly an adult's mid-thigh. It's muscular, athletic and very strong. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dogo-argentino).
 
 ### Dogo vs Cane Corso
 

@@ -2,7 +2,7 @@ The Canaan Dog is the national dog of Israel. Its ancestors were semi-wild paria
 
 ### What a Canaan Dog's size means at home
 
-The AKC standard calls for 20–24 in (51–61 cm) at the shoulder and 45–55 lb (20.5–25 kg) for males, and 19–23 in (48.5–58.5 cm) and 35–45 lb (16–20.5 kg) for females. A Canaan Dog reaches roughly an adult's knee. It's lean, square and agile. The [crate size calculator](/calculators/crate-size/?breed=canaan-dog) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
+The AKC standard calls for 20–24 in (51–61 cm) at the shoulder and 45–55 lb (20.5–25 kg) for males, and 19–23 in (48.5–58.5 cm) and 35–45 lb (16–20.5 kg) for females. A Canaan Dog reaches roughly an adult's knee. It's lean, square and agile. The [crate size calculator](/calculators/crate-size/#breed=canaan-dog) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
 
 ### Canaan Dog vs Bearded Collie
 

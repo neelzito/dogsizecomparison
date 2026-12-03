@@ -2,7 +2,7 @@ Der Staffordshire Bullterrier stammt aus dem „Black Country“ rund um Staffor
 
 ### Was die Größe eines Staffies im Alltag bedeutet
 
-Ein Staffie misst etwa 36–41 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, ist für seine Größe aber sehr muskulös: Rüden wiegen etwa 13–17 kg, Hündinnen etwa 11–15,5 kg. Er passt in die meisten Haushalte, auch in Wohnungen, solange er täglich Bewegung und Gesellschaft bekommt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=staffordshire-bull-terrier). Staffies ziehen kräftig, Leinentraining und ein gut sitzendes Geschirr helfen also.
+Ein Staffie misst etwa 36–41 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, ist für seine Größe aber sehr muskulös: Rüden wiegen etwa 13–17 kg, Hündinnen etwa 11–15,5 kg. Er passt in die meisten Haushalte, auch in Wohnungen, solange er täglich Bewegung und Gesellschaft bekommt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=staffordshire-bull-terrier). Staffies ziehen kräftig, Leinentraining und ein gut sitzendes Geschirr helfen also.
 
 ### Staffie und American Pit Bull Terrier
 

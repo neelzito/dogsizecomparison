@@ -2,7 +2,7 @@ Der Kuvasz ist eine große weiße Schutzhunderasse aus Ungarn, die seit Jahrhund
 
 ### Was die Größe eines Kuvasz im Alltag bedeutet
 
-Der AKC-Standard verlangt 71–76 cm Schulterhöhe und etwa 45,5–52 kg für Rüden sowie 66–71 cm und etwa 32–41 kg für Hündinnen. Einem Erwachsenen reicht ein Kuvasz etwa bis zur Mitte des Oberschenkels. Er ist groß, muskulös und sportlich. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=kuvasz) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 71–76 cm Schulterhöhe und etwa 45,5–52 kg für Rüden sowie 66–71 cm und etwa 32–41 kg für Hündinnen. Einem Erwachsenen reicht ein Kuvasz etwa bis zur Mitte des Oberschenkels. Er ist groß, muskulös und sportlich. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=kuvasz) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Kuvasz, Komondor, Pyrenäenberghund und Schwarzer Russischer Terrier
 

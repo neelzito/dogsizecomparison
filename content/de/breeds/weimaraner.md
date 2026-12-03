@@ -2,7 +2,7 @@ Der Weimaraner entstand Anfang des 19. Jahrhunderts am Hof von Großherzog Carl 
 
 ### Was die Größe eines Weimaraners im Alltag bedeutet
 
-Ein Weimaraner-Rüde misst etwa 64–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 32–41 kg. Hündinnen messen etwa 59–64 cm und wiegen 25–34 kg. Er ist groß, schlank und sportlich, mit viel Kraft. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=weimaraner).
+Ein Weimaraner-Rüde misst etwa 64–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 32–41 kg. Hündinnen messen etwa 59–64 cm und wiegen 25–34 kg. Er ist groß, schlank und sportlich, mit viel Kraft. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=weimaraner).
 
 ### Weimaraner und Magyar Vizsla
 

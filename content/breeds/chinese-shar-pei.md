@@ -2,7 +2,7 @@ The Chinese Shar-Pei is an ancient breed from southern China, used for centuries
 
 ### What a Shar-Pei's size means at home
 
-The AKC standard calls for 18–20 in (45.5–51 cm) at the shoulder and 45–60 lb (20.5–27 kg). A Shar-Pei reaches roughly an adult's knee. It's compact, square and solid, with a broad head. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=chinese-shar-pei). As a short-nosed breed, it isn't accepted in the hold by some airlines, and it's far too heavy for the cabin.
+The AKC standard calls for 18–20 in (45.5–51 cm) at the shoulder and 45–60 lb (20.5–27 kg). A Shar-Pei reaches roughly an adult's knee. It's compact, square and solid, with a broad head. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chinese-shar-pei). As a short-nosed breed, it isn't accepted in the hold by some airlines, and it's far too heavy for the cabin.
 
 ### Shar-Pei vs Chow Chow
 

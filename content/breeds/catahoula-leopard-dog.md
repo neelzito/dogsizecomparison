@@ -2,7 +2,7 @@ The Catahoula Leopard Dog is named after Catahoula Parish in Louisiana, where it
 
 ### What a Catahoula's size means at home
 
-Catahoulas usually stand about 56–61 cm at the shoulder, roughly an adult's mid-thigh, and weigh about 22.5–43 kg (50–95 lb). Their size varies a lot, because they were bred for working ability rather than looks. A Catahoula is muscular and athletic. The [crate size calculator](/calculators/crate-size/?breed=catahoula-leopard-dog) suggests a 42″ (107 cm) crate for an average adult.
+Catahoulas usually stand about 56–61 cm at the shoulder, roughly an adult's mid-thigh, and weigh about 22.5–43 kg (50–95 lb). Their size varies a lot, because they were bred for working ability rather than looks. A Catahoula is muscular and athletic. The [crate size calculator](/calculators/crate-size/#breed=catahoula-leopard-dog) suggests a 42″ (107 cm) crate for an average adult.
 
 ### Catahoula vs Old English Sheepdog and Bergamasco
 

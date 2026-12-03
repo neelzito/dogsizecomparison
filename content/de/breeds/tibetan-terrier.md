@@ -2,7 +2,7 @@ Der Tibet-Terrier ist eigentlich kein Terrier. Er ist ein uralter Hüte- und Beg
 
 ### Was die Größe eines Tibet-Terriers im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 38–40,5 cm Schulterhöhe, bei etwa 8–13,5 kg. Die Werte auf dieser Seite umfassen etwa 35,5–43 cm. Einem Erwachsenen reicht ein Tibet-Terrier bis knapp unter das Knie. Er ist quadratisch und robust, mit großen, flachen, runden Pfoten, die wie Schneeschuhe wirken. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=tibetan-terrier). Für die meisten Flugzeugkabinen ist er zu schwer.
+Der AKC-Standard verlangt etwa 38–40,5 cm Schulterhöhe, bei etwa 8–13,5 kg. Die Werte auf dieser Seite umfassen etwa 35,5–43 cm. Einem Erwachsenen reicht ein Tibet-Terrier bis knapp unter das Knie. Er ist quadratisch und robust, mit großen, flachen, runden Pfoten, die wie Schneeschuhe wirken. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=tibetan-terrier). Für die meisten Flugzeugkabinen ist er zu schwer.
 
 ### Tibet-Terrier, Lhasa Apso und Shiba
 

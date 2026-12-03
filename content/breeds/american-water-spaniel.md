@@ -2,7 +2,7 @@ The American Water Spaniel was developed in the 19th century around the Great La
 
 ### What an AWS's size means at home
 
-The AKC standard calls for 15–18 in (38–45.5 cm) at the shoulder, with weights of about 30–45 lb (13.5–20.5 kg) for males and 25–40 lb (11.5–18 kg) for females. An AWS reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=american-water-spaniel). It's too heavy for an airline cabin.
+The AKC standard calls for 15–18 in (38–45.5 cm) at the shoulder, with weights of about 30–45 lb (13.5–20.5 kg) for males and 25–40 lb (11.5–18 kg) for females. An AWS reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=american-water-spaniel). It's too heavy for an airline cabin.
 
 ### AWS vs Boykin and Sussex Spaniel
 

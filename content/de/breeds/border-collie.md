@@ -2,7 +2,7 @@ Der Border Collie stammt aus dem Hügelland an der Grenze zwischen England und S
 
 ### Was die Größe eines Border Collies im Alltag bedeutet
 
-Ein Border Collie ist ein mittelgroßer Hund: Rüden messen etwa 48–56 cm an der Schulter, reichen einem Erwachsenen also etwa bis zum Knie, und beide Geschlechter wiegen etwa 14–25 kg. Er ist eher leicht und wendig als schwer, gebaut, um den ganzen Tag in rauen Hügeln zu laufen und zu wenden. Seine Größe passt zu einem mittelgroßen Zuhause, seine Energie aber nicht zu einer kleinen Wohnung ohne Auslauf. Der [Hundebox-Rechner](/calculators/crate-size/?breed=border-collie) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist ein Border Collie zu schwer.
+Ein Border Collie ist ein mittelgroßer Hund: Rüden messen etwa 48–56 cm an der Schulter, reichen einem Erwachsenen also etwa bis zum Knie, und beide Geschlechter wiegen etwa 14–25 kg. Er ist eher leicht und wendig als schwer, gebaut, um den ganzen Tag in rauen Hügeln zu laufen und zu wenden. Seine Größe passt zu einem mittelgroßen Zuhause, seine Energie aber nicht zu einer kleinen Wohnung ohne Auslauf. Der [Hundebox-Rechner](/calculators/crate-size/#breed=border-collie) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist ein Border Collie zu schwer.
 
 ### Arbeitslinien und Showlinien
 

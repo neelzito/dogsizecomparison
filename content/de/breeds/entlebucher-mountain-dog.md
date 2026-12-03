@@ -2,7 +2,7 @@ Der Entlebucher Sennenhund ist der kleinste der vier Schweizer Sennenhunde. Bena
 
 ### Was die Größe eines Entlebuchers im Alltag bedeutet
 
-Der AKC-Standard verlangt 44,5–52 cm Schulterhöhe für Rüden und 42–49,5 cm für Hündinnen. Entlebucher wiegen etwa 22,5–29,5 kg (Rüden) und 18–25 kg (Hündinnen). Einem Erwachsenen reicht ein Entlebucher etwa bis zum Knie. Er ist kompakt, muskulös und etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=entlebucher-mountain-dog). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 44,5–52 cm Schulterhöhe für Rüden und 42–49,5 cm für Hündinnen. Entlebucher wiegen etwa 22,5–29,5 kg (Rüden) und 18–25 kg (Hündinnen). Einem Erwachsenen reicht ein Entlebucher etwa bis zum Knie. Er ist kompakt, muskulös und etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=entlebucher-mountain-dog). Für die Flugzeugkabine ist er zu schwer.
 
 ### Die vier Schweizer Sennenhunde
 

@@ -2,11 +2,11 @@ Der Toypudel ist die kleinste Pudelgröße, aus dem Kleinpudel als Begleithund h
 
 ### Was die Größe eines Toypudels im Alltag bedeutet
 
-Der AKC definiert den Toy Poodle mit höchstens 25,5 cm Schulterhöhe. Die meisten messen etwa 20–25 cm, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen nur 2–3 kg. Er passt problemlos in die kleinste Wohnung und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=toy-poodle). Wegen seiner feinen Knochen kann er sich bei Stürzen, wenn man auf ihn tritt oder bei groben Spielen mit Kindern oder größeren Hunden verletzen.
+Der AKC definiert den Toy Poodle mit höchstens 25,5 cm Schulterhöhe. Die meisten messen etwa 20–25 cm, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen nur 2–3 kg. Er passt problemlos in die kleinste Wohnung und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=toy-poodle). Wegen seiner feinen Knochen kann er sich bei Stürzen, wenn man auf ihn tritt oder bei groben Spielen mit Kindern oder größeren Hunden verletzen.
 
 ### Fliegen mit einem Toypudel
 
-Ein Toypudel hat die ideale Größe für Reisen in der Kabine. Selbst mit Tasche liegt er weit unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=toy-poodle).
+Ein Toypudel hat die ideale Größe für Reisen in der Kabine. Selbst mit Tasche liegt er weit unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=toy-poodle).
 
 ### Toypudel und Kleinpudel
 

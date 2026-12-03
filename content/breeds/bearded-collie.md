@@ -2,7 +2,7 @@ The Bearded Collie is a herding dog from the Scottish Highlands and Borders, use
 
 ### What a Beardie's size means at home
 
-The AKC standard calls for 21–22 in (53.5–56 cm) at the shoulder for males and 20–21 in (51–53.5 cm) for females. Beardies weigh about 20.5–25 kg (45–55 lb). A Beardie reaches roughly an adult's knee, and its long coat makes it look bigger. It needs a medium to large car boot, and the [crate size calculator](/calculators/crate-size/?breed=bearded-collie) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
+The AKC standard calls for 21–22 in (53.5–56 cm) at the shoulder for males and 20–21 in (51–53.5 cm) for females. Beardies weigh about 20.5–25 kg (45–55 lb). A Beardie reaches roughly an adult's knee, and its long coat makes it look bigger. It needs a medium to large car boot, and the [crate size calculator](/calculators/crate-size/#breed=bearded-collie) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
 
 ### Beardie vs Australian Shepherd and Old English Sheepdog
 

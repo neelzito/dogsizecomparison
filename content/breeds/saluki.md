@@ -2,7 +2,7 @@ The Saluki is one of the oldest dog breeds, a sighthound from the Middle East th
 
 ### What a Saluki's size means at home
 
-The AKC standard calls for 23–28 in (58.5–71 cm) at the shoulder for males, with females considerably smaller. Salukis weigh about 18–29.5 kg (40–65 lb). A Saluki reaches roughly an adult's mid-thigh. It's tall, slim and very light for its height, so its weight puts it in the medium size class on this site. Because of its height and long legs, the [crate size calculator](/calculators/crate-size/?breed=saluki) suggests a 48″ (122 cm) crate for an average male.
+The AKC standard calls for 23–28 in (58.5–71 cm) at the shoulder for males, with females considerably smaller. Salukis weigh about 18–29.5 kg (40–65 lb). A Saluki reaches roughly an adult's mid-thigh. It's tall, slim and very light for its height, so its weight puts it in the medium size class on this site. Because of its height and long legs, the [crate size calculator](/calculators/crate-size/#breed=saluki) suggests a 48″ (122 cm) crate for an average male.
 
 ### Feathered or smooth
 

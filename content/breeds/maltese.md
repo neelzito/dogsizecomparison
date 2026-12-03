@@ -2,11 +2,11 @@ The Maltese is one of the oldest toy breeds, a small white companion dog that ha
 
 ### What a Maltese's size means at home
 
-A Maltese stands about 18–23 cm at the shoulder, around ankle height on an adult. The AKC calls for under 7 lb (3.2 kg), and most weigh 2–3 kg. It fits into any home, including small flats, and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/?breed=maltese). Its small size means it can be hurt by falls or rough handling, so teach children to sit down to hold it.
+A Maltese stands about 18–23 cm at the shoulder, around ankle height on an adult. The AKC calls for under 7 lb (3.2 kg), and most weigh 2–3 kg. It fits into any home, including small flats, and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=maltese). Its small size means it can be hurt by falls or rough handling, so teach children to sit down to hold it.
 
 ### Flying with a Maltese
 
-A Maltese is one of the easiest dogs to take in an airline cabin. Even with a carrier, it is far under the 8 kg (17.6 lb) limit many airlines set. Check your airline's carrier rules with the [airline cabin check](/calculators/airline-cabin/?breed=maltese).
+A Maltese is one of the easiest dogs to take in an airline cabin. Even with a carrier, it is far under the 8 kg (17.6 lb) limit many airlines set. Check your airline's carrier rules with the [airline cabin check](/calculators/airline-cabin/#breed=maltese).
 
 ### Maltese vs Bichon, Shih Tzu and Yorkie
 

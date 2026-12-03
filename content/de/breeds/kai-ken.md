@@ -2,7 +2,7 @@ Der Kai Ken stammt aus den Bergen der Präfektur Yamanashi (früher Provinz Kai)
 
 ### Was die Größe eines Kai Ken im Alltag bedeutet
 
-Der Rassestandard verlangt etwa 47–49,5 cm Schulterhöhe für Rüden und 39,5–43 cm für Hündinnen. Kai Ken wiegen etwa 13,5–18 kg (Rüden) und 11,5–16 kg (Hündinnen). Einem Erwachsenen reicht ein Kai etwa bis zum Knie. Er ist schlank, wendig und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=kai-ken). Für die Flugzeugkabine ist er zu schwer.
+Der Rassestandard verlangt etwa 47–49,5 cm Schulterhöhe für Rüden und 39,5–43 cm für Hündinnen. Kai Ken wiegen etwa 13,5–18 kg (Rüden) und 11,5–16 kg (Hündinnen). Einem Erwachsenen reicht ein Kai etwa bis zum Knie. Er ist schlank, wendig und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=kai-ken). Für die Flugzeugkabine ist er zu schwer.
 
 ### Kai Ken, Shiba, Shikoku und Klee Kai
 

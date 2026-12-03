@@ -2,7 +2,7 @@ The Pointer, often called the English Pointer, was developed in Britain in the 1
 
 ### What a Pointer's size means at home
 
-The AKC standard calls for 25–28 in (63.5–71 cm) at the shoulder and 55–75 lb (25–34 kg) for males, and 23–26 in (58.5–66 cm) and 45–65 lb (20.5–29.5 kg) for females. A Pointer reaches roughly an adult's mid-thigh. It's tall, lean and athletic, with long legs. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=pointer-english) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 25–28 in (63.5–71 cm) at the shoulder and 55–75 lb (25–34 kg) for males, and 23–26 in (58.5–66 cm) and 45–65 lb (20.5–29.5 kg) for females. A Pointer reaches roughly an adult's mid-thigh. It's tall, lean and athletic, with long legs. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=pointer-english) suggests a 54″ (137 cm) crate for an average male.
 
 ### Pointer vs German Shorthaired Pointer
 

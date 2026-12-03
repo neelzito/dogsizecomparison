@@ -2,7 +2,7 @@ Der Maneto ist ein seltener kurzbeiniger Podenco aus Andalusien in Südspanien, 
 
 ### Was die Größe eines Manetos im Alltag bedeutet
 
-Der RSCE-Standard nennt eine Schulterhöhe von 30–35 cm für beide Geschlechter und ein Gewicht von etwa 10 kg (± 1,5 kg). Einem Erwachsenen reicht ein Maneto etwa bis zur Mitte des Schienbeins, er ist aber langgestreckt und kräftig. Sein Gewicht stellt ihn auf dieser Website trotz seiner geringen Höhe in die mittlere Größenklasse. Wegen seines langen Körpers und der sehr großen Stehohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=maneto) eine Box von etwa 107 cm Länge (42 Zoll). Miss deinen eigenen Hund nach, um sicherzugehen. Für die meisten Flugzeugkabinen ist ein Maneto zu schwer.
+Der RSCE-Standard nennt eine Schulterhöhe von 30–35 cm für beide Geschlechter und ein Gewicht von etwa 10 kg (± 1,5 kg). Einem Erwachsenen reicht ein Maneto etwa bis zur Mitte des Schienbeins, er ist aber langgestreckt und kräftig. Sein Gewicht stellt ihn auf dieser Website trotz seiner geringen Höhe in die mittlere Größenklasse. Wegen seines langen Körpers und der sehr großen Stehohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=maneto) eine Box von etwa 107 cm Länge (42 Zoll). Miss deinen eigenen Hund nach, um sicherzugehen. Für die meisten Flugzeugkabinen ist ein Maneto zu schwer.
 
 ### Maneto, Dackel, Beagle und Podenco Andaluz
 

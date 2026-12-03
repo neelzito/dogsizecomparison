@@ -2,7 +2,7 @@ The English Cocker Spaniel is a British gundog bred to flush and retrieve game b
 
 ### What a Cocker's size means at home
 
-An English Cocker stands about 38–43 cm at the shoulder, just below an adult's knee, and weighs about 12–15.5 kg (26–34 lb). Males are a little bigger than females. It is a compact, sturdy dog that suits most homes, but it has lots of energy. It needs daily walks and play, ideally off the lead somewhere safe where it can use its nose. The [crate size calculator](/calculators/crate-size/?breed=english-cocker-spaniel) suggests a 36″ (91 cm) crate for an average adult. Cockers are too heavy for an airline cabin.
+An English Cocker stands about 38–43 cm at the shoulder, just below an adult's knee, and weighs about 12–15.5 kg (26–34 lb). Males are a little bigger than females. It is a compact, sturdy dog that suits most homes, but it has lots of energy. It needs daily walks and play, ideally off the lead somewhere safe where it can use its nose. The [crate size calculator](/calculators/crate-size/#breed=english-cocker-spaniel) suggests a 36″ (91 cm) crate for an average adult. Cockers are too heavy for an airline cabin.
 
 ### Working Cockers vs show Cockers
 

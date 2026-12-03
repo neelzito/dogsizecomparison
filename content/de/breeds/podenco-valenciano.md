@@ -2,7 +2,7 @@ Der Podenco Valenciano, vor Ort Xarnego Valenciano genannt, ist ein Jagdhund aus
 
 ### Was die Größe eines Podenco Valenciano im Alltag bedeutet
 
-Der RSCE-Standard nennt Schulterhöhen von 55–61 cm für Rüden und 50–57 cm für Hündinnen und Gewichte von etwa 20 kg für Rüden und 18 kg für Hündinnen, die je nach Jagdsaison um bis zu 4 kg schwanken. Einem Erwachsenen reicht ein Podenco Valenciano etwa bis zur Mitte des Oberschenkels. Er ist schlank und sportlich, für seine Größe leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=podenco-valenciano) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Der RSCE-Standard nennt Schulterhöhen von 55–61 cm für Rüden und 50–57 cm für Hündinnen und Gewichte von etwa 20 kg für Rüden und 18 kg für Hündinnen, die je nach Jagdsaison um bis zu 4 kg schwanken. Einem Erwachsenen reicht ein Podenco Valenciano etwa bis zur Mitte des Oberschenkels. Er ist schlank und sportlich, für seine Größe leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=podenco-valenciano) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
 
 ### Valenciano, Podenco Canario und Podenco Andaluz
 

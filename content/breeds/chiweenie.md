@@ -2,11 +2,11 @@ The Chiweenie is a cross between a Chihuahua and a Dachshund, usually a Miniatur
 
 ### How big does a Chiweenie get?
 
-Most Chiweenies stand about 15–25 cm at the shoulder, around ankle height on an adult, and weigh about 2.5–5.5 kg (5–12 lb). Size depends on the parents, especially on whether the Dachshund parent is a Miniature or a Standard. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=chiweenie) as a rough guide. Next to a [Maltipoo](/compare/chiweenie-vs-maltipoo/), a Chiweenie is usually a little shorter and lighter.
+Most Chiweenies stand about 15–25 cm at the shoulder, around ankle height on an adult, and weigh about 2.5–5.5 kg (5–12 lb). Size depends on the parents, especially on whether the Dachshund parent is a Miniature or a Standard. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=chiweenie) as a rough guide. Next to a [Maltipoo](/compare/chiweenie-vs-maltipoo/), a Chiweenie is usually a little shorter and lighter.
 
 ### What a Chiweenie's size means at home
 
-A Chiweenie suits any home, including small flats. Because many have the Dachshund's long body, the [crate size calculator](/calculators/crate-size/?breed=chiweenie) suggests a 30″ (76 cm) crate for an average dog. Measure yours, as shorter-bodied Chiweenies fit a smaller crate. Chiweenies easily fit airline cabin limits. Check with the [airline cabin check](/calculators/airline-cabin/?breed=chiweenie).
+A Chiweenie suits any home, including small flats. Because many have the Dachshund's long body, the [crate size calculator](/calculators/crate-size/#breed=chiweenie) suggests a 30″ (76 cm) crate for an average dog. Measure yours, as shorter-bodied Chiweenies fit a smaller crate. Chiweenies easily fit airline cabin limits. Check with the [airline cabin check](/calculators/airline-cabin/#breed=chiweenie).
 
 ### Protect the back
 

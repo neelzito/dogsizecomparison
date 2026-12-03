@@ -2,7 +2,7 @@ The English Foxhound was developed in Britain from the 16th century onwards to h
 
 ### What an English Foxhound's size means at home
 
-The AKC standard calls for about 24 in (61 cm) at the shoulder, and English Foxhounds weigh about 27–34 kg (60–75 lb). An English Foxhound reaches roughly an adult's mid-thigh. It's solid, heavy-boned and athletic. The [crate size calculator](/calculators/crate-size/?breed=english-foxhound) suggests a 42″ (107 cm) crate for an average adult.
+The AKC standard calls for about 24 in (61 cm) at the shoulder, and English Foxhounds weigh about 27–34 kg (60–75 lb). An English Foxhound reaches roughly an adult's mid-thigh. It's solid, heavy-boned and athletic. The [crate size calculator](/calculators/crate-size/#breed=english-foxhound) suggests a 42″ (107 cm) crate for an average adult.
 
 ### English vs American Foxhound and Greyhound
 

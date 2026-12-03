@@ -2,7 +2,7 @@ Der Flat Coated Retriever entstand Mitte des 19. Jahrhunderts in England aus Kre
 
 ### Was die Größe eines Flats im Alltag bedeutet
 
-Der AKC-Standard verlangt 58,5–62 cm Schulterhöhe für Rüden und 56–59,5 cm für Hündinnen. Flats wiegen etwa 27–32 kg. Einem Erwachsenen reicht ein Flat etwa bis zur Mitte des Oberschenkels. Er ist schlank, elegant und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=flat-coated-retriever). Seine wedelnde Rute ist auf Couchtischhöhe.
+Der AKC-Standard verlangt 58,5–62 cm Schulterhöhe für Rüden und 56–59,5 cm für Hündinnen. Flats wiegen etwa 27–32 kg. Einem Erwachsenen reicht ein Flat etwa bis zur Mitte des Oberschenkels. Er ist schlank, elegant und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=flat-coated-retriever). Seine wedelnde Rute ist auf Couchtischhöhe.
 
 ### Flat und Golden Retriever
 

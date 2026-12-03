@@ -2,7 +2,7 @@ Der mittlere Podengo Português (Médio) ist die mittlere Größe des portugiesi
 
 ### Was die Größe eines Podengo Médio im Alltag bedeutet
 
-Der FCI-Standard verlangt 40–54 cm Schulterhöhe und 16–20 kg. Einem Erwachsenen reicht ein Médio etwa bis zum Knie. Der [Hundebox-Rechner](/calculators/crate-size/?breed=portuguese-podengo-medium) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der FCI-Standard verlangt 40–54 cm Schulterhöhe und 16–20 kg. Einem Erwachsenen reicht ein Médio etwa bis zum Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=portuguese-podengo-medium) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Podengo Médio, Podenco Andaluz, Orito und Basenji
 

@@ -2,7 +2,7 @@ Der English Springer Spaniel ist ein britischer Jagdhund, gezüchtet, um Federwi
 
 ### Was die Größe eines Springers im Alltag bedeutet
 
-Ein English Springer misst etwa 51 cm (Rüden) bzw. 48 cm (Hündinnen) an der Schulter und reicht einem Erwachsenen etwa bis zum Knie. Der AKC-Standard nennt pro Geschlecht eine Idealgröße. Rüden wiegen etwa 22–23 kg, Hündinnen etwa 18 kg. Er ist ein mittelgroßer, sportlicher Hund, der Platz und viel Bewegung braucht. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=english-springer-spaniel). Für die Flugzeugkabine sind Springer zu schwer.
+Ein English Springer misst etwa 51 cm (Rüden) bzw. 48 cm (Hündinnen) an der Schulter und reicht einem Erwachsenen etwa bis zum Knie. Der AKC-Standard nennt pro Geschlecht eine Idealgröße. Rüden wiegen etwa 22–23 kg, Hündinnen etwa 18 kg. Er ist ein mittelgroßer, sportlicher Hund, der Platz und viel Bewegung braucht. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=english-springer-spaniel). Für die Flugzeugkabine sind Springer zu schwer.
 
 ### Arbeits-Springer und Show-Springer
 

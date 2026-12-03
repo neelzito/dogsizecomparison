@@ -2,7 +2,7 @@ Der Bergamasker Hirtenhund stammt aus den Alpen rund um Bergamo in Norditalien, 
 
 ### Was die Größe eines Bergamaskers im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 59,5 cm Schulterhöhe für Rüden und 56 cm für Hündinnen, bei etwa 32–38 kg für Rüden und 26–32 kg für Hündinnen. Einem Erwachsenen reicht ein Bergamasker etwa bis zur Mitte des Oberschenkels. Er ist kräftig und solide gebaut. Der [Hundebox-Rechner](/calculators/crate-size/?breed=bergamasco-sheepdog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Der AKC-Standard verlangt etwa 59,5 cm Schulterhöhe für Rüden und 56 cm für Hündinnen, bei etwa 32–38 kg für Rüden und 26–32 kg für Hündinnen. Einem Erwachsenen reicht ein Bergamasker etwa bis zur Mitte des Oberschenkels. Er ist kräftig und solide gebaut. Der [Hundebox-Rechner](/calculators/crate-size/#breed=bergamasco-sheepdog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Bergamasker, Catahoula und Komondor
 

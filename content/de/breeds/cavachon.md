@@ -2,17 +2,17 @@ Der Cavachon ist eine Kreuzung aus Cavalier King Charles Spaniel und Bichon Fris
 
 ### Wie groß wird ein Cavachon?
 
-Die meisten Cavachons messen etwa 28–33 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 5,5–9 kg. Weil beide Elternrassen klein und recht ähnlich groß sind, schwanken Cavachons weniger als Doodle-Kreuzungen, die Welpen können sich aber trotzdem unterscheiden. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=cavachon) als Orientierung.
+Die meisten Cavachons messen etwa 28–33 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 5,5–9 kg. Weil beide Elternrassen klein und recht ähnlich groß sind, schwanken Cavachons weniger als Doodle-Kreuzungen, die Welpen können sich aber trotzdem unterscheiden. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=cavachon) als Orientierung.
 
 Neben einem [Cavapoo](/compare/cavachon-vs-cavapoo/) ist ein Cavachon im Schnitt meist etwas größer und ähnlich schwer. Ein [Cockapoo](/compare/cavachon-vs-cockapoo/) und ein [Zwerg-Schnoodle](/compare/cavachon-vs-schnoodle-miniature/) sind ähnlich groß.
 
 ### Was die Größe eines Cavachons im Alltag bedeutet
 
-Ein Cavachon passt in Wohnungen, kleine Häuser und kleine Autos. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=cavachon). Er mag tägliche Spaziergänge und Spiel, braucht aber nicht viel Bewegung und ist am liebsten in der Nähe seiner Menschen.
+Ein Cavachon passt in Wohnungen, kleine Häuser und kleine Autos. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=cavachon). Er mag tägliche Spaziergänge und Spiel, braucht aber nicht viel Bewegung und ist am liebsten in der Nähe seiner Menschen.
 
 ### Darf ein Cavachon in die Flugzeugkabine?
 
-Manchmal. Ein leichterer Cavachon in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Schwerere nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=cavachon).
+Manchmal. Ein leichterer Cavachon in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Schwerere nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=cavachon).
 
 ### Fellpflege
 

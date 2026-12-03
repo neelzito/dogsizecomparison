@@ -2,11 +2,11 @@ Der Border Terrier stammt aus den Hügeln an der Grenze zwischen England und Sch
 
 ### Was die Größe eines Border Terriers im Alltag bedeutet
 
-Der Standard des Kennel Club nennt Gewichte statt Größen: etwa 5,9–7 kg für Rüden und 5,1–6,4 kg für Hündinnen. Die meisten messen etwa 30–38 cm an der Schulter und reichen einem Erwachsenen bis knapp unter das Knie. Ein Border passt in Wohnung und Haus und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=border-terrier).
+Der Standard des Kennel Club nennt Gewichte statt Größen: etwa 5,9–7 kg für Rüden und 5,1–6,4 kg für Hündinnen. Die meisten messen etwa 30–38 cm an der Schulter und reichen einem Erwachsenen bis knapp unter das Knie. Ein Border passt in Wohnung und Haus und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=border-terrier).
 
 ### Darf ein Border Terrier in die Flugzeugkabine?
 
-Manchmal. Ein leichter Border in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, schwerere nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/?breed=border-terrier).
+Manchmal. Ein leichter Border in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, schwerere nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=border-terrier).
 
 ### Border, Parson Russell und Patterdale
 

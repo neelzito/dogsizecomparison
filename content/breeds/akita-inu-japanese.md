@@ -9,7 +9,7 @@ After the Second World War, Akitas taken to the US were bred towards a bigger, h
 
 ### What an Akita's size means at home
 
-A male Japanese Akita stands about 64–70 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 30–34 kg (65–75 lb). Females are about 57–64 cm and 25–30 kg. It needs space, a big boot and, because of its height and deep chest, a large crate: the [crate size calculator](/calculators/crate-size/?breed=akita-inu-japanese) suggests 54″ (137 cm) for an average male. Next to a [Shiba Inu](/compare/shiba-inu-vs-akita-inu-japanese/), its small cousin, an Akita is about 25 cm taller and three times as heavy.
+A male Japanese Akita stands about 64–70 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 30–34 kg (65–75 lb). Females are about 57–64 cm and 25–30 kg. It needs space, a big boot and, because of its height and deep chest, a large crate: the [crate size calculator](/calculators/crate-size/#breed=akita-inu-japanese) suggests 54″ (137 cm) for an average male. Next to a [Shiba Inu](/compare/shiba-inu-vs-akita-inu-japanese/), its small cousin, an Akita is about 25 cm taller and three times as heavy.
 
 ### Temperament
 

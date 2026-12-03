@@ -2,7 +2,7 @@ Der American Pit Bull Terrier entstand aus Kreuzungen von Bulldoggen und Terrier
 
 ### Was die Größe eines APBT im Alltag bedeutet
 
-Der UKC-Standard nennt typische Bereiche: Rüden etwa 46–53 cm Schulterhöhe, einem Erwachsenen also etwa bis zum Knie, und 16–27 kg; Hündinnen etwa 43–51 cm und 13,5–23 kg. Er ist muskulös, sportlich und für seine Größe sehr kräftig, braucht einen mittelgroßen bis großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=american-pit-bull-terrier). Leinenführigkeit von klein auf ist wichtig, denn ein kräftiger APBT kann stark ziehen.
+Der UKC-Standard nennt typische Bereiche: Rüden etwa 46–53 cm Schulterhöhe, einem Erwachsenen also etwa bis zum Knie, und 16–27 kg; Hündinnen etwa 43–51 cm und 13,5–23 kg. Er ist muskulös, sportlich und für seine Größe sehr kräftig, braucht einen mittelgroßen bis großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=american-pit-bull-terrier). Leinenführigkeit von klein auf ist wichtig, denn ein kräftiger APBT kann stark ziehen.
 
 ### APBT, American Staffordshire und Staffordshire Bullterrier
 

@@ -2,11 +2,11 @@ Der Zwergpinscher, auch „Min Pin“ genannt, wird oft als Mini-Dobermann bezei
 
 ### Was die Größe eines Zwergpinschers im Alltag bedeutet
 
-Der AKC-Standard verlangt 25,5–32 cm Schulterhöhe, einem Erwachsenen also etwa bis zur Mitte des Schienbeins. Zwergpinscher wiegen nur etwa 3,5–4,5 kg. Sie sind kompakt, muskulös und feingliedrig und bewegen sich mit einem typischen hochtretenden „Hackney“-Gang. Ein Zwergpinscher passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=miniature-pinscher).
+Der AKC-Standard verlangt 25,5–32 cm Schulterhöhe, einem Erwachsenen also etwa bis zur Mitte des Schienbeins. Zwergpinscher wiegen nur etwa 3,5–4,5 kg. Sie sind kompakt, muskulös und feingliedrig und bewegen sich mit einem typischen hochtretenden „Hackney“-Gang. Ein Zwergpinscher passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=miniature-pinscher).
 
 ### Fliegen mit einem Zwergpinscher
 
-Ein Zwergpinscher hat eine gute Größe für Reisen in der Kabine. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=miniature-pinscher).
+Ein Zwergpinscher hat eine gute Größe für Reisen in der Kabine. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=miniature-pinscher).
 
 ### Zwergpinscher, Dobermann und Chihuahua
 

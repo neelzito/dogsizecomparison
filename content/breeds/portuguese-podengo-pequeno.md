@@ -2,11 +2,11 @@ The Portuguese Podengo Pequeno is the smallest of the Portuguese warren hounds, 
 
 ### What a Pequeno's size means at home
 
-The AKC standard calls for 8–12 in (20.5–30.5 cm) at the shoulder and about 9–13 lb (4–6 kg). A Pequeno reaches around mid-shin on an adult. It's a little longer than tall, sturdy and agile. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=portuguese-podengo-pequeno).
+The AKC standard calls for 8–12 in (20.5–30.5 cm) at the shoulder and about 9–13 lb (4–6 kg). A Pequeno reaches around mid-shin on an adult. It's a little longer than tall, sturdy and agile. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=portuguese-podengo-pequeno).
 
 ### Flying with a Pequeno
 
-A Pequeno is a good size for cabin travel, staying under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/?breed=portuguese-podengo-pequeno).
+A Pequeno is a good size for cabin travel, staying under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=portuguese-podengo-pequeno).
 
 ### Pequeno vs Chihuahua, Miniature Dachshund and Lundehund
 

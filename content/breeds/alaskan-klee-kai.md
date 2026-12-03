@@ -8,11 +8,11 @@ The Klee Kai comes in three sizes, measured at the shoulder:
 - **Miniature:** over 13 in up to 15 in (33–38 cm)
 - **Standard:** over 15 in up to 17.5 in (38–44.5 cm)
 
-Weights range from about 2.7 to 11.5 kg (6–25 lb). A typical Klee Kai reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/?breed=alaskan-klee-kai) suggests a 30″ (76 cm) crate for an average dog, and a Toy may need a smaller one.
+Weights range from about 2.7 to 11.5 kg (6–25 lb). A typical Klee Kai reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=alaskan-klee-kai) suggests a 30″ (76 cm) crate for an average dog, and a Toy may need a smaller one.
 
 ### Can a Klee Kai fly in the cabin?
 
-Toy and small Miniature Klee Kai often can, staying within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Standards usually won't. Check with the [airline cabin check](/calculators/airline-cabin/?breed=alaskan-klee-kai).
+Toy and small Miniature Klee Kai often can, staying within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Standards usually won't. Check with the [airline cabin check](/calculators/airline-cabin/#breed=alaskan-klee-kai).
 
 ### Klee Kai vs Siberian Husky
 

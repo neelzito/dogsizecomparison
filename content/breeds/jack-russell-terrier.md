@@ -10,11 +10,11 @@ In everyday use, "Jack Russell" is often used for any small, mostly white workin
 
 ### What a Jack Russell's size means at home
 
-A Jack Russell stands around mid-shin on an adult and weighs about 5–6 kg (11–13 lb). It fits in a flat or small car and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=jack-russell-terrier). But don't let the size fool you: this is a high-energy working terrier that needs a lot of exercise and mental stimulation every day.
+A Jack Russell stands around mid-shin on an adult and weighs about 5–6 kg (11–13 lb). It fits in a flat or small car and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=jack-russell-terrier). But don't let the size fool you: this is a high-energy working terrier that needs a lot of exercise and mental stimulation every day.
 
 ### Flying with a Jack Russell
 
-A Jack Russell is one of the few active terrier breeds that usually fits the airline cabin. With a light carrier, it stays under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Check with the [airline cabin check](/calculators/airline-cabin/?breed=jack-russell-terrier).
+A Jack Russell is one of the few active terrier breeds that usually fits the airline cabin. With a light carrier, it stays under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=jack-russell-terrier).
 
 ### Living with a Jack Russell
 

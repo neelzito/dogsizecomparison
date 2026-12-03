@@ -2,7 +2,7 @@ The Border Collie comes from the hill country along the border between England a
 
 ### What a Border Collie's size means at home
 
-A Border Collie is a medium-sized dog: males stand about 48–56 cm at the shoulder, roughly an adult's knee, and both sexes weigh about 14–25 kg (30–55 lb). It is light and agile rather than heavy, built to run and turn all day on rough hills. Its size suits a medium-sized home, but its energy doesn't suit a small flat with no outdoor space. The [crate size calculator](/calculators/crate-size/?breed=border-collie) suggests a 42″ (107 cm) crate for an average adult. A Border Collie is too heavy for an airline cabin.
+A Border Collie is a medium-sized dog: males stand about 48–56 cm at the shoulder, roughly an adult's knee, and both sexes weigh about 14–25 kg (30–55 lb). It is light and agile rather than heavy, built to run and turn all day on rough hills. Its size suits a medium-sized home, but its energy doesn't suit a small flat with no outdoor space. The [crate size calculator](/calculators/crate-size/#breed=border-collie) suggests a 42″ (107 cm) crate for an average adult. A Border Collie is too heavy for an airline cabin.
 
 ### Working lines and show lines
 

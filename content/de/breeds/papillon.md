@@ -2,11 +2,11 @@ Der Papillon ist ein Zwergspaniel, dessen Name auf Französisch „Schmetterling
 
 ### Was die Größe eines Papillons im Alltag bedeutet
 
-Ein Papillon misst etwa 20–28 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 2,5–4,5 kg. Unter seinem seidigen Fell ist er feingliedrig und leicht. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=papillon). Wegen seiner geringen Größe kann er sich bei Stürzen von Möbeln oder vom Arm verletzen; bring Kindern also bei, sich zum Halten hinzusetzen.
+Ein Papillon misst etwa 20–28 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 2,5–4,5 kg. Unter seinem seidigen Fell ist er feingliedrig und leicht. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=papillon). Wegen seiner geringen Größe kann er sich bei Stürzen von Möbeln oder vom Arm verletzen; bring Kindern also bei, sich zum Halten hinzusetzen.
 
 ### Fliegen mit einem Papillon
 
-Ein Papillon hat die ideale Größe für die Kabine. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=papillon).
+Ein Papillon hat die ideale Größe für die Kabine. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=papillon).
 
 ### Papillon, Chihuahua und Japan-Chin
 

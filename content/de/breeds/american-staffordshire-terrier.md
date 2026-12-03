@@ -2,7 +2,7 @@ Der American Staffordshire Terrier („AmStaff“) hat dieselben Wurzeln wie der
 
 ### Was die Größe eines AmStaffs im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe für Rüden und 43–45,5 cm für Hündinnen. AmStaffs wiegen etwa 25–32 kg (Rüden) und 18–25 kg (Hündinnen). Für seine Größe ist er sehr muskulös: Er reicht einem Erwachsenen etwa bis zum Knie, ist aber schwer genug für die Klasse der großen Rassen auf dieser Website. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=american-staffordshire-terrier).
+Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe für Rüden und 43–45,5 cm für Hündinnen. AmStaffs wiegen etwa 25–32 kg (Rüden) und 18–25 kg (Hündinnen). Für seine Größe ist er sehr muskulös: Er reicht einem Erwachsenen etwa bis zum Knie, ist aber schwer genug für die Klasse der großen Rassen auf dieser Website. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=american-staffordshire-terrier).
 
 ### AmStaff, Pitbull und Staffordshire Bullterrier
 

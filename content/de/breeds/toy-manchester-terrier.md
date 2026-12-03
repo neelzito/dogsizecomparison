@@ -2,7 +2,7 @@ Der Toy Manchester Terrier ist die kleine Varietät des [Manchester Terriers](/b
 
 ### Schlanker Kleinhund
 
-Mit **25,5–30,5 cm** Schulterhöhe und bis zu **5,4 kg** – typischerweise **2,7–5,4 kg** – ist der Toy Manchester Terrier feinknochig und sportlich statt rundlich oder plüschig. Die meisten Hunde bleiben samt Tasche unter der 8-kg-Grenze für die Flugzeugkabine. Meist genügt eine XS- oder S-Box; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=toy-manchester-terrier).
+Mit **25,5–30,5 cm** Schulterhöhe und bis zu **5,4 kg** – typischerweise **2,7–5,4 kg** – ist der Toy Manchester Terrier feinknochig und sportlich statt rundlich oder plüschig. Die meisten Hunde bleiben samt Tasche unter der 8-kg-Grenze für die Flugzeugkabine. Meist genügt eine XS- oder S-Box; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=toy-manchester-terrier).
 
 ### Fell, Energie und Alltag
 

@@ -2,7 +2,7 @@ Der Irische Wolfshund ist die größte Hunderasse auf dieser Website. Riesige Ja
 
 ### Was die Größe eines Wolfshunds im Alltag bedeutet
 
-Der AKC-Standard nennt Mindestmaße von 81 cm und 54,5 kg für Rüden sowie 76 cm und 47,5 kg für Hündinnen und verlangt große Statur. Die meisten Rüden messen etwa 81–90 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Hüfte, und ihr Kopf ist mühelos auf Höhe der Küchenarbeitsplatte. Auf den Hinterbeinen ist ein Wolfshund größer als die meisten Menschen. Für normale Boxen ist ein durchschnittlicher Rüde zu groß, wie der [Hundebox-Rechner](/calculators/crate-size/?breed=irish-wolfhound) zeigt; er braucht eine extragroße Riesenbox oder eine Sonderanfertigung. Außerdem braucht er ein Auto in Transportergröße und viel Bodenfläche. Eine wedelnde Wolfshund-Rute räumt Couchtische ab.
+Der AKC-Standard nennt Mindestmaße von 81 cm und 54,5 kg für Rüden sowie 76 cm und 47,5 kg für Hündinnen und verlangt große Statur. Die meisten Rüden messen etwa 81–90 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Hüfte, und ihr Kopf ist mühelos auf Höhe der Küchenarbeitsplatte. Auf den Hinterbeinen ist ein Wolfshund größer als die meisten Menschen. Für normale Boxen ist ein durchschnittlicher Rüde zu groß, wie der [Hundebox-Rechner](/calculators/crate-size/#breed=irish-wolfhound) zeigt; er braucht eine extragroße Riesenbox oder eine Sonderanfertigung. Außerdem braucht er ein Auto in Transportergröße und viel Bodenfläche. Eine wedelnde Wolfshund-Rute räumt Couchtische ab.
 
 ### Wolfshund, Deutsche Dogge und Deerhound
 

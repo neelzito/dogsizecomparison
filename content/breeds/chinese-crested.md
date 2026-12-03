@@ -11,7 +11,7 @@ The hairless gene is dominant, and puppies inheriting two copies don't survive. 
 
 ### What a Chinese Crested's size means at home
 
-The AKC standard calls for 11–13 in (28–33 cm) at the shoulder. Most Cresteds weigh about 3.5–5.5 kg (8–12 lb). A Crested reaches around mid-shin on an adult. It's fine-boned and light, and it suits any home. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=chinese-crested). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=chinese-crested).
+The AKC standard calls for 11–13 in (28–33 cm) at the shoulder. Most Cresteds weigh about 3.5–5.5 kg (8–12 lb). A Crested reaches around mid-shin on an adult. It's fine-boned and light, and it suits any home. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chinese-crested). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=chinese-crested).
 
 ### Crested vs Italian Greyhound and Min Pin
 

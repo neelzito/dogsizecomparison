@@ -2,7 +2,7 @@ Der King Charles Spaniel heißt in den USA English Toy Spaniel. Er stammt von de
 
 ### Was die Größe eines King Charles Spaniels im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 3,5–6,5 kg. King Charles Spaniels messen etwa 23–25,5 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins. Sie sind kompakt und gedrungen. Sie passen in jedes Zuhause und brauchen meist eine Box von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=english-toy-spaniel). Unter die Gewichtsgrenze für die Kabine passen sie; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=english-toy-spaniel).
+Der AKC-Standard verlangt etwa 3,5–6,5 kg. King Charles Spaniels messen etwa 23–25,5 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins. Sie sind kompakt und gedrungen. Sie passen in jedes Zuhause und brauchen meist eine Box von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=english-toy-spaniel). Unter die Gewichtsgrenze für die Kabine passen sie; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=english-toy-spaniel).
 
 ### King Charles Spaniel und Cavalier
 

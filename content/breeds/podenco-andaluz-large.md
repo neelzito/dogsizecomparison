@@ -2,7 +2,7 @@ The large Podenco Andaluz (*Podenco Andaluz grande*) is the biggest of the three
 
 ### What a large Podenco's size means at home
 
-The RSCE standard (No. 401) calls for 54–64 cm at the shoulder for males and 53–61 cm for females, and about 27 kg ± 6 kg. A large Podenco reaches roughly an adult's mid-thigh. It's strong, athletic and a great jumper, so garden fences need to be high, ideally 1.8 m (6 ft) or more. The [crate size calculator](/calculators/crate-size/?breed=podenco-andaluz-large) suggests a 48″ (122 cm) crate for an average male.
+The RSCE standard (No. 401) calls for 54–64 cm at the shoulder for males and 53–61 cm for females, and about 27 kg ± 6 kg. A large Podenco reaches roughly an adult's mid-thigh. It's strong, athletic and a great jumper, so garden fences need to be high, ideally 1.8 m (6 ft) or more. The [crate size calculator](/calculators/crate-size/#breed=podenco-andaluz-large) suggests a 48″ (122 cm) crate for an average male.
 
 ### Large Podenco vs Ibizan Hound and Podenco Valenciano
 

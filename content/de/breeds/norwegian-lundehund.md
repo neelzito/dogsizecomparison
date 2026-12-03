@@ -2,7 +2,7 @@ Der Norwegische Lundehund gehört zu den ungewöhnlichsten Hunderassen der Welt.
 
 ### Was die Größe eines Lundehunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 33–38 cm Schulterhöhe für Rüden und 30,5–35,5 cm für Hündinnen, bei etwa 6,5–8 kg für Rüden und 5,5–7 kg für Hündinnen. Einem Erwachsenen reicht ein Lundehund bis knapp unter das Knie. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=norwegian-lundehund). Ein leichter Lundehund passt womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=norwegian-lundehund).
+Der AKC-Standard verlangt 33–38 cm Schulterhöhe für Rüden und 30,5–35,5 cm für Hündinnen, bei etwa 6,5–8 kg für Rüden und 5,5–7 kg für Hündinnen. Einem Erwachsenen reicht ein Lundehund bis knapp unter das Knie. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=norwegian-lundehund). Ein leichter Lundehund passt womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=norwegian-lundehund).
 
 ### Lundehund, Beagle und Podengo Português (klein)
 

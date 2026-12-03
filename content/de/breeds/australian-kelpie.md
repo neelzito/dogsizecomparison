@@ -6,7 +6,7 @@ In Australien gibt es zwei Linien. Der **Working Kelpie** wird nur auf Leistung 
 
 ### Was die Größe eines Kelpies im Alltag bedeutet
 
-Der Rassestandard nennt etwa 43–51 cm Schulterhöhe, einem Erwachsenen also etwa bis zum Knie, und etwa 16–22,5 kg. Ein Kelpie ist schlank, wendig und sehr fit. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=australian-kelpie). Für die Flugzeugkabine ist er zu schwer.
+Der Rassestandard nennt etwa 43–51 cm Schulterhöhe, einem Erwachsenen also etwa bis zum Knie, und etwa 16–22,5 kg. Ein Kelpie ist schlank, wendig und sehr fit. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=australian-kelpie). Für die Flugzeugkabine ist er zu schwer.
 
 ### Kelpie und Australian Cattle Dog
 

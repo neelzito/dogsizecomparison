@@ -2,7 +2,7 @@ Der Tschechoslowakische Wolfhund begann als militärisches Experiment. 1955 kreu
 
 ### Was die Größe eines Tschechoslowakischen Wolfhunds im Alltag bedeutet
 
-Der FCI-Standard nennt Mindestmaße: mindestens 65 cm für Rüden und 60 cm für Hündinnen, bei Mindestgewichten von 26 und 20 kg. Die meisten Rüden messen etwa 65–75 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich, für seine Größe leichter, als er aussieht. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=czechoslovakian-wolfdog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der FCI-Standard nennt Mindestmaße: mindestens 65 cm für Rüden und 60 cm für Hündinnen, bei Mindestgewichten von 26 und 20 kg. Die meisten Rüden messen etwa 65–75 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich, für seine Größe leichter, als er aussieht. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=czechoslovakian-wolfdog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Wolfhund, Malinois und Deutscher Schäferhund
 

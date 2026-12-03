@@ -2,7 +2,7 @@ Der Bobtail (Old English Sheepdog) entstand im 18. und 19. Jahrhundert im Westen
 
 ### Was die Größe eines Bobtails im Alltag bedeutet
 
-Der AKC-Standard nennt Mindestgrößen: ab 56 cm für Rüden und ab 53,5 cm für Hündinnen. Die meisten wiegen etwa 27–45,5 kg. Einem Erwachsenen reicht ein Bobtail etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er ist ein großer, schwerknochiger Hund mit typisch wiegendem, bärenhaftem Gang. Er braucht einen großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=old-english-sheepdog).
+Der AKC-Standard nennt Mindestgrößen: ab 56 cm für Rüden und ab 53,5 cm für Hündinnen. Die meisten wiegen etwa 27–45,5 kg. Einem Erwachsenen reicht ein Bobtail etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er ist ein großer, schwerknochiger Hund mit typisch wiegendem, bärenhaftem Gang. Er braucht einen großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=old-english-sheepdog).
 
 ### Bobtail, Bearded Collie und Sheepadoodle
 

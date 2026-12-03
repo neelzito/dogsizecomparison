@@ -2,7 +2,7 @@ Der Basset Fauve de Bretagne ist ein kleiner französischer Laufhund aus der Bre
 
 ### Was die Größe eines Basset Fauve im Alltag bedeutet
 
-Der Rassestandard verlangt etwa 32–38 cm Schulterhöhe, und Basset Fauves wiegen etwa 10,5–17,5 kg. Einem Erwachsenen reicht er bis knapp unter das Knie. Wegen seines langen Körpers empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=basset-fauve-de-bretagne) für einen durchschnittlichen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der Rassestandard verlangt etwa 32–38 cm Schulterhöhe, und Basset Fauves wiegen etwa 10,5–17,5 kg. Einem Erwachsenen reicht er bis knapp unter das Knie. Wegen seines langen Körpers empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=basset-fauve-de-bretagne) für einen durchschnittlichen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Basset Fauve, Beagle und PBGV
 

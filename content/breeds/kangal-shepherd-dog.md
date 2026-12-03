@@ -2,7 +2,7 @@ The Kangal Shepherd Dog is the national dog of Turkey, named after the town of K
 
 ### What a Kangal's size means at home
 
-The FCI standard calls for 72–78 cm at the shoulder and about 48–60 kg for males, and 65–73 cm and about 40–50 kg for females. A Kangal reaches roughly an adult's mid-thigh. It's tall, powerful and athletic, heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/?breed=kangal-shepherd-dog)) and a large, securely fenced property.
+The FCI standard calls for 72–78 cm at the shoulder and about 48–60 kg for males, and 65–73 cm and about 40–50 kg for females. A Kangal reaches roughly an adult's mid-thigh. It's tall, powerful and athletic, heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=kangal-shepherd-dog)) and a large, securely fenced property.
 
 ### Kangal vs Anatolian Shepherd and Great Pyrenees
 

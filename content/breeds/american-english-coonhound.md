@@ -2,7 +2,7 @@ The American English Coonhound (often called the Redtick Coonhound for its class
 
 ### Tall, lean scent hound
 
-Males stand **61–66 cm (24–26 in)** at the shoulder and females **58.5–63.5 cm (23–25 in)**, with both sexes typically weighing **20.4–29.5 kg (45–65 lb)**. That makes it slightly lighter and racier than a [Bloodhound](/breeds/bloodhound/) or [Black and Tan Coonhound](/breeds/black-and-tan-coonhound/) of similar height. Most adults need a 42″ (XL) crate; see the [crate size calculator](/calculators/crate-size/?breed=american-english-coonhound).
+Males stand **61–66 cm (24–26 in)** at the shoulder and females **58.5–63.5 cm (23–25 in)**, with both sexes typically weighing **20.4–29.5 kg (45–65 lb)**. That makes it slightly lighter and racier than a [Bloodhound](/breeds/bloodhound/) or [Black and Tan Coonhound](/breeds/black-and-tan-coonhound/) of similar height. Most adults need a 42″ (XL) crate; see the [crate size calculator](/calculators/crate-size/#breed=american-english-coonhound).
 
 ### High stamina and a loud bay
 

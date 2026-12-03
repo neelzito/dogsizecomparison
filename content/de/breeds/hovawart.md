@@ -2,7 +2,7 @@ Der Hovawart ist eine deutsche Wachhunderasse, deren Name aus dem Mittelhochdeut
 
 ### Was die Größe eines Hovawarts im Alltag bedeutet
 
-Der FCI-Standard verlangt 63–70 cm Schulterhöhe für Rüden und 58–65 cm für Hündinnen. Die Werte auf dieser Seite, etwa 58,5–71 cm und 29,5–41 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Hovawart etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=hovawart).
+Der FCI-Standard verlangt 63–70 cm Schulterhöhe für Rüden und 58–65 cm für Hündinnen. Die Werte auf dieser Seite, etwa 58,5–71 cm und 29,5–41 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Hovawart etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=hovawart).
 
 ### Hovawart, Riesenschnauzer, Dobermann und Malamute
 

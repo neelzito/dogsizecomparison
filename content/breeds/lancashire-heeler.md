@@ -2,7 +2,7 @@ The Lancashire Heeler is a small cattle dog from the Ormskirk area of Lancashire
 
 ### What a Lancashire Heeler's size means at home
 
-The AKC standard calls for 10–12 in (25.5–30.5 cm) at the shoulder, and Heelers weigh about 4–7.5 kg (9–17 lb). A Heeler reaches around mid-shin on an adult. Because of its long body, it usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=lancashire-heeler). A light Heeler may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=lancashire-heeler).
+The AKC standard calls for 10–12 in (25.5–30.5 cm) at the shoulder, and Heelers weigh about 4–7.5 kg (9–17 lb). A Heeler reaches around mid-shin on an adult. Because of its long body, it usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lancashire-heeler). A light Heeler may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=lancashire-heeler).
 
 ### Lancashire Heeler vs Pembroke Corgi
 

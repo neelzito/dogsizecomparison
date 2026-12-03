@@ -2,7 +2,7 @@ Der Sloughi ist ein uralter Windhund aus Nordafrika, vor allem aus Marokko, Alge
 
 ### Was die Größe eines Sloughis im Alltag bedeutet
 
-Der AKC-Standard verlangt 66–73,5 cm Schulterhöhe für Rüden und 61–68,5 cm für Hündinnen. Sloughis wiegen etwa 18–29,5 kg. Einem Erwachsenen reicht ein Sloughi etwa bis zur Mitte des Oberschenkels. Für seine Größe ist er sehr schlank, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=sloughi) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 66–73,5 cm Schulterhöhe für Rüden und 61–68,5 cm für Hündinnen. Sloughis wiegen etwa 18–29,5 kg. Einem Erwachsenen reicht ein Sloughi etwa bis zur Mitte des Oberschenkels. Für seine Größe ist er sehr schlank, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=sloughi) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Sloughi, Saluki und Afghanischer Windhund
 

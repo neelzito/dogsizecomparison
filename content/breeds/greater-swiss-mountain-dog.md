@@ -2,7 +2,7 @@ The Greater Swiss Mountain Dog (*Grosser Schweizer Sennenhund*) is the largest a
 
 ### What a Swissy's size means at home
 
-The AKC standard calls for 25.5–28.5 in (65–72.5 cm) at the shoulder for males and 23.5–27 in (60–68.5 cm) for females. Swissies weigh about 52–63.5 kg (115–140 lb) for males and 38.5–50 kg (85–110 lb) for females. A Swissy reaches roughly an adult's mid-thigh. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle and, because of its height and bulk, the [crate size calculator](/calculators/crate-size/?breed=greater-swiss-mountain-dog) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 25.5–28.5 in (65–72.5 cm) at the shoulder for males and 23.5–27 in (60–68.5 cm) for females. Swissies weigh about 52–63.5 kg (115–140 lb) for males and 38.5–50 kg (85–110 lb) for females. A Swissy reaches roughly an adult's mid-thigh. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle and, because of its height and bulk, the [crate size calculator](/calculators/crate-size/#breed=greater-swiss-mountain-dog) suggests a 54″ (137 cm) crate for an average male.
 
 ### Swissy vs Bernese and Bullmastiff
 

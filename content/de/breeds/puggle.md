@@ -2,11 +2,11 @@ Der Puggle ist eine Kreuzung aus Mops und Beagle. Züchter in den USA begannen i
 
 ### Wie groß wird ein Puggle?
 
-Die meisten Puggles messen etwa 25–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 6,5–13,5 kg. Neben einem [Pomsky](/compare/pomsky-vs-puggle/) ist ein Puggle etwa gleich groß und etwas leichter. Nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=puggle) als grobe Orientierung.
+Die meisten Puggles messen etwa 25–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 6,5–13,5 kg. Neben einem [Pomsky](/compare/pomsky-vs-puggle/) ist ein Puggle etwa gleich groß und etwas leichter. Nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=puggle) als grobe Orientierung.
 
 ### Was die Größe eines Puggles im Alltag bedeutet
 
-Ein Puggle passt in Wohnungen und Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=puggle). Leichtere Puggles passen womöglich unter eine 8-kg-Kabinengrenze, viele aber nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=puggle).
+Ein Puggle passt in Wohnungen und Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=puggle). Leichtere Puggles passen womöglich unter eine 8-kg-Kabinengrenze, viele aber nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=puggle).
 
 ### Wesen und Bewegung
 

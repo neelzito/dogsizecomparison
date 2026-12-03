@@ -2,7 +2,7 @@ The Korean Jindo comes from Jindo Island off the south-west coast of South Korea
 
 ### What a Jindo's size means at home
 
-The breed standard calls for 19.5–22 in (49.5–56 cm) at the shoulder for males and 18–20.5 in (45.5–52 cm) for females. Jindos weigh about 18–22.5 kg (40–50 lb) for males and 13.5–18 kg (30–40 lb) for females. A Jindo reaches roughly an adult's knee. It's a medium-sized, athletic spitz. The [crate size calculator](/calculators/crate-size/?breed=korean-jindo) suggests a 42″ (107 cm) crate for an average male.
+The breed standard calls for 19.5–22 in (49.5–56 cm) at the shoulder for males and 18–20.5 in (45.5–52 cm) for females. Jindos weigh about 18–22.5 kg (40–50 lb) for males and 13.5–18 kg (30–40 lb) for females. A Jindo reaches roughly an adult's knee. It's a medium-sized, athletic spitz. The [crate size calculator](/calculators/crate-size/#breed=korean-jindo) suggests a 42″ (107 cm) crate for an average male.
 
 ### Jindo vs Shiba and Standard Schnauzer
 

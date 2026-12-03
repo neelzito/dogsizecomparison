@@ -2,7 +2,7 @@ The Portuguese Podengo Médio is the medium size of the Portuguese warren hound,
 
 ### What a Podengo Médio's size means at home
 
-The FCI standard calls for 40–54 cm at the shoulder and 16–20 kg. A Médio reaches roughly an adult's knee. The [crate size calculator](/calculators/crate-size/?breed=portuguese-podengo-medium) suggests a 42″ (107 cm) crate for an average dog. It's too heavy for an airline cabin.
+The FCI standard calls for 40–54 cm at the shoulder and 16–20 kg. A Médio reaches roughly an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=portuguese-podengo-medium) suggests a 42″ (107 cm) crate for an average dog. It's too heavy for an airline cabin.
 
 ### Podengo Médio vs Podenco Andaluz, Orito and Basenji
 

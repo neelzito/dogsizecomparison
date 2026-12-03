@@ -2,7 +2,7 @@ The Irish Red and White Setter is the older of the two Irish setters. In the 18t
 
 ### What a Red and White Setter's size means at home
 
-The AKC standard calls for about 24.5–26 in (62–66 cm) at the shoulder for males and 22.5–24 in (57–61 cm) for females. The figures on this page show about 19–27 kg (42–60 lb) for males and 16–22.5 kg for females. A Red and White Setter reaches roughly an adult's mid-thigh. It's lean and athletic, so its weight puts it in the medium size class on this site. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=irish-red-and-white-setter).
+The AKC standard calls for about 24.5–26 in (62–66 cm) at the shoulder for males and 22.5–24 in (57–61 cm) for females. The figures on this page show about 19–27 kg (42–60 lb) for males and 16–22.5 kg for females. A Red and White Setter reaches roughly an adult's mid-thigh. It's lean and athletic, so its weight puts it in the medium size class on this site. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=irish-red-and-white-setter).
 
 ### Red and White vs Irish Setter
 

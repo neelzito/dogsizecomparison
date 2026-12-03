@@ -2,7 +2,7 @@ Trotz seines Namens wurde der Australian Shepherd in den USA entwickelt. Seine V
 
 ### Was die Größe eines Aussies im Alltag bedeutet
 
-Ein Australian-Shepherd-Rüde misst etwa 51–58 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt 22–30 kg. Hündinnen sind kleiner und leichter, mit etwa 46–53 cm und 18–25 kg. Er ist ein mittelgroßer, gut bemuskelter Hund, etwas länger als hoch. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=australian-shepherd). Für die Flugzeugkabine ist er zu schwer.
+Ein Australian-Shepherd-Rüde misst etwa 51–58 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt 22–30 kg. Hündinnen sind kleiner und leichter, mit etwa 46–53 cm und 18–25 kg. Er ist ein mittelgroßer, gut bemuskelter Hund, etwas länger als hoch. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=australian-shepherd). Für die Flugzeugkabine ist er zu schwer.
 
 ### Aussie und Miniature American Shepherd
 

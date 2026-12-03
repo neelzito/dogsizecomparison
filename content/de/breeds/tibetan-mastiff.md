@@ -2,7 +2,7 @@ Der Tibet-Mastiff (Do Khyi) ist eine uralte Wachhunderasse aus dem Himalaya. Jah
 
 ### Was die Größe eines Tibet-Mastiffs im Alltag bedeutet
 
-Der AKC-Standard nennt Mindestgrößen von 66 cm für Rüden und 61 cm für Hündinnen. Die meisten Rüden messen etwa 66–76 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegen etwa 41–68 kg. Hündinnen wiegen etwa 32–54,5 kg. Die riesige Mähne lässt ihn noch größer wirken, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, einen sicheren Garten und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=tibetan-mastiff).
+Der AKC-Standard nennt Mindestgrößen von 66 cm für Rüden und 61 cm für Hündinnen. Die meisten Rüden messen etwa 66–76 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegen etwa 41–68 kg. Hündinnen wiegen etwa 32–54,5 kg. Die riesige Mähne lässt ihn noch größer wirken, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, einen sicheren Garten und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=tibetan-mastiff).
 
 ### Tibet-Mastiff, Kaukasischer Owtscharka und Estrela-Berghund
 

@@ -2,7 +2,7 @@ The Tibetan Mastiff is an ancient guardian breed from the Himalayas. For centuri
 
 ### What a Tibetan Mastiff's size means at home
 
-The AKC standard sets minimum heights of 26 in (66 cm) for males and 24 in (61 cm) for females. Most males stand about 66–76 cm at the shoulder, roughly an adult's mid-thigh, and weigh about 41–68 kg (90–150 lb). Females weigh about 32–54.5 kg (70–120 lb). The huge mane makes it look even bigger, and its weight puts it in the giant size class on this site. It needs a large vehicle, a secure garden and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=tibetan-mastiff).
+The AKC standard sets minimum heights of 26 in (66 cm) for males and 24 in (61 cm) for females. Most males stand about 66–76 cm at the shoulder, roughly an adult's mid-thigh, and weigh about 41–68 kg (90–150 lb). Females weigh about 32–54.5 kg (70–120 lb). The huge mane makes it look even bigger, and its weight puts it in the giant size class on this site. It needs a large vehicle, a secure garden and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tibetan-mastiff).
 
 ### Tibetan Mastiff vs Caucasian Shepherd and Estrela
 

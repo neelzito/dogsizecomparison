@@ -2,7 +2,7 @@ Die Englische Bulldogge (auch British Bulldog genannt) hat eine dunkle Vergangen
 
 ### Was die Größe einer Englischen Bulldogge im Alltag bedeutet
 
-Eine Englische Bulldogge misst nur etwa 36–38 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, doch Rüden wiegen etwa 23 kg und Hündinnen 18 kg. Damit gehört sie gemessen an ihrer Größe zu den schwersten Rassen. Sie ist breit und niedrig, mit breiter Brust und kurzen, kräftigen Beinen. Eine Bulldogge ist in einer Wohnung zufrieden und braucht keine langen Spaziergänge. Sie braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bulldog-english). Sie ins Auto zu heben ist echte Arbeit, eine Rampe hilft.
+Eine Englische Bulldogge misst nur etwa 36–38 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, doch Rüden wiegen etwa 23 kg und Hündinnen 18 kg. Damit gehört sie gemessen an ihrer Größe zu den schwersten Rassen. Sie ist breit und niedrig, mit breiter Brust und kurzen, kräftigen Beinen. Eine Bulldogge ist in einer Wohnung zufrieden und braucht keine langen Spaziergänge. Sie braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bulldog-english). Sie ins Auto zu heben ist echte Arbeit, eine Rampe hilft.
 
 ### Englische und Französische Bulldogge
 

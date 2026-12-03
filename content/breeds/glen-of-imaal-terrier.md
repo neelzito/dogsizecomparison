@@ -2,7 +2,7 @@ The Glen of Imaal Terrier comes from the remote Glen of Imaal in County Wicklow,
 
 ### What a Glen's size means at home
 
-The AKC standard calls for 12.5–14 in (32–35.5 cm) at the shoulder and about 35 lb (16 kg) for males, with females a little lighter. A Glen reaches just below an adult's knee, but it's very heavy for its height, which puts it in the medium size class on this site. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=glen-of-imaal-terrier). It's too heavy for an airline cabin.
+The AKC standard calls for 12.5–14 in (32–35.5 cm) at the shoulder and about 35 lb (16 kg) for males, with females a little lighter. A Glen reaches just below an adult's knee, but it's very heavy for its height, which puts it in the medium size class on this site. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=glen-of-imaal-terrier). It's too heavy for an airline cabin.
 
 ### Glen vs Staffordshire Bull Terrier
 

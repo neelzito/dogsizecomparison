@@ -2,7 +2,7 @@ Der Airedale Terrier ist der größte Terrier und wird oft „König der Terrier
 
 ### Was die Größe eines Airedales im Alltag bedeutet
 
-Der AKC-Standard verlangt für Rüden etwa 58,5 cm Schulterhöhe, Hündinnen sind etwas kleiner. Einem Erwachsenen reicht ein Airedale etwa bis zur Mitte des Oberschenkels, und er wiegt etwa 22,5–32 kg. Er ist quadratisch, muskulös und sportlich gebaut. Er braucht einen großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=airedale-terrier).
+Der AKC-Standard verlangt für Rüden etwa 58,5 cm Schulterhöhe, Hündinnen sind etwas kleiner. Einem Erwachsenen reicht ein Airedale etwa bis zur Mitte des Oberschenkels, und er wiegt etwa 22,5–32 kg. Er ist quadratisch, muskulös und sportlich gebaut. Er braucht einen großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=airedale-terrier).
 
 ### Airedale und Bullterrier
 

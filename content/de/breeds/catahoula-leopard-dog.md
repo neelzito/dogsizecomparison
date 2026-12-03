@@ -2,7 +2,7 @@ Der Catahoula Leopard Dog ist nach dem Catahoula Parish in Louisiana benannt, wo
 
 ### Was die Größe eines Catahoulas im Alltag bedeutet
 
-Catahoulas messen meist etwa 56–61 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegen etwa 22,5–43 kg. Ihre Größe schwankt stark, weil sie auf Arbeitsleistung statt auf Aussehen gezüchtet wurden. Ein Catahoula ist muskulös und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/?breed=catahoula-leopard-dog) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
+Catahoulas messen meist etwa 56–61 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegen etwa 22,5–43 kg. Ihre Größe schwankt stark, weil sie auf Arbeitsleistung statt auf Aussehen gezüchtet wurden. Ein Catahoula ist muskulös und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/#breed=catahoula-leopard-dog) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Catahoula, Bobtail und Bergamasker
 

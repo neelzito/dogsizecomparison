@@ -2,7 +2,7 @@ The Swedish Vallhund is an ancient Swedish cattle dog, often called the "Viking 
 
 ### What a Vallhund's size means at home
 
-The AKC standard calls for 12.5–13.5 in (32–34.5 cm) at the shoulder for males and 11.5–12.5 in (29–32 cm) for females, and Vallhunds weigh about 9–16 kg (20–35 lb). A Vallhund reaches just below an adult's knee. Because of its long body, it usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=swedish-vallhund). It's too heavy for an airline cabin.
+The AKC standard calls for 12.5–13.5 in (32–34.5 cm) at the shoulder for males and 11.5–12.5 in (29–32 cm) for females, and Vallhunds weigh about 9–16 kg (20–35 lb). A Vallhund reaches just below an adult's knee. Because of its long body, it usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=swedish-vallhund). It's too heavy for an airline cabin.
 
 ### Vallhund vs Pembroke Corgi
 

@@ -2,7 +2,7 @@ The Treeing Walker Coonhound descends from the Walker foxhounds developed in Ken
 
 ### What a Treeing Walker's size means at home
 
-The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 20–25 in (51–63.5 cm) for females. Treeing Walkers typically weigh about 22.5–32 kg (50–70 lb). A Treeing Walker reaches roughly an adult's mid-thigh. It's lean and fast. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=treeing-walker-coonhound).
+The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 20–25 in (51–63.5 cm) for females. Treeing Walkers typically weigh about 22.5–32 kg (50–70 lb). A Treeing Walker reaches roughly an adult's mid-thigh. It's lean and fast. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=treeing-walker-coonhound).
 
 ### Treeing Walker vs Bluetick and Redbone
 

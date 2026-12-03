@@ -2,7 +2,7 @@ Der große Podenco Andaluz (*Podenco Andaluz grande*) ist die größte der drei 
 
 ### Was die Größe eines großen Podencos im Alltag bedeutet
 
-Der RSCE-Standard (Nr. 401) verlangt 54–64 cm Schulterhöhe für Rüden und 53–61 cm für Hündinnen bei etwa 27 kg ± 6 kg. Einem Erwachsenen reicht ein großer Podenco etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und ein hervorragender Springer, Gartenzäune müssen also hoch sein, am besten 1,8 m oder mehr. Der [Hundebox-Rechner](/calculators/crate-size/?breed=podenco-andaluz-large) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Der RSCE-Standard (Nr. 401) verlangt 54–64 cm Schulterhöhe für Rüden und 53–61 cm für Hündinnen bei etwa 27 kg ± 6 kg. Einem Erwachsenen reicht ein großer Podenco etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und ein hervorragender Springer, Gartenzäune müssen also hoch sein, am besten 1,8 m oder mehr. Der [Hundebox-Rechner](/calculators/crate-size/#breed=podenco-andaluz-large) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
 
 ### Großer Podenco, Podenco Ibicenco und Podenco Valenciano
 

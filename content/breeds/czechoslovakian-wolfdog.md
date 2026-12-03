@@ -2,7 +2,7 @@ The Czechoslovakian Wolfdog began as a military experiment. In 1955 the Czechosl
 
 ### What a Czechoslovakian Wolfdog's size means at home
 
-The FCI standard sets minimum heights: at least 65 cm for males and 60 cm for females, with minimum weights of 26 kg and 20 kg. Most males stand about 65–75 cm at the shoulder, roughly an adult's mid-thigh. It's lean, long-legged and athletic, lighter than it looks for its height. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=czechoslovakian-wolfdog) suggests a 54″ (137 cm) crate for an average male.
+The FCI standard sets minimum heights: at least 65 cm for males and 60 cm for females, with minimum weights of 26 kg and 20 kg. Most males stand about 65–75 cm at the shoulder, roughly an adult's mid-thigh. It's lean, long-legged and athletic, lighter than it looks for its height. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=czechoslovakian-wolfdog) suggests a 54″ (137 cm) crate for an average male.
 
 ### Wolfdog vs Malinois and German Shepherd
 

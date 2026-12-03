@@ -2,7 +2,7 @@ Der Irish Red and White Setter ist der ältere der beiden irischen Setter. Im 18
 
 ### Was die Größe eines Irish Red and White Setters im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 62–66 cm Schulterhöhe für Rüden und 57–61 cm für Hündinnen. Die Werte auf dieser Seite zeigen etwa 19–27 kg für Rüden und 16–22,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank und sportlich, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=irish-red-and-white-setter).
+Der AKC-Standard verlangt etwa 62–66 cm Schulterhöhe für Rüden und 57–61 cm für Hündinnen. Die Werte auf dieser Seite zeigen etwa 19–27 kg für Rüden und 16–22,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank und sportlich, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=irish-red-and-white-setter).
 
 ### Rot-Weißer und Irish Red Setter
 

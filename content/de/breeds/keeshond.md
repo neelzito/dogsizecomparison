@@ -2,7 +2,7 @@ Der Wolfsspitz, international oft Keeshond genannt, war im 17. und 18. Jahrhunde
 
 ### Was die Größe eines Wolfsspitzes im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 43 cm für Hündinnen. Wolfsspitze wiegen etwa 16–20,5 kg. Einem Erwachsenen reicht ein Wolfsspitz etwa bis zum Knie, und sein dichtes Fell lässt ihn viel größer wirken, als er ist. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=keeshond). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 43 cm für Hündinnen. Wolfsspitze wiegen etwa 16–20,5 kg. Einem Erwachsenen reicht ein Wolfsspitz etwa bis zum Knie, und sein dichtes Fell lässt ihn viel größer wirken, als er ist. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=keeshond). Für die Flugzeugkabine ist er zu schwer.
 
 ### Keeshond oder Wolfsspitz?
 

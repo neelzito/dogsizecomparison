@@ -2,7 +2,7 @@ Der Pumi ist ein ungarischer Hütehund, entstanden im 17. und 18. Jahrhundert au
 
 ### Was die Größe eines Pumis im Alltag bedeutet
 
-Der AKC-Standard verlangt 40,5–47 cm Schulterhöhe für Rüden und 38–44,5 cm für Hündinnen, bei etwa 12–13 kg für Rüden und 10–11 kg für Hündinnen. Einem Erwachsenen reicht ein Pumi bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=pumi). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 40,5–47 cm Schulterhöhe für Rüden und 38–44,5 cm für Hündinnen, bei etwa 12–13 kg für Rüden und 10–11 kg für Hündinnen. Einem Erwachsenen reicht ein Pumi bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pumi). Für die Flugzeugkabine ist er zu schwer.
 
 ### Pumi, Mudi, Puli und Islandhund
 

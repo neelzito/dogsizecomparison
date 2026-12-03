@@ -2,7 +2,7 @@ Der Puli ist ein ungarischer Hütehund mit über tausendjähriger Geschichte. Se
 
 ### Was die Größe eines Pulis im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 43 cm Schulterhöhe für Rüden und 40,5 cm für Hündinnen bei etwa 11,5–16 kg. Einem Erwachsenen reicht ein Puli bis knapp unter das Knie, und sein Fell lässt ihn größer und runder wirken. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=puli). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 43 cm Schulterhöhe für Rüden und 40,5 cm für Hündinnen bei etwa 11,5–16 kg. Einem Erwachsenen reicht ein Puli bis knapp unter das Knie, und sein Fell lässt ihn größer und runder wirken. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=puli). Für die Flugzeugkabine ist er zu schwer.
 
 ### Puli, Komondor und Miniature American Shepherd
 

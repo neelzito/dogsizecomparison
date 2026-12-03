@@ -2,7 +2,7 @@ Der Barsoi, auch Russischer Windhund genannt, war der Jagdhund des russischen Ad
 
 ### Was die Größe eines Barsois im Alltag bedeutet
 
-Der AKC-Standard nennt nur Mindestgrößen: 71 cm für Rüden und 66 cm für Hündinnen. Die meisten Rüden messen etwa 71–85 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Hüfte, und wiegen etwa 34–47,5 kg. Hündinnen wiegen etwa 27–38,5 kg. Ein Barsoi ist groß und schmal, mit langem, schlankem Kopf, und für seine Größe überraschend leicht. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=borzoi) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard nennt nur Mindestgrößen: 71 cm für Rüden und 66 cm für Hündinnen. Die meisten Rüden messen etwa 71–85 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Hüfte, und wiegen etwa 34–47,5 kg. Hündinnen wiegen etwa 27–38,5 kg. Ein Barsoi ist groß und schmal, mit langem, schlankem Kopf, und für seine Größe überraschend leicht. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=borzoi) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Barsoi und Deerhound
 

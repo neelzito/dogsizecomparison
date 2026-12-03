@@ -2,7 +2,7 @@ Der Bernhardiner ist nach dem Hospiz auf dem Großen Sankt Bernhard benannt, ein
 
 ### Was die Größe eines Bernhardiners im Alltag bedeutet
 
-Ein Bernhardiner-Rüde misst etwa 71–76 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 64–82 kg. Hündinnen messen etwa 66–71 cm und wiegen 55–64 kg. Mit seinem massigen Kopf und Körper füllt ein Bernhardiner einen Raum und ein Auto. Er braucht einen Transporter oder einen sehr großen Kombi, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=saint-bernard)) und einen kräftigen, ruhigen Menschen an der Leine. Rechne mit viel Sabber.
+Ein Bernhardiner-Rüde misst etwa 71–76 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 64–82 kg. Hündinnen messen etwa 66–71 cm und wiegen 55–64 kg. Mit seinem massigen Kopf und Körper füllt ein Bernhardiner einen Raum und ein Auto. Er braucht einen Transporter oder einen sehr großen Kombi, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=saint-bernard)) und einen kräftigen, ruhigen Menschen an der Leine. Rechne mit viel Sabber.
 
 ### Bernhardiner, Neufundländer, Mastiff und Berner
 

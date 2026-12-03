@@ -2,7 +2,7 @@ Der Polnische Niederungshütehund (*Polski Owczarek Nizinny*, kurz „PON“) is
 
 ### Was die Größe eines PON im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe für Rüden und 43–48 cm für Hündinnen. PONs wiegen etwa 13,5–22,5 kg. Einem Erwachsenen reicht ein PON etwa bis zum Knie. Er ist kompakt, muskulös und etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=polish-lowland-sheepdog). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe für Rüden und 43–48 cm für Hündinnen. PONs wiegen etwa 13,5–22,5 kg. Einem Erwachsenen reicht ein PON etwa bis zum Knie. Er ist kompakt, muskulös und etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=polish-lowland-sheepdog). Für die Flugzeugkabine ist er zu schwer.
 
 ### PON, Spanischer Wasserhund und Bearded Collie
 

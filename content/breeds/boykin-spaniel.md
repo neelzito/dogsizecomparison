@@ -2,7 +2,7 @@ The Boykin Spaniel is a small American gundog from South Carolina, developed in 
 
 ### What a Boykin's size means at home
 
-The AKC standard calls for 15.5–18 in (39.5–45.5 cm) at the shoulder and 30–40 lb (13.5–18 kg) for males, and 14–16.5 in (35.5–42 cm) and 25–35 lb (11.5–16 kg) for females. A Boykin reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=boykin-spaniel). It's too heavy for an airline cabin.
+The AKC standard calls for 15.5–18 in (39.5–45.5 cm) at the shoulder and 30–40 lb (13.5–18 kg) for males, and 14–16.5 in (35.5–42 cm) and 25–35 lb (11.5–16 kg) for females. A Boykin reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=boykin-spaniel). It's too heavy for an airline cabin.
 
 ### Boykin vs American Water Spaniel and English Cocker
 

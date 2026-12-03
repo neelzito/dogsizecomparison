@@ -2,7 +2,7 @@ The Briard (*Berger de Brie*) is an old French herding breed from the Brie regio
 
 ### What a Briard's size means at home
 
-The AKC standard calls for 23–27 in (58.5–68.5 cm) at the shoulder for males and 22–25.5 in (56–65 cm) for females. Briards typically weigh about 25–45.5 kg (55–100 lb). A Briard reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=briard).
+The AKC standard calls for 23–27 in (58.5–68.5 cm) at the shoulder for males and 22–25.5 in (56–65 cm) for females. Briards typically weigh about 25–45.5 kg (55–100 lb). A Briard reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=briard).
 
 ### Briard vs White Swiss Shepherd and Saarloos
 

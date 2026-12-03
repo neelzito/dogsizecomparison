@@ -2,7 +2,7 @@ The Rough Collie was developed from herding dogs in the Scottish Highlands. In t
 
 ### What a Rough Collie's size means at home
 
-Size depends on the standard. The AKC calls for males of 24–26 in (61–66 cm) at the shoulder and 60–75 lb (27–34 kg), and females of 22–24 in (56–61 cm) and 50–65 lb (22.5–29.5 kg). These are the figures on this page. A male reaches roughly mid-thigh on an adult. The UK and FCI standards are smaller, at about 56–61 cm for males and 51–56 cm for females, so European Collies are often noticeably smaller than American ones. A Rough Collie needs a large boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=rough-collie).
+Size depends on the standard. The AKC calls for males of 24–26 in (61–66 cm) at the shoulder and 60–75 lb (27–34 kg), and females of 22–24 in (56–61 cm) and 50–65 lb (22.5–29.5 kg). These are the figures on this page. A male reaches roughly mid-thigh on an adult. The UK and FCI standards are smaller, at about 56–61 cm for males and 51–56 cm for females, so European Collies are often noticeably smaller than American ones. A Rough Collie needs a large boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=rough-collie).
 
 ### Rough Collie vs Smooth, Border Collie and Sheltie
 

@@ -6,7 +6,7 @@ In Australia, there are two lines. The **Working Kelpie** is bred purely for abi
 
 ### What a Kelpie's size means at home
 
-The breed standard gives about 43–51 cm at the shoulder, roughly an adult's knee, and weights of about 16–22.5 kg (35–50 lb). A Kelpie is lean, agile and very fit. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=australian-kelpie). It's too heavy for an airline cabin.
+The breed standard gives about 43–51 cm at the shoulder, roughly an adult's knee, and weights of about 16–22.5 kg (35–50 lb). A Kelpie is lean, agile and very fit. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=australian-kelpie). It's too heavy for an airline cabin.
 
 ### Kelpie vs Australian Cattle Dog
 

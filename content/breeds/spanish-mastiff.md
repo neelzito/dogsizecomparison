@@ -2,7 +2,7 @@ The Spanish Mastiff (*Mastín Español*) is one of the largest dog breeds in the
 
 ### What a Spanish Mastiff's size means at home
 
-The FCI standard sets minimum heights of 77 cm for males and 72 cm for females, and many dogs are taller. Spanish Mastiffs typically weigh about 63.5–90.5 kg (140–200 lb), and some males weigh more. A Spanish Mastiff reaches roughly an adult's hip. It's massive, with a broad head, loose skin and heavy bone. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=spanish-mastiff)) and a large, secure property.
+The FCI standard sets minimum heights of 77 cm for males and 72 cm for females, and many dogs are taller. Spanish Mastiffs typically weigh about 63.5–90.5 kg (140–200 lb), and some males weigh more. A Spanish Mastiff reaches roughly an adult's hip. It's massive, with a broad head, loose skin and heavy bone. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=spanish-mastiff)) and a large, secure property.
 
 ### Spanish Mastiff vs English Mastiff
 

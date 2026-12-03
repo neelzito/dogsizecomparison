@@ -2,7 +2,7 @@ The Welsh Springer Spaniel is a gundog from Wales, used for centuries to find ga
 
 ### What a Welshie's size means at home
 
-The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder for males and 17–18 in (43–45.5 cm) for females. Welshies weigh about 18–25 kg (40–55 lb) for males and 16–22.5 kg (35–50 lb) for females. A Welshie reaches roughly an adult's knee. It's compact, athletic and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=welsh-springer-spaniel). It's too heavy for an airline cabin.
+The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder for males and 17–18 in (43–45.5 cm) for females. Welshies weigh about 18–25 kg (40–55 lb) for males and 16–22.5 kg (35–50 lb) for females. A Welshie reaches roughly an adult's knee. It's compact, athletic and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=welsh-springer-spaniel). It's too heavy for an airline cabin.
 
 ### Welsh vs English Springer and Field Spaniel
 

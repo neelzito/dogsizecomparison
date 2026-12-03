@@ -2,7 +2,7 @@ The Boxer was developed in Munich, Germany, in the 1890s from the *Bullenbeisser
 
 ### What a Boxer's size means at home
 
-A male Boxer stands about 58–64 cm at the shoulder, roughly mid-thigh on an adult, and weighs about 30–36 kg (65–80 lb). Females are a little smaller. It has a short coat but a big, muscular body and a lot of bounce: Boxers jump up to greet people and can knock over small children without meaning to. Plan on a large car boot and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=boxer). It is far too heavy for an airline cabin, and as a short-nosed breed, some airlines don't accept it in the hold either.
+A male Boxer stands about 58–64 cm at the shoulder, roughly mid-thigh on an adult, and weighs about 30–36 kg (65–80 lb). Females are a little smaller. It has a short coat but a big, muscular body and a lot of bounce: Boxers jump up to greet people and can knock over small children without meaning to. Plan on a large car boot and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=boxer). It is far too heavy for an airline cabin, and as a short-nosed breed, some airlines don't accept it in the hold either.
 
 ### Boxer vs Labrador
 

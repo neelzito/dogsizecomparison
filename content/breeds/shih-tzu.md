@@ -2,11 +2,11 @@ The Shih Tzu is an ancient companion breed from Tibet and China, where it was br
 
 ### What a Shih Tzu's size means at home
 
-A Shih Tzu stands about 23–27 cm at the shoulder, around mid-shin on an adult, but it is sturdy for its size: adults weigh about 4–7 kg (9–16 lb). It suits flats and small homes and doesn't need much exercise, though it enjoys daily walks and play. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=shih-tzu).
+A Shih Tzu stands about 23–27 cm at the shoulder, around mid-shin on an adult, but it is sturdy for its size: adults weigh about 4–7 kg (9–16 lb). It suits flats and small homes and doesn't need much exercise, though it enjoys daily walks and play. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=shih-tzu).
 
 ### Can a Shih Tzu fly in the cabin?
 
-Often. Lighter Shih Tzus in a light carrier usually stay under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Heavier dogs may not fit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=shih-tzu). Because of its short nose, many airlines don't accept the Shih Tzu in the hold, so the cabin is usually the only option.
+Often. Lighter Shih Tzus in a light carrier usually stay under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Heavier dogs may not fit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=shih-tzu). Because of its short nose, many airlines don't accept the Shih Tzu in the hold, so the cabin is usually the only option.
 
 ### Shih Tzu vs Lhasa Apso and Maltese
 

@@ -2,7 +2,7 @@ The Central Asian Shepherd Dog is an ancient livestock guardian from the steppes
 
 ### What a Central Asian Shepherd's size means at home
 
-The AKC standard sets minimums of about 27.5 in (70 cm) for males and 25.5 in (65 cm) for females, and many dogs are taller. Males typically weigh about 50–79 kg (110–175 lb) and females 40–65 kg (88–143 lb). A Central Asian Shepherd reaches roughly an adult's mid-thigh, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/?breed=central-asian-shepherd-dog)) and a large, secure property.
+The AKC standard sets minimums of about 27.5 in (70 cm) for males and 25.5 in (65 cm) for females, and many dogs are taller. Males typically weigh about 50–79 kg (110–175 lb) and females 40–65 kg (88–143 lb). A Central Asian Shepherd reaches roughly an adult's mid-thigh, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=central-asian-shepherd-dog)) and a large, secure property.
 
 ### Central Asian vs Saint Bernard and Neapolitan Mastiff
 

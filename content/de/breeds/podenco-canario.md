@@ -2,7 +2,7 @@ Der Podenco Canario stammt von den Kanarischen Inseln, wo er seit Jahrhunderten 
 
 ### Was die Größe eines Podenco Canario im Alltag bedeutet
 
-Der FCI-Standard nennt Schulterhöhen von 55–64 cm für Rüden und 53–60 cm für Hündinnen, aber keine Gewichte. Typisch sind etwa 20–25 kg für Rüden und 17–21 kg für Hündinnen. Einem Erwachsenen reicht ein Podenco Canario etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und feingliedrig, für seine Größe leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der sehr großen Stehohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=podenco-canario) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Der FCI-Standard nennt Schulterhöhen von 55–64 cm für Rüden und 53–60 cm für Hündinnen, aber keine Gewichte. Typisch sind etwa 20–25 kg für Rüden und 17–21 kg für Hündinnen. Einem Erwachsenen reicht ein Podenco Canario etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und feingliedrig, für seine Größe leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der sehr großen Stehohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=podenco-canario) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
 
 ### Podenco Canario, Pharaonenhund, Ibicenco und Valenciano
 

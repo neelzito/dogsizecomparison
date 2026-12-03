@@ -2,11 +2,11 @@ Der Zwergschnauzer entstand Ende des 19. Jahrhunderts in Deutschland aus dem Mit
 
 ### Was die Größe eines Zwergschnauzers im Alltag bedeutet
 
-Ein Zwergschnauzer misst etwa 30–36 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 5–9 kg. Er ist robust und quadratisch, klein genug für eine Wohnung, aber zäh genug für lange Spaziergänge und eine aktive Familie. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=miniature-schnauzer).
+Ein Zwergschnauzer misst etwa 30–36 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 5–9 kg. Er ist robust und quadratisch, klein genug für eine Wohnung, aber zäh genug für lange Spaziergänge und eine aktive Familie. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=miniature-schnauzer).
 
 ### Darf ein Zwergschnauzer in die Flugzeugkabine?
 
-Manchmal. Ein leichter Hund mit etwa 5–6 kg in einer leichten Tasche passt womöglich unter die 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere Zwergschnauzer nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/?breed=miniature-schnauzer) für deinen Hund.
+Manchmal. Ein leichter Hund mit etwa 5–6 kg in einer leichten Tasche passt womöglich unter die 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere Zwergschnauzer nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=miniature-schnauzer) für deinen Hund.
 
 ### Drei Schnauzergrößen
 

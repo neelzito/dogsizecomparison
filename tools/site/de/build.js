@@ -16,7 +16,7 @@ const { n, name, cap, pron, listDe, H, W, H1, W1, cm, kg, num, life, pct, SIZE_D
 
 const SC = { lang: "de", nameOf: n };
 const CONTENT = path.join(ROOT, "content/de");
-const { vsWolf } = require("../wild");
+const { vsWolf, vsCoyote } = require("../wild");
 const SPEED = require("../speed");
 
 module.exports = function buildDe(ctx) {
@@ -172,7 +172,7 @@ module.exports = function buildDe(ctx) {
       race,
       section: `<h2 id="tempo">Wie schnell ist ${esc(name.ein(b))}?</h2>
   <p>${esc(text)}</p>
-  <p class="inline-links">${race ? `<a href="${race}">${esc(n(b))} gegen ${esc(n(ref))} antreten lassen →</a> · ` : ""}<a href="${art}">Die schnellsten Hunderassen</a></p>`,
+  <p class="inline-links">${race ? `<a href="${race}">${esc(n(b))} gegen ${esc(n(ref))} antreten lassen →</a> · ` : ""}<a href="${art}">Die schnellsten Hunderassen</a>${s.beatsBolt ? ` · <a href="/de/ratgeber/kann-man-einem-hund-davonlaufen/">Kann man einem Hund davonlaufen?</a>` : ""}${s.rank && s.rank <= 10 ? ` · <a href="/de/ratgeber/ist-ein-hund-schneller-als-ein-baer/">Hund vs. Bär im Tempo</a>` : ""}${s.rank && s.rank <= 5 ? ` · <a href="/de/ratgeber/greyhound-gegen-gepard/">Greyhound vs. Gepard</a>` : ""}</p>`,
       faq: [`Wie schnell kann ${name.ein(b)} laufen?`, s.rank
         ? `Die zehn schnellsten Hunde der Rasse liefen in der AKC-Fast-CAT-Rangliste ${s.year} über einen gestoppten Sprint von 100 Yards im Schnitt ${K(s.top10)} km/h, der schnellste einzelne Hund ${K(s.top)} km/h. Damit ${s.rank === 1 ? "ist" : "liegt"} ${name.der(b)} ${platz}.`
         : `In der AKC-Fast-CAT-Rangliste ${s.year} wurde ${nur}. ${s.n === 1 ? "Er" : "Der schnellste"} lief über 100 Yards im Schnitt ${K(s.top)} km/h.`],
@@ -199,6 +199,7 @@ module.exports = function buildDe(ctx) {
     const rk = heightRank(b);
     const enAlias = n(b) !== b.name ? b.name : "";
     const sp = breedSpeed(b, ref);
+    const og = breedOg(b, ref);
 
     const faq = [
       [`Wie groß wird ${name.ein(b)}?`, b.sameSexes
@@ -232,7 +233,7 @@ module.exports = function buildDe(ctx) {
     <tr><td>Durchschnittliche Höhe</td><td>${H1(avg(b.m.h))}</td><td>${H1(avg(b.f.h))}</td></tr>
     <tr><td>Gewicht (min.–max.)</td><td>${W(b.m.w)}</td><td>${W(b.f.w)}</td></tr>
     <tr><td>Durchschnittsgewicht</td><td>${W1(avg(b.m.w))}</td><td>${W1(avg(b.f.w))}</td></tr></tbody></table></div>`;
-    const calcLinks = `<li><a href="/de/rechner/welpengewicht/?breed=${b.id}">Wie groß wird mein Welpe?</a></li>`;
+    const calcLinks = `<li><a href="/de/rechner/welpengewicht/#breed=${b.id}">Wie groß wird mein Welpe?</a></li>`;
 
     const body = `${cr.html}
 <header class="page-head">
@@ -242,7 +243,7 @@ module.exports = function buildDe(ctx) {
 <section class="card">
   ${scene(dogs, { ...SC, title: `${n(b)} maßstabsgetreu neben einem 175 cm großen Menschen und ${name.einem(ref)}` })}
   <p class="scene-note">Maßstabsgetreu bei durchschnittlicher Größe, neben einem 175 cm großen Menschen und einem durchschnittlichen Rüden der Rasse ${esc(n(ref))}. Gemessen wird am Widerrist (höchster Punkt der Schulter).</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">${esc(n(b))} mit anderen Rassen vergleichen →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">${esc(n(b))} mit anderen Rassen vergleichen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
 <div class="cols">
@@ -253,19 +254,19 @@ module.exports = function buildDe(ctx) {
   ${bPairs.length ? `<p class="inline-links">Direkter Vergleich: ${bPairs.slice(0, 4).map((p) => `<a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a>`).join(" · ")}</p>` : ""}
   <h2>${esc(n(b))} im Größenvergleich mit dem Menschen</h2>
   <p>${esc(humanText(b))}</p>
-  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${sp ? `\n  ${sp.section}` : ""}
+  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${b.size === "Large" || b.size === "Giant" ? `\n  <p class="inline-links">Siehe auch: <a href="/de/ratgeber/langlebigste-grosse-hunderassen/">Langlebigste große Hunderassen</a></p>` : c !== "no" ? `\n  <p class="inline-links">Flugreisen: <a href="/de/ratgeber/mit-hund-in-der-flugzeugkabine/">Mit Hund in der Flugzeugkabine</a></p>` : ""}${sp ? `\n  ${sp.section}` : ""}
   ${b.sameSexes ? "" : `<h2>${esc(n(b))}: Rüde und Hündin im Vergleich</h2><p>${esc(sexText(b))}</p>${sexTable}`}
   <h2>${esc(n(b))}-Welpe: Gewichtstabelle nach Alter</h2>
   <p>So viel wiegt ${name.ein(b)} typischerweise im Wachstum. ${b.size === "Large" || b.size === "Giant" ? `Wie die meisten ${SIZE_DE[b.size].dat} legt ${pron(b)} noch bis etwa ${b.size === "Giant" ? "zwei Jahre" : "18 Monate"} zu.` : `Wie die meisten ${SIZE_DE[b.size].dat} hat ${pron(b)} mit etwa ${b.size === "Medium" ? "einem Jahr" : "9 bis 12 Monaten"} fast das Endgewicht erreicht.`}</p>
   ${growthTable(b)}
-  <p class="muted small">Geschätzt aus typischen Wachstumskurven der Größenklasse und dem Gewicht laut Rassestandard; einzelne Welpen weichen ab. Mit dem <a href="/de/rechner/welpengewicht/?breed=${b.id}">Welpengewicht-Rechner</a> bekommst du eine Schätzung für deinen Welpen.</p>
+  <p class="muted small">Geschätzt aus typischen Wachstumskurven der Größenklasse und dem Gewicht laut Rassestandard; einzelne Welpen weichen ab. Mit dem <a href="/de/rechner/welpengewicht/#breed=${b.id}">Welpengewicht-Rechner</a> bekommst du eine Schätzung für deinen Welpen.</p>
   ${srcLine ? `<p class="src-note">${esc(srcLine)}</p>` : ""}
   ${handWritten ? `<h2>Über ${esc(name.den(b))}</h2>${handWritten}` : ""}
 </article>
 <aside class="side">
   ${traitsCard(b)}
-  ${bPairs.length || vsWolf.de(b) ? `<div class="card"><h2>${esc(n(b))} im Vergleich</h2><ul class="link-list">${vsWolf.de(b) ? `<li><a href="${vsWolf.de(b)}">${esc(n(b))} vs. Wolf</a></li>` : ""}${bPairs.map((p) => `<li><a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a></li>`).join("")}</ul></div>` : ""}
-  <div class="card"><h2>Rechner für ${esc(name.den(b))}</h2><ul class="link-list">${calcLinks}<li><a href="/de/rechner/hundebox-groesse/?breed=${b.id}">Passende Hundebox</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/de/rechner/flugzeugkabine/?breed=${b.id}">Darf ${esc(pron(b))} in die Kabine?</a></li>` : ""}<li><a href="/de/rechner/hundejahre/?breed=${b.id}">Alter in Menschenjahren</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Wettrennen gegen andere Rassen</a></li>` : ""}</ul></div>
+  ${bPairs.length || vsWolf.de(b) || vsCoyote.de(b) ? `<div class="card"><h2>${esc(n(b))} im Vergleich</h2><ul class="link-list">${vsWolf.de(b) ? `<li><a href="${vsWolf.de(b)}">${esc(n(b))} vs. Wolf</a></li>` : ""}${vsCoyote.de(b) ? `<li><a href="${vsCoyote.de(b)}">${esc(n(b))} vs. Kojote</a></li>` : ""}${bPairs.map((p) => `<li><a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a></li>`).join("")}</ul></div>` : ""}
+  <div class="card"><h2>Rechner für ${esc(name.den(b))}</h2><ul class="link-list">${calcLinks}<li><a href="/de/rechner/hundebox-groesse/#breed=${b.id}">Passende Hundebox</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/de/rechner/flugzeugkabine/#breed=${b.id}">Darf ${esc(pron(b))} in die Kabine?</a></li>` : ""}<li><a href="/de/rechner/hundejahre/#breed=${b.id}">Alter in Menschenjahren</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Wettrennen gegen andere Rassen</a></li>` : ""}</ul></div>
   <div class="card"><h2>Weitere ${esc(groupName(b.group))}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${breedUrl(x)}">${esc(n(x))}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">Alle ${esc(groupName(b.group))} →</a></p></div>
 </aside>
 </div>
@@ -278,9 +279,9 @@ ${fq.html}
 <aside class="disclaimer" role="note">Die Größen sind Bereiche aus dem Rassestandard für erwachsene Hunde; einzelne Hunde, Arbeitslinien und Hunde aus anderen Ländern können größer oder kleiner sein. Hinweise zu Flügen sind nur eine allgemeine Orientierung. Frag bei deiner Airline und deiner Tierarztpraxis nach. <a href="/de/ueber-die-daten/#haftungsausschluss">Haftungsausschluss</a>.</aside>`;
     emit(url, page({
       url, current: "/de/rassen/",
-      title: `${n(b)}: Größe & Gewicht${b.sameSexes ? "" : " von Rüde und Hündin"}`,
-      description: `Wie groß wird ${name.ein(b)}${enAlias ? ` (${enAlias})` : ""}? ${b.sameSexes ? `Erwachsene: ${H(b.m.h)} Schulterhöhe, ${W(b.m.w)}.` : `Rüden: ${H(b.m.h)}, ${W(b.m.w)}; Hündinnen: ${H(b.f.h)}, ${W(b.f.w)}.`} Maßstabsgetreu neben einem Menschen.`,
-      body, ld: [cr.ld, fq.ld, photoLd(b)].filter(Boolean), ogImage: breedOg(b, ref), ogAlt: `${n(b)} maßstabsgetreu neben ${name.dem(ref)}`,
+      title: `${n(b)}: Größe, Gewicht, Lebenserwartung & Steckbrief`,
+      description: `Wie groß wird ${name.ein(b)}? Ø ${H1(avg(b.m.h))} Schulterhöhe, ${W1(avg(b.m.w))} – maßstabsgetreu neben dem Menschen, inkl. Wachstumstabelle.`,
+      body, ld: [cr.ld, fq.ld, photoLd(b)].filter(Boolean), ogImage: og, ogAlt: `${n(b)} maßstabsgetreu neben ${name.dem(ref)}`,
     }), 0.7, b.url);
   }
 
@@ -353,13 +354,14 @@ ${fq.html}
     ], `${n(A)} vs. ${n(B)}: Fragen`);
     const more = (x) => (PAIRS_BY_BREED[x.id] || []).filter((q) => q !== p).slice(0, 8);
     const moreList = (x) => more(x).length ? `<div class="card"><h2>Weitere Vergleiche: ${esc(n(x))}</h2><ul class="link-list">${more(x).map((q) => `<li><a href="${deCompareUrl(q)}">${esc(n(x))} vs. ${esc(n(other(q, x)))}</a></li>`).join("")}</ul></div>` : "";
+    const og = compareOg(A, B, url);
     const body = `${cr.html}
 <header class="page-head"><h1>${esc(n(A))} vs. ${esc(n(B))}: Größenvergleich</h1>
 <p class="lede">${esc(n(bigger))} oder ${esc(n(smaller))}? Schulterhöhe und Gewicht von Rüden und Hündinnen, beide Rassen maßstabsgetreu neben einem Menschen.</p></header>
 <section class="card">
   ${scene(dogs, { ...SC, title: `${n(A)} und ${n(B)} maßstabsgetreu` })}
   <p class="scene-note">Durchschnittlicher Rüde und durchschnittliche Hündin beider Rassen, maßstabsgetreu neben einem 175 cm großen Menschen. Durchgezogene Linie = Rüde, gestrichelt = Hündin.</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[A.id, "both"], [B.id, "both"]])}">Im Vergleichstool öffnen →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[A.id, "both"], [B.id, "both"]])}">Im Vergleichstool öffnen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
 </section>
 <div class="cols">
 <article class="prose">
@@ -379,9 +381,9 @@ ${fq.html}
 ${faq.html}`;
     emit(url, page({
       url, current: "/de/vergleich/",
-      title: `${n(A)} vs. ${n(B)}: Größenvergleich`,
-      description: `${n(A)} vs. ${n(B)}: ${sentences[0]} Beide Rassen maßstabsgetreu, mit Größe und Gewicht von Rüde und Hündin.`.slice(0, 300),
-      body, ld: [cr.ld, faq.ld, photoLd(A), photoLd(B)].filter(Boolean), ogImage: compareOg(A, B, url), ogAlt: `${n(A)} und ${n(B)} maßstabsgetreu nebeneinander`,
+      title: `${n(A)} vs. ${n(B)}: Wer ist größer? (Maßstab & Vergleich)`,
+      description: `${n(A)} vs. ${n(B)}: Schulterhöhe (${H1(avg(A.m.h))} vs. ${H1(avg(B.m.h))}), Gewicht, Lebenserwartung & Eigenschaften maßstabsgetreu.`,
+      body, ld: [cr.ld, faq.ld, photoLd(A), photoLd(B)].filter(Boolean), ogImage: og, ogAlt: `${n(A)} und ${n(B)} maßstabsgetreu nebeneinander`,
       noindex: !p.curated, // wie im Englischen: nur die handverlesenen Paare für Google
     }), p.curated ? 0.6 : 0.5, p.url);
   }
@@ -395,7 +397,7 @@ ${faq.html}`;
 <header class="page-head"><h1>Hunderassen im Größenvergleich</h1>
 <p class="lede">${PAIRS.length} direkte Vergleiche beliebter und ähnlicher Rassen, jeweils maßstabsgetreu gezeichnet. Du suchst ein anderes Paar? <a href="/de/">Stell deinen eigenen Vergleich zusammen</a>, mit bis zu 10 Rassen.</p></header>
 <section class="card"><h2>Beliebte Vergleiche</h2><ul class="link-cols">${PAIRS.filter((p) => p.curated).map(li).join("")}</ul></section>
-<section class="card"><h2>Hunderassen vs. Wolf</h2><ul class="link-cols">${L.WILD_VS.map((b) => `<li><a href="${vsWolf.de(b)}">${esc(n(b))} vs. Wolf</a></li>`).join("")}</ul><p><a href="/de/woelfe/">Alle Wölfe und Wildhunde im Vergleich mit Hunden →</a></p></section>
+<section class="card"><h2>Hunderassen vs. Wolf &amp; Kojote</h2><ul class="link-cols">${L.WILD_VS.map((b) => `<li><a href="${vsWolf.de(b)}">${esc(n(b))} vs. Wolf</a></li>`).join("")}${L.WILD_COYOTE.map((b) => `<li><a href="${vsCoyote.de(b)}">${esc(n(b))} vs. Kojote</a></li>`).join("")}</ul><p><a href="/de/woelfe/">Alle Wölfe und Wildhunde im Vergleich mit Hunden →</a></p></section>
 ${byGroup.map(([g, ps]) => `<section class="card"><h2>${esc(groupName(g))}</h2><ul class="link-cols">${ps.map(li).join("")}</ul></section>`).join("\n")}`;
     emit(url, page({ url, current: url, title: "Hunderassen im Größenvergleich: Wer ist größer?", description: `${PAIRS.length} Größenvergleiche von Hunderassen, maßstabsgetreu, mit Größe und Gewicht von Rüden und Hündinnen.`, body, ld: [cr.ld] }), 0.8, "/compare/");
   }
@@ -429,6 +431,7 @@ ${related ? `<section class="card"><h2>Weitere Listen</h2><ul class="link-cols">
   function sizePages() {
     for (const s of SIZES) {
       const bs = BREEDS.filter((b) => b.size === s);
+      const sorted = [...bs].sort((a, b) => b.hAvg - a.hAvg);
       const info = SIZE_DE[s];
       const nCabin = bs.filter((b) => cabin(b) !== "no").length;
       const intro = `<p>Auf dieser Website gilt eine Rasse als <strong>${s === "Toy" ? "Zwerghunderasse" : info.adj.replace(/e$/, "")}</strong>, wenn das durchschnittliche Gewicht erwachsener Rüden und Hündinnen ${s === "Giant" ? "bei 45 kg oder mehr" : s === "Toy" ? "unter 5 kg" : `zwischen ${info.limit.replace("–", " und ")}`} liegt. ${bs.length} der ${N} Rassen fallen in diese Klasse. Zuchtverbände und Tierärzte verwenden leicht andere Grenzen; eine Rasse nahe der Grenze kann anderswo ${s === "Toy" ? "als klein" : s === "Giant" ? "als groß" : "eine Klasse höher oder tiefer"} gelten. Mehr dazu unter <a href="/de/ratgeber/groessenklassen-bei-hunden/">Größenklassen bei Hunden</a>.</p>`
@@ -436,9 +439,9 @@ ${related ? `<section class="card"><h2>Weitere Listen</h2><ul class="link-cols">
         + `<p>Die typische Lebenserwartung dieser Rassen liegt hier im Schnitt bei ${num(round(sizeLifeAvg[s], 1))} Jahren.</p>`;
       collectionPage({
         url: sizeUrl(s), enUrl: L.sizeUrl(s), crumbLabel: info.list, parent: ["/de/rassen/", "Rassen"],
-        title: `${info.list}: ${bs.length} Rassen nach Größe & Gewicht`,
+        title: `${info.list}: Alle ${bs.length} Rassen nach Größe & Gewicht`,
         h1: info.list, lede: `${bs.length} Rassen: ${info.blurb}, im Durchschnitt ${info.limit} als erwachsene Hunde. Nach Größe sortiert, mit Werten für Rüden und Hündinnen.`,
-        desc: `Alle ${bs.length} ${info.list.replace(/^\w/, (c) => c.toLowerCase())} (${info.limit}) mit Größe und Gewicht von Rüden und Hündinnen, maßstabsgetreu.`,
+        desc: `Alle ${bs.length} ${info.list.replace(/^\w/, (c) => c.toLowerCase())} (${info.limit}) – ${vom(sorted[0])} bis ${zum(sorted[sorted.length - 1])} – maßstabsgetreu im Vergleich.`,
         intro, bs,
         related: SIZES.filter((x) => x !== s).map((x) => `<li><a href="${sizeUrl(x)}">${SIZE_DE[x].list}</a></li>`).join(""),
       });
@@ -450,10 +453,10 @@ ${related ? `<section class="card"><h2>Weitere Listen</h2><ul class="link-cols">
       const sorted = [...bs].sort((a, b) => b.hAvg - a.hAvg);
       collectionPage({
         url: groupUrl(g), enUrl: L.groupUrl(g), crumbLabel: groupName(g), parent: ["/de/rassen/", "Rassen"],
-        title: `${groupName(g)} nach Größe: Größe & Gewicht aller Rassen`,
+        title: `${groupName(g)} nach Größe: Alle ${bs.length} Rassen im Vergleich`,
         h1: `${groupName(g)} nach Größe`,
         lede: `${bs.length} Rassen, ${esc(vom(sorted[0]))} bis ${esc(zum(sorted[sorted.length - 1]))}.`,
-        desc: `Größe aller ${bs.length} Rassen der Gruppe ${groupName(g)}: Schulterhöhe und Gewicht von Rüden und Hündinnen, maßstabsgetreu.`,
+        desc: `Alle ${bs.length} Rassen der Gruppe ${groupName(g)} – ${vom(sorted[0])} bis ${zum(sorted[sorted.length - 1])} – mit Größe & Gewicht maßstabsgetreu.`,
         intro: `<p>${GROUP_DE[g].text}</p><p>Nach Größe umfasst die Gruppe ${sizeCounts(bs)}.</p><p class="muted small">${D.GROUP_NOTE}</p>`,
         bs,
         related: GROUPS.filter((x) => x !== g).map((x) => `<li><a href="${groupUrl(x)}">${esc(groupName(x))}</a></li>`).join(""),
@@ -470,9 +473,9 @@ ${related ? `<section class="card"><h2>Weitere Listen</h2><ul class="link-cols">
       const label = countryAdjList(c);
       collectionPage({
         url: countryUrl(c), enUrl: L.countryUrl(c), crumbLabel: label, parent: ["/de/rassen/", "Rassen"],
-        title: `${label} nach Größe (${bs.length} Rassen)`,
+        title: `${label} nach Größe: Alle ${bs.length} Rassen`,
         h1: label, lede: `${bs.length} Rassen aus ${esc(country(c).aus)}, nach Größe sortiert.`,
-        desc: `${bs.length} Hunderassen aus ${country(c).aus}, ${vom(sorted[0])} bis ${zum(sorted[sorted.length - 1])}, mit Größe und Gewicht.`,
+        desc: `${bs.length} Hunderassen aus ${country(c).aus}, ${vom(sorted[0])} bis ${zum(sorted[sorted.length - 1])} – Schulterhöhe & Gewicht im Vergleich.`,
         intro: `<p>${bs.length} Rassen auf dieser Website stammen ursprünglich aus ${esc(country(c).aus)}: ${sizeCounts(bs)}. Rassen mit gemeinsamer oder umstrittener Herkunft stehen unter dem Land, das ihr Standard zuerst nennt.</p>`,
         bs,
         related: COUNTRIES.filter((x) => x !== c).map((x) => `<li><a href="${countryUrl(x)}">${esc(countryAdjList(x))}</a></li>`).join(""),

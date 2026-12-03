@@ -2,7 +2,7 @@ The Kerry Blue Terrier comes from County Kerry in south-west Ireland, where it w
 
 ### What a Kerry Blue's size means at home
 
-The AKC standard calls for 18–19.5 in (45.5–49.5 cm) at the shoulder for males, with females slightly smaller. Males weigh about 15–18 kg (33–40 lb), and females a little less. A Kerry Blue reaches roughly an adult's knee. It's square, athletic and well-muscled. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=kerry-blue-terrier). It's too heavy for an airline cabin.
+The AKC standard calls for 18–19.5 in (45.5–49.5 cm) at the shoulder for males, with females slightly smaller. Males weigh about 15–18 kg (33–40 lb), and females a little less. A Kerry Blue reaches roughly an adult's knee. It's square, athletic and well-muscled. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=kerry-blue-terrier). It's too heavy for an airline cabin.
 
 ### Kerry Blue vs Soft Coated Wheaten
 

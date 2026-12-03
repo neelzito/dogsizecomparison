@@ -6,11 +6,11 @@ Die FCI erkennt drei verwandte Rassen an: den **Griffon Bruxellois** (raues, rot
 
 ### Was die Größe eines Brüsseler Griffons im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 3,5–4,5 kg. Brüsseler Griffons messen etwa 18–25 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins. Sie sind quadratische, robuste kleine Hunde mit kurzem Rücken. Ein Griffon passt in jedes Zuhause und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=brussels-griffon).
+Der AKC-Standard verlangt etwa 3,5–4,5 kg. Brüsseler Griffons messen etwa 18–25 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins. Sie sind quadratische, robuste kleine Hunde mit kurzem Rücken. Ein Griffon passt in jedes Zuhause und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=brussels-griffon).
 
 ### Fliegen mit einem Brüsseler Griffon
 
-Ein Griffon passt problemlos in die Kabine und bleibt selbst mit Tasche weit unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=brussels-griffon). Wegen seines flachen Gesichts nehmen ihn viele Airlines ohnehin nicht im Frachtraum mit.
+Ein Griffon passt problemlos in die Kabine und bleibt selbst mit Tasche weit unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=brussels-griffon). Wegen seines flachen Gesichts nehmen ihn viele Airlines ohnehin nicht im Frachtraum mit.
 
 ### Griffon, Pekingese und Japan-Chin
 

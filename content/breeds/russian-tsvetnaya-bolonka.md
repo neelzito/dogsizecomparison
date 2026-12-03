@@ -2,7 +2,7 @@ The Russian Tsvetnaya Bolonka is a small companion dog developed in Leningrad (n
 
 ### Compact apartment size
 
-The AKC standard gives an ideal height of **28 cm (11 in)** at the shoulder (with FCI/RKF standards often listing up to 26 cm) and a weight of **2.7–4.1 kg (6–9 lb)** for both males and females. That puts it around ankle height on an adult and well under the 8 kg cabin limit on European airlines, even with a carrier. Most fit comfortably in an 18″ or 24″ crate; see the [crate size calculator](/calculators/crate-size/?breed=russian-tsvetnaya-bolonka).
+The AKC standard gives an ideal height of **28 cm (11 in)** at the shoulder (with FCI/RKF standards often listing up to 26 cm) and a weight of **2.7–4.1 kg (6–9 lb)** for both males and females. That puts it around ankle height on an adult and well under the 8 kg cabin limit on European airlines, even with a carrier. Most fit comfortably in an 18″ or 24″ crate; see the [crate size calculator](/calculators/crate-size/#breed=russian-tsvetnaya-bolonka).
 
 ### Coat and temperament
 

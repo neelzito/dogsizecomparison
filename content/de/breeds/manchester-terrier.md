@@ -7,7 +7,7 @@ In den USA kennt der AKC zwei Varietäten:
 - **Standard Manchester Terrier:** über 5,5 bis 10 kg (über 12 bis 22 lb)
 - **Toy Manchester Terrier:** bis 5,5 kg (12 lb)
 
-Der britische English Toy Terrier ist eine eigene Rasse. Ein typischer Standard-Manchester misst etwa 38–40,5 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/?breed=manchester-terrier) empfiehlt für einen durchschnittlichen Standard eine Box von etwa 76 cm Länge (30 Zoll). Toys passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=manchester-terrier).
+Der britische English Toy Terrier ist eine eigene Rasse. Ein typischer Standard-Manchester misst etwa 38–40,5 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=manchester-terrier) empfiehlt für einen durchschnittlichen Standard eine Box von etwa 76 cm Länge (30 Zoll). Toys passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=manchester-terrier).
 
 ### Manchester und Foxterrier
 

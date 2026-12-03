@@ -2,7 +2,7 @@ Der Weiße Schweizer Schäferhund (*Berger Blanc Suisse*) stammt von weißen Deu
 
 ### Was die Größe eines Weißen Schweizer Schäferhunds im Alltag bedeutet
 
-Der FCI-Standard verlangt 60–66 cm Schulterhöhe und etwa 30–40 kg für Rüden sowie 55–61 cm und etwa 25–35 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist gut bemuskelt und elegant, etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=white-swiss-shepherd-dog).
+Der FCI-Standard verlangt 60–66 cm Schulterhöhe und etwa 30–40 kg für Rüden sowie 55–61 cm und etwa 25–35 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist gut bemuskelt und elegant, etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=white-swiss-shepherd-dog).
 
 ### Weißer Schweizer und Deutscher Schäferhund
 

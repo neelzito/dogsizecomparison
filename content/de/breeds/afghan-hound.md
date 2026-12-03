@@ -2,7 +2,7 @@ Der Afghanische Windhund ist ein uralter Windhund aus den Bergen und Wüsten Afg
 
 ### Was die Größe eines Afghanen im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 68,5 cm für Rüden und 63,5 cm für Hündinnen bei rund 23–27 kg. Einem Erwachsenen reicht ein Afghane etwa bis zur Mitte des Oberschenkels. Er ist also groß, unter dem Fell aber schlank und feingliedrig. Deshalb landet er wegen seines Gewichts auf dieser Website in der mittleren Größenklasse. Er braucht einen großen Kofferraum, und wegen seiner Größe und der langen Beine empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=afghan-hound) für einen durchschnittlichen Hund eine Box von etwa 122 cm Länge (48 Zoll).
+Der AKC-Standard verlangt etwa 68,5 cm für Rüden und 63,5 cm für Hündinnen bei rund 23–27 kg. Einem Erwachsenen reicht ein Afghane etwa bis zur Mitte des Oberschenkels. Er ist also groß, unter dem Fell aber schlank und feingliedrig. Deshalb landet er wegen seines Gewichts auf dieser Website in der mittleren Größenklasse. Er braucht einen großen Kofferraum, und wegen seiner Größe und der langen Beine empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=afghan-hound) für einen durchschnittlichen Hund eine Box von etwa 122 cm Länge (48 Zoll).
 
 ### Afghane und Sloughi
 

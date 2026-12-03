@@ -2,11 +2,11 @@ The Bichon Frise belongs to an old family of small white Mediterranean companion
 
 ### What a Bichon's size means at home
 
-A Bichon Frise stands about 24–29 cm at the shoulder, around mid-shin on an adult, and weighs about 5.5–8 kg (12–18 lb). It is sturdy rather than delicate, and that powder-puff coat makes it look bigger than it is. It suits flats and small homes, enjoys daily walks and play, and usually needs a 24″ (61 cm) crate. See the [crate size calculator](/calculators/crate-size/?breed=bichon-frise).
+A Bichon Frise stands about 24–29 cm at the shoulder, around mid-shin on an adult, and weighs about 5.5–8 kg (12–18 lb). It is sturdy rather than delicate, and that powder-puff coat makes it look bigger than it is. It suits flats and small homes, enjoys daily walks and play, and usually needs a 24″ (61 cm) crate. See the [crate size calculator](/calculators/crate-size/#breed=bichon-frise).
 
 ### Can a Bichon fly in the cabin?
 
-Sometimes. With a carrier, smaller Bichons can stay under the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but bigger ones won't. Check yours with the [airline cabin check](/calculators/airline-cabin/?breed=bichon-frise).
+Sometimes. With a carrier, smaller Bichons can stay under the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but bigger ones won't. Check yours with the [airline cabin check](/calculators/airline-cabin/#breed=bichon-frise).
 
 ### Bichon vs Maltese and Havanese
 

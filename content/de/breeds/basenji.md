@@ -2,7 +2,7 @@ Der Basenji ist ein uralter Jagdhund aus Zentralafrika, wo Menschen im Kongobeck
 
 ### Was die Größe eines Basenjis im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 43 cm und 11 kg für Rüden und 40,5 cm und 10 kg für Hündinnen. Einem Erwachsenen reicht ein Basenji bis knapp unter das Knie. Er ist leicht, elegant und quadratisch gebaut, mit Ringelrute und gerunzelter Stirn. Er passt in Wohnung und Haus, solange er genug Bewegung bekommt, und wegen seiner Beinlänge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=basenji) eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist ein Basenji zu schwer.
+Der AKC-Standard verlangt etwa 43 cm und 11 kg für Rüden und 40,5 cm und 10 kg für Hündinnen. Einem Erwachsenen reicht ein Basenji bis knapp unter das Knie. Er ist leicht, elegant und quadratisch gebaut, mit Ringelrute und gerunzelter Stirn. Er passt in Wohnung und Haus, solange er genug Bewegung bekommt, und wegen seiner Beinlänge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=basenji) eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist ein Basenji zu schwer.
 
 ### Basenji, Cirneco und Podengo
 

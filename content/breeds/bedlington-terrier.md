@@ -2,7 +2,7 @@ The Bedlington Terrier comes from the mining town of Bedlington in Northumberlan
 
 ### What a Bedlington's size means at home
 
-The AKC standard calls for about 16.5 in (42 cm) at the shoulder for males and 15.5 in (39.5 cm) for females, and about 7.5–10.5 kg (17–23 lb). A Bedlington reaches just below an adult's knee. It's lean, graceful and leggy, with an arched back. The [crate size calculator](/calculators/crate-size/?breed=bedlington-terrier) suggests a 36″ (91 cm) crate for an average adult because of its leg length. It's too heavy for most airline cabins.
+The AKC standard calls for about 16.5 in (42 cm) at the shoulder for males and 15.5 in (39.5 cm) for females, and about 7.5–10.5 kg (17–23 lb). A Bedlington reaches just below an adult's knee. It's lean, graceful and leggy, with an arched back. The [crate size calculator](/calculators/crate-size/#breed=bedlington-terrier) suggests a 36″ (91 cm) crate for an average adult because of its leg length. It's too heavy for most airline cabins.
 
 ### Bedlington vs Welsh Terrier and Whippet
 

@@ -2,7 +2,7 @@ The American Akita descends from Japanese Akitas brought to the United States af
 
 ### What an American Akita's size means at home
 
-The AKC standard calls for 26–28 in (66–71 cm) at the shoulder for males and 24–26 in (61–66 cm) for females. Typical weights are about 45.5–59 kg (100–130 lb) for males and 32–45.5 kg (70–100 lb) for females. An American Akita reaches roughly an adult's mid-thigh. It's massive and broad-chested, heavy enough to put it in the giant size class on this site. It needs a large vehicle and, because of its height and bulk, the [crate size calculator](/calculators/crate-size/?breed=akita-american) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 26–28 in (66–71 cm) at the shoulder for males and 24–26 in (61–66 cm) for females. Typical weights are about 45.5–59 kg (100–130 lb) for males and 32–45.5 kg (70–100 lb) for females. An American Akita reaches roughly an adult's mid-thigh. It's massive and broad-chested, heavy enough to put it in the giant size class on this site. It needs a large vehicle and, because of its height and bulk, the [crate size calculator](/calculators/crate-size/#breed=akita-american) suggests a 54″ (137 cm) crate for an average male.
 
 ### American vs Japanese Akita
 

@@ -2,7 +2,7 @@ Der Shar-Pei ist eine alte Rasse aus Südchina, die jahrhundertelang als Hofwäc
 
 ### Was die Größe eines Shar-Peis im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe und 20,5–27 kg. Einem Erwachsenen reicht ein Shar-Pei etwa bis zum Knie. Er ist kompakt, quadratisch und massiv, mit breitem Kopf. Er passt in die meisten Wohnungen und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=chinese-shar-pei). Als kurznasige Rasse nehmen ihn manche Airlines nicht im Frachtraum mit, und für die Kabine ist er viel zu schwer.
+Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe und 20,5–27 kg. Einem Erwachsenen reicht ein Shar-Pei etwa bis zum Knie. Er ist kompakt, quadratisch und massiv, mit breitem Kopf. Er passt in die meisten Wohnungen und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chinese-shar-pei). Als kurznasige Rasse nehmen ihn manche Airlines nicht im Frachtraum mit, und für die Kabine ist er viel zu schwer.
 
 ### Shar-Pei und Chow-Chow
 

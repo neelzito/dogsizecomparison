@@ -2,7 +2,7 @@ Der Sussex Spaniel entstand Ende des 18. Jahrhunderts in Sussex, England, vor al
 
 ### Was die Größe eines Sussex im Alltag bedeutet
 
-Der AKC-Standard verlangt 33–38 cm Schulterhöhe, und Sussex Spaniels wiegen etwa 16–20,5 kg. Einem Erwachsenen reicht ein Sussex bis knapp unter das Knie, für seine Größe ist er aber lang und schwer. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=sussex-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 33–38 cm Schulterhöhe, und Sussex Spaniels wiegen etwa 16–20,5 kg. Einem Erwachsenen reicht ein Sussex bis knapp unter das Knie, für seine Größe ist er aber lang und schwer. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=sussex-spaniel). Für die Flugzeugkabine ist er zu schwer.
 
 ### Sussex und American Water Spaniel
 

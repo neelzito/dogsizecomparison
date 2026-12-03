@@ -2,11 +2,11 @@ The Pug is an ancient Chinese breed, kept as a companion by emperors for centuri
 
 ### What a Pug's size means at home
 
-A Pug stands about 25–33 cm at the shoulder, around mid-shin on an adult, but it is compact and heavy for its size, at about 6.5–8 kg (14–18 lb). It suits flats and city life and doesn't need much exercise. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=pug). Pugs love food, and extra weight makes their breathing worse, so keep yours slim.
+A Pug stands about 25–33 cm at the shoulder, around mid-shin on an adult, but it is compact and heavy for its size, at about 6.5–8 kg (14–18 lb). It suits flats and city life and doesn't need much exercise. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=pug). Pugs love food, and extra weight makes their breathing worse, so keep yours slim.
 
 ### Can a Pug fly?
 
-In the cabin, sometimes. A lighter Pug in a light carrier may fit under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Use the [airline cabin check](/calculators/airline-cabin/?breed=pug). In the hold, often not: because of their flat faces, many airlines don't accept Pugs and other snub-nosed breeds in the hold at all.
+In the cabin, sometimes. A lighter Pug in a light carrier may fit under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Use the [airline cabin check](/calculators/airline-cabin/#breed=pug). In the hold, often not: because of their flat faces, many airlines don't accept Pugs and other snub-nosed breeds in the hold at all.
 
 ### Pug vs French Bulldog and Boston Terrier
 

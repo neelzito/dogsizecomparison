@@ -2,7 +2,7 @@ Der Spinone Italiano ist eine alte italienische Vorstehhunderasse, vermutlich au
 
 ### Was die Größe eines Spinone im Alltag bedeutet
 
-Der AKC-Standard verlangt 58,5–68,5 cm Schulterhöhe für Rüden und 56–63,5 cm für Hündinnen. Rüden wiegen etwa 34–39 kg, Hündinnen etwa 28–32 kg. Einem Erwachsenen reicht ein Spinone etwa bis zur Mitte des Oberschenkels. Er ist quadratisch, muskulös und kräftig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=spinone-italiano).
+Der AKC-Standard verlangt 58,5–68,5 cm Schulterhöhe für Rüden und 56–63,5 cm für Hündinnen. Rüden wiegen etwa 34–39 kg, Hündinnen etwa 28–32 kg. Einem Erwachsenen reicht ein Spinone etwa bis zur Mitte des Oberschenkels. Er ist quadratisch, muskulös und kräftig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=spinone-italiano).
 
 ### Spinone, Bracco und Weimaraner
 

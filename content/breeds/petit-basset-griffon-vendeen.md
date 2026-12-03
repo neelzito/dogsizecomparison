@@ -2,7 +2,7 @@ The Petit Basset Griffon Vendéen, or PBGV, is a small French scent hound from t
 
 ### What a PBGV's size means at home
 
-The AKC standard calls for 13–15 in (33–38 cm) at the shoulder, and PBGVs weigh about 11.5–18 kg (25–40 lb). A PBGV reaches just below an adult's knee. It's longer than tall, sturdy and rough-coated. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=petit-basset-griffon-vendeen). It's too heavy for an airline cabin.
+The AKC standard calls for 13–15 in (33–38 cm) at the shoulder, and PBGVs weigh about 11.5–18 kg (25–40 lb). A PBGV reaches just below an adult's knee. It's longer than tall, sturdy and rough-coated. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=petit-basset-griffon-vendeen). It's too heavy for an airline cabin.
 
 ### PBGV vs Grand Basset Griffon Vendéen and Basset Fauve
 

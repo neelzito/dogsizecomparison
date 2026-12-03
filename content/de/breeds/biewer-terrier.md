@@ -2,7 +2,7 @@ Der Biewer Terrier (gesprochen wie „Biewer“, nicht englisch) entstand 1984 i
 
 ### Was die Größe eines Biewers im Alltag bedeutet
 
-Der AKC-Standard verlangt 18–28 cm Schulterhöhe, und Biewer wiegen etwa 2–3,5 kg. Einem Erwachsenen reicht ein Biewer etwa bis zur Mitte des Schienbeins. Er ist klein und feingliedrig und passt in jedes Zuhause. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=biewer-terrier). Für die Flugzeugkabine hat er eine bequeme Größe; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=biewer-terrier). Bring Kindern bei, sich hinzusetzen, wenn sie ihn halten, denn Stürze können ihn verletzen.
+Der AKC-Standard verlangt 18–28 cm Schulterhöhe, und Biewer wiegen etwa 2–3,5 kg. Einem Erwachsenen reicht ein Biewer etwa bis zur Mitte des Schienbeins. Er ist klein und feingliedrig und passt in jedes Zuhause. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=biewer-terrier). Für die Flugzeugkabine hat er eine bequeme Größe; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=biewer-terrier). Bring Kindern bei, sich hinzusetzen, wenn sie ihn halten, denn Stürze können ihn verletzen.
 
 ### Biewer, Yorkshire Terrier und Toypudel
 

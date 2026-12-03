@@ -2,7 +2,7 @@ The Bluetick Coonhound was developed in the southern United States, especially L
 
 ### What a Bluetick's size means at home
 
-The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 21–25 in (53.5–63.5 cm) for females. Males weigh about 25–36.5 kg (55–80 lb), females 20.5–29.5 kg (45–65 lb). A Bluetick reaches roughly an adult's mid-thigh. It's athletic and muscular. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bluetick-coonhound).
+The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 21–25 in (53.5–63.5 cm) for females. Males weigh about 25–36.5 kg (55–80 lb), females 20.5–29.5 kg (45–65 lb). A Bluetick reaches roughly an adult's mid-thigh. It's athletic and muscular. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bluetick-coonhound).
 
 ### Bluetick vs Treeing Walker
 

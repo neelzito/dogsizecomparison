@@ -2,7 +2,7 @@ The Landseer is a large black-and-white water dog, named after the English paint
 
 ### What a Landseer's size means at home
 
-The FCI standard calls for 72–80 cm at the shoulder for males and 67–72 cm for females, with weights of about 50–70 kg for males and 45–60 kg for females. A Landseer reaches roughly an adult's hip, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/?breed=landseer-european)) and plenty of space.
+The FCI standard calls for 72–80 cm at the shoulder for males and 67–72 cm for females, with weights of about 50–70 kg for males and 45–60 kg for females. A Landseer reaches roughly an adult's hip, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=landseer-european)) and plenty of space.
 
 ### Landseer vs Leonberger and Newfoundland
 

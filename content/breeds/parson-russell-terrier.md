@@ -2,11 +2,11 @@ The Parson Russell Terrier is the closest modern breed to the original fox terri
 
 ### What a Parson's size means at home
 
-The AKC standard calls for about 14 in (35.5 cm) at the shoulder for males and 13 in (33 cm) for females. Parsons weigh about 6–7.5 kg (13–17 lb). A Parson reaches just below an adult's knee. It's square, athletic and narrow-chested. It suits most homes but needs a lot of exercise. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=parson-russell-terrier).
+The AKC standard calls for about 14 in (35.5 cm) at the shoulder for males and 13 in (33 cm) for females. Parsons weigh about 6–7.5 kg (13–17 lb). A Parson reaches just below an adult's knee. It's square, athletic and narrow-chested. It suits most homes but needs a lot of exercise. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=parson-russell-terrier).
 
 ### Can a Parson fly in the cabin?
 
-Sometimes. A light Parson in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but bigger ones won't. Check with the [airline cabin check](/calculators/airline-cabin/?breed=parson-russell-terrier).
+Sometimes. A light Parson in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but bigger ones won't. Check with the [airline cabin check](/calculators/airline-cabin/#breed=parson-russell-terrier).
 
 ### Parson vs Jack Russell and Border Terrier
 

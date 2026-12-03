@@ -2,7 +2,7 @@ The Clumber Spaniel is the heaviest of the spaniels, named after Clumber Park, t
 
 ### What a Clumber's size means at home
 
-The AKC standard calls for 18–20 in (45.5–51 cm) at the shoulder and 70–85 lb (32–38.5 kg) for males, and 17–19 in (43–48.5 cm) and 55–70 lb (25–32 kg) for females. A Clumber reaches roughly an adult's knee, but it's long, low and very heavily built, which puts it in the large size class on this site. The [crate size calculator](/calculators/crate-size/?breed=clumber-spaniel) suggests a 42″ (107 cm) crate for an average male.
+The AKC standard calls for 18–20 in (45.5–51 cm) at the shoulder and 70–85 lb (32–38.5 kg) for males, and 17–19 in (43–48.5 cm) and 55–70 lb (25–32 kg) for females. A Clumber reaches roughly an adult's knee, but it's long, low and very heavily built, which puts it in the large size class on this site. The [crate size calculator](/calculators/crate-size/#breed=clumber-spaniel) suggests a 42″ (107 cm) crate for an average male.
 
 ### Clumber vs Labrador
 

@@ -2,7 +2,7 @@ Der Dobermann entstand in den 1890er-Jahren bei Karl Friedrich Louis Dobermann, 
 
 ### Was die Größe eines Dobermanns im Alltag bedeutet
 
-Ein Dobermann-Rüde misst etwa 66–71 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt 34–45 kg. Hündinnen messen etwa 61–66 cm und wiegen weniger. Er ist groß, muskulös und elegant, mit kurzem Fell, das kaum Pflege braucht, aber wenig wärmt; bei Kälte hilft ein Mantel. Wegen der langen Beine und der tiefen Brust empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=doberman-pinscher) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Ein Dobermann-Rüde misst etwa 66–71 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt 34–45 kg. Hündinnen messen etwa 61–66 cm und wiegen weniger. Er ist groß, muskulös und elegant, mit kurzem Fell, das kaum Pflege braucht, aber wenig wärmt; bei Kälte hilft ein Mantel. Wegen der langen Beine und der tiefen Brust empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=doberman-pinscher) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Dobermann, Rottweiler und Deutscher Schäferhund
 

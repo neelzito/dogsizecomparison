@@ -8,11 +8,11 @@ Die Größe hängt vor allem vom Pudel-Elternteil ab. Labradoodles werden meist 
 - **Medium:** etwa 43–51 cm
 - **Miniatur:** etwa 35–43 cm
 
-Diese Seite zeigt den Standard-Labradoodle, der einem Erwachsenen etwa bis zum Knie reicht. Er ist im Schnitt etwas kleiner und leichter als ein [Labrador](/compare/labrador-retriever-vs-labradoodle-standard/) und sehr nah an einem [Großpudel](/compare/standard-poodle-vs-labradoodle-standard/). Welpen aus demselben Wurf können sich stark unterscheiden; frag also nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=labradoodle-standard) als grobe Orientierung.
+Diese Seite zeigt den Standard-Labradoodle, der einem Erwachsenen etwa bis zum Knie reicht. Er ist im Schnitt etwas kleiner und leichter als ein [Labrador](/compare/labrador-retriever-vs-labradoodle-standard/) und sehr nah an einem [Großpudel](/compare/standard-poodle-vs-labradoodle-standard/). Welpen aus demselben Wurf können sich stark unterscheiden; frag also nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=labradoodle-standard) als grobe Orientierung.
 
 ### Was die Größe eines Labradoodles im Alltag bedeutet
 
-Ein Standard-Labradoodle ist ein mittelgroßer, aktiver Hund, der einen Kombi- oder SUV-Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll) braucht. Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=labradoodle-standard). Er braucht täglich Bewegung und ist für die Flugzeugkabine viel zu schwer.
+Ein Standard-Labradoodle ist ein mittelgroßer, aktiver Hund, der einen Kombi- oder SUV-Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll) braucht. Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=labradoodle-standard). Er braucht täglich Bewegung und ist für die Flugzeugkabine viel zu schwer.
 
 ### Fell: wenig haarend ist nicht garantiert
 

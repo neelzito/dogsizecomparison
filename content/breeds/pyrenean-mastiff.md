@@ -2,7 +2,7 @@ The Pyrenean Mastiff (*Mastín del Pirineo*) is a giant livestock guardian from 
 
 ### What a Pyrenean Mastiff's size means at home
 
-The breed standard sets minimum heights of about 77 cm for males and 72 cm for females. Most weigh about 54.5–86 kg (120–190 lb). A Pyrenean Mastiff reaches roughly an adult's hip, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/?breed=pyrenean-mastiff)) and a large, secure property.
+The breed standard sets minimum heights of about 77 cm for males and 72 cm for females. Most weigh about 54.5–86 kg (120–190 lb). A Pyrenean Mastiff reaches roughly an adult's hip, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=pyrenean-mastiff)) and a large, secure property.
 
 ### Pyrenean Mastiff vs Great Dane and Spanish Mastiff
 

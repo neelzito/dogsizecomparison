@@ -8,7 +8,7 @@ Der AKC kennt drei Größen, gemessen an der Schulter:
 - **Miniature:** über 35,5 bis 45,5 cm
 - **Standard:** über 45,5 bis 58,5 cm
 
-Diese Seite zeigt den Standard-Xolo, der etwa 13,5–25 kg wiegt und einem Erwachsenen etwa bis zum Knie reicht. Xolos gibt es als **Nackthund** und als **behaarte** Varietät mit kurzem, glattem Fell. Beide können im selben Wurf fallen. Der [Hundebox-Rechner](/calculators/crate-size/?breed=xoloitzcuintli-standard) empfiehlt für einen durchschnittlichen Standard-Xolo eine Box von etwa 107 cm Länge (42 Zoll).
+Diese Seite zeigt den Standard-Xolo, der etwa 13,5–25 kg wiegt und einem Erwachsenen etwa bis zum Knie reicht. Xolos gibt es als **Nackthund** und als **behaarte** Varietät mit kurzem, glattem Fell. Beide können im selben Wurf fallen. Der [Hundebox-Rechner](/calculators/crate-size/#breed=xoloitzcuintli-standard) empfiehlt für einen durchschnittlichen Standard-Xolo eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Xolo, Peruanischer Nackthund und Chinesischer Schopfhund
 

@@ -11,7 +11,7 @@ So a "standard" Dachshund in the US and in Germany isn't measured the same way. 
 
 ### What a Dachshund's size means at home
 
-A standard Dachshund is only about 20–23 cm tall at the shoulder, reaching about mid-shin on an adult, but it is much longer than it is tall. Allow for that length when choosing a bed or crate: a 30″ (76 cm) crate usually fits, as the [crate size calculator](/calculators/crate-size/?breed=dachshund-standard) shows. It's a good size for a flat, but a standard Dachshund is too heavy for most airline cabins. A miniature often fits the cabin.
+A standard Dachshund is only about 20–23 cm tall at the shoulder, reaching about mid-shin on an adult, but it is much longer than it is tall. Allow for that length when choosing a bed or crate: a 30″ (76 cm) crate usually fits, as the [crate size calculator](/calculators/crate-size/#breed=dachshund-standard) shows. It's a good size for a flat, but a standard Dachshund is too heavy for most airline cabins. A miniature often fits the cabin.
 
 ### Protect the back
 

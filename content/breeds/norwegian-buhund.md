@@ -2,7 +2,7 @@ The Norwegian Buhund is an ancient Nordic farm dog. Dogs of this type have been 
 
 ### What a Buhund's size means at home
 
-The AKC standard calls for 17–18.5 in (43–47 cm) at the shoulder for males and 16–17.5 in (40.5–44.5 cm) for females. Buhunds weigh about 14–18 kg (31–40 lb) for males and 12–16 kg for females. A Buhund reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=norwegian-buhund). It's too heavy for an airline cabin.
+The AKC standard calls for 17–18.5 in (43–47 cm) at the shoulder for males and 16–17.5 in (40.5–44.5 cm) for females. Buhunds weigh about 14–18 kg (31–40 lb) for males and 12–16 kg for females. A Buhund reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=norwegian-buhund). It's too heavy for an airline cabin.
 
 ### Buhund vs Puli and Icelandic Sheepdog
 

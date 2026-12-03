@@ -2,7 +2,7 @@ The American Cocker Spaniel (just called the Cocker Spaniel in the US) descends 
 
 ### What an American Cocker's size means at home
 
-The AKC standard sets ideal heights of 15 in (38 cm) for males and 14 in (35.5 cm) for females, with a small tolerance. Most stand about 34.5–39.5 cm at the shoulder, just below an adult's knee. Males weigh about 11.5–13.5 kg (25–30 lb), females 9–11.5 kg (20–25 lb). It suits flats and houses and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=american-cocker-spaniel). It is too heavy for an airline cabin.
+The AKC standard sets ideal heights of 15 in (38 cm) for males and 14 in (35.5 cm) for females, with a small tolerance. Most stand about 34.5–39.5 cm at the shoulder, just below an adult's knee. Males weigh about 11.5–13.5 kg (25–30 lb), females 9–11.5 kg (20–25 lb). It suits flats and houses and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=american-cocker-spaniel). It is too heavy for an airline cabin.
 
 ### American vs English Cocker
 

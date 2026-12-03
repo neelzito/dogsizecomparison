@@ -2,7 +2,7 @@ The Keeshond is a Dutch spitz, a companion and watchdog on the barges and farms 
 
 ### What a Keeshond's size means at home
 
-The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 17 in (43 cm) for females. Keeshonden weigh about 16–20.5 kg (35–45 lb). A Keeshond reaches roughly an adult's knee, and its thick coat makes it look much bigger than it is. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=keeshond). It's too heavy for an airline cabin.
+The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 17 in (43 cm) for females. Keeshonden weigh about 16–20.5 kg (35–45 lb). A Keeshond reaches roughly an adult's knee, and its thick coat makes it look much bigger than it is. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=keeshond). It's too heavy for an airline cabin.
 
 ### Keeshond or Wolfspitz?
 

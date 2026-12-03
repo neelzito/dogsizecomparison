@@ -2,7 +2,7 @@ The Bouvier des Flandres comes from Flanders, the region spanning northern Franc
 
 ### What a Bouvier's size means at home
 
-The AKC standard calls for 24.5–27.5 in (62–70 cm) at the shoulder for males and 23.5–26.5 in (59.5–67.5 cm) for females. Bouviers weigh about 32–50 kg (70–110 lb). A Bouvier reaches roughly an adult's mid-thigh. It's compact, square and very strong, and its shaggy coat makes it look even bigger. It needs a large boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bouvier-des-flandres).
+The AKC standard calls for 24.5–27.5 in (62–70 cm) at the shoulder for males and 23.5–26.5 in (59.5–67.5 cm) for females. Bouviers weigh about 32–50 kg (70–110 lb). A Bouvier reaches roughly an adult's mid-thigh. It's compact, square and very strong, and its shaggy coat makes it look even bigger. It needs a large boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bouvier-des-flandres).
 
 ### Bouvier vs Beauceron
 

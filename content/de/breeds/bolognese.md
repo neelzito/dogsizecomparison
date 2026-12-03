@@ -2,7 +2,7 @@ Der Bologneser ist ein kleiner weißer italienischer Gesellschaftshund aus der B
 
 ### Was die Größe eines Bolognesers im Alltag bedeutet
 
-Der FCI-Standard verlangt etwa 27–30 cm Schulterhöhe für Rüden und 25–28 cm für Hündinnen, und Bologneser wiegen etwa 2,5–4,5 kg. Einem Erwachsenen reicht ein Bologneser etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bolognese). Unter die Kabinengrenze passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=bolognese).
+Der FCI-Standard verlangt etwa 27–30 cm Schulterhöhe für Rüden und 25–28 cm für Hündinnen, und Bologneser wiegen etwa 2,5–4,5 kg. Einem Erwachsenen reicht ein Bologneser etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bolognese). Unter die Kabinengrenze passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=bolognese).
 
 ### Bologneser, Bichon, Malteser und Havaneser
 

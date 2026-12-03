@@ -2,7 +2,7 @@ Der Skye Terrier stammt von der Isle of Skye auf den schottischen Hebriden, wo e
 
 ### Was die Größe eines Skyes im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe für Rüden und 24 cm für Hündinnen, und der Hund soll doppelt so lang wie hoch sein. Für ihre Größe sind Skyes schwer: Die Werte auf dieser Seite zeigen etwa 16–20,5 kg für Rüden und 11–14 kg für Hündinnen, was sie auf dieser Website in die mittlere Größenklasse stellt. Einem Erwachsenen reicht ein Skye etwa bis zur Mitte des Schienbeins. Wegen seiner Länge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=skye-terrier) eine Box von etwa 76 cm Länge (30 Zoll).
+Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe für Rüden und 24 cm für Hündinnen, und der Hund soll doppelt so lang wie hoch sein. Für ihre Größe sind Skyes schwer: Die Werte auf dieser Seite zeigen etwa 16–20,5 kg für Rüden und 11–14 kg für Hündinnen, was sie auf dieser Website in die mittlere Größenklasse stellt. Einem Erwachsenen reicht ein Skye etwa bis zur Mitte des Schienbeins. Wegen seiner Länge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=skye-terrier) eine Box von etwa 76 cm Länge (30 Zoll).
 
 ### Skye, Dandie Dinmont und Scottish Terrier
 

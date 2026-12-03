@@ -2,17 +2,17 @@ Der Maltipoo ist eine Kreuzung aus Malteser und Toy- oder Kleinpudel. In den USA
 
 ### Wie groß wird ein Maltipoo?
 
-Die meisten Maltipoos messen etwa 20–30 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 2,5–7 kg. Die Größe hängt vor allem vom Pudel-Elternteil ab: Maltipoos von einem Toypudel sind kleiner, solche von einem Kleinpudel größer. Züchter werben manchmal mit „Teacup“-, „Toy“- oder „Mini“-Maltipoos. Das sind informelle Begriffe, und sehr kleine Hunde haben oft mehr Gesundheitsprobleme. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=maltipoo) als grobe Orientierung.
+Die meisten Maltipoos messen etwa 20–30 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 2,5–7 kg. Die Größe hängt vor allem vom Pudel-Elternteil ab: Maltipoos von einem Toypudel sind kleiner, solche von einem Kleinpudel größer. Züchter werben manchmal mit „Teacup“-, „Toy“- oder „Mini“-Maltipoos. Das sind informelle Begriffe, und sehr kleine Hunde haben oft mehr Gesundheitsprobleme. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=maltipoo) als grobe Orientierung.
 
 Neben einem [Cavapoo](/compare/cavapoo-vs-maltipoo/) ist ein Maltipoo meist kleiner und leichter.
 
 ### Was die Größe eines Maltipoos im Alltag bedeutet
 
-Ein Maltipoo passt in kleine Wohnungen und ins Stadtleben, auf den Schoß und meist in eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=maltipoo). Kleinere Maltipoos können sich bei Stürzen von Möbeln oder vom Arm verletzen; bring Kindern bei, sich zum Halten hinzusetzen.
+Ein Maltipoo passt in kleine Wohnungen und ins Stadtleben, auf den Schoß und meist in eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=maltipoo). Kleinere Maltipoos können sich bei Stürzen von Möbeln oder vom Arm verletzen; bring Kindern bei, sich zum Halten hinzusetzen.
 
 ### Darf ein Maltipoo in die Flugzeugkabine?
 
-Meistens ja. Die meisten Maltipoos bleiben mit Tasche unter der 8-kg-Grenze vieler Airlines, die größten womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=maltipoo).
+Meistens ja. Die meisten Maltipoos bleiben mit Tasche unter der 8-kg-Grenze vieler Airlines, die größten womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=maltipoo).
 
 ### Fellpflege
 

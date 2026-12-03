@@ -2,7 +2,7 @@ Der Petit Basset Griffon Vendéen, kurz PBGV, ist ein kleiner französischer Lau
 
 ### Was die Größe eines PBGV im Alltag bedeutet
 
-Der AKC-Standard verlangt 33–38 cm Schulterhöhe, und PBGVs wiegen etwa 11,5–18 kg. Einem Erwachsenen reicht ein PBGV bis knapp unter das Knie. Er ist länger als hoch, robust und rauhaarig. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=petit-basset-griffon-vendeen). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 33–38 cm Schulterhöhe, und PBGVs wiegen etwa 11,5–18 kg. Einem Erwachsenen reicht ein PBGV bis knapp unter das Knie. Er ist länger als hoch, robust und rauhaarig. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=petit-basset-griffon-vendeen). Für die Flugzeugkabine ist er zu schwer.
 
 ### PBGV, Grand Basset Griffon Vendéen und Basset Fauve
 

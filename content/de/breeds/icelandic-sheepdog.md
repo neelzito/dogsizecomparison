@@ -2,7 +2,7 @@ Der Islandhund ist die einzige einheimische Hunderasse Islands. Seine Vorfahren 
 
 ### Was die Größe eines Islandhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 42 cm für Hündinnen, bei typischen Gewichten von etwa 13,5 kg für Rüden und 11,5 kg für Hündinnen. Einem Erwachsenen reicht ein Islandhund etwa bis zum Knie. Er ist etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=icelandic-sheepdog). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 42 cm für Hündinnen, bei typischen Gewichten von etwa 13,5 kg für Rüden und 11,5 kg für Hündinnen. Einem Erwachsenen reicht ein Islandhund etwa bis zum Knie. Er ist etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=icelandic-sheepdog). Für die Flugzeugkabine ist er zu schwer.
 
 ### Islandhund, Pumi und Buhund
 

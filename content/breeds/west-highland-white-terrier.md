@@ -2,7 +2,7 @@ The West Highland White Terrier comes from the western Highlands of Scotland, wh
 
 ### What a Westie's size means at home
 
-A Westie stands about 28 cm at the shoulder (males) and 25 cm (females), around mid-shin on an adult, and weighs about 7–9 kg (15–20 lb). It is compact and sturdy, with a deep chest and short legs. It suits flats and small homes, and it enjoys walks and play. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=west-highland-white-terrier). Most adult Westies are too heavy for the cabin once you add a carrier, since many airlines cap dog and carrier at 8 kg (17.6 lb).
+A Westie stands about 28 cm at the shoulder (males) and 25 cm (females), around mid-shin on an adult, and weighs about 7–9 kg (15–20 lb). It is compact and sturdy, with a deep chest and short legs. It suits flats and small homes, and it enjoys walks and play. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=west-highland-white-terrier). Most adult Westies are too heavy for the cabin once you add a carrier, since many airlines cap dog and carrier at 8 kg (17.6 lb).
 
 ### Westie vs Cairn and Scottie
 

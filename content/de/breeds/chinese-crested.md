@@ -11,7 +11,7 @@ Das Nackt-Gen ist dominant, und Welpen mit zwei Kopien überleben nicht. Deshalb
 
 ### Was die Größe eines Chinesischen Schopfhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 28–33 cm Schulterhöhe. Die meisten Schopfhunde wiegen etwa 3,5–5,5 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er ist feingliedrig und leicht und passt in jedes Zuhause. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=chinese-crested). Unter die Kabinengrenze passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=chinese-crested).
+Der AKC-Standard verlangt 28–33 cm Schulterhöhe. Die meisten Schopfhunde wiegen etwa 3,5–5,5 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er ist feingliedrig und leicht und passt in jedes Zuhause. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chinese-crested). Unter die Kabinengrenze passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=chinese-crested).
 
 ### Schopfhund, Italienisches Windspiel und Zwergpinscher
 

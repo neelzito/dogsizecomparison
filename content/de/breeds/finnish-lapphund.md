@@ -2,7 +2,7 @@ Der Finnische Lapphund stammt aus Lappland im hohen Norden Finnlands, Schwedens 
 
 ### Was die Größe eines Lapphunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 46–52 cm Schulterhöhe für Rüden und 41–47 cm für Hündinnen. Lapphunde wiegen etwa 15–24 kg. Einem Erwachsenen reicht ein Lapphund etwa bis zum Knie, und sein dichtes Fell lässt ihn größer wirken. Der [Hundebox-Rechner](/calculators/crate-size/?breed=finnish-lapphund) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 46–52 cm Schulterhöhe für Rüden und 41–47 cm für Hündinnen. Lapphunde wiegen etwa 15–24 kg. Einem Erwachsenen reicht ein Lapphund etwa bis zum Knie, und sein dichtes Fell lässt ihn größer wirken. Der [Hundebox-Rechner](/calculators/crate-size/#breed=finnish-lapphund) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Lapphund und Australian Cattle Dog
 

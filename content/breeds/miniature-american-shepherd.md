@@ -2,7 +2,7 @@ The Miniature American Shepherd was developed in California in the late 1960s by
 
 ### What a Mini American Shepherd's size means at home
 
-The AKC standard calls for 14–18 in (35.5–45.5 cm) at the shoulder for males and 13–17 in (33–43 cm) for females. Weights range from about 9 to 18 kg (20–40 lb). A typical Mini American reaches just below an adult's knee. It's compact and agile, a good size for most homes and cars. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=miniature-american-shepherd). It's too heavy for an airline cabin.
+The AKC standard calls for 14–18 in (35.5–45.5 cm) at the shoulder for males and 13–17 in (33–43 cm) for females. Weights range from about 9 to 18 kg (20–40 lb). A typical Mini American reaches just below an adult's knee. It's compact and agile, a good size for most homes and cars. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-american-shepherd). It's too heavy for an airline cabin.
 
 ### Mini American Shepherd vs Australian Shepherd
 

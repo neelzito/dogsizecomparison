@@ -2,7 +2,7 @@ Der Neufundländer stammt von der Insel Neufundland vor der Ostküste Kanadas. F
 
 ### Was die Größe eines Neufundländers im Alltag bedeutet
 
-Ein Neufundländer-Rüde misst etwa 71 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 59–68 kg. Hündinnen messen etwa 66 cm und wiegen 45–55 kg. Mit seinem massigen Kopf, dem breiten Körper und dem dichten Fell wirkt ein Neufi riesig und füllt einen Raum. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=newfoundland)) und viel Platz im Haus. Rechne mit Sabber: auf Hemden, Wänden und an der Decke.
+Ein Neufundländer-Rüde misst etwa 71 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 59–68 kg. Hündinnen messen etwa 66 cm und wiegen 45–55 kg. Mit seinem massigen Kopf, dem breiten Körper und dem dichten Fell wirkt ein Neufi riesig und füllt einen Raum. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=newfoundland)) und viel Platz im Haus. Rechne mit Sabber: auf Hemden, Wänden und an der Decke.
 
 ### Neufundländer, Bernhardiner und Leonberger
 

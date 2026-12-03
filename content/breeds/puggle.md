@@ -2,11 +2,11 @@ The Puggle is a cross between a Pug and a Beagle. Breeders in the US began produ
 
 ### How big does a Puggle get?
 
-Most Puggles stand about 25–38 cm at the shoulder, around mid-shin on an adult, and weigh about 6.5–13.5 kg (15–30 lb). Next to a [Pomsky](/compare/pomsky-vs-puggle/), a Puggle is about the same height and a little lighter. Use the [puppy weight calculator](/calculators/puppy-weight/?breed=puggle) as a rough guide.
+Most Puggles stand about 25–38 cm at the shoulder, around mid-shin on an adult, and weigh about 6.5–13.5 kg (15–30 lb). Next to a [Pomsky](/compare/pomsky-vs-puggle/), a Puggle is about the same height and a little lighter. Use the [puppy weight calculator](/calculators/puppy-weight/#breed=puggle) as a rough guide.
 
 ### What a Puggle's size means at home
 
-A Puggle suits flats and houses and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=puggle). Lighter Puggles may fit within an 8 kg (17.6 lb) cabin limit, but many won't. Check with the [airline cabin check](/calculators/airline-cabin/?breed=puggle).
+A Puggle suits flats and houses and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=puggle). Lighter Puggles may fit within an 8 kg (17.6 lb) cabin limit, but many won't. Check with the [airline cabin check](/calculators/airline-cabin/#breed=puggle).
 
 ### Temperament and exercise
 

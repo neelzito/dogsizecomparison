@@ -2,7 +2,7 @@ The Australian Cattle Dog was developed in the 19th century by Australian cattle
 
 ### What a Cattle Dog's size means at home
 
-A male Cattle Dog stands about 46–51 cm at the shoulder, roughly an adult's knee, and females about 43–48 cm. Both weigh about 16–22.5 kg (35–50 lb). It's compact, muscular and very agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=australian-cattle-dog). It's too heavy for an airline cabin.
+A male Cattle Dog stands about 46–51 cm at the shoulder, roughly an adult's knee, and females about 43–48 cm. Both weigh about 16–22.5 kg (35–50 lb). It's compact, muscular and very agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=australian-cattle-dog). It's too heavy for an airline cabin.
 
 ### Cattle Dog vs Kelpie and Border Collie
 

@@ -2,7 +2,7 @@ The German Pinscher (*Deutscher Pinscher*) is an old German working breed that p
 
 ### Medium, muscular athlete
 
-Adults stand **43–51 cm (17–20 in)** at the shoulder and weigh **11.3–20.4 kg (25–45 lb)**. That is roughly half the weight of a Doberman and three times that of a Miniature Pinscher, reaching around knee height on an adult. Most German Pinschers fit a 36″ (L) crate; check the [crate size calculator](/calculators/crate-size/?breed=german-pinscher).
+Adults stand **43–51 cm (17–20 in)** at the shoulder and weigh **11.3–20.4 kg (25–45 lb)**. That is roughly half the weight of a Doberman and three times that of a Miniature Pinscher, reaching around knee height on an adult. Most German Pinschers fit a 36″ (L) crate; check the [crate size calculator](/calculators/crate-size/#breed=german-pinscher).
 
 ### Intense, clever and demanding
 

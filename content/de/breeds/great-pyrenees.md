@@ -2,7 +2,7 @@ Der Pyrenäenberghund (in den USA Great Pyrenees genannt) ist ein Herdenschutzhu
 
 ### Was die Größe eines Pyrenäenberghunds im Alltag bedeutet
 
-Ein Rüde misst etwa 69–82 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels, Hündinnen messen etwa 64–74 cm. Der AKC-Standard nennt nur Mindestgewichte (etwa 45 kg für Rüden und 38,5 kg für Hündinnen), und viele Hunde sind schwerer. Sein dichtes weißes Fell lässt ihn noch größer wirken. Er braucht viel Platz, ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=great-pyrenees).
+Ein Rüde misst etwa 69–82 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels, Hündinnen messen etwa 64–74 cm. Der AKC-Standard nennt nur Mindestgewichte (etwa 45 kg für Rüden und 38,5 kg für Hündinnen), und viele Hunde sind schwerer. Sein dichtes weißes Fell lässt ihn noch größer wirken. Er braucht viel Platz, ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=great-pyrenees).
 
 ### Pyrenäenberghund, Anatolischer Hirtenhund, Kangal und Komondor
 

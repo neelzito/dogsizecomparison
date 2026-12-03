@@ -2,7 +2,7 @@ The Toy Manchester Terrier is the small variety of the [Manchester Terrier](/bre
 
 ### Sleek toy build
 
-Standing **25.5–30.5 cm (10–12 in)** at the shoulder and weighing up to **5.4 kg (12 lb)**—typically **2.7–5.4 kg (6–12 lb)**—the Toy Manchester Terrier is fine-boned and athletic rather than round or fluffy. Most individuals easily meet the 8 kg airline cabin limit for dog and carrier together. An 18″ or 24″ crate is usually enough; check the [crate size calculator](/calculators/crate-size/?breed=toy-manchester-terrier).
+Standing **25.5–30.5 cm (10–12 in)** at the shoulder and weighing up to **5.4 kg (12 lb)**—typically **2.7–5.4 kg (6–12 lb)**—the Toy Manchester Terrier is fine-boned and athletic rather than round or fluffy. Most individuals easily meet the 8 kg airline cabin limit for dog and carrier together. An 18″ or 24″ crate is usually enough; check the [crate size calculator](/calculators/crate-size/#breed=toy-manchester-terrier).
 
 ### Coat, energy and care
 

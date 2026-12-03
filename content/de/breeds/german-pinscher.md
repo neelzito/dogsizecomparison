@@ -2,7 +2,7 @@ Der Deutsche Pinscher ist eine alte deutsche Arbeits- und Hofhunderasse, die äl
 
 ### Mittelgroßer, muskulöser Athlet
 
-Erwachsene Hunde messen **43–51 cm** an der Schulter und wiegen **11,3–20,4 kg**. Das ist etwa halb so schwer wie ein Dobermann und rund dreimal so schwer wie ein Zwergpinscher; die Schulter reicht einem Erwachsenen ungefähr bis zum Knie. Meist passt eine L-Box (etwa 91 cm); siehe [Hundebox-Rechner](/calculators/crate-size/?breed=german-pinscher).
+Erwachsene Hunde messen **43–51 cm** an der Schulter und wiegen **11,3–20,4 kg**. Das ist etwa halb so schwer wie ein Dobermann und rund dreimal so schwer wie ein Zwergpinscher; die Schulter reicht einem Erwachsenen ungefähr bis zum Knie. Meist passt eine L-Box (etwa 91 cm); siehe [Hundebox-Rechner](/calculators/crate-size/#breed=german-pinscher).
 
 ### Wachsam, klug und anspruchsvoll
 

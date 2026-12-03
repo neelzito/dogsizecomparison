@@ -2,7 +2,7 @@ Der Welsh Terrier ist eine der ältesten Terrierrassen und stammt aus den Hügel
 
 ### Was die Größe eines Welsh Terriers im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 38 cm Schulterhöhe und etwa 9 kg für Rüden, Hündinnen sind etwas kleiner. Einem Erwachsenen reicht ein Welsh Terrier bis knapp unter das Knie. Er ist quadratisch, robust und sportlich. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=welsh-terrier). Für die meisten Flugzeugkabinen ist er zu schwer.
+Der AKC-Standard verlangt etwa 38 cm Schulterhöhe und etwa 9 kg für Rüden, Hündinnen sind etwas kleiner. Einem Erwachsenen reicht ein Welsh Terrier bis knapp unter das Knie. Er ist quadratisch, robust und sportlich. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=welsh-terrier). Für die meisten Flugzeugkabinen ist er zu schwer.
 
 ### Welsh Terrier, Airedale und Bedlington
 

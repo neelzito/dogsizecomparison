@@ -2,7 +2,7 @@ Der Eurasier entstand in den 1960er-Jahren in Deutschland bei Julius Wipfel in W
 
 ### Was die Größe eines Eurasiers im Alltag bedeutet
 
-Der Rassestandard nennt etwa 52–60 cm Schulterhöhe für Rüden und 48–56 cm für Hündinnen. Die Werte auf dieser Seite, etwa 48,5–61 cm und 18–32 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Eurasier etwa bis zum Knie, und sein dichtes Fell lässt ihn größer wirken. Mit seinem Gewicht liegt er am unteren Ende der Klasse der großen Rassen auf dieser Website. Er braucht einen mittelgroßen bis großen Kofferraum, und der [Hundebox-Rechner](/calculators/crate-size/?breed=eurasier) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
+Der Rassestandard nennt etwa 52–60 cm Schulterhöhe für Rüden und 48–56 cm für Hündinnen. Die Werte auf dieser Seite, etwa 48,5–61 cm und 18–32 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Eurasier etwa bis zum Knie, und sein dichtes Fell lässt ihn größer wirken. Mit seinem Gewicht liegt er am unteren Ende der Klasse der großen Rassen auf dieser Website. Er braucht einen mittelgroßen bis großen Kofferraum, und der [Hundebox-Rechner](/calculators/crate-size/#breed=eurasier) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Eurasier, Chow-Chow, Wolfsspitz und Samojede
 

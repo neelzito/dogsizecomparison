@@ -2,7 +2,7 @@ Der Samojede ist nach den samojedischen Völkern im Nordwesten Sibiriens benannt
 
 ### Was die Größe eines Samojeden im Alltag bedeutet
 
-Ein Samojeden-Rüde misst etwa 53–60 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt etwa 20–30 kg. Hündinnen messen etwa 48–53 cm und wiegen 16–23 kg. Sein riesiges Fell lässt ihn viel größer wirken, als er ist. Er braucht ein mittelgroßes Auto und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=samoyed). Für die Flugzeugkabine sind Samojeden zu schwer.
+Ein Samojeden-Rüde misst etwa 53–60 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt etwa 20–30 kg. Hündinnen messen etwa 48–53 cm und wiegen 16–23 kg. Sein riesiges Fell lässt ihn viel größer wirken, als er ist. Er braucht ein mittelgroßes Auto und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=samoyed). Für die Flugzeugkabine sind Samojeden zu schwer.
 
 ### Samojede und Siberian Husky
 

@@ -2,7 +2,7 @@ The Norwegian Elkhound (*Norsk Elghund Grå*) is an ancient Nordic spitz used fo
 
 ### What an Elkhound's size means at home
 
-The AKC standard calls for about 20.5 in (52 cm) at the shoulder and 55 lb (25 kg) for males, and 19.5 in (49.5 cm) and 48 lb (22 kg) for females. An Elkhound reaches roughly an adult's knee. It's square, compact and sturdy, with a tightly curled tail. It suits most homes, and the [crate size calculator](/calculators/crate-size/?breed=norwegian-elkhound) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
+The AKC standard calls for about 20.5 in (52 cm) at the shoulder and 55 lb (25 kg) for males, and 19.5 in (49.5 cm) and 48 lb (22 kg) for females. An Elkhound reaches roughly an adult's knee. It's square, compact and sturdy, with a tightly curled tail. It suits most homes, and the [crate size calculator](/calculators/crate-size/#breed=norwegian-elkhound) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
 
 ### Elkhound vs Harrier
 

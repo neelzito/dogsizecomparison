@@ -2,7 +2,7 @@ The Irish Water Spaniel is the tallest of the spaniels and one of the oldest. It
 
 ### What an Irish Water Spaniel's size means at home
 
-The AKC standard calls for 22–24 in (56–61 cm) at the shoulder and 55–68 lb (25–31 kg) for males, and 21–23 in (53.5–58.5 cm) and 45–58 lb (20.5–26.5 kg) for females. An IWS reaches roughly an adult's mid-thigh. It's strong, athletic and well-boned. The [crate size calculator](/calculators/crate-size/?breed=irish-water-spaniel) suggests a 42″ (107 cm) crate for an average male.
+The AKC standard calls for 22–24 in (56–61 cm) at the shoulder and 55–68 lb (25–31 kg) for males, and 21–23 in (53.5–58.5 cm) and 45–58 lb (20.5–26.5 kg) for females. An IWS reaches roughly an adult's mid-thigh. It's strong, athletic and well-boned. The [crate size calculator](/calculators/crate-size/#breed=irish-water-spaniel) suggests a 42″ (107 cm) crate for an average male.
 
 ### IWS vs Vizsla and GSP
 

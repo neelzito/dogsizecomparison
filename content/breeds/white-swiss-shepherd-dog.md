@@ -2,7 +2,7 @@ The White Swiss Shepherd Dog (*Berger Blanc Suisse*) descends from white German 
 
 ### What a White Swiss Shepherd's size means at home
 
-The FCI standard calls for 60–66 cm at the shoulder and about 30–40 kg for males, and 55–61 cm and about 25–35 kg for females. A White Swiss Shepherd reaches roughly an adult's mid-thigh. It's well-muscled and elegant, a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=white-swiss-shepherd-dog).
+The FCI standard calls for 60–66 cm at the shoulder and about 30–40 kg for males, and 55–61 cm and about 25–35 kg for females. A White Swiss Shepherd reaches roughly an adult's mid-thigh. It's well-muscled and elegant, a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=white-swiss-shepherd-dog).
 
 ### White Swiss Shepherd vs German Shepherd
 

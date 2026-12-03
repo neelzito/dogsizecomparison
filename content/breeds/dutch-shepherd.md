@@ -2,7 +2,7 @@ The Dutch Shepherd (*Hollandse Herder*) was developed in the Netherlands in the 
 
 ### What a Dutch Shepherd's size means at home
 
-The breed standard gives about 55–62 cm at the shoulder, and Dutch Shepherds weigh about 19–34 kg (42–75 lb). A Dutch Shepherd reaches roughly an adult's mid-thigh. It's lean, athletic and agile. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=dutch-shepherd).
+The breed standard gives about 55–62 cm at the shoulder, and Dutch Shepherds weigh about 19–34 kg (42–75 lb). A Dutch Shepherd reaches roughly an adult's mid-thigh. It's lean, athletic and agile. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dutch-shepherd).
 
 ### Dutch Shepherd vs Malinois, Berger Picard and Appenzeller
 

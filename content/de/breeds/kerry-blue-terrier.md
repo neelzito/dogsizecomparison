@@ -2,7 +2,7 @@ Der Kerry Blue Terrier stammt aus dem County Kerry im Südwesten Irlands, wo er 
 
 ### Was die Größe eines Kerry Blue im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–49,5 cm Schulterhöhe für Rüden, Hündinnen sind etwas kleiner. Rüden wiegen etwa 15–18 kg, Hündinnen etwas weniger. Einem Erwachsenen reicht ein Kerry Blue etwa bis zum Knie. Er ist quadratisch, sportlich und gut bemuskelt. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=kerry-blue-terrier). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 45,5–49,5 cm Schulterhöhe für Rüden, Hündinnen sind etwas kleiner. Rüden wiegen etwa 15–18 kg, Hündinnen etwas weniger. Einem Erwachsenen reicht ein Kerry Blue etwa bis zum Knie. Er ist quadratisch, sportlich und gut bemuskelt. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=kerry-blue-terrier). Für die Flugzeugkabine ist er zu schwer.
 
 ### Kerry Blue und Soft Coated Wheaten
 

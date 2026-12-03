@@ -8,11 +8,11 @@ Die Größe hängt vor allem vom Pudel-Elternteil ab:
 - **Mini-Sheepadoodle:** etwa 38–50 cm
 - **Toy- oder Micro-Sheepadoodle:** noch kleiner
 
-Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Sheepadoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Er ist im Schnitt etwas kleiner und leichter als ein [Bernedoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) und etwas größer und schwerer als ein [Goldendoodle](/compare/goldendoodle-standard-vs-sheepadoodle-standard/). Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=sheepadoodle-standard) als grobe Orientierung.
+Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Sheepadoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Er ist im Schnitt etwas kleiner und leichter als ein [Bernedoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) und etwas größer und schwerer als ein [Goldendoodle](/compare/goldendoodle-standard-vs-sheepadoodle-standard/). Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=sheepadoodle-standard) als grobe Orientierung.
 
 ### Was die Größe eines Sheepadoodles im Alltag bedeutet
 
-Ein Standard-Sheepadoodle ist ein großer, flauschiger Hund, der einen großen Kofferraum und Platz im Haus braucht. Der [Hundebox-Rechner](/calculators/crate-size/?breed=sheepadoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 122 cm Länge (48 Zoll). Er braucht täglich Bewegung und ist für die Flugzeugkabine zu schwer.
+Ein Standard-Sheepadoodle ist ein großer, flauschiger Hund, der einen großen Kofferraum und Platz im Haus braucht. Der [Hundebox-Rechner](/calculators/crate-size/#breed=sheepadoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 122 cm Länge (48 Zoll). Er braucht täglich Bewegung und ist für die Flugzeugkabine zu schwer.
 
 ### Fellpflege
 

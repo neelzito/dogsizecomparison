@@ -2,11 +2,11 @@ The Norwich Terrier is one of the smallest working terriers. It was developed in
 
 ### What a Norwich's size means at home
 
-The AKC standard calls for a height not exceeding 10 in (25.5 cm) at the shoulder and a weight of about 12 lb (5.5 kg). A Norwich reaches around mid-shin on an adult. It's compact, sturdy and short-legged. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=norwich-terrier).
+The AKC standard calls for a height not exceeding 10 in (25.5 cm) at the shoulder and a weight of about 12 lb (5.5 kg). A Norwich reaches around mid-shin on an adult. It's compact, sturdy and short-legged. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=norwich-terrier).
 
 ### Flying with a Norwich
 
-A Norwich usually fits in the cabin, staying within the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/?breed=norwich-terrier).
+A Norwich usually fits in the cabin, staying within the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=norwich-terrier).
 
 ### Norwich vs Norfolk and Cairn
 

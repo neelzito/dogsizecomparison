@@ -2,7 +2,7 @@ Der Miniature American Shepherd entstand Ende der 1960er-Jahre in Kalifornien, i
 
 ### Was die Größe eines Miniature American Shepherds im Alltag bedeutet
 
-Der AKC-Standard verlangt 35,5–45,5 cm Schulterhöhe für Rüden und 33–43 cm für Hündinnen. Das Gewicht reicht von etwa 9 bis 18 kg. Ein typischer Mini American reicht einem Erwachsenen bis knapp unter das Knie. Er ist kompakt und wendig, eine gute Größe für die meisten Wohnungen und Autos. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=miniature-american-shepherd). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 35,5–45,5 cm Schulterhöhe für Rüden und 33–43 cm für Hündinnen. Das Gewicht reicht von etwa 9 bis 18 kg. Ein typischer Mini American reicht einem Erwachsenen bis knapp unter das Knie. Er ist kompakt und wendig, eine gute Größe für die meisten Wohnungen und Autos. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=miniature-american-shepherd). Für die Flugzeugkabine ist er zu schwer.
 
 ### Miniature American Shepherd und Australian Shepherd
 

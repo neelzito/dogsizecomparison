@@ -2,7 +2,7 @@ The Lagotto Romagnolo comes from the Romagna region of north-eastern Italy, wher
 
 ### What a Lagotto's size means at home
 
-The AKC standard calls for 17–19 in (43–48.5 cm) at the shoulder and about 28–35 lb (13–16 kg) for males, and 16–18 in (40.5–45.5 cm) and about 24–31 lb (11–14 kg) for females. A Lagotto reaches roughly an adult's knee. It's compact, square and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=lagotto-romagnolo). It's too heavy for an airline cabin.
+The AKC standard calls for 17–19 in (43–48.5 cm) at the shoulder and about 28–35 lb (13–16 kg) for males, and 16–18 in (40.5–45.5 cm) and about 24–31 lb (11–14 kg) for females. A Lagotto reaches roughly an adult's knee. It's compact, square and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lagotto-romagnolo). It's too heavy for an airline cabin.
 
 ### Lagotto vs English Cocker and doodles
 

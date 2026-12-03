@@ -2,7 +2,7 @@ The Miniature Bull Terrier is the small version of the Bull Terrier. Small Bull 
 
 ### What a Mini Bull Terrier's size means at home
 
-The AKC standard calls for 10–14 in (25.5–35.5 cm) at the shoulder, with weight in proportion to height. Most weigh about 8–12.5 kg (18–28 lb). A Mini Bull reaches around mid-shin on an adult, but it's muscular and solid, heavy enough to put it in the medium size class on this site. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=miniature-bull-terrier). Most Mini Bulls are too heavy for the 8 kg (17.6 lb) cabin limit once you add a carrier.
+The AKC standard calls for 10–14 in (25.5–35.5 cm) at the shoulder, with weight in proportion to height. Most weigh about 8–12.5 kg (18–28 lb). A Mini Bull reaches around mid-shin on an adult, but it's muscular and solid, heavy enough to put it in the medium size class on this site. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-bull-terrier). Most Mini Bulls are too heavy for the 8 kg (17.6 lb) cabin limit once you add a carrier.
 
 ### Miniature vs standard Bull Terrier
 

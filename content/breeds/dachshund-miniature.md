@@ -12,11 +12,11 @@ A Miniature typically stands only about 13–15 cm at the shoulder, around ankle
 
 ### What a Miniature Dachshund's size means at home
 
-A Miniature Dachshund fits any home and usually needs an 18″ (46 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=dachshund-miniature). Because it's long rather than tall, a carrier needs enough length for it to lie stretched out.
+A Miniature Dachshund fits any home and usually needs an 18″ (46 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dachshund-miniature). Because it's long rather than tall, a carrier needs enough length for it to lie stretched out.
 
 ### Flying with a Miniature Dachshund
 
-Most Miniature Dachshunds fit in the cabin, staying under the 8 kg (17.6 lb) limit many airlines set even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/?breed=dachshund-miniature).
+Most Miniature Dachshunds fit in the cabin, staying under the 8 kg (17.6 lb) limit many airlines set even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=dachshund-miniature).
 
 ### Protect the back
 

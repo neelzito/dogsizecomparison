@@ -2,7 +2,7 @@ Der Toy Fox Terrier entstand Anfang des 20. Jahrhunderts in den USA aus Kreuzung
 
 ### Was die Größe eines Toy Fox Terriers im Alltag bedeutet
 
-Der AKC-Standard verlangt 21,5–29 cm Schulterhöhe, und Toy Fox Terrier wiegen etwa 2–4 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=toy-fox-terrier). Für Reisen in der Kabine ist er ideal; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=toy-fox-terrier).
+Der AKC-Standard verlangt 21,5–29 cm Schulterhöhe, und Toy Fox Terrier wiegen etwa 2–4 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=toy-fox-terrier). Für Reisen in der Kabine ist er ideal; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=toy-fox-terrier).
 
 ### Toy Fox Terrier, Papillon und Rat Terrier
 

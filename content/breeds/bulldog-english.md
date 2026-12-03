@@ -2,7 +2,7 @@ The Bulldog (often called the English or British Bulldog) has a dark history. It
 
 ### What a Bulldog's size means at home
 
-A Bulldog stands only about 36–38 cm at the shoulder, just below an adult's knee, but males weigh about 23 kg (50 lb) and females 18 kg (40 lb). That makes it one of the heaviest breeds for its height. It is wide and low, with a broad chest and short, sturdy legs. A Bulldog is happy in a flat and doesn't need long walks. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bulldog-english). Lifting one into a car is a real effort, so a ramp helps.
+A Bulldog stands only about 36–38 cm at the shoulder, just below an adult's knee, but males weigh about 23 kg (50 lb) and females 18 kg (40 lb). That makes it one of the heaviest breeds for its height. It is wide and low, with a broad chest and short, sturdy legs. A Bulldog is happy in a flat and doesn't need long walks. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bulldog-english). Lifting one into a car is a real effort, so a ramp helps.
 
 ### Bulldog vs French Bulldog
 

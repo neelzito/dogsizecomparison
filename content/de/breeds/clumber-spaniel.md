@@ -2,7 +2,7 @@ Der Clumber Spaniel ist der schwerste aller Spaniels, benannt nach Clumber Park,
 
 ### Was die Größe eines Clumbers im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe und 32–38,5 kg für Rüden sowie 43–48,5 cm und 25–32 kg für Hündinnen. Einem Erwachsenen reicht ein Clumber etwa bis zum Knie, er ist aber lang, niedrig und sehr schwer gebaut, was ihn auf dieser Website in die Klasse der großen Rassen stellt. Der [Hundebox-Rechner](/calculators/crate-size/?breed=clumber-spaniel) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe und 32–38,5 kg für Rüden sowie 43–48,5 cm und 25–32 kg für Hündinnen. Einem Erwachsenen reicht ein Clumber etwa bis zum Knie, er ist aber lang, niedrig und sehr schwer gebaut, was ihn auf dieser Website in die Klasse der großen Rassen stellt. Der [Hundebox-Rechner](/calculators/crate-size/#breed=clumber-spaniel) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Clumber und Labrador
 

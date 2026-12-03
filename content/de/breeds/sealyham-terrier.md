@@ -2,7 +2,7 @@ Der Sealyham Terrier entstand Mitte des 19. Jahrhunderts bei Captain John Edward
 
 ### Was die Größe eines Sealyhams im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 26,5 cm Schulterhöhe und etwa 10,5–11 kg für Rüden, Hündinnen sind etwas leichter. Einem Erwachsenen reicht ein Sealyham etwa bis zur Mitte des Schienbeins. Er ist niedrig, robust und für seine Größe schwer. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=sealyham-terrier). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 26,5 cm Schulterhöhe und etwa 10,5–11 kg für Rüden, Hündinnen sind etwas leichter. Einem Erwachsenen reicht ein Sealyham etwa bis zur Mitte des Schienbeins. Er ist niedrig, robust und für seine Größe schwer. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=sealyham-terrier). Für die Flugzeugkabine ist er zu schwer.
 
 ### Sealyham, Scottish Terrier und Miniatur-Bullterrier
 

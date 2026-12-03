@@ -2,7 +2,7 @@ Der Deutsche Spitz ist einer der ältesten Hundetypen Europas und wurde in Deuts
 
 ### Was die Größe eines Mittelspitzes im Alltag bedeutet
 
-Der FCI-Standard verlangt 30–38 cm Schulterhöhe, mit entsprechendem Gewicht. Die meisten wiegen etwa 7–11,5 kg. Einem Erwachsenen reicht ein Mittelspitz bis knapp unter das Knie. Sein dichtes, abstehendes Fell lässt ihn rund und flauschig wirken. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=german-spitz-mittel). Die meisten liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Der FCI-Standard verlangt 30–38 cm Schulterhöhe, mit entsprechendem Gewicht. Die meisten wiegen etwa 7–11,5 kg. Einem Erwachsenen reicht ein Mittelspitz bis knapp unter das Knie. Sein dichtes, abstehendes Fell lässt ihn rund und flauschig wirken. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=german-spitz-mittel). Die meisten liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
 
 ### Spitzgrößen und Verwandte
 

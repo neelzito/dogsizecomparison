@@ -2,11 +2,11 @@ Der Parson Russell Terrier ist die moderne Rasse, die den ursprünglichen Foxter
 
 ### Was die Größe eines Parsons im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 35,5 cm Schulterhöhe für Rüden und 33 cm für Hündinnen. Parsons wiegen etwa 6–7,5 kg. Einem Erwachsenen reicht ein Parson bis knapp unter das Knie. Er ist quadratisch, sportlich und schmalbrüstig. Er passt in die meisten Haushalte, braucht aber viel Bewegung. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=parson-russell-terrier).
+Der AKC-Standard verlangt etwa 35,5 cm Schulterhöhe für Rüden und 33 cm für Hündinnen. Parsons wiegen etwa 6–7,5 kg. Einem Erwachsenen reicht ein Parson bis knapp unter das Knie. Er ist quadratisch, sportlich und schmalbrüstig. Er passt in die meisten Haushalte, braucht aber viel Bewegung. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=parson-russell-terrier).
 
 ### Darf ein Parson in die Flugzeugkabine?
 
-Manchmal. Ein leichter Parson in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=parson-russell-terrier).
+Manchmal. Ein leichter Parson in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=parson-russell-terrier).
 
 ### Parson, Jack Russell und Border Terrier
 

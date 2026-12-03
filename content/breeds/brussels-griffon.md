@@ -6,11 +6,11 @@ The FCI recognises three related breeds: the **Griffon Bruxellois** (rough, red 
 
 ### What a Brussels Griffon's size means at home
 
-The AKC standard calls for about 8–10 lb (3.5–4.5 kg). Brussels Griffons stand about 18–25 cm at the shoulder, around mid-shin on an adult. They're square, sturdy little dogs with a short back. A Griffon suits any home and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/?breed=brussels-griffon).
+The AKC standard calls for about 8–10 lb (3.5–4.5 kg). Brussels Griffons stand about 18–25 cm at the shoulder, around mid-shin on an adult. They're square, sturdy little dogs with a short back. A Griffon suits any home and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=brussels-griffon).
 
 ### Flying with a Brussels Griffon
 
-A Griffon easily fits in the cabin, staying far under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/?breed=brussels-griffon). Because of its flat face, many airlines won't accept it in the hold anyway.
+A Griffon easily fits in the cabin, staying far under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=brussels-griffon). Because of its flat face, many airlines won't accept it in the hold anyway.
 
 ### Griffon vs Pekingese and Japanese Chin
 

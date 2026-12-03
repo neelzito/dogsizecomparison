@@ -8,7 +8,7 @@ Der AKC kennt drei Größen, gemessen an der Schulter:
 - **Miniature:** über 30,5 bis 38 cm
 - **Standard:** über 38 bis 48,5 cm
 
-Diese Seite zeigt die Standardgröße. Sie wiegt etwa 11,5–16 kg und reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/?breed=american-eskimo-dog) empfiehlt für einen durchschnittlichen Standard-Eskie eine Box von etwa 91 cm Länge (36 Zoll). Toys und Miniatures brauchen kleinere Boxen, und viele Toys passen in eine Transporttasche für die Kabine.
+Diese Seite zeigt die Standardgröße. Sie wiegt etwa 11,5–16 kg und reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=american-eskimo-dog) empfiehlt für einen durchschnittlichen Standard-Eskie eine Box von etwa 91 cm Länge (36 Zoll). Toys und Miniatures brauchen kleinere Boxen, und viele Toys passen in eine Transporttasche für die Kabine.
 
 ### Eskie, Finnenspitz und Deutscher Spitz
 

@@ -8,7 +8,7 @@ The AKC recognises three sizes, measured at the shoulder:
 - **Miniature:** over 14 in up to 18 in (35.5–45.5 cm)
 - **Standard:** over 18 in up to 23 in (45.5–58.5 cm)
 
-This page shows the Standard Xolo, which weighs about 13.5–25 kg (30–55 lb) and reaches roughly an adult's knee. Xolos come in a **hairless** variety and a **coated** variety with a short, flat coat. Both can be born in the same litter. The [crate size calculator](/calculators/crate-size/?breed=xoloitzcuintli-standard) suggests a 42″ (107 cm) crate for an average Standard Xolo.
+This page shows the Standard Xolo, which weighs about 13.5–25 kg (30–55 lb) and reaches roughly an adult's knee. Xolos come in a **hairless** variety and a **coated** variety with a short, flat coat. Both can be born in the same litter. The [crate size calculator](/calculators/crate-size/#breed=xoloitzcuintli-standard) suggests a 42″ (107 cm) crate for an average Standard Xolo.
 
 ### Xolo vs Peruvian Hairless and Chinese Crested
 

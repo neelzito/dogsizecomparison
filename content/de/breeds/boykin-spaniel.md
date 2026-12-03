@@ -2,7 +2,7 @@ Der Boykin Spaniel ist ein kleiner amerikanischer Jagdhund aus South Carolina, e
 
 ### Was die Größe eines Boykins im Alltag bedeutet
 
-Der AKC-Standard verlangt 39,5–45,5 cm Schulterhöhe und 13,5–18 kg für Rüden sowie 35,5–42 cm und 11,5–16 kg für Hündinnen. Einem Erwachsenen reicht ein Boykin bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=boykin-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 39,5–45,5 cm Schulterhöhe und 13,5–18 kg für Rüden sowie 35,5–42 cm und 11,5–16 kg für Hündinnen. Einem Erwachsenen reicht ein Boykin bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=boykin-spaniel). Für die Flugzeugkabine ist er zu schwer.
 
 ### Boykin, American Water Spaniel und English Cocker
 

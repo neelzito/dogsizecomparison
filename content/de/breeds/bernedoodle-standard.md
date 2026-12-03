@@ -8,11 +8,11 @@ Die Größe hängt vor allem vom Pudel-Elternteil ab:
 - **Mini-Bernedoodle:** etwa 45–56 cm
 - **Tiny- oder Toy-Bernedoodle:** etwa 30–43 cm
 
-Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Bernedoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Neben einem [Berner Sennenhund](/compare/bernese-mountain-dog-vs-bernedoodle-standard/) ist ein Standard-Bernedoodle etwa gleich groß, aber meist leichter. Der [Sheepadoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) ist etwas kleiner. Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=bernedoodle-standard) als grobe Orientierung.
+Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Bernedoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Neben einem [Berner Sennenhund](/compare/bernese-mountain-dog-vs-bernedoodle-standard/) ist ein Standard-Bernedoodle etwa gleich groß, aber meist leichter. Der [Sheepadoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) ist etwas kleiner. Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=bernedoodle-standard) als grobe Orientierung.
 
 ### Was die Größe eines Bernedoodles im Alltag bedeutet
 
-Ein Standard-Bernedoodle ist ein großer, quirliger Hund, der ein großes Auto und viel Platz braucht. Der [Hundebox-Rechner](/calculators/crate-size/?breed=bernedoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 137 cm Länge (54 Zoll). Er braucht täglich Bewegung und ist für die Flugzeugkabine viel zu schwer.
+Ein Standard-Bernedoodle ist ein großer, quirliger Hund, der ein großes Auto und viel Platz braucht. Der [Hundebox-Rechner](/calculators/crate-size/#breed=bernedoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 137 cm Länge (54 Zoll). Er braucht täglich Bewegung und ist für die Flugzeugkabine viel zu schwer.
 
 ### Fell und Pflege
 

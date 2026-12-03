@@ -6,7 +6,7 @@ Die FCI führt den Belgischen Schäferhund als **eine Rasse mit vier Fellvariet�
 
 ### Was die Größe eines Malinois im Alltag bedeutet
 
-Ein Malinois-Rüde misst etwa 61–66 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 27–36 kg. Hündinnen messen etwa 56–61 cm und wiegen 18–27 kg. Er ist schlank, quadratisch und sportlich. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=belgian-malinois).
+Ein Malinois-Rüde misst etwa 61–66 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 27–36 kg. Hündinnen messen etwa 56–61 cm und wiegen 18–27 kg. Er ist schlank, quadratisch und sportlich. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=belgian-malinois).
 
 ### Malinois, Deutscher Schäferhund und Holländischer Schäferhund
 

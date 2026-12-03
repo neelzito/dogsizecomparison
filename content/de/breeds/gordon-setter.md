@@ -2,7 +2,7 @@ Der Gordon Setter ist der Setter Schottlands, benannt nach dem 4. Herzog von Gor
 
 ### Was die Größe eines Gordons im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–68,5 cm und 25–36,5 kg für Rüden sowie 58,5–66 cm und 20,5–32 kg für Hündinnen. Einem Erwachsenen reicht ein Gordon etwa bis zur Mitte des Oberschenkels. Er ist kräftig, gut bemuskelt und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=gordon-setter).
+Der AKC-Standard verlangt 61–68,5 cm und 25–36,5 kg für Rüden sowie 58,5–66 cm und 20,5–32 kg für Hündinnen. Einem Erwachsenen reicht ein Gordon etwa bis zur Mitte des Oberschenkels. Er ist kräftig, gut bemuskelt und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=gordon-setter).
 
 ### Gordon, Irish und English Setter
 

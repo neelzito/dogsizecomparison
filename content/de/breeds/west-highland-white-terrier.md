@@ -2,7 +2,7 @@ Der West Highland White Terrier stammt aus den westlichen Highlands Schottlands,
 
 ### Was die Größe eines Westies im Alltag bedeutet
 
-Ein Westie misst etwa 28 cm (Rüden) bzw. 25 cm (Hündinnen) an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 7–9 kg. Er ist kompakt und robust, mit tiefer Brust und kurzen Beinen. Er passt in Wohnungen und kleine Häuser und mag Spaziergänge und Spiel. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=west-highland-white-terrier). Mit Tasche sind die meisten erwachsenen Westies zu schwer für die Kabine, da viele Airlines Hund und Tasche auf 8 kg begrenzen.
+Ein Westie misst etwa 28 cm (Rüden) bzw. 25 cm (Hündinnen) an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 7–9 kg. Er ist kompakt und robust, mit tiefer Brust und kurzen Beinen. Er passt in Wohnungen und kleine Häuser und mag Spaziergänge und Spiel. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=west-highland-white-terrier). Mit Tasche sind die meisten erwachsenen Westies zu schwer für die Kabine, da viele Airlines Hund und Tasche auf 8 kg begrenzen.
 
 ### Westie, Cairn und Scottie
 

@@ -2,7 +2,7 @@ Der Bullterrier entstand in den 1850er- und 60er-Jahren in England bei James Hin
 
 ### Was die Größe eines Bullterriers im Alltag bedeutet
 
-Ungewöhnlich ist, dass die Rassestandards des Bullterriers weder Größen- noch Gewichtsgrenzen nennen. Sie verlangen nur, dass der Hund für seine Größe so kräftig wie möglich ist. Die meisten messen etwa 53–56 cm an der Schulter, reichen einem Erwachsenen also etwa bis zum Knie, und wiegen etwa 22,5–32 kg. Muskulös und massiv, ist er schwer genug für die Klasse der großen Rassen auf dieser Website. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bull-terrier). Daneben gibt es den Miniatur-Bullterrier als eigene Rasse, der höchstens etwa 35,5 cm misst.
+Ungewöhnlich ist, dass die Rassestandards des Bullterriers weder Größen- noch Gewichtsgrenzen nennen. Sie verlangen nur, dass der Hund für seine Größe so kräftig wie möglich ist. Die meisten messen etwa 53–56 cm an der Schulter, reichen einem Erwachsenen also etwa bis zum Knie, und wiegen etwa 22,5–32 kg. Muskulös und massiv, ist er schwer genug für die Klasse der großen Rassen auf dieser Website. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bull-terrier). Daneben gibt es den Miniatur-Bullterrier als eigene Rasse, der höchstens etwa 35,5 cm misst.
 
 ### Bullterrier und Airedale
 

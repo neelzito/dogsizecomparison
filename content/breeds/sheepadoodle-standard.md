@@ -8,11 +8,11 @@ Size depends mainly on the Poodle parent:
 - **Mini Sheepadoodle:** about 38–50 cm
 - **Toy or Micro Sheepadoodle:** smaller still
 
-These are informal terms used by breeders. This page shows the Standard Sheepadoodle, which reaches roughly mid-thigh on an adult. It's a little smaller and lighter than a [Bernedoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) on average, and a little taller and heavier than a [Goldendoodle](/compare/goldendoodle-standard-vs-sheepadoodle-standard/). Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=sheepadoodle-standard) as a rough guide.
+These are informal terms used by breeders. This page shows the Standard Sheepadoodle, which reaches roughly mid-thigh on an adult. It's a little smaller and lighter than a [Bernedoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) on average, and a little taller and heavier than a [Goldendoodle](/compare/goldendoodle-standard-vs-sheepadoodle-standard/). Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=sheepadoodle-standard) as a rough guide.
 
 ### What a Sheepadoodle's size means at home
 
-A Standard Sheepadoodle is a big, fluffy dog that needs a large boot and space indoors. The [crate size calculator](/calculators/crate-size/?breed=sheepadoodle-standard) suggests a 48″ (122 cm) crate for an average adult. It needs daily exercise and is too heavy for an airline cabin.
+A Standard Sheepadoodle is a big, fluffy dog that needs a large boot and space indoors. The [crate size calculator](/calculators/crate-size/#breed=sheepadoodle-standard) suggests a 48″ (122 cm) crate for an average adult. It needs daily exercise and is too heavy for an airline cabin.
 
 ### Coat care
 

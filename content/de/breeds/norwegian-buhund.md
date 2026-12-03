@@ -2,7 +2,7 @@ Der Norwegische Buhund ist ein alter nordischer Hofhund. Hunde dieses Typs wurde
 
 ### Was die Größe eines Buhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 43–47 cm Schulterhöhe für Rüden und 40,5–44,5 cm für Hündinnen. Buhunde wiegen etwa 14–18 kg (Rüden) und 12–16 kg (Hündinnen). Einem Erwachsenen reicht ein Buhund bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=norwegian-buhund). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 43–47 cm Schulterhöhe für Rüden und 40,5–44,5 cm für Hündinnen. Buhunde wiegen etwa 14–18 kg (Rüden) und 12–16 kg (Hündinnen). Einem Erwachsenen reicht ein Buhund bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=norwegian-buhund). Für die Flugzeugkabine ist er zu schwer.
 
 ### Buhund, Puli und Islandhund
 

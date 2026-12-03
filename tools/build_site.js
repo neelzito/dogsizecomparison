@@ -18,7 +18,7 @@ const { fs, path, ROOT, esc, avg, round, list, pct, aName, H, W, H1, W1, FT, cm,
   breedCard, breedGrid, toolLink, spanH, spanW, faqBlock, slug, growthRows } = L;
 const { PAIRS_CURATED, PAIRS_KEEP, GROUP_TEXT, COUNTRY_ADJ } = require("./site/content-data");
 const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
-const { vsWolf } = require("./site/wild");
+const { vsWolf, vsCoyote } = require("./site/wild");
 const SPEED = require("./site/speed");
 
 const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "suggest-a-breed", "breed-finder", "photo-credits", "posters", "wolves", "speed", "de"];
@@ -208,7 +208,7 @@ function breedSpeed(b, ref) {
     race,
     section: `<h2 id="speed">How fast is ${aName(b)}?</h2>
   <p>${esc(text)}</p>
-  <p class="inline-links">${race ? `<a href="${race}">Race the ${esc(b.name)} against the ${esc(ref.name)} →</a> · ` : ""}<a href="${art}">The fastest dog breeds</a></p>`,
+  <p class="inline-links">${race ? `<a href="${race}">Race the ${esc(b.name)} against the ${esc(ref.name)} →</a> · ` : ""}<a href="${art}">The fastest dog breeds</a>${s.beatsBolt ? ` · <a href="/articles/can-you-outrun-a-dog/">Can you outrun a dog?</a>` : ""}${s.rank && s.rank <= 10 ? ` · <a href="/articles/can-a-dog-outrun-a-bear/">Dog vs bear speed</a>` : ""}${s.rank && s.rank <= 5 ? ` · <a href="/articles/greyhound-vs-cheetah/">Greyhound vs cheetah</a>` : ""}</p>`,
     faq: [`How fast can ${aName(b)} run?`, s.rank
       ? `The breed's ten fastest dogs in the ${s.year} AKC Fast CAT rankings averaged ${K(s.top10)} km/h (${K(s.top10Mph)} mph) over a timed 100-yard sprint, and the fastest single dog ${K(s.top)} km/h. That is ${fast} of the ${s.of} breeds measured.`
       : `Only ${s.n === 1 ? "one dog" : `${s.n} dogs`} of the breed ${s.n === 1 ? "was" : "were"} timed in the ${s.year} AKC Fast CAT rankings. ${s.n === 1 ? "That dog" : "The fastest"} averaged ${K(s.top)} km/h (${K(s.topMph)} mph) over 100 yards.`],
@@ -233,6 +233,7 @@ function breedPage(b) {
   const c = cabin(b);
   const cu = countryUrl(b.country);
   const sp = breedSpeed(b, ref);
+  const og = breedOg(b, ref);
 
   const faq = [
     [`How big does ${aName(b)} get?`, b.sameSexes
@@ -281,7 +282,7 @@ function breedPage(b) {
 <section class="card">
   ${scene(dogs, { title: `${b.name} drawn to scale next to a 175 cm person and a ${ref.name}` })}
   <p class="scene-note">Drawn to scale at average height, next to a 175 cm (5′9″) person and an average male ${esc(ref.name)}. Height is measured at the withers (top of the shoulder).</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">Compare the ${esc(b.name)} with other breeds →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">Compare the ${esc(b.name)} with other breeds →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
 <div class="cols">
@@ -292,19 +293,19 @@ function breedPage(b) {
   ${pairs.length ? `<p class="inline-links">Head to head: ${pairs.slice(0, 4).map((p) => `<a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a>`).join(" · ")}</p>` : ""}
   <h2>${esc(b.name)} compared to a human</h2>
   <p>${esc(humanText(b))}</p>
-  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${sp ? `\n  ${sp.section}` : ""}
+  <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${b.size === "Large" || b.size === "Giant" ? `\n  <p class="inline-links">See also: <a href="/articles/longest-living-large-dog-breeds/">longest-living large dog breeds</a></p>` : c !== "no" ? `\n  <p class="inline-links">Air travel: <a href="/articles/flying-with-a-dog-in-the-cabin/">flying with a dog in the cabin</a></p>` : ""}${sp ? `\n  ${sp.section}` : ""}
   ${b.sameSexes ? "" : `<h2>Male vs female ${esc(b.name)}</h2><p>${esc(sexText(b))}</p>${sexTable}`}
   <h2>${esc(b.name)} growth chart: weight by age</h2>
   <p>How heavy ${aName(b)} puppy typically is as it grows. ${b.size === "Large" || b.size === "Giant" ? `Like most ${b.size.toLowerCase()} breeds, it keeps filling out until about ${b.size === "Giant" ? "two years" : "18 months"}.` : `Like most ${b.size.toLowerCase()} breeds, it is close to adult weight by about ${b.size === "Medium" ? "a year" : "9 to 12 months"}.`}</p>
   ${growthTable(b)}
-  <p class="muted small">Estimated from typical growth curves for ${b.size.toLowerCase()} breeds and the breed-standard adult weight; individual puppies vary. Enter your puppy's age and weight in the <a href="/calculators/puppy-weight/?breed=${b.id}">${esc(b.name)} puppy weight calculator</a> for a personal estimate.</p>
+  <p class="muted small">Estimated from typical growth curves for ${b.size.toLowerCase()} breeds and the breed-standard adult weight; individual puppies vary. Enter your puppy's age and weight in the <a href="/calculators/puppy-weight/#breed=${b.id}">${esc(b.name)} puppy weight calculator</a> for a personal estimate.</p>
   ${srcLine ? `<p class="src-note">${esc(srcLine)}</p>` : ""}
   ${handWritten ? `<h2>About the ${esc(b.name)}</h2>${handWritten}` : ""}
 </article>
 <aside class="side">
   ${traitsCard(b)}
-  ${pairs.length || vsWolf.en(b) ? `<div class="card"><h2>${esc(b.name)} comparisons</h2><ul class="link-list">${vsWolf.en(b) ? `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>` : ""}${pairs.map((p) => `<li><a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a></li>`).join("")}</ul></div>` : ""}
-  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/?breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/crate-size/?breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/?breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/?breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
+  ${pairs.length || vsWolf.en(b) || vsCoyote.en(b) ? `<div class="card"><h2>${esc(b.name)} comparisons</h2><ul class="link-list">${vsWolf.en(b) ? `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>` : ""}${vsCoyote.en(b) ? `<li><a href="${vsCoyote.en(b)}">${esc(b.name)} vs coyote</a></li>` : ""}${pairs.map((p) => `<li><a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a></li>`).join("")}</ul></div>` : ""}
+  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/#breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/crate-size/#breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/#breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/#breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
   <div class="card"><h2>More ${esc(b.group === "Designer / Mixed" ? "designer breeds" : `${b.group} breeds`)}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">All ${esc(b.group === "Designer / Mixed" ? "designer & mixed" : b.group)} breeds →</a></p></div>
 </aside>
 </div>
@@ -317,9 +318,9 @@ ${fq.html}
 <aside class="disclaimer" role="note">Sizes are breed-standard ranges for adult dogs; individual dogs, working lines and dogs from different countries can be bigger or smaller. Airline notes are a general guide only. Check with your airline and your vet. <a href="/about/#disclaimer">Disclaimer</a>.</aside>`;
   emit(url, page({
     url, current: "/breeds/",
-    title: `${b.name} Size Compared to a Human: Height & Weight`,
-    description: `How big is ${aName(b)}${b.aliases.length ? ` (${b.aliases[0]})` : ""}? ${b.sameSexes ? `Adults stand ${H(b.m.h)} and weigh ${W(b.m.w)}.` : `Males stand ${H(b.m.h)} and weigh ${W(b.m.w)}; females ${H(b.f.h)}, ${W(b.f.w)}.`} Drawn to scale next to a person.`,
-    body, ld: [cr.ld, fq.ld, photoLd(b)].filter(Boolean), ogImage: breedOg(b, ref), ogAlt: `${b.name} drawn to scale next to a ${ref.name}`,
+    title: `${b.name} Size, Weight & Traits: Height vs Human`,
+    description: `How big is ${aName(b)}? ${H1(avg(b.m.h))} tall, ${W1(avg(b.m.w))} avg—see height vs human, growth chart & lifespan.`,
+    body, ld: [cr.ld, fq.ld, photoLd(b)].filter(Boolean), ogImage: og, ogAlt: `${b.name} drawn to scale next to a ${ref.name}`,
   }), 0.7);
 }
 
@@ -392,13 +393,14 @@ function comparePage(p) {
   ], `${A.name} vs ${B.name}: questions`);
   const more = (x) => (PAIRS_BY_BREED[x.id] || []).filter((q) => q !== p).slice(0, 8);
   const moreList = (x) => more(x).length ? `<div class="card"><h2>More ${esc(x.name)} comparisons</h2><ul class="link-list">${more(x).map((q) => `<li><a href="${q.url}">${esc(x.name)} vs ${esc(other(q, x).name)}</a></li>`).join("")}</ul></div>` : "";
+  const og = compareOg(A, B, url);
   const body = `${cr.html}
 <header class="page-head"><h1>${esc(A.name)} vs ${esc(B.name)}: size comparison</h1>
 <p class="lede">${esc(bigger.name)} or ${esc(smaller.name)}? Heights at the shoulder, weights for males and females, and both breeds drawn to scale next to a person.</p></header>
 <section class="card">
   ${scene(dogs, { title: `${A.name} and ${B.name} drawn to scale` })}
   <p class="scene-note">Average male and female of each breed, drawn to scale next to a 175 cm (5′9″) person. Solid line = male, dashed = female.</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[A.id, "both"], [B.id, "both"]])}">Open in the comparison tool →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[A.id, "both"], [B.id, "both"]])}">Open in the comparison tool →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
 </section>
 <div class="cols">
 <article class="prose">
@@ -418,9 +420,9 @@ function comparePage(p) {
 ${faq.html}`;
   emit(url, page({
     url, current: "/compare/",
-    title: `${A.name} vs ${B.name} Size Comparison`,
-    description: `${A.name} vs ${B.name}: ${sentences[0]} See both breeds to scale with male and female heights and weights.`.slice(0, 300),
-    body, ld: [cr.ld, faq.ld, photoLd(A), photoLd(B)].filter(Boolean), ogImage: compareOg(A, B, url), ogAlt: `${A.name} and ${B.name} drawn to scale side by side`,
+    title: `${A.name} vs ${B.name}: Which Is Bigger? (To-Scale Chart)`,
+    description: `${A.name} vs ${B.name}: compare height (${H1(avg(A.m.h))} vs ${H1(avg(B.m.h))}), weight, lifespan & traits drawn to scale next to a human.`,
+    body, ld: [cr.ld, faq.ld, photoLd(A), photoLd(B)].filter(Boolean), ogImage: og, ogAlt: `${A.name} and ${B.name} drawn to scale side by side`,
     // only the hand-picked pairs people search for go to Google; the automatic ones stay live and linked
     noindex: !p.curated,
   }), p.curated ? 0.6 : 0.5);
@@ -435,7 +437,7 @@ function compareIndex() {
 <header class="page-head"><h1>Dog breed size comparisons</h1>
 <p class="lede">${PAIRS.length} head-to-head comparisons of popular and look-alike breeds, each drawn to scale. Want a different pair? <a href="/">Build your own comparison</a> with up to 10 breeds.</p></header>
 <section class="card"><h2>Popular comparisons</h2><ul class="link-cols">${PAIRS.filter((p) => p.curated).map(li).join("")}</ul></section>
-<section class="card"><h2>Dog breeds vs wolf</h2><ul class="link-cols">${L.WILD_VS.map((b) => `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>`).join("")}</ul><p><a href="/wolves/">All wolves and wild canids compared with dogs →</a></p></section>
+<section class="card"><h2>Dog breeds vs wolf &amp; coyote</h2><ul class="link-cols">${L.WILD_VS.map((b) => `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>`).join("")}${L.WILD_COYOTE.map((b) => `<li><a href="${vsCoyote.en(b)}">${esc(b.name)} vs coyote</a></li>`).join("")}</ul><p><a href="/wolves/">All wolves and wild canids compared with dogs →</a></p></section>
 ${byGroup.map(([g, ps]) => `<section class="card"><h2>${esc(g === "Designer / Mixed" ? "Designer & mixed breeds" : `${g} group`)}</h2><ul class="link-cols">${ps.map(li).join("")}</ul></section>`).join("\n")}`;
   emit(url, page({ url, current: url, title: "Dog Breed Size Comparisons: Which Breed Is Bigger?", description: `${PAIRS.length} side-by-side dog breed size comparisons, drawn to scale, with heights and weights for males and females.`, body, ld: [cr.ld] }), 0.8);
 }
@@ -470,6 +472,7 @@ ${related ? `<section class="card"><h2>Related lists</h2><ul class="link-cols">$
 function sizePages() {
   for (const s of SIZES) {
     const bs = BREEDS.filter((b) => b.size === s);
+    const sorted = [...bs].sort((a, b) => b.hAvg - a.hAvg);
     const info = SIZE_INFO[s];
     const nCabin = bs.filter((b) => cabin(b) !== "no").length;
     const intro = `<p>On this site a breed is <strong>${s.toLowerCase()}</strong> when its average adult weight, males and females together, is ${info.limit}. ${bs.length} of the ${N} breeds fall in this class. Kennel clubs and vets use slightly different cut-offs, so a breed near the edge may be called ${s === "Toy" ? "small" : s === "Giant" ? "large" : "the next size up or down"} elsewhere; see <a href="/articles/dog-size-classes-explained/">dog size classes explained</a>.</p>`
@@ -477,9 +480,9 @@ function sizePages() {
       + `<p>Typical life expectancy for ${s.toLowerCase()} breeds here averages ${round(sizeLifeAvg[s], 1)} years.</p>`;
     collectionPage({
       url: sizeUrl(s), crumbLabel: `${s} dogs`, parent: ["/breeds/", "Breeds"],
-      title: `${s} Dog Breeds: ${bs.length} Breeds by Height & Weight`,
+      title: `${s} Dog Breeds by Size: All ${bs.length} Ranked (Chart)`,
       h1: `${s} dog breeds`, lede: `${bs.length} ${info.blurb}, averaging ${info.limit} as adults. Sorted by height with male and female figures.`,
-      desc: `All ${bs.length} ${s.toLowerCase()} dog breeds (${info.limit}) with heights and weights for males and females, drawn to scale.`,
+      desc: `${bs.length} ${s.toLowerCase()} dog breeds (${info.limit}) ranked tallest to shortest—from ${sorted[0].name} to ${sorted[sorted.length - 1].name}—with heights, weights & chart.`,
       intro, bs,
       related: SIZES.filter((x) => x !== s).map((x) => `<li><a href="${sizeUrl(x)}">${x} dog breeds</a></li>`).join(""),
     });
@@ -488,14 +491,15 @@ function sizePages() {
 function groupPages() {
   for (const g of GROUPS) {
     const bs = BREEDS.filter((b) => b.group === g);
+    const sorted = [...bs].sort((a, b) => b.hAvg - a.hAvg);
     const label = g === "Designer / Mixed" ? "Designer & mixed" : g;
     const counts = SIZES.map((s) => [s, bs.filter((b) => b.size === s).length]).filter(([, n]) => n);
     collectionPage({
       url: groupUrl(g), crumbLabel: label, parent: ["/breeds/", "Breeds"],
-      title: `${label} Dog Breeds by Size: Heights & Weights`,
+      title: `${label} Dog Breeds by Size: All ${bs.length} Ranked`,
       h1: g === "Designer / Mixed" ? "Designer & mixed breeds by size" : `${g} group dog breeds by size`,
-      lede: `${bs.length} breeds, from the ${esc([...bs].sort((a, b) => b.hAvg - a.hAvg)[0].name)} down to the ${esc([...bs].sort((a, b) => a.hAvg - b.hAvg)[0].name)}.`,
-      desc: `Sizes of all ${bs.length} ${label.toLowerCase()} dog breeds: heights at the shoulder and weights for males and females, drawn to scale.`,
+      lede: `${bs.length} breeds, from the ${esc(sorted[0].name)} down to the ${esc(sorted[sorted.length - 1].name)}.`,
+      desc: `All ${bs.length} ${label.toLowerCase()} dog breeds ranked tallest to shortest—from ${sorted[0].name} to ${sorted[sorted.length - 1].name}—with heights, weights & to-scale chart.`,
       intro: `<p>${GROUP_TEXT[g]}</p><p>By size the group has ${list(counts.map(([s, n]) => `${n} ${s.toLowerCase()}`))} breed${bs.length > 1 ? "s" : ""}.</p>`,
       bs,
       related: GROUPS.filter((x) => x !== g).map((x) => `<li><a href="${groupUrl(x)}">${esc(x === "Designer / Mixed" ? "Designer & mixed" : `${x} group`)}</a></li>`).join(""),
@@ -505,12 +509,13 @@ function groupPages() {
 function originPages() {
   for (const c of COUNTRIES) {
     const bs = BREEDS.filter((b) => b.country === c);
+    const sorted = [...bs].sort((a, b) => b.hAvg - a.hAvg);
     const adj = COUNTRY_ADJ[c] || c;
     collectionPage({
       url: countryUrl(c), crumbLabel: `${adj} breeds`, parent: ["/breeds/", "Breeds"],
-      title: `${adj} Dog Breeds by Size (${bs.length} Breeds)`,
+      title: `${adj} Dog Breeds by Size: All ${bs.length} Ranked (Chart)`,
       h1: `${adj} dog breeds`, lede: `${bs.length} breeds from ${esc(place(c))}, sorted by height.`,
-      desc: `${bs.length} dog breeds from ${place(c)}, from the ${[...bs].sort((a, b) => b.hAvg - a.hAvg)[0].name} to the ${[...bs].sort((a, b) => a.hAvg - b.hAvg)[0].name}, with heights and weights.`,
+      desc: `${bs.length} ${adj.toLowerCase()} dog breeds from the ${sorted[0].name}${sorted[1] ? ` and ${sorted[1].name}` : ""} to the ${sorted[sorted.length - 1].name}—heights, weights & to-scale chart.`,
       intro: `<p>${bs.length} of the breeds on this site trace their origin to ${esc(place(c))}: ${list(SIZES.map((s) => [s, bs.filter((b) => b.size === s).length]).filter(([, n]) => n).map(([s, n]) => `${n} ${s.toLowerCase()}`))}. Breeds with a shared or disputed origin are listed under the first country named in their standard.</p>`,
       bs,
       related: COUNTRIES.filter((x) => x !== c).map((x) => `<li><a href="${countryUrl(x)}">${esc(COUNTRY_ADJ[x] || x)} breeds</a></li>`).join(""),

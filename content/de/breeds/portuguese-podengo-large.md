@@ -2,7 +2,7 @@ Der große Podengo Português (Grande) ist die größte der drei Größen des po
 
 ### Was die Größe eines Podengo Grande im Alltag bedeutet
 
-Der FCI-Standard verlangt 55–70 cm Schulterhöhe und 20–30 kg. Einem Erwachsenen reicht ein Grande etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und kräftig. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=portuguese-podengo-large) für einen durchschnittlichen Hund eine Box von etwa 137 cm Länge (54 Zoll).
+Der FCI-Standard verlangt 55–70 cm Schulterhöhe und 20–30 kg. Einem Erwachsenen reicht ein Grande etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und kräftig. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=portuguese-podengo-large) für einen durchschnittlichen Hund eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Podengo Grande und Saluki
 

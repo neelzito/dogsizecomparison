@@ -2,7 +2,7 @@ Der Otterhund ist ein großer, rauhaariger britischer Laufhund, gezüchtet, um a
 
 ### Was die Größe eines Otterhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 68,5 cm Schulterhöhe und etwa 52 kg für Rüden sowie etwa 61 cm und 36,5 kg für Hündinnen. Einem Erwachsenen reicht ein Otterhund etwa bis zur Mitte des Oberschenkels. Er ist groß, zottelig und kräftig. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=otterhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt etwa 68,5 cm Schulterhöhe und etwa 52 kg für Rüden sowie etwa 61 cm und 36,5 kg für Hündinnen. Einem Erwachsenen reicht ein Otterhund etwa bis zur Mitte des Oberschenkels. Er ist groß, zottelig und kräftig. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=otterhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Otterhund, Bloodhound und Airedale
 

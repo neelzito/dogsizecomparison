@@ -2,7 +2,7 @@ The Azawakh is a sighthound from the Sahel region of West Africa, named after th
 
 ### What an Azawakh's size means at home
 
-The AKC standard calls for 25–29 in (63.5–73.5 cm) at the shoulder for males and 23.5–27.5 in (59.5–70 cm) for females. Azawakhs weigh only about 20–25 kg (44–55 lb) for males and 15–20 kg (33–44 lb) for females. An Azawakh reaches roughly an adult's mid-thigh. It's so light for its height that its weight puts it in the medium size class on this site, and its bones and muscles are clearly visible under the skin. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=azawakh) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 25–29 in (63.5–73.5 cm) at the shoulder for males and 23.5–27.5 in (59.5–70 cm) for females. Azawakhs weigh only about 20–25 kg (44–55 lb) for males and 15–20 kg (33–44 lb) for females. An Azawakh reaches roughly an adult's mid-thigh. It's so light for its height that its weight puts it in the medium size class on this site, and its bones and muscles are clearly visible under the skin. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=azawakh) suggests a 54″ (137 cm) crate for an average male.
 
 ### Azawakh vs Ibizan Hound and Sloughi
 

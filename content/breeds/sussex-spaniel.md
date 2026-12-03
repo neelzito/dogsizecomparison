@@ -2,7 +2,7 @@ The Sussex Spaniel was developed in Sussex, England, in the late 18th century, n
 
 ### What a Sussex's size means at home
 
-The AKC standard calls for 13–15 in (33–38 cm) at the shoulder, and Sussex Spaniels weigh about 16–20.5 kg (35–45 lb). A Sussex reaches just below an adult's knee, but it's long and heavy for its height. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=sussex-spaniel). It's too heavy for an airline cabin.
+The AKC standard calls for 13–15 in (33–38 cm) at the shoulder, and Sussex Spaniels weigh about 16–20.5 kg (35–45 lb). A Sussex reaches just below an adult's knee, but it's long and heavy for its height. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=sussex-spaniel). It's too heavy for an airline cabin.
 
 ### Sussex vs American Water Spaniel
 

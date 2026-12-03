@@ -2,11 +2,11 @@ Der Zwergspitz (international Pomeranian) ist der kleinste der Spitzfamilie, und
 
 ### Was die Größe eines Zwergspitzes im Alltag bedeutet
 
-Ein Zwergspitz misst nur etwa 15–18 cm (AKC) an der Schulter, die FCI erlaubt 18–22 cm. Er reicht einem Erwachsenen etwa bis zum Knöchel und wiegt 1,4–3,2 kg. Sein dichtes Fell lässt ihn viel größer wirken, als er ist. Er passt in jedes Zuhause, auch in kleine Wohnungen, und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=pomeranian). Weil er so klein ist, kann er sich bei Sprüngen oder Stürzen von Möbeln oder vom Arm verletzen, ebenso bei groben Spielen mit größeren Hunden oder kleinen Kindern.
+Ein Zwergspitz misst nur etwa 15–18 cm (AKC) an der Schulter, die FCI erlaubt 18–22 cm. Er reicht einem Erwachsenen etwa bis zum Knöchel und wiegt 1,4–3,2 kg. Sein dichtes Fell lässt ihn viel größer wirken, als er ist. Er passt in jedes Zuhause, auch in kleine Wohnungen, und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pomeranian). Weil er so klein ist, kann er sich bei Sprüngen oder Stürzen von Möbeln oder vom Arm verletzen, ebenso bei groben Spielen mit größeren Hunden oder kleinen Kindern.
 
 ### Fliegen mit einem Zwergspitz
 
-Ein Zwergspitz gehört zu den Rassen, die sich am leichtesten in der Kabine mitnehmen lassen. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe die Regeln deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=pomeranian).
+Ein Zwergspitz gehört zu den Rassen, die sich am leichtesten in der Kabine mitnehmen lassen. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe die Regeln deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=pomeranian).
 
 ### Zwergspitz, Chihuahua und Pomsky
 

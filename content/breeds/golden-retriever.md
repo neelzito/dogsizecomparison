@@ -2,7 +2,7 @@ The Golden Retriever was developed in the Scottish Highlands in the second half 
 
 ### What a Golden's size means at home
 
-A Golden Retriever stands about 55–61 cm at the shoulder, roughly an adult's mid-thigh, and weighs 25–34 kg (55–75 lb). It is about as tall as a Labrador but looks bigger because of its coat. It needs an estate car or SUV boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=golden-retriever). That waving, feathered tail sits at coffee-table height, so clear anything breakable. Goldens are far too heavy for an airline cabin and fly in the hold.
+A Golden Retriever stands about 55–61 cm at the shoulder, roughly an adult's mid-thigh, and weighs 25–34 kg (55–75 lb). It is about as tall as a Labrador but looks bigger because of its coat. It needs an estate car or SUV boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=golden-retriever). That waving, feathered tail sits at coffee-table height, so clear anything breakable. Goldens are far too heavy for an airline cabin and fly in the hold.
 
 ### Golden vs Labrador
 
@@ -14,6 +14,6 @@ That coat sheds a lot, especially twice a year when the undercoat comes out. Bru
 
 ### Puppies and health
 
-Goldens grow quickly and usually reach their adult height at about 12 months, then fill out until about 2 years. The [puppy weight calculator](/calculators/puppy-weight/?breed=golden-retriever) gives an estimate for your puppy. Keep your dog lean, as extra weight is hard on the hips and elbows. Cancer is the breed's biggest health concern: in the Golden Retriever Club of America's health survey, it caused about 60% of deaths. Regular vet checks and attention to any new lumps, weight loss or tiredness are especially worthwhile in this breed.
+Goldens grow quickly and usually reach their adult height at about 12 months, then fill out until about 2 years. The [puppy weight calculator](/calculators/puppy-weight/#breed=golden-retriever) gives an estimate for your puppy. Keep your dog lean, as extra weight is hard on the hips and elbows. Cancer is the breed's biggest health concern: in the Golden Retriever Club of America's health survey, it caused about 60% of deaths. Regular vet checks and attention to any new lumps, weight loss or tiredness are especially worthwhile in this breed.
 
 *Sources: AKC breed standard and breed history; The Kennel Club breed standard; Golden Retriever Club of America National Health Survey (1998–1999).*

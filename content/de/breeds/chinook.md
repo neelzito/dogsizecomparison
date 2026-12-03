@@ -2,7 +2,7 @@ Der Chinook wurde in den 1910er-Jahren in New Hampshire von Arthur Walden gezüc
 
 ### Was die Größe eines Chinooks im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen, bei etwa 25–41 kg für Rüden und 22,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Chinook etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=chinook).
+Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen, bei etwa 25–41 kg für Rüden und 22,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Chinook etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chinook).
 
 ### Chinook, Akita und Boxer
 

@@ -7,7 +7,7 @@ Der AKC kennt zwei Größen, gemessen an der Schulter:
 - **Miniature:** 25,5–33 cm
 - **Standard:** über 33 bis 45,5 cm
 
-Rat Terrier wiegen etwa 4,5–11,5 kg. Ein typischer reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/?breed=rat-terrier) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 76 cm Länge (30 Zoll). Miniatures passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=rat-terrier).
+Rat Terrier wiegen etwa 4,5–11,5 kg. Ein typischer reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=rat-terrier) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 76 cm Länge (30 Zoll). Miniatures passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=rat-terrier).
 
 ### Rat Terrier, Lakeland und Toy Fox Terrier
 

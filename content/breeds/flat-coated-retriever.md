@@ -2,7 +2,7 @@ The Flat-Coated Retriever was developed in England in the mid-19th century from 
 
 ### What a Flat-Coat's size means at home
 
-The AKC standard calls for 23–24.5 in (58.5–62 cm) at the shoulder for males and 22–23.5 in (56–59.5 cm) for females. Flat-Coats weigh about 27–32 kg (60–70 lb). A Flat-Coat reaches roughly an adult's mid-thigh. It's lean, elegant and athletic. It needs a big boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=flat-coated-retriever). Its wagging tail is at coffee-table height.
+The AKC standard calls for 23–24.5 in (58.5–62 cm) at the shoulder for males and 22–23.5 in (56–59.5 cm) for females. Flat-Coats weigh about 27–32 kg (60–70 lb). A Flat-Coat reaches roughly an adult's mid-thigh. It's lean, elegant and athletic. It needs a big boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=flat-coated-retriever). Its wagging tail is at coffee-table height.
 
 ### Flat-Coat vs Golden Retriever
 

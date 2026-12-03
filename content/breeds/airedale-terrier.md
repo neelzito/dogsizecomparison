@@ -2,7 +2,7 @@ The Airedale Terrier is the largest of the terriers, often called "the King of T
 
 ### What an Airedale's size means at home
 
-The AKC standard calls for about 23 in (58.5 cm) at the shoulder for males, with females slightly smaller. An Airedale reaches roughly an adult's mid-thigh and weighs about 22.5–32 kg (50–70 lb). It's square, muscular and athletic. It needs a big boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=airedale-terrier).
+The AKC standard calls for about 23 in (58.5 cm) at the shoulder for males, with females slightly smaller. An Airedale reaches roughly an adult's mid-thigh and weighs about 22.5–32 kg (50–70 lb). It's square, muscular and athletic. It needs a big boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=airedale-terrier).
 
 ### Airedale vs Bull Terrier
 

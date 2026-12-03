@@ -2,11 +2,11 @@ Der Yorkshire Terrier entstand im 19. Jahrhundert in Yorkshire und Lancashire im
 
 ### Was die Größe eines Yorkies im Alltag bedeutet
 
-Ein Yorkshire Terrier misst etwa 18–20 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knöchel, und wiegt etwa 2–3 kg. Der AKC-Standard setzt eine Obergrenze von 3,2 kg. Er gehört zu den kleinsten Rassen und passt problemlos in eine Wohnung, auf einen Autositz oder auf den Schoß. Er braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/?breed=yorkshire-terrier). Seine winzige Größe bedeutet auch, dass er sich bei einem Sturz vom Sofa oder Arm oder wenn man auf ihn tritt verletzen kann; beaufsichtige ihn also bei kleinen Kindern und größeren Hunden.
+Ein Yorkshire Terrier misst etwa 18–20 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knöchel, und wiegt etwa 2–3 kg. Der AKC-Standard setzt eine Obergrenze von 3,2 kg. Er gehört zu den kleinsten Rassen und passt problemlos in eine Wohnung, auf einen Autositz oder auf den Schoß. Er braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=yorkshire-terrier). Seine winzige Größe bedeutet auch, dass er sich bei einem Sturz vom Sofa oder Arm oder wenn man auf ihn tritt verletzen kann; beaufsichtige ihn also bei kleinen Kindern und größeren Hunden.
 
 ### Fliegen mit einem Yorkie
 
-Ein Yorkie gehört zu den Rassen, die sich am leichtesten im Flugzeug mitnehmen lassen. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze, die viele Airlines für Hunde in der Kabine setzen, und kann daher meist zu deinen Füßen reisen. Nutze den [Kabinen-Check](/calculators/airline-cabin/?breed=yorkshire-terrier) für deine Airline und gewöhne deinen Yorkie vor der Reise an seine Tasche.
+Ein Yorkie gehört zu den Rassen, die sich am leichtesten im Flugzeug mitnehmen lassen. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze, die viele Airlines für Hunde in der Kabine setzen, und kann daher meist zu deinen Füßen reisen. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=yorkshire-terrier) für deine Airline und gewöhne deinen Yorkie vor der Reise an seine Tasche.
 
 ### Fellpflege
 

@@ -2,7 +2,7 @@ The Black Russian Terrier was created by the Soviet army in the 1940s and 50s at
 
 ### What a Black Russian's size means at home
 
-The AKC standard calls for 27–30 in (68.5–76 cm) at the shoulder for males and 26–29 in (66–73.5 cm) for females. Black Russians weigh about 36.5–59 kg (80–130 lb), heavy enough to put them in the giant size class on this site. A Black Russian reaches roughly an adult's mid-thigh, and its thick black coat makes it look even bigger. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/?breed=black-russian-terrier) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 27–30 in (68.5–76 cm) at the shoulder for males and 26–29 in (66–73.5 cm) for females. Black Russians weigh about 36.5–59 kg (80–130 lb), heavy enough to put them in the giant size class on this site. A Black Russian reaches roughly an adult's mid-thigh, and its thick black coat makes it look even bigger. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=black-russian-terrier) suggests a 54″ (137 cm) crate for an average male.
 
 ### Black Russian vs Komondor and Kuvasz
 

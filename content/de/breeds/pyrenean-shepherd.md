@@ -2,7 +2,7 @@ Der Pyrenäen-Schäferhund (*Berger des Pyrénées*) ist der kleinste französis
 
 ### Was die Größe eines Pyrenäen-Schäferhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 39,5–53,5 cm Schulterhöhe für Rüden und 38–52 cm für Hündinnen, wobei der kurzhaarige Typ etwas größer sein darf. Pyrenäen-Schäferhunde wiegen etwa 7–13,5 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=pyrenean-shepherd). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 39,5–53,5 cm Schulterhöhe für Rüden und 38–52 cm für Hündinnen, wobei der kurzhaarige Typ etwas größer sein darf. Pyrenäen-Schäferhunde wiegen etwa 7–13,5 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pyrenean-shepherd). Für die Flugzeugkabine ist er zu schwer.
 
 ### Pyrenäen-Schäferhund und Mudi
 

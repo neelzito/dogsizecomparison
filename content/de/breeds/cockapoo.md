@@ -8,7 +8,7 @@ Weil es keinen Standard gibt, hängt die Größe eines Cockapoos vor allem von d
 - **Miniatur-Cockapoo** (Kleinpudel als Elternteil): meist etwa 28–38 cm und 6–10 kg
 - **Maxi- oder Standard-Cockapoo** (größerer Pudel als Elternteil): noch größer, bis etwa 15 kg oder mehr
 
-Das sind informelle Bezeichnungen der Züchter, keine offiziellen Größen. Die Werte auf dieser Seite zeigen den typischen Bereich für den verbreiteten Miniatur-Typ: etwa 25–38 cm Schulterhöhe, einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und 5–11 kg. Welpen aus demselben Wurf können am Ende recht unterschiedlich groß sein; frag den Züchter also nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=cockapoo) als grobe Orientierung.
+Das sind informelle Bezeichnungen der Züchter, keine offiziellen Größen. Die Werte auf dieser Seite zeigen den typischen Bereich für den verbreiteten Miniatur-Typ: etwa 25–38 cm Schulterhöhe, einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und 5–11 kg. Welpen aus demselben Wurf können am Ende recht unterschiedlich groß sein; frag den Züchter also nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=cockapoo) als grobe Orientierung.
 
 ### English oder American Cocker?
 
@@ -16,7 +16,7 @@ Beide Cocker-Rassen werden verwendet. Britische Cockapoos stammen meist vom [Eng
 
 ### Was die Größe eines Cockapoos im Alltag bedeutet
 
-Ein typischer Cockapoo passt in Wohnungen ebenso wie in Häuser und problemlos in einen Kleinwagen, meist in eine Box von etwa 61 cm Länge (24 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/?breed=cockapoo). Kleinere Cockapoos passen womöglich in eine Kabinentasche, die meisten liegen aber über der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Cockapoos sind lebhafte, gesellige Hunde, die tägliche Spaziergänge und Spiel brauchen und ungern lange allein bleiben.
+Ein typischer Cockapoo passt in Wohnungen ebenso wie in Häuser und problemlos in einen Kleinwagen, meist in eine Box von etwa 61 cm Länge (24 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=cockapoo). Kleinere Cockapoos passen womöglich in eine Kabinentasche, die meisten liegen aber über der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Cockapoos sind lebhafte, gesellige Hunde, die tägliche Spaziergänge und Spiel brauchen und ungern lange allein bleiben.
 
 ### Fellpflege
 

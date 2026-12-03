@@ -2,7 +2,7 @@ Die Deutsche Dogge gehört zu den größten Hunderassen der Welt und zugleich zu
 
 ### Was die Größe einer Deutschen Dogge im Alltag bedeutet
 
-Ein Doggen-Rüde misst etwa 76–81 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Hüfte, und kann seinen Kopf mühelos auf einen Esstisch legen. Auf den Hinterbeinen ist er größer als die meisten Menschen. Alles an der Haltung ist groß: eine Box von 137 cm Länge (54 Zoll) oder mehr (probier den [Hundebox-Rechner](/calculators/crate-size/?breed=great-dane)), ein großer Kombi oder Transporter, ein großes Bett und eine große Futterrechnung. Ihre lange, schwingende Rute kann einen Couchtisch abräumen. Wegen ihres Gewichts fliegt sie im Frachtraum, und viele Airlines verlangen dafür eine spezielle Transportbox in Übergröße.
+Ein Doggen-Rüde misst etwa 76–81 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Hüfte, und kann seinen Kopf mühelos auf einen Esstisch legen. Auf den Hinterbeinen ist er größer als die meisten Menschen. Alles an der Haltung ist groß: eine Box von 137 cm Länge (54 Zoll) oder mehr (probier den [Hundebox-Rechner](/calculators/crate-size/#breed=great-dane)), ein großer Kombi oder Transporter, ein großes Bett und eine große Futterrechnung. Ihre lange, schwingende Rute kann einen Couchtisch abräumen. Wegen ihres Gewichts fliegt sie im Frachtraum, und viele Airlines verlangen dafür eine spezielle Transportbox in Übergröße.
 
 ### Wie schnell ein Doggenwelpe wächst
 
@@ -12,7 +12,7 @@ Deutsche Doggen wachsen extrem schnell: von etwa 1 kg bei der Geburt auf 45 kg o
 - Halte Welpen eher schlank als pummelig.
 - Vermeide lange Läufe, viel Springen und endlose Treppen, bis sich die Wachstumsfugen geschlossen haben.
 
-Der [Welpen-Rechner](/calculators/puppy-weight/?breed=great-dane) schätzt das Endgewicht aus dem aktuellen Gewicht deines Welpen.
+Der [Welpen-Rechner](/calculators/puppy-weight/#breed=great-dane) schätzt das Endgewicht aus dem aktuellen Gewicht deines Welpen.
 
 ### Magendrehung und Lebenserwartung
 

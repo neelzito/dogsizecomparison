@@ -2,7 +2,7 @@ Der American English Coonhound (wegen seines gesprenkelten Fells oft Redtick Coo
 
 ### Hochbeiniger, schlanker Laufhund
 
-Rüden messen **61–66 cm** an der Schulter und Hündinnen **58,5–63,5 cm**, bei einem typischen Gewicht von **20,4–29,5 kg** für beide Geschlechter. Damit ist er etwas leichter und drahtiger als ein ähnlich großer [Bloodhound](/breeds/bloodhound/) oder [Black and Tan Coonhound](/breeds/black-and-tan-coonhound/). Erwachsene Hunde brauchen meist eine XL-Box (etwa 107 cm); siehe [Hundebox-Rechner](/calculators/crate-size/?breed=american-english-coonhound).
+Rüden messen **61–66 cm** an der Schulter und Hündinnen **58,5–63,5 cm**, bei einem typischen Gewicht von **20,4–29,5 kg** für beide Geschlechter. Damit ist er etwas leichter und drahtiger als ein ähnlich großer [Bloodhound](/breeds/bloodhound/) oder [Black and Tan Coonhound](/breeds/black-and-tan-coonhound/). Erwachsene Hunde brauchen meist eine XL-Box (etwa 107 cm); siehe [Hundebox-Rechner](/calculators/crate-size/#breed=american-english-coonhound).
 
 ### Viel Ausdauer und lauter Jagdlaut
 

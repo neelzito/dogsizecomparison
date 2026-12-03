@@ -2,11 +2,11 @@ Der Cavalier King Charles Spaniel ist nach König Karl II. von England benannt, 
 
 ### Was die Größe eines Cavaliers im Alltag bedeutet
 
-Ein Cavalier misst etwa 30–33 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 6–8 kg. Damit ist er ein kleiner, unkomplizierter Hund für Wohnung, Kleinwagen oder Schoß. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=cavalier-king-charles-spaniel). Er ist robuster als viele Zwerghunde und auch auf langen Spaziergängen glücklich.
+Ein Cavalier misst etwa 30–33 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 6–8 kg. Damit ist er ein kleiner, unkomplizierter Hund für Wohnung, Kleinwagen oder Schoß. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=cavalier-king-charles-spaniel). Er ist robuster als viele Zwerghunde und auch auf langen Spaziergängen glücklich.
 
 ### Darf ein Cavalier in die Flugzeugkabine?
 
-Manchmal. Viele Airlines begrenzen Hund und Tasche zusammen auf 8 kg; ein leichter Cavalier mit etwa 6 kg in einer leichten Tasche passt womöglich, schwerere Hunde nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/?breed=cavalier-king-charles-spaniel) für deinen Hund und deine Airline.
+Manchmal. Viele Airlines begrenzen Hund und Tasche zusammen auf 8 kg; ein leichter Cavalier mit etwa 6 kg in einer leichten Tasche passt womöglich, schwerere Hunde nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=cavalier-king-charles-spaniel) für deinen Hund und deine Airline.
 
 ### Cavalier, King Charles Spaniel und Cavapoo
 

@@ -2,11 +2,11 @@ Der Mops ist eine alte chinesische Rasse, die jahrhundertelang von Kaisern als B
 
 ### Was die Größe eines Mopses im Alltag bedeutet
 
-Ein Mops misst etwa 25–33 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber kompakt und für seine Größe schwer, mit etwa 6,5–8 kg. Er passt in Wohnungen und ins Stadtleben und braucht nicht viel Bewegung. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=pug). Möpse lieben Futter, und Übergewicht verschlechtert ihre Atmung, halte deinen also schlank.
+Ein Mops misst etwa 25–33 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber kompakt und für seine Größe schwer, mit etwa 6,5–8 kg. Er passt in Wohnungen und ins Stadtleben und braucht nicht viel Bewegung. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pug). Möpse lieben Futter, und Übergewicht verschlechtert ihre Atmung, halte deinen also schlank.
 
 ### Darf ein Mops fliegen?
 
-In der Kabine manchmal. Ein leichterer Mops in einer leichten Tasche passt womöglich unter die 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Nutze den [Kabinen-Check](/calculators/airline-cabin/?breed=pug). Im Frachtraum oft nicht: Wegen ihrer flachen Gesichter nehmen viele Airlines Möpse und andere kurznasige Rassen dort gar nicht mit.
+In der Kabine manchmal. Ein leichterer Mops in einer leichten Tasche passt womöglich unter die 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=pug). Im Frachtraum oft nicht: Wegen ihrer flachen Gesichter nehmen viele Airlines Möpse und andere kurznasige Rassen dort gar nicht mit.
 
 ### Mops, Französische Bulldogge und Boston Terrier
 

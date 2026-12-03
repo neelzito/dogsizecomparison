@@ -2,11 +2,11 @@ Der Shih Tzu ist eine alte Begleithunderasse aus Tibet und China, die jahrhunder
 
 ### Was die Größe eines Shih Tzu im Alltag bedeutet
 
-Ein Shih Tzu misst etwa 23–27 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist für seine Größe aber robust: Erwachsene wiegen etwa 4–7 kg. Er passt in Wohnungen und kleine Häuser und braucht nicht viel Bewegung, freut sich aber über tägliche Spaziergänge und Spiel. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=shih-tzu).
+Ein Shih Tzu misst etwa 23–27 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist für seine Größe aber robust: Erwachsene wiegen etwa 4–7 kg. Er passt in Wohnungen und kleine Häuser und braucht nicht viel Bewegung, freut sich aber über tägliche Spaziergänge und Spiel. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=shih-tzu).
 
 ### Darf ein Shih Tzu in die Flugzeugkabine?
 
-Oft schon. Leichtere Shih Tzus in einer leichten Tasche bleiben meist unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Schwerere passen womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=shih-tzu). Wegen seiner kurzen Nase nehmen viele Airlines den Shih Tzu nicht im Frachtraum mit, die Kabine ist also meist die einzige Möglichkeit.
+Oft schon. Leichtere Shih Tzus in einer leichten Tasche bleiben meist unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Schwerere passen womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=shih-tzu). Wegen seiner kurzen Nase nehmen viele Airlines den Shih Tzu nicht im Frachtraum mit, die Kabine ist also meist die einzige Möglichkeit.
 
 ### Shih Tzu, Lhasa Apso und Malteser
 

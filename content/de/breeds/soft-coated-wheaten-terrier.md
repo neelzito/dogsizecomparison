@@ -2,7 +2,7 @@ Der Irish Soft Coated Wheaten Terrier ist ein irischer Hofhund mit jahrhundertea
 
 ### Was die Größe eines Wheatens im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe und 16–18 kg für Rüden sowie 43–45,5 cm und 13,5–16 kg für Hündinnen. Einem Erwachsenen reicht ein Wheaten etwa bis zum Knie. Er ist quadratisch, mittelgroß und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=soft-coated-wheaten-terrier). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe und 16–18 kg für Rüden sowie 43–45,5 cm und 13,5–16 kg für Hündinnen. Einem Erwachsenen reicht ein Wheaten etwa bis zum Knie. Er ist quadratisch, mittelgroß und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=soft-coated-wheaten-terrier). Für die Flugzeugkabine ist er zu schwer.
 
 ### Wheaten und Kerry Blue
 

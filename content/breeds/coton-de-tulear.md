@@ -2,11 +2,11 @@ The Coton de Tuléar is a small white companion dog from Madagascar, named after
 
 ### What a Coton's size means at home
 
-The AKC standard calls for 10–11 in (25.5–28 cm) at the shoulder and 9–15 lb (4–7 kg) for males, and 9–10 in (23–25.5 cm) and 8–13 lb (3.5–6 kg) for females. A Coton reaches around mid-shin on an adult. It's small, sturdy and a little longer than tall. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=coton-de-tulear).
+The AKC standard calls for 10–11 in (25.5–28 cm) at the shoulder and 9–15 lb (4–7 kg) for males, and 9–10 in (23–25.5 cm) and 8–13 lb (3.5–6 kg) for females. A Coton reaches around mid-shin on an adult. It's small, sturdy and a little longer than tall. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=coton-de-tulear).
 
 ### Can a Coton fly in the cabin?
 
-Usually, yes. Most Cotons plus a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though the heaviest males may not. Check with the [airline cabin check](/calculators/airline-cabin/?breed=coton-de-tulear).
+Usually, yes. Most Cotons plus a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though the heaviest males may not. Check with the [airline cabin check](/calculators/airline-cabin/#breed=coton-de-tulear).
 
 ### Coton vs Shih Tzu and Bichon
 

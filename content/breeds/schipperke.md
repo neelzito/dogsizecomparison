@@ -2,11 +2,11 @@ The Schipperke is a small black dog from Belgium, known for its fox-like face, i
 
 ### What a Schipperke's size means at home
 
-The AKC standard calls for 11–13 in (28–33 cm) at the shoulder for males and 10–12 in (25.5–30.5 cm) for females. Schipperkes weigh about 4.5–7.5 kg (10–16 lb). A Schipperke reaches around mid-shin on an adult. It's compact, sturdy and slopes from its heavy ruff down to its hindquarters. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=schipperke).
+The AKC standard calls for 11–13 in (28–33 cm) at the shoulder for males and 10–12 in (25.5–30.5 cm) for females. Schipperkes weigh about 4.5–7.5 kg (10–16 lb). A Schipperke reaches around mid-shin on an adult. It's compact, sturdy and slopes from its heavy ruff down to its hindquarters. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=schipperke).
 
 ### Can a Schipperke fly in the cabin?
 
-Often. Lighter Schipperkes in a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though heavier ones may not. Check with the [airline cabin check](/calculators/airline-cabin/?breed=schipperke).
+Often. Lighter Schipperkes in a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though heavier ones may not. Check with the [airline cabin check](/calculators/airline-cabin/#breed=schipperke).
 
 ### Schipperke vs Miniature Poodle and Volpino
 

@@ -2,7 +2,7 @@ The Patterdale Terrier is a working terrier from the Lake District in north-west
 
 ### What a Patterdale's size means at home
 
-Patterdales typically stand about 25.5–38 cm at the shoulder, around mid-shin on an adult, and weigh about 5–6.5 kg (11–14 lb). Their narrow chest lets them squeeze into fox earths. A Patterdale usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=patterdale-terrier). It fits the airline cabin weight limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=patterdale-terrier).
+Patterdales typically stand about 25.5–38 cm at the shoulder, around mid-shin on an adult, and weigh about 5–6.5 kg (11–14 lb). Their narrow chest lets them squeeze into fox earths. A Patterdale usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=patterdale-terrier). It fits the airline cabin weight limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=patterdale-terrier).
 
 ### Patterdale vs Border Terrier
 

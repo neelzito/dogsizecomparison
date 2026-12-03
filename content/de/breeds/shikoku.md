@@ -2,7 +2,7 @@ Der Shikoku ist ein mittelgroßer japanischer Spitz aus den Bergen der Präfektu
 
 ### Was die Größe eines Shikokus im Alltag bedeutet
 
-Der FCI-Standard nennt etwa 52 cm Schulterhöhe für Rüden und 46 cm für Hündinnen, mit geringer Toleranz. Die Werte auf dieser Seite, etwa 43–56 cm und 16–25 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Shikoku etwa bis zum Knie. Er ist gut bemuskelt, wendig und kompakt. Der [Hundebox-Rechner](/calculators/crate-size/?breed=shikoku) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der FCI-Standard nennt etwa 52 cm Schulterhöhe für Rüden und 46 cm für Hündinnen, mit geringer Toleranz. Die Werte auf dieser Seite, etwa 43–56 cm und 16–25 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Shikoku etwa bis zum Knie. Er ist gut bemuskelt, wendig und kompakt. Der [Hundebox-Rechner](/calculators/crate-size/#breed=shikoku) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Shikoku, Shiba, Kai Ken und Akita
 

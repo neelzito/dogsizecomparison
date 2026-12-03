@@ -2,11 +2,11 @@ Der Japan-Chin ist eine alte Zwerghunderasse, die jahrhundertelang vom japanisch
 
 ### Was die Größe eines Chins im Alltag bedeutet
 
-Der AKC-Standard verlangt 20,5–28 cm Schulterhöhe. Chins wiegen etwa 3–5 kg. Einem Erwachsenen reicht ein Chin etwa bis zur Mitte des Schienbeins. Er ist leicht, quadratisch und feingliedrig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=japanese-chin).
+Der AKC-Standard verlangt 20,5–28 cm Schulterhöhe. Chins wiegen etwa 3–5 kg. Einem Erwachsenen reicht ein Chin etwa bis zur Mitte des Schienbeins. Er ist leicht, quadratisch und feingliedrig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=japanese-chin).
 
 ### Fliegen mit einem Chin
 
-Ein Chin hat eine gute Größe für Reisen in der Kabine und bleibt selbst mit Tasche deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=japanese-chin). Wegen seines flachen Gesichts nehmen ihn viele Airlines ohnehin nicht im Frachtraum mit.
+Ein Chin hat eine gute Größe für Reisen in der Kabine und bleibt selbst mit Tasche deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=japanese-chin). Wegen seines flachen Gesichts nehmen ihn viele Airlines ohnehin nicht im Frachtraum mit.
 
 ### Chin, Papillon, Brüsseler Griffon und Silky Terrier
 

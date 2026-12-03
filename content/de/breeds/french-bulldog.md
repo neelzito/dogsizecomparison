@@ -2,7 +2,7 @@ Die Französische Bulldogge ist ein kleiner, muskulöser Begleithund mit Flederm
 
 ### Was die Größe einer Französischen Bulldogge im Alltag bedeutet
 
-Eine Frenchie ist klein, aber für ihre Größe schwer. Mit etwa 30 cm Schulterhöhe reicht sie einem Erwachsenen etwa bis zur Mitte des Schienbeins, wiegt aber 8–12,5 kg, etwa so viel wie ein [Shiba Inu](/breeds/shiba-inu/), der fast 10 cm größer ist. Durch diesen kompakten Körperbau ist sie ein guter Wohnungs- und Stadthund: Sie braucht keinen großen Garten und passt aufs Sofa oder in einen Kleinwagen. Eine Box von etwa 61 cm Länge (24 Zoll) passt meist. Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=french-bulldog).
+Eine Frenchie ist klein, aber für ihre Größe schwer. Mit etwa 30 cm Schulterhöhe reicht sie einem Erwachsenen etwa bis zur Mitte des Schienbeins, wiegt aber 8–12,5 kg, etwa so viel wie ein [Shiba Inu](/breeds/shiba-inu/), der fast 10 cm größer ist. Durch diesen kompakten Körperbau ist sie ein guter Wohnungs- und Stadthund: Sie braucht keinen großen Garten und passt aufs Sofa oder in einen Kleinwagen. Eine Box von etwa 61 cm Länge (24 Zoll) passt meist. Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=french-bulldog).
 
 ### Darf eine Französische Bulldogge in die Flugzeugkabine?
 

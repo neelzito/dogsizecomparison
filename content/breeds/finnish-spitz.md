@@ -2,7 +2,7 @@ The Finnish Spitz is the national dog of Finland, an ancient hunting breed used 
 
 ### What a Finnish Spitz's size means at home
 
-The AKC standard calls for 17.5–20 in (44.5–51 cm) at the shoulder for males and 15.5–18 in (39.5–45.5 cm) for females. Males weigh about 11.5–15 kg (25–33 lb), females about 9–12.5 kg (20–28 lb). A Finnish Spitz reaches roughly an adult's knee. It's square, lean and agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=finnish-spitz). It's too heavy for an airline cabin.
+The AKC standard calls for 17.5–20 in (44.5–51 cm) at the shoulder for males and 15.5–18 in (39.5–45.5 cm) for females. Males weigh about 11.5–15 kg (25–33 lb), females about 9–12.5 kg (20–28 lb). A Finnish Spitz reaches roughly an adult's knee. It's square, lean and agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=finnish-spitz). It's too heavy for an airline cabin.
 
 ### Finnish Spitz vs American Eskimo and Shiba
 

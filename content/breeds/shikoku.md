@@ -2,7 +2,7 @@ The Shikoku is a medium-sized Japanese spitz from the mountains of Kōchi Prefec
 
 ### What a Shikoku's size means at home
 
-The FCI standard gives about 52 cm at the shoulder for males and 46 cm for females, with a small tolerance. The figures on this page, about 43–56 cm and 16–25 kg (35–55 lb), cover both sexes. A Shikoku reaches roughly an adult's knee. It's well-muscled, agile and compact. The [crate size calculator](/calculators/crate-size/?breed=shikoku) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
+The FCI standard gives about 52 cm at the shoulder for males and 46 cm for females, with a small tolerance. The figures on this page, about 43–56 cm and 16–25 kg (35–55 lb), cover both sexes. A Shikoku reaches roughly an adult's knee. It's well-muscled, agile and compact. The [crate size calculator](/calculators/crate-size/#breed=shikoku) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
 
 ### Shikoku vs Shiba, Kai Ken and Akita
 

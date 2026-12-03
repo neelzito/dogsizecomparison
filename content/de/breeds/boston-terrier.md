@@ -8,11 +8,11 @@ Der AKC-Standard teilt Boston Terrier nach Gewicht statt nach Größe ein:
 - **6,8 bis unter 9 kg** (15 bis unter 20 lb)
 - **9 bis 11,3 kg** (20 bis 25 lb)
 
-Bostons wiegen also etwa 5,5 bis 11,5 kg. Eine genaue Größe nennt der AKC nicht. Die Größen auf dieser Seite (etwa 38–43 cm an der Schulter) sind typische Werte, kleinere Bostons sind oft auch niedriger. In dieser Größe reicht ein Boston einem Erwachsenen bis knapp unter das Knie. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=boston-terrier) für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll); ein kleinerer Boston passt womöglich in eine 76-cm-Box.
+Bostons wiegen also etwa 5,5 bis 11,5 kg. Eine genaue Größe nennt der AKC nicht. Die Größen auf dieser Seite (etwa 38–43 cm an der Schulter) sind typische Werte, kleinere Bostons sind oft auch niedriger. In dieser Größe reicht ein Boston einem Erwachsenen bis knapp unter das Knie. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=boston-terrier) für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll); ein kleinerer Boston passt womöglich in eine 76-cm-Box.
 
 ### Darf ein Boston Terrier in die Flugzeugkabine?
 
-Kleinere Bostons manchmal schon. Ein Hund unter etwa 6,5 kg in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Größere Bostons nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/?breed=boston-terrier). Wie andere kurznasige Rassen lehnen viele Airlines Bostons im Frachtraum ab.
+Kleinere Bostons manchmal schon. Ein Hund unter etwa 6,5 kg in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Größere Bostons nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=boston-terrier). Wie andere kurznasige Rassen lehnen viele Airlines Bostons im Frachtraum ab.
 
 ### Boston, Französische Bulldogge und Mops
 

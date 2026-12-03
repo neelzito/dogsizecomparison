@@ -2,11 +2,11 @@ The Cairn Terrier is one of the oldest Scottish terriers, from the Highlands and
 
 ### What a Cairn's size means at home
 
-The AKC standard calls for about 10 in (25.5 cm) and 14 lb (6.4 kg) for males, and 9.5 in (24 cm) and 13 lb (5.9 kg) for females. A Cairn reaches around mid-shin on an adult. It's compact and sturdy with short legs, and it suits flats and small homes. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=cairn-terrier).
+The AKC standard calls for about 10 in (25.5 cm) and 14 lb (6.4 kg) for males, and 9.5 in (24 cm) and 13 lb (5.9 kg) for females. A Cairn reaches around mid-shin on an adult. It's compact and sturdy with short legs, and it suits flats and small homes. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cairn-terrier).
 
 ### Flying with a Cairn
 
-A Cairn Terrier usually fits the cabin. With a light carrier, it stays within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Check with the [airline cabin check](/calculators/airline-cabin/?breed=cairn-terrier).
+A Cairn Terrier usually fits the cabin. With a light carrier, it stays within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=cairn-terrier).
 
 ### Cairn vs Westie and Norwich
 

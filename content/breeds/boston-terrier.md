@@ -8,11 +8,11 @@ The AKC standard sorts Boston Terriers by weight rather than height:
 - **15 to under 20 lb** (6.8–9 kg)
 - **20 to 25 lb** (9–11.3 kg)
 
-So Bostons range from about 5.5 to 11.5 kg (12–25 lb). The AKC gives no exact height. The heights on this page (about 38–43 cm at the shoulder) are typical values, and smaller Bostons are often shorter. At that height a Boston reaches just below an adult's knee. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=boston-terrier) suggests a 36″ (91 cm) crate for an average dog, and a smaller Boston may fit a 30″ crate.
+So Bostons range from about 5.5 to 11.5 kg (12–25 lb). The AKC gives no exact height. The heights on this page (about 38–43 cm at the shoulder) are typical values, and smaller Bostons are often shorter. At that height a Boston reaches just below an adult's knee. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=boston-terrier) suggests a 36″ (91 cm) crate for an average dog, and a smaller Boston may fit a 30″ crate.
 
 ### Can a Boston Terrier fly in the cabin?
 
-Smaller Bostons sometimes can. A dog under about 6.5 kg in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Larger Bostons won't. Use the [airline cabin check](/calculators/airline-cabin/?breed=boston-terrier). Like other short-nosed breeds, Bostons are refused in the hold by many airlines.
+Smaller Bostons sometimes can. A dog under about 6.5 kg in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Larger Bostons won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=boston-terrier). Like other short-nosed breeds, Bostons are refused in the hold by many airlines.
 
 ### Boston vs French Bulldog and Pug
 

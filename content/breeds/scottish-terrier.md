@@ -2,7 +2,7 @@ The Scottish Terrier, or "Scottie", comes from the Scottish Highlands, where it 
 
 ### What a Scottie's size means at home
 
-The AKC standard calls for about 10 in (25.5 cm) at the shoulder, and 19–22 lb (8.5–10 kg) for males and 18–21 lb (8–9.5 kg) for females. A Scottie reaches around mid-shin on an adult, but it's heavy for its height: low, strong and solid. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=scottish-terrier). Most adult Scotties are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+The AKC standard calls for about 10 in (25.5 cm) at the shoulder, and 19–22 lb (8.5–10 kg) for males and 18–21 lb (8–9.5 kg) for females. A Scottie reaches around mid-shin on an adult, but it's heavy for its height: low, strong and solid. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=scottish-terrier). Most adult Scotties are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
 
 ### Scottie vs Westie and other Scottish terriers
 

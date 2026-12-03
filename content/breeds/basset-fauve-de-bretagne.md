@@ -2,7 +2,7 @@ The Basset Fauve de Bretagne is a small French scent hound from Brittany, descen
 
 ### What a Basset Fauve's size means at home
 
-The breed standard calls for about 32–38 cm at the shoulder, and Basset Fauves weigh about 10.5–17.5 kg (23–38 lb). One reaches just below an adult's knee. Because of its long body, the [crate size calculator](/calculators/crate-size/?breed=basset-fauve-de-bretagne) suggests a 42″ (107 cm) crate for an average dog. It's too heavy for an airline cabin.
+The breed standard calls for about 32–38 cm at the shoulder, and Basset Fauves weigh about 10.5–17.5 kg (23–38 lb). One reaches just below an adult's knee. Because of its long body, the [crate size calculator](/calculators/crate-size/#breed=basset-fauve-de-bretagne) suggests a 42″ (107 cm) crate for an average dog. It's too heavy for an airline cabin.
 
 ### Basset Fauve vs Beagle and PBGV
 

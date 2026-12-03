@@ -2,7 +2,7 @@ The Grand Basset Griffon Vendéen (GBGV) is a French scent hound from the Vendé
 
 ### What a GBGV's size means at home
 
-The AKC standard calls for 15.5–18 in (39.5–45.5 cm) at the shoulder, and GBGVs weigh about 18–20.5 kg (40–45 lb). A GBGV reaches just below an adult's knee. It's longer than tall and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=grand-basset-griffon-vendeen). It's too heavy for an airline cabin.
+The AKC standard calls for 15.5–18 in (39.5–45.5 cm) at the shoulder, and GBGVs weigh about 18–20.5 kg (40–45 lb). A GBGV reaches just below an adult's knee. It's longer than tall and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=grand-basset-griffon-vendeen). It's too heavy for an airline cabin.
 
 ### GBGV vs PBGV and Bavarian
 

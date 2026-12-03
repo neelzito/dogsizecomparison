@@ -2,11 +2,11 @@ Der Norwich Terrier ist einer der kleinsten Arbeitsterrier. Er entstand Ende des
 
 ### Was die Größe eines Norwichs im Alltag bedeutet
 
-Der AKC-Standard verlangt eine Schulterhöhe von höchstens 25,5 cm und ein Gewicht von etwa 5,5 kg. Einem Erwachsenen reicht ein Norwich etwa bis zur Mitte des Schienbeins. Er ist kompakt, robust und kurzbeinig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=norwich-terrier).
+Der AKC-Standard verlangt eine Schulterhöhe von höchstens 25,5 cm und ein Gewicht von etwa 5,5 kg. Einem Erwachsenen reicht ein Norwich etwa bis zur Mitte des Schienbeins. Er ist kompakt, robust und kurzbeinig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=norwich-terrier).
 
 ### Fliegen mit einem Norwich
 
-Ein Norwich passt meist in die Kabine und bleibt selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=norwich-terrier).
+Ein Norwich passt meist in die Kabine und bleibt selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=norwich-terrier).
 
 ### Norwich, Norfolk und Cairn
 

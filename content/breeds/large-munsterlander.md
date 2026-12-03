@@ -2,7 +2,7 @@ The Large Munsterlander comes from the Münster region of north-west Germany. It
 
 ### What a Large Munsterlander's size means at home
 
-The FCI standard calls for 60–65 cm at the shoulder for males and 58–63 cm for females, and Large Munsterlanders weigh about 22.5–32 kg (50–70 lb). One reaches roughly an adult's mid-thigh. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=large-munsterlander).
+The FCI standard calls for 60–65 cm at the shoulder for males and 58–63 cm for females, and Large Munsterlanders weigh about 22.5–32 kg (50–70 lb). One reaches roughly an adult's mid-thigh. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=large-munsterlander).
 
 ### Large Munsterlander vs GWP and Pointer
 

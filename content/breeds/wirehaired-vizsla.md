@@ -2,7 +2,7 @@ The Wirehaired Vizsla (*Drótszőrű Magyar Vizsla*) was developed in Hungary in
 
 ### What a Wirehaired Vizsla's size means at home
 
-The AKC standard calls for 23–25 in (58.5–63.5 cm) at the shoulder for males and 21.5–23 in (54.5–58.5 cm) for females. Wirehaired Vizslas weigh about 25–29.5 kg (55–65 lb) for males and 20.5–25 kg (45–55 lb) for females. A Wirehaired Vizsla reaches roughly an adult's mid-thigh. It's lean, muscular and athletic. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=wirehaired-vizsla).
+The AKC standard calls for 23–25 in (58.5–63.5 cm) at the shoulder for males and 21.5–23 in (54.5–58.5 cm) for females. Wirehaired Vizslas weigh about 25–29.5 kg (55–65 lb) for males and 20.5–25 kg (45–55 lb) for females. A Wirehaired Vizsla reaches roughly an adult's mid-thigh. It's lean, muscular and athletic. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=wirehaired-vizsla).
 
 ### Wirehaired vs smooth Vizsla and GSP
 

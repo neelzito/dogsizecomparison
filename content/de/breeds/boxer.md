@@ -2,7 +2,7 @@ Der Boxer entstand in den 1890er-Jahren in München aus dem Bullenbeißer, einem
 
 ### Was die Größe eines Boxers im Alltag bedeutet
 
-Ein Boxer-Rüde misst etwa 58–64 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–36 kg. Hündinnen sind etwas kleiner. Er hat kurzes Fell, aber einen großen, muskulösen Körper und viel Sprungkraft: Boxer springen zur Begrüßung an Menschen hoch und können kleine Kinder unabsichtlich umwerfen. Plane einen großen Kofferraum und eine Box von etwa 122 cm Länge (48 Zoll) ein. Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=boxer). Für die Flugzeugkabine ist er viel zu schwer, und als kurznasige Rasse nehmen ihn manche Airlines auch im Frachtraum nicht mit.
+Ein Boxer-Rüde misst etwa 58–64 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–36 kg. Hündinnen sind etwas kleiner. Er hat kurzes Fell, aber einen großen, muskulösen Körper und viel Sprungkraft: Boxer springen zur Begrüßung an Menschen hoch und können kleine Kinder unabsichtlich umwerfen. Plane einen großen Kofferraum und eine Box von etwa 122 cm Länge (48 Zoll) ein. Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=boxer). Für die Flugzeugkabine ist er viel zu schwer, und als kurznasige Rasse nehmen ihn manche Airlines auch im Frachtraum nicht mit.
 
 ### Boxer und Labrador
 

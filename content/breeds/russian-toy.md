@@ -2,7 +2,7 @@ The Russian Toy is a tiny Russian companion dog, developed in the early 20th cen
 
 ### What a Russian Toy's size means at home
 
-The FCI standard calls for 20–28 cm at the shoulder and a weight of up to about 3 kg. Most weigh about 1.5–3 kg (3–6.5 lb). A Russian Toy reaches around mid-shin on an adult. It's fine-boned and long-legged for its size. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=russian-toy). It's ideal for cabin travel. Check with the [airline cabin check](/calculators/airline-cabin/?breed=russian-toy).
+The FCI standard calls for 20–28 cm at the shoulder and a weight of up to about 3 kg. Most weigh about 1.5–3 kg (3–6.5 lb). A Russian Toy reaches around mid-shin on an adult. It's fine-boned and long-legged for its size. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=russian-toy). It's ideal for cabin travel. Check with the [airline cabin check](/calculators/airline-cabin/#breed=russian-toy).
 
 ### Russian Toy vs Toy Poodle and Chihuahua
 

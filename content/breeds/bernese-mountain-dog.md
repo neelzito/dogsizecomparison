@@ -2,7 +2,7 @@ The Bernese Mountain Dog (*Berner Sennenhund*) is a farm dog from the canton of 
 
 ### What a Bernese's size means at home
 
-A male Bernese stands about 64–70 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 36–52 kg (80–115 lb). Females stand about 59–66 cm and weigh 32–43 kg. Its thick coat makes it look even bigger. It needs plenty of space, an estate car or van, and the [crate size calculator](/calculators/crate-size/?breed=bernese-mountain-dog) suggests a 54″ (137 cm) crate for an average male. A Bernese feels the heat much more than the cold, so it loves snow but needs shade and rest on hot days.
+A male Bernese stands about 64–70 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 36–52 kg (80–115 lb). Females stand about 59–66 cm and weigh 32–43 kg. Its thick coat makes it look even bigger. It needs plenty of space, an estate car or van, and the [crate size calculator](/calculators/crate-size/#breed=bernese-mountain-dog) suggests a 54″ (137 cm) crate for an average male. A Bernese feels the heat much more than the cold, so it loves snow but needs shade and rest on hot days.
 
 ### Bernese vs Swissy, Saint Bernard and Bernedoodle
 

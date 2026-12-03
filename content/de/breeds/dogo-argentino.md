@@ -2,7 +2,7 @@ Der Dogo Argentino wurde in den 1920er-Jahren in Córdoba, Argentinien, von Dr. 
 
 ### Was die Größe eines Dogos im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–67,5 cm Schulterhöhe für Rüden und 61–65 cm für Hündinnen. Dogos wiegen etwa 36,5–45,5 kg. Einem Erwachsenen reicht ein Dogo etwa bis zur Mitte des Oberschenkels. Er ist muskulös, sportlich und sehr kräftig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=dogo-argentino).
+Der AKC-Standard verlangt 61–67,5 cm Schulterhöhe für Rüden und 61–65 cm für Hündinnen. Dogos wiegen etwa 36,5–45,5 kg. Einem Erwachsenen reicht ein Dogo etwa bis zur Mitte des Oberschenkels. Er ist muskulös, sportlich und sehr kräftig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dogo-argentino).
 
 ### Dogo und Cane Corso
 

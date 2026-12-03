@@ -2,7 +2,7 @@ Der Tibet-Spaniel ist eigentlich kein Spaniel. Er ist ein uralter Begleithund au
 
 ### Was die Größe eines Tibet-Spaniels im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe, und Tibet-Spaniels wiegen etwa 4–7 kg. Einem Erwachsenen reicht ein Tibet-Spaniel etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=tibetan-spaniel). Leichtere Tibet-Spaniels passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=tibetan-spaniel).
+Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe, und Tibet-Spaniels wiegen etwa 4–7 kg. Einem Erwachsenen reicht ein Tibet-Spaniel etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=tibetan-spaniel). Leichtere Tibet-Spaniels passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=tibetan-spaniel).
 
 ### Tibet-Spaniel, Volpino und Pekingese
 

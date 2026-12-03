@@ -2,7 +2,7 @@ The American Foxhound is one of the oldest American breeds, descended from Engli
 
 ### What an American Foxhound's size means at home
 
-The AKC standard calls for 22–25 in (56–63.5 cm) at the shoulder for males and 21–24 in (53.5–61 cm) for females. Typical weights are about 27–32 kg (60–70 lb). An American Foxhound reaches roughly an adult's mid-thigh. It's lean, long-legged and athletic. The [crate size calculator](/calculators/crate-size/?breed=american-foxhound) suggests a 48″ (122 cm) crate for an average male.
+The AKC standard calls for 22–25 in (56–63.5 cm) at the shoulder for males and 21–24 in (53.5–61 cm) for females. Typical weights are about 27–32 kg (60–70 lb). An American Foxhound reaches roughly an adult's mid-thigh. It's lean, long-legged and athletic. The [crate size calculator](/calculators/crate-size/#breed=american-foxhound) suggests a 48″ (122 cm) crate for an average male.
 
 ### American vs English Foxhound
 

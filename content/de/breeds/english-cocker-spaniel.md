@@ -2,7 +2,7 @@ Der English Cocker Spaniel ist ein britischer Jagdhund, gezüchtet, um Federwild
 
 ### Was die Größe eines Cockers im Alltag bedeutet
 
-Ein English Cocker misst etwa 38–43 cm an der Schulter, reicht einem Erwachsenen also bis knapp unter das Knie, und wiegt etwa 12–15,5 kg. Rüden sind etwas größer als Hündinnen. Er ist ein kompakter, robuster Hund, der in die meisten Haushalte passt, aber viel Energie hat. Er braucht tägliche Spaziergänge und Spiel, am besten ohne Leine an einem sicheren Ort, wo er seine Nase einsetzen kann. Der [Hundebox-Rechner](/calculators/crate-size/?breed=english-cocker-spaniel) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die Flugzeugkabine sind Cocker zu schwer.
+Ein English Cocker misst etwa 38–43 cm an der Schulter, reicht einem Erwachsenen also bis knapp unter das Knie, und wiegt etwa 12–15,5 kg. Rüden sind etwas größer als Hündinnen. Er ist ein kompakter, robuster Hund, der in die meisten Haushalte passt, aber viel Energie hat. Er braucht tägliche Spaziergänge und Spiel, am besten ohne Leine an einem sicheren Ort, wo er seine Nase einsetzen kann. Der [Hundebox-Rechner](/calculators/crate-size/#breed=english-cocker-spaniel) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die Flugzeugkabine sind Cocker zu schwer.
 
 ### Arbeits-Cocker und Show-Cocker
 

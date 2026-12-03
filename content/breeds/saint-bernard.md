@@ -2,7 +2,7 @@ The Saint Bernard takes its name from the Great St Bernard Hospice, a refuge for
 
 ### What a Saint Bernard's size means at home
 
-A male Saint Bernard stands about 71–76 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 64–82 kg (140–180 lb). Females stand about 66–71 cm and weigh 55–64 kg. With its massive head and body, a Saint fills a room and a car. It needs a van or very large estate, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=saint-bernard)) and a strong, calm owner on the lead. Expect a lot of drool.
+A male Saint Bernard stands about 71–76 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 64–82 kg (140–180 lb). Females stand about 66–71 cm and weigh 55–64 kg. With its massive head and body, a Saint fills a room and a car. It needs a van or very large estate, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=saint-bernard)) and a strong, calm owner on the lead. Expect a lot of drool.
 
 ### Saint Bernard vs Newfoundland, Mastiff and Bernese
 

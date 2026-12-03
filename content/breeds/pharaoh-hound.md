@@ -2,7 +2,7 @@ The Pharaoh Hound is the national dog of Malta, where it is called *Kelb tal-Fen
 
 ### What a Pharaoh Hound's size means at home
 
-The AKC standard calls for 23–25 in (58.5–63.5 cm) at the shoulder for males and 21–24 in (53.5–61 cm) for females. Pharaohs weigh about 20.5–25 kg (45–55 lb). A Pharaoh reaches roughly an adult's mid-thigh. It's tall, lean and elegant, light for its height, so its weight puts it in the medium size class on this site. Because of its height and big upright ears, the [crate size calculator](/calculators/crate-size/?breed=pharaoh-hound) suggests a 48″ (122 cm) crate for an average male.
+The AKC standard calls for 23–25 in (58.5–63.5 cm) at the shoulder for males and 21–24 in (53.5–61 cm) for females. Pharaohs weigh about 20.5–25 kg (45–55 lb). A Pharaoh reaches roughly an adult's mid-thigh. It's tall, lean and elegant, light for its height, so its weight puts it in the medium size class on this site. Because of its height and big upright ears, the [crate size calculator](/calculators/crate-size/#breed=pharaoh-hound) suggests a 48″ (122 cm) crate for an average male.
 
 ### Pharaoh Hound vs Ibizan Hound and Podenco Canario
 

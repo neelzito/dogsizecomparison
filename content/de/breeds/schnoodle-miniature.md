@@ -2,11 +2,11 @@ Der Schnoodle ist eine Kreuzung aus Schnauzer und Pudel. In den USA wurde er in 
 
 ### Wie groß wird ein Zwerg-Schnoodle?
 
-Die meisten Zwerg-Schnoodles messen etwa 28–38 cm an der Schulter, reichen einem Erwachsenen also bis knapp unter das Knie, und wiegen etwa 5–9 kg. Riesen- und Standard-Schnoodles aus größeren Schnauzern und Großpudeln sind viel größer, Toy-Schnoodles kleiner. Neben einem [Cavachon](/compare/cavachon-vs-schnoodle-miniature/) ist ein Zwerg-Schnoodle etwa gleich groß. Nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=schnoodle-miniature) als grobe Orientierung.
+Die meisten Zwerg-Schnoodles messen etwa 28–38 cm an der Schulter, reichen einem Erwachsenen also bis knapp unter das Knie, und wiegen etwa 5–9 kg. Riesen- und Standard-Schnoodles aus größeren Schnauzern und Großpudeln sind viel größer, Toy-Schnoodles kleiner. Neben einem [Cavachon](/compare/cavachon-vs-schnoodle-miniature/) ist ein Zwerg-Schnoodle etwa gleich groß. Nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=schnoodle-miniature) als grobe Orientierung.
 
 ### Was die Größe eines Schnoodles im Alltag bedeutet
 
-Ein Zwerg-Schnoodle passt in Wohnungen und Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=schnoodle-miniature). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=schnoodle-miniature).
+Ein Zwerg-Schnoodle passt in Wohnungen und Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=schnoodle-miniature). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=schnoodle-miniature).
 
 ### Wesen und Bewegung
 

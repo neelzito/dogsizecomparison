@@ -2,7 +2,7 @@ Der Bayerische Gebirgsschweißhund entstand Ende des 19. Jahrhunderts in Bayern 
 
 ### Was die Größe eines Bayerischen Gebirgsschweißhunds im Alltag bedeutet
 
-Der FCI-Standard verlangt 47–52 cm Schulterhöhe für Rüden und 44–48 cm für Hündinnen, und die Hunde wiegen etwa 17–30 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er ist schlank, leicht und wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bavarian-mountain-scent-hound).
+Der FCI-Standard verlangt 47–52 cm Schulterhöhe für Rüden und 44–48 cm für Hündinnen, und die Hunde wiegen etwa 17–30 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er ist schlank, leicht und wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bavarian-mountain-scent-hound).
 
 ### Gebirgsschweißhund, Basset, GBGV und Elchhund
 

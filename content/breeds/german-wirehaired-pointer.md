@@ -2,7 +2,7 @@ The German Wirehaired Pointer (*Deutsch Drahthaar*) was developed in Germany in 
 
 ### What a GWP's size means at home
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males, with females smaller but not under 22 in (56 cm). GWPs weigh about 22.5–32 kg (50–70 lb). A GWP reaches roughly an adult's mid-thigh. It's muscular and athletic, and it needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=german-wirehaired-pointer).
+The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males, with females smaller but not under 22 in (56 cm). GWPs weigh about 22.5–32 kg (50–70 lb). A GWP reaches roughly an adult's mid-thigh. It's muscular and athletic, and it needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=german-wirehaired-pointer).
 
 ### GWP vs German Shorthaired Pointer
 

@@ -2,7 +2,7 @@ Der Berger de Picardie (gesprochen etwa „Bärschee de Pikardie“) ist einer d
 
 ### Was die Größe eines Picards im Alltag bedeutet
 
-Der AKC-Standard verlangt 60–65 cm Schulterhöhe für Rüden und 55–60 cm für Hündinnen. Picards wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht ein Picard etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=berger-picard).
+Der AKC-Standard verlangt 60–65 cm Schulterhöhe für Rüden und 55–60 cm für Hündinnen. Picards wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht ein Picard etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=berger-picard).
 
 ### Picard, Malinois und Holländischer Schäferhund
 

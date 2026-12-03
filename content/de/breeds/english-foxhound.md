@@ -2,7 +2,7 @@ Der English Foxhound wurde ab dem 16. Jahrhundert in Großbritannien gezüchtet,
 
 ### Was die Größe eines English Foxhounds im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 61 cm Schulterhöhe, und English Foxhounds wiegen etwa 27–34 kg. Einem Erwachsenen reicht ein English Foxhound etwa bis zur Mitte des Oberschenkels. Er ist kräftig, schwer in den Knochen und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/?breed=english-foxhound) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
+Der AKC-Standard verlangt etwa 61 cm Schulterhöhe, und English Foxhounds wiegen etwa 27–34 kg. Einem Erwachsenen reicht ein English Foxhound etwa bis zur Mitte des Oberschenkels. Er ist kräftig, schwer in den Knochen und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/#breed=english-foxhound) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### English Foxhound, American Foxhound und Greyhound
 

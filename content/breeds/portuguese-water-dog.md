@@ -2,7 +2,7 @@ The Portuguese Water Dog (*Cão de Água Português*) worked for centuries along
 
 ### What a PWD's size means at home
 
-The AKC standard calls for 20–23 in (51–58.5 cm) at the shoulder and 42–60 lb (19–27 kg) for males, and 17–21 in (43–53.5 cm) and 35–50 lb (16–22.5 kg) for females. A PWD reaches roughly an adult's knee. It's a sturdy, muscular, athletic dog. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=portuguese-water-dog). It's too heavy for an airline cabin.
+The AKC standard calls for 20–23 in (51–58.5 cm) at the shoulder and 42–60 lb (19–27 kg) for males, and 17–21 in (43–53.5 cm) and 35–50 lb (16–22.5 kg) for females. A PWD reaches roughly an adult's knee. It's a sturdy, muscular, athletic dog. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=portuguese-water-dog). It's too heavy for an airline cabin.
 
 ### Lion clip or retriever clip
 

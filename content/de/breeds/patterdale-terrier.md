@@ -2,7 +2,7 @@ Der Patterdale Terrier ist ein Arbeitsterrier aus dem Lake District im Nordweste
 
 ### Was die Größe eines Patterdales im Alltag bedeutet
 
-Patterdales messen typischerweise etwa 25,5–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 5–6,5 kg. Ihre schmale Brust erlaubt ihnen, sich in Fuchsbaue zu zwängen. Ein Patterdale braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=patterdale-terrier). Unter die Gewichtsgrenze für die Kabine passt er; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=patterdale-terrier).
+Patterdales messen typischerweise etwa 25,5–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 5–6,5 kg. Ihre schmale Brust erlaubt ihnen, sich in Fuchsbaue zu zwängen. Ein Patterdale braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=patterdale-terrier). Unter die Gewichtsgrenze für die Kabine passt er; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=patterdale-terrier).
 
 ### Patterdale und Border Terrier
 

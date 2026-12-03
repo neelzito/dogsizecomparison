@@ -2,7 +2,7 @@ The Caucasian Shepherd Dog (*Kavkazskaya Ovcharka*) is a large livestock guardia
 
 ### What a Caucasian Shepherd's size means at home
 
-The AKC standard gives typical heights of about 23–30 in (58.5–76 cm) at the shoulder and weights of about 45–77 kg (100–170 lb), and many males are heavier. A Caucasian Shepherd reaches roughly an adult's mid-thigh. With its thick coat and broad head, it looks enormous, and its weight puts it in the giant size class on this site. It needs a large vehicle, a very secure property and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=caucasian-shepherd-dog).
+The AKC standard gives typical heights of about 23–30 in (58.5–76 cm) at the shoulder and weights of about 45–77 kg (100–170 lb), and many males are heavier. A Caucasian Shepherd reaches roughly an adult's mid-thigh. With its thick coat and broad head, it looks enormous, and its weight puts it in the giant size class on this site. It needs a large vehicle, a very secure property and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=caucasian-shepherd-dog).
 
 ### Caucasian vs Tibetan Mastiff, Neapolitan Mastiff and Tosa
 

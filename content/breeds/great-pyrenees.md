@@ -2,7 +2,7 @@ The Great Pyrenees (called the Pyrenean Mountain Dog in the UK and Europe) is a 
 
 ### What a Pyrenees's size means at home
 
-A male Great Pyrenees stands about 69–82 cm at the shoulder, roughly an adult's mid-thigh, and females about 64–74 cm. The AKC standard sets minimum weights only (about 45 kg / 100 lb for males and 38.5 kg / 85 lb for females), and many dogs are heavier. Its thick white coat makes it look even bigger. It needs plenty of space, a large vehicle and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=great-pyrenees).
+A male Great Pyrenees stands about 69–82 cm at the shoulder, roughly an adult's mid-thigh, and females about 64–74 cm. The AKC standard sets minimum weights only (about 45 kg / 100 lb for males and 38.5 kg / 85 lb for females), and many dogs are heavier. Its thick white coat makes it look even bigger. It needs plenty of space, a large vehicle and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=great-pyrenees).
 
 ### Pyrenees vs Anatolian, Kangal and Komondor
 

@@ -2,7 +2,7 @@ The American Pit Bull Terrier was developed from bulldog and terrier crosses bro
 
 ### What an APBT's size means at home
 
-The UKC standard gives typical ranges: males about 46–53 cm at the shoulder, roughly an adult's knee, and 16–27 kg (35–60 lb); females about 43–51 cm and 13.5–23 kg (30–50 lb). Muscular, athletic and strong for its size, it needs a medium-to-large car boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=american-pit-bull-terrier). Lead training from puppyhood is important, because a strong APBT can pull hard.
+The UKC standard gives typical ranges: males about 46–53 cm at the shoulder, roughly an adult's knee, and 16–27 kg (35–60 lb); females about 43–51 cm and 13.5–23 kg (30–50 lb). Muscular, athletic and strong for its size, it needs a medium-to-large car boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=american-pit-bull-terrier). Lead training from puppyhood is important, because a strong APBT can pull hard.
 
 ### APBT vs American Staffordshire and Staffordshire Bull Terrier
 

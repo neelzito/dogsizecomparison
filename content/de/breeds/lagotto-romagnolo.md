@@ -2,7 +2,7 @@ Der Lagotto Romagnolo stammt aus der Romagna im Nordosten Italiens, wo er jahrhu
 
 ### Was die Größe eines Lagottos im Alltag bedeutet
 
-Der AKC-Standard verlangt 43–48,5 cm Schulterhöhe und etwa 13–16 kg für Rüden sowie 40,5–45,5 cm und etwa 11–14 kg für Hündinnen. Einem Erwachsenen reicht ein Lagotto etwa bis zum Knie. Er ist kompakt, quadratisch und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=lagotto-romagnolo). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 43–48,5 cm Schulterhöhe und etwa 13–16 kg für Rüden sowie 40,5–45,5 cm und etwa 11–14 kg für Hündinnen. Einem Erwachsenen reicht ein Lagotto etwa bis zum Knie. Er ist kompakt, quadratisch und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=lagotto-romagnolo). Für die Flugzeugkabine ist er zu schwer.
 
 ### Lagotto, English Cocker und Doodles
 

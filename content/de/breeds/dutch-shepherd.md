@@ -2,7 +2,7 @@ Der Holländische Schäferhund (*Hollandse Herder*) entstand im 19. Jahrhundert 
 
 ### Was die Größe eines Holländischen Schäferhunds im Alltag bedeutet
 
-Der Rassestandard nennt etwa 55–62 cm Schulterhöhe, und Holländische Schäferhunde wiegen etwa 19–34 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und wendig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=dutch-shepherd).
+Der Rassestandard nennt etwa 55–62 cm Schulterhöhe, und Holländische Schäferhunde wiegen etwa 19–34 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und wendig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dutch-shepherd).
 
 ### Holländischer Schäferhund, Malinois, Berger de Picardie und Appenzeller
 

@@ -2,11 +2,11 @@ Der Lhasa Apso ist eine alte Rasse aus Tibet, benannt nach der heiligen Stadt Lh
 
 ### Was die Größe eines Lhasas im Alltag bedeutet
 
-Der AKC-Standard nennt etwa 25,5–28 cm Schulterhöhe für Rüden, Hündinnen sind etwas kleiner. Lhasas wiegen etwa 5,5–8 kg. Ein typischer Lhasa reicht einem Erwachsenen bis zur Mitte des Schienbeins. Unter seinem langen Fell ist er robuster, als er aussieht. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=lhasa-apso).
+Der AKC-Standard nennt etwa 25,5–28 cm Schulterhöhe für Rüden, Hündinnen sind etwas kleiner. Lhasas wiegen etwa 5,5–8 kg. Ein typischer Lhasa reicht einem Erwachsenen bis zur Mitte des Schienbeins. Unter seinem langen Fell ist er robuster, als er aussieht. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=lhasa-apso).
 
 ### Darf ein Lhasa Apso in die Flugzeugkabine?
 
-Manchmal. Ein leichter Lhasa in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, schwerere nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/?breed=lhasa-apso).
+Manchmal. Ein leichter Lhasa in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, schwerere nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=lhasa-apso).
 
 ### Lhasa Apso, Shih Tzu und Bichon
 

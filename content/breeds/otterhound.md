@@ -2,7 +2,7 @@ The Otterhound is a large, rough-coated British scent hound, bred to hunt otters
 
 ### What an Otterhound's size means at home
 
-The AKC standard calls for about 27 in (68.5 cm) at the shoulder and about 115 lb (52 kg) for males, and about 24 in (61 cm) and 80 lb (36.5 kg) for females. An Otterhound reaches roughly an adult's mid-thigh. It's big, shaggy and strong. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/?breed=otterhound) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for about 27 in (68.5 cm) at the shoulder and about 115 lb (52 kg) for males, and about 24 in (61 cm) and 80 lb (36.5 kg) for females. An Otterhound reaches roughly an adult's mid-thigh. It's big, shaggy and strong. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=otterhound) suggests a 54″ (137 cm) crate for an average male.
 
 ### Otterhound vs Bloodhound and Airedale
 

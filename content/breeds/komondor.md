@@ -2,7 +2,7 @@ The Komondor is a large Hungarian livestock guardian, probably brought to Hungar
 
 ### What a Komondor's size means at home
 
-The AKC standard sets minimum heights: 27.5 in (70 cm) for males and 25.5 in (65 cm) for females. Males weigh at least 100 lb (45.5 kg) and often more, and females at least 80 lb (36.5 kg). A Komondor reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=komondor)) and a large, securely fenced property.
+The AKC standard sets minimum heights: 27.5 in (70 cm) for males and 25.5 in (65 cm) for females. Males weigh at least 100 lb (45.5 kg) and often more, and females at least 80 lb (36.5 kg). A Komondor reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=komondor)) and a large, securely fenced property.
 
 ### Komondor vs Great Pyrenees and Black Russian
 

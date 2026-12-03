@@ -2,17 +2,17 @@ The Cavapoo (also called the Cavoodle in Australia) is a cross between a Cavalie
 
 ### How big does a Cavapoo get?
 
-A Cavapoo's size depends on the Poodle parent. Most are about 23–36 cm at the shoulder, around mid-shin on an adult, and weigh about 4.5–11 kg (10–24 lb). Cavapoos with a Toy Poodle parent are at the small end, and those with a Miniature Poodle parent at the larger end. Puppies in one litter can still differ quite a bit, so ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=cavapoo) as a guide.
+A Cavapoo's size depends on the Poodle parent. Most are about 23–36 cm at the shoulder, around mid-shin on an adult, and weigh about 4.5–11 kg (10–24 lb). Cavapoos with a Toy Poodle parent are at the small end, and those with a Miniature Poodle parent at the larger end. Puppies in one litter can still differ quite a bit, so ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=cavapoo) as a guide.
 
 Next to a [Cavalier](/compare/cavalier-king-charles-spaniel-vs-cavapoo/), a Cavapoo is usually similar in size or a little smaller. A [Cockapoo](/compare/cockapoo-vs-cavapoo/) tends to be slightly bigger and more energetic, while a [Maltipoo](/compare/cavapoo-vs-maltipoo/) is usually smaller.
 
 ### What a Cavapoo's size means at home
 
-A Cavapoo is an easy size for flats, small cars and laps, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=cavapoo). It enjoys daily walks and play but doesn't need hours of exercise. Cavapoos are very people-focused and often struggle when left alone for long.
+A Cavapoo is an easy size for flats, small cars and laps, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cavapoo). It enjoys daily walks and play but doesn't need hours of exercise. Cavapoos are very people-focused and often struggle when left alone for long.
 
 ### Can a Cavapoo fly in the cabin?
 
-Smaller Cavapoos often can. Many airlines limit dog and carrier together to 8 kg (17.6 lb), which leaves about 6.5 kg for the dog. A Cavapoo from a Toy Poodle parent may fit, but larger ones won't. Use the [airline cabin check](/calculators/airline-cabin/?breed=cavapoo).
+Smaller Cavapoos often can. Many airlines limit dog and carrier together to 8 kg (17.6 lb), which leaves about 6.5 kg for the dog. A Cavapoo from a Toy Poodle parent may fit, but larger ones won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=cavapoo).
 
 ### Coat and health
 

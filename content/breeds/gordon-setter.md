@@ -2,7 +2,7 @@ The Gordon Setter is Scotland's setter, named after the 4th Duke of Gordon, who 
 
 ### What a Gordon's size means at home
 
-The AKC standard calls for 24–27 in (61–68.5 cm) and 55–80 lb (25–36.5 kg) for males, and 23–26 in (58.5–66 cm) and 45–70 lb (20.5–32 kg) for females. A Gordon reaches roughly an adult's mid-thigh. It's sturdy, well-muscled and athletic. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=gordon-setter).
+The AKC standard calls for 24–27 in (61–68.5 cm) and 55–80 lb (25–36.5 kg) for males, and 23–26 in (58.5–66 cm) and 45–70 lb (20.5–32 kg) for females. A Gordon reaches roughly an adult's mid-thigh. It's sturdy, well-muscled and athletic. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=gordon-setter).
 
 ### Gordon vs Irish and English Setter
 

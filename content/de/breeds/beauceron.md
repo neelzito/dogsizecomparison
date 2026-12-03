@@ -2,7 +2,7 @@ Der Beauceron (*Berger de Beauce*) ist der größte Hütehund Frankreichs und st
 
 ### Was die Größe eines Beaucerons im Alltag bedeutet
 
-Der AKC-Standard verlangt 65–70 cm Schulterhöhe für Rüden und 61–67,5 cm für Hündinnen. Beaucerons wiegen typischerweise etwa 32–50 kg. Einem Erwachsenen reicht ein Beauceron etwa bis zur Mitte des Oberschenkels. Er ist kraftvoll, muskulös und sportlich. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=beauceron) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 65–70 cm Schulterhöhe für Rüden und 61–67,5 cm für Hündinnen. Beaucerons wiegen typischerweise etwa 32–50 kg. Einem Erwachsenen reicht ein Beauceron etwa bis zur Mitte des Oberschenkels. Er ist kraftvoll, muskulös und sportlich. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=beauceron) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Beauceron, Bouvier und Dobermann
 

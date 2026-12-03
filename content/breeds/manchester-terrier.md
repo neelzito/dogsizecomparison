@@ -7,7 +7,7 @@ In the US, the AKC recognises two varieties:
 - **Standard Manchester Terrier:** over 12 lb up to 22 lb (5.5–10 kg)
 - **Toy Manchester Terrier:** 12 lb (5.5 kg) or less
 
-The UK's English Toy Terrier is a separate breed. A typical Standard Manchester stands about 38–40.5 cm at the shoulder, just below an adult's knee. The [crate size calculator](/calculators/crate-size/?breed=manchester-terrier) suggests a 30″ (76 cm) crate for an average Standard. Toys may fit the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=manchester-terrier).
+The UK's English Toy Terrier is a separate breed. A typical Standard Manchester stands about 38–40.5 cm at the shoulder, just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=manchester-terrier) suggests a 30″ (76 cm) crate for an average Standard. Toys may fit the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=manchester-terrier).
 
 ### Manchester vs Smooth Fox Terrier
 

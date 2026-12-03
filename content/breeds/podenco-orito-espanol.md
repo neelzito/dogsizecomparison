@@ -2,7 +2,7 @@ The Podenco Orito Español is a medium-sized Spanish hunting dog used to hunt ra
 
 ### What an Orito's size means at home
 
-Because there is no final standard, published sizes vary. The figures on this page, about 40–50 cm at the shoulder and 14–22 kg (30–48 lb), are commonly cited ranges rather than official ones. An Orito reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/?breed=podenco-orito-espanol) suggests a 36″ (91 cm) crate for an average dog.
+Because there is no final standard, published sizes vary. The figures on this page, about 40–50 cm at the shoulder and 14–22 kg (30–48 lb), are commonly cited ranges rather than official ones. An Orito reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=podenco-orito-espanol) suggests a 36″ (91 cm) crate for an average dog.
 
 ### Orito vs Portuguese Podengo and GBGV
 

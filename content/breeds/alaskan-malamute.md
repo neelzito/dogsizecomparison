@@ -2,7 +2,7 @@ The Alaskan Malamute is one of the oldest Arctic sled dogs. It is named after th
 
 ### What a Malamute's size means at home
 
-The AKC standard gives a "desirable freighting size": about 64 cm (25 in) and 38.5 kg (85 lb) for males, and 58.5 cm (23 in) and 34 kg (75 lb) for females. Many Malamutes are larger, especially pet and show dogs. A male reaches roughly mid-thigh on an adult. It needs a big boot, a 48″ (122 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=alaskan-malamute)) and a strong person on the lead. A Malamute that decides to pull can easily take an adult with it.
+The AKC standard gives a "desirable freighting size": about 64 cm (25 in) and 38.5 kg (85 lb) for males, and 58.5 cm (23 in) and 34 kg (75 lb) for females. Many Malamutes are larger, especially pet and show dogs. A male reaches roughly mid-thigh on an adult. It needs a big boot, a 48″ (122 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=alaskan-malamute)) and a strong person on the lead. A Malamute that decides to pull can easily take an adult with it.
 
 ### Malamute vs Siberian Husky
 

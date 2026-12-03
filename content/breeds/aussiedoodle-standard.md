@@ -8,11 +8,11 @@ Size depends mainly on the Poodle parent:
 - **Mini Aussiedoodle:** about 33–46 cm
 - **Toy Aussiedoodle:** smaller still
 
-These are informal breeder terms. This page shows the Standard Aussiedoodle, which reaches roughly an adult's knee. A [Labradoodle](/compare/aussiedoodle-standard-vs-labradoodle-standard/) is a little taller on average and similar in weight. Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=aussiedoodle-standard) as a rough guide.
+These are informal breeder terms. This page shows the Standard Aussiedoodle, which reaches roughly an adult's knee. A [Labradoodle](/compare/aussiedoodle-standard-vs-labradoodle-standard/) is a little taller on average and similar in weight. Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=aussiedoodle-standard) as a rough guide.
 
 ### What an Aussiedoodle's size means at home
 
-A Standard Aussiedoodle needs a medium-to-large car boot, and the [crate size calculator](/calculators/crate-size/?breed=aussiedoodle-standard) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
+A Standard Aussiedoodle needs a medium-to-large car boot, and the [crate size calculator](/calculators/crate-size/#breed=aussiedoodle-standard) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
 
 ### Energy: lots of it
 

@@ -2,11 +2,11 @@ Der Schipperke ist ein kleiner schwarzer Hund aus Belgien, bekannt für sein fuc
 
 ### Was die Größe eines Schipperkes im Alltag bedeutet
 
-Der AKC-Standard verlangt 28–33 cm Schulterhöhe für Rüden und 25,5–30,5 cm für Hündinnen. Schipperkes wiegen etwa 4,5–7,5 kg. Einem Erwachsenen reicht ein Schipperke etwa bis zur Mitte des Schienbeins. Er ist kompakt, robust und fällt von seiner schweren Halskrause zur Hinterhand hin ab. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=schipperke).
+Der AKC-Standard verlangt 28–33 cm Schulterhöhe für Rüden und 25,5–30,5 cm für Hündinnen. Schipperkes wiegen etwa 4,5–7,5 kg. Einem Erwachsenen reicht ein Schipperke etwa bis zur Mitte des Schienbeins. Er ist kompakt, robust und fällt von seiner schweren Halskrause zur Hinterhand hin ab. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=schipperke).
 
 ### Darf ein Schipperke in die Flugzeugkabine?
 
-Oft schon. Leichtere Schipperkes in einer leichten Tasche bleiben unter der 8-kg-Grenze vieler Airlines, schwerere womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=schipperke).
+Oft schon. Leichtere Schipperkes in einer leichten Tasche bleiben unter der 8-kg-Grenze vieler Airlines, schwerere womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=schipperke).
 
 ### Schipperke, Kleinpudel und Volpino
 

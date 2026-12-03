@@ -2,7 +2,7 @@ The Dalmatian is named after Dalmatia, the coastal region of today's Croatia, wh
 
 ### What a Dalmatian's size means at home
 
-A Dalmatian stands about 48–61 cm at the shoulder, around an adult's knee or a bit higher, and weighs about 20–32 kg (45–70 lb). It is muscular, athletic and built for endurance. It usually needs a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=dalmatian)) and plenty of exercise. Dalmatians are too heavy for an airline cabin.
+A Dalmatian stands about 48–61 cm at the shoulder, around an adult's knee or a bit higher, and weighs about 20–32 kg (45–70 lb). It is muscular, athletic and built for endurance. It usually needs a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=dalmatian)) and plenty of exercise. Dalmatians are too heavy for an airline cabin.
 
 ### Dalmatian vs Labrador
 

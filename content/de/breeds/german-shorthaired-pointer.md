@@ -2,7 +2,7 @@ Der Deutsch Kurzhaar entstand im 19. Jahrhundert in Deutschland als vielseitiger
 
 ### Was die Größe eines Deutsch Kurzhaar im Alltag bedeutet
 
-Ein Kurzhaar-Rüde misst etwa 58–64 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 25–32 kg. Hündinnen messen etwa 53–59 cm und wiegen 20–27 kg. Er ist schlank, muskulös und sportlich. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=german-shorthaired-pointer)) und einen großen Kofferraum.
+Ein Kurzhaar-Rüde misst etwa 58–64 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 25–32 kg. Hündinnen messen etwa 53–59 cm und wiegen 20–27 kg. Er ist schlank, muskulös und sportlich. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=german-shorthaired-pointer)) und einen großen Kofferraum.
 
 ### Kurzhaar, Magyar Vizsla und Drahthaariger Vizsla
 

@@ -2,7 +2,7 @@ Der Australian Cattle Dog wurde im 19. Jahrhundert von australischen Rinderzüch
 
 ### Was die Größe eines Cattle Dogs im Alltag bedeutet
 
-Ein Cattle-Dog-Rüde misst etwa 46–51 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, Hündinnen etwa 43–48 cm. Beide wiegen etwa 16–22,5 kg. Er ist kompakt, muskulös und sehr wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=australian-cattle-dog). Für die Flugzeugkabine ist er zu schwer.
+Ein Cattle-Dog-Rüde misst etwa 46–51 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, Hündinnen etwa 43–48 cm. Beide wiegen etwa 16–22,5 kg. Er ist kompakt, muskulös und sehr wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=australian-cattle-dog). Für die Flugzeugkabine ist er zu schwer.
 
 ### Cattle Dog, Kelpie und Border Collie
 

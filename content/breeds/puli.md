@@ -2,7 +2,7 @@ The Puli is a Hungarian herding dog with a history of more than a thousand years
 
 ### What a Puli's size means at home
 
-The AKC standard calls for about 17 in (43 cm) at the shoulder for males and 16 in (40.5 cm) for females, and about 11.5–16 kg (25–35 lb). A Puli reaches just below an adult's knee, and its coat makes it look bigger and rounder. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=puli). It's too heavy for an airline cabin.
+The AKC standard calls for about 17 in (43 cm) at the shoulder for males and 16 in (40.5 cm) for females, and about 11.5–16 kg (25–35 lb). A Puli reaches just below an adult's knee, and its coat makes it look bigger and rounder. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=puli). It's too heavy for an airline cabin.
 
 ### Puli vs Komondor and Mini American Shepherd
 

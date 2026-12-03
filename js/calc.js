@@ -348,7 +348,8 @@
     out.innerHTML = { "puppy-weight": puppy, "crate-size": crate, "airline-cabin": airline, "dog-years": dogYears }[kind]();
   }
   const q = new URLSearchParams(location.search);
-  const qb = q.get("breed");
+  const h = new URLSearchParams(location.hash.slice(1));
+  const qb = h.get("breed") || q.get("breed");
   if (qb && BY_ID[qb] && form.elements.breed) form.elements.breed.value = qb;
   if (hasUnitToggle && window.DSC && window.DSC.getUnits() === "imperial") setUnits("imperial");
   run();

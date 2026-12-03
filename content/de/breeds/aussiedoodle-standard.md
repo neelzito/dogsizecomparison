@@ -8,11 +8,11 @@ Die Größe hängt vor allem vom Pudel-Elternteil ab:
 - **Mini-Aussiedoodle:** etwa 33–46 cm
 - **Toy-Aussiedoodle:** noch kleiner
 
-Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Aussiedoodle, der einem Erwachsenen etwa bis zum Knie reicht. Ein [Labradoodle](/compare/aussiedoodle-standard-vs-labradoodle-standard/) ist im Schnitt etwas größer und ähnlich schwer. Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/?breed=aussiedoodle-standard) als grobe Orientierung.
+Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Aussiedoodle, der einem Erwachsenen etwa bis zum Knie reicht. Ein [Labradoodle](/compare/aussiedoodle-standard-vs-labradoodle-standard/) ist im Schnitt etwas größer und ähnlich schwer. Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=aussiedoodle-standard) als grobe Orientierung.
 
 ### Was die Größe eines Aussiedoodles im Alltag bedeutet
 
-Ein Standard-Aussiedoodle braucht einen mittelgroßen bis großen Kofferraum, und der [Hundebox-Rechner](/calculators/crate-size/?breed=aussiedoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Ein Standard-Aussiedoodle braucht einen mittelgroßen bis großen Kofferraum, und der [Hundebox-Rechner](/calculators/crate-size/#breed=aussiedoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Energie: jede Menge
 

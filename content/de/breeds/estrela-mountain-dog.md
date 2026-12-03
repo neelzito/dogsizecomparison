@@ -2,7 +2,7 @@ Der Estrela-Berghund (*Cão da Serra da Estrela*) ist eine der ältesten Rassen 
 
 ### Was die Größe eines Estrela-Berghunds im Alltag bedeutet
 
-Der FCI-Standard verlangt 65–72 cm Schulterhöhe für Rüden und 62–68 cm für Hündinnen. Estrelas wiegen etwa 35–60 kg. Einem Erwachsenen reicht ein Estrela etwa bis zur Mitte des Oberschenkels, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=estrela-mountain-dog)) und ein großes, sicheres Grundstück.
+Der FCI-Standard verlangt 65–72 cm Schulterhöhe für Rüden und 62–68 cm für Hündinnen. Estrelas wiegen etwa 35–60 kg. Einem Erwachsenen reicht ein Estrela etwa bis zur Mitte des Oberschenkels, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=estrela-mountain-dog)) und ein großes, sicheres Grundstück.
 
 ### Estrela-Berghund und Tibet-Mastiff
 

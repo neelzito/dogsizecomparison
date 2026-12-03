@@ -2,7 +2,7 @@ Der Russkiy Toy ist ein winziger russischer Begleithund, entstanden Anfang des 2
 
 ### Was die Größe eines Russkiy Toy im Alltag bedeutet
 
-Der FCI-Standard verlangt 20–28 cm Schulterhöhe und ein Gewicht bis etwa 3 kg. Die meisten wiegen etwa 1,5–3 kg. Einem Erwachsenen reicht ein Russkiy Toy etwa bis zur Mitte des Schienbeins. Er ist feingliedrig und für seine Größe hochbeinig. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=russian-toy). Für Reisen in der Kabine ist er ideal; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=russian-toy).
+Der FCI-Standard verlangt 20–28 cm Schulterhöhe und ein Gewicht bis etwa 3 kg. Die meisten wiegen etwa 1,5–3 kg. Einem Erwachsenen reicht ein Russkiy Toy etwa bis zur Mitte des Schienbeins. Er ist feingliedrig und für seine Größe hochbeinig. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=russian-toy). Für Reisen in der Kabine ist er ideal; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=russian-toy).
 
 ### Russkiy Toy, Toypudel und Chihuahua
 

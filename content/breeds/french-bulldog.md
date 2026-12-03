@@ -2,7 +2,7 @@ The French Bulldog is a small, muscular companion with bat ears, a flat face and
 
 ### What a French Bulldog's size means at home
 
-A Frenchie is short but heavy for its height. At about 30 cm at the shoulder it reaches roughly mid-shin on an adult, but it weighs 8–12.5 kg (18–28 lb), about as much as a [Shiba Inu](/breeds/shiba-inu/) that stands almost 10 cm taller. That compact build makes it a good flat and city dog: it doesn't need a big garden, and it fits on a sofa or in a small car. A 24″ (61 cm) crate usually fits. Check with the [crate size calculator](/calculators/crate-size/?breed=french-bulldog).
+A Frenchie is short but heavy for its height. At about 30 cm at the shoulder it reaches roughly mid-shin on an adult, but it weighs 8–12.5 kg (18–28 lb), about as much as a [Shiba Inu](/breeds/shiba-inu/) that stands almost 10 cm taller. That compact build makes it a good flat and city dog: it doesn't need a big garden, and it fits on a sofa or in a small car. A 24″ (61 cm) crate usually fits. Check with the [crate size calculator](/calculators/crate-size/#breed=french-bulldog).
 
 ### Can a French Bulldog fly in the cabin?
 

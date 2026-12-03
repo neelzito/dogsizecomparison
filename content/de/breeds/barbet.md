@@ -2,7 +2,7 @@ Der Barbet (Französischer Wasserhund) ist eine alte französische Jagdhundrasse
 
 ### Mittelgroßer bis großer Wasserhund
 
-Erwachsene Hunde erreichen **48,5–62 cm** Schulterhöhe und wiegen **15,9–29,5 kg**, liegen also größenmäßig ähnlich wie ein mittelgroßer Retriever oder der [Spanische Wasserhund](/breeds/spanish-water-dog/). Die meisten Barbets brauchen eine L- oder XL-Box; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=barbet).
+Erwachsene Hunde erreichen **48,5–62 cm** Schulterhöhe und wiegen **15,9–29,5 kg**, liegen also größenmäßig ähnlich wie ein mittelgroßer Retriever oder der [Spanische Wasserhund](/breeds/spanish-water-dog/). Die meisten Barbets brauchen eine L- oder XL-Box; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=barbet).
 
 ### Gelocktes, wenig haarendes Fell
 

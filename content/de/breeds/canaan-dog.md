@@ -2,7 +2,7 @@ Der Kanaan-Hund ist der Nationalhund Israels. Seine Vorfahren waren halbwilde Pa
 
 ### Was die Größe eines Kanaan-Hunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 51–61 cm Schulterhöhe und 20,5–25 kg für Rüden sowie 48,5–58,5 cm und 16–20,5 kg für Hündinnen. Einem Erwachsenen reicht ein Kanaan-Hund etwa bis zum Knie. Er ist schlank, quadratisch und wendig. Der [Hundebox-Rechner](/calculators/crate-size/?breed=canaan-dog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 51–61 cm Schulterhöhe und 20,5–25 kg für Rüden sowie 48,5–58,5 cm und 16–20,5 kg für Hündinnen. Einem Erwachsenen reicht ein Kanaan-Hund etwa bis zum Knie. Er ist schlank, quadratisch und wendig. Der [Hundebox-Rechner](/calculators/crate-size/#breed=canaan-dog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Kanaan-Hund und Bearded Collie
 

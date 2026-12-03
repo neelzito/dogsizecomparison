@@ -2,7 +2,7 @@ Der Pointer, oft English Pointer genannt, entstand im 17. und 18. Jahrhundert in
 
 ### Was die Größe eines Pointers im Alltag bedeutet
 
-Der AKC-Standard verlangt 63,5–71 cm Schulterhöhe und 25–34 kg für Rüden sowie 58,5–66 cm und 20,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Pointer etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und sportlich, mit langen Beinen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=pointer-english) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 63,5–71 cm Schulterhöhe und 25–34 kg für Rüden sowie 58,5–66 cm und 20,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Pointer etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und sportlich, mit langen Beinen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=pointer-english) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Pointer und Deutsch Kurzhaar
 

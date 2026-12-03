@@ -2,7 +2,7 @@ Der Kurzhaarcollie ist die kurzhaarige Ausgabe des Collies und entstand aus dens
 
 ### Was die Größe eines Kurzhaarcollies im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe und 27–34 kg für Rüden sowie 56–61 cm und 22,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Kurzhaarcollie etwa bis zur Mitte des Oberschenkels. Die Standards von Kennel Club und FCI sind etwas kleiner. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=smooth-collie).
+Der AKC-Standard verlangt 61–66 cm Schulterhöhe und 27–34 kg für Rüden sowie 56–61 cm und 22,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Kurzhaarcollie etwa bis zur Mitte des Oberschenkels. Die Standards von Kennel Club und FCI sind etwas kleiner. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=smooth-collie).
 
 ### Kurzhaar- und Langhaarcollie
 

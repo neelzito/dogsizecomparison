@@ -2,7 +2,7 @@ The Plott Hound is named after Johannes Plott, a German immigrant who brought hu
 
 ### What a Plott's size means at home
 
-The AKC standard calls for 20–25 in (51–63.5 cm) at the shoulder and 50–60 lb (22.5–27 kg) for males, and 20–23 in (51–58.5 cm) and 40–55 lb (18–25 kg) for females. A Plott reaches roughly an adult's knee. The [crate size calculator](/calculators/crate-size/?breed=plott-hound) suggests a 42″ (107 cm) crate for an average male.
+The AKC standard calls for 20–25 in (51–63.5 cm) at the shoulder and 50–60 lb (22.5–27 kg) for males, and 20–23 in (51–58.5 cm) and 40–55 lb (18–25 kg) for females. A Plott reaches roughly an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=plott-hound) suggests a 42″ (107 cm) crate for an average male.
 
 ### Plott vs Pharaoh Hound and Thai Ridgeback
 

@@ -2,7 +2,7 @@ Der Saarloos-Wolfhund entstand in den 1930er-Jahren in den Niederlanden bei Leen
 
 ### Was die Größe eines Saarloos-Wolfhunds im Alltag bedeutet
 
-Der FCI-Standard verlangt 65–75 cm Schulterhöhe für Rüden und 60–70 cm für Hündinnen. Typisch sind etwa 36–41 kg für Rüden und 30–35 kg für Hündinnen. Einem Erwachsenen reicht ein Saarloos etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=saarloos-wolfdog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der FCI-Standard verlangt 65–75 cm Schulterhöhe für Rüden und 60–70 cm für Hündinnen. Typisch sind etwa 36–41 kg für Rüden und 30–35 kg für Hündinnen. Einem Erwachsenen reicht ein Saarloos etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=saarloos-wolfdog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Saarloos-Wolfhund, Briard und Tschechoslowakischer Wolfhund
 

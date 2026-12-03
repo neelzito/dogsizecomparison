@@ -2,7 +2,7 @@ Der Welsh Corgi Cardigan ist die ältere der beiden walisischen Corgi-Rassen und
 
 ### Was die Größe eines Cardigans im Alltag bedeutet
 
-Ein Cardigan misst etwa 27–32 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber lang und kräftig gebaut: Rüden wiegen etwa 13,5–17 kg, Hündinnen 11,5–15,5 kg. Das reicht trotz seiner geringen Höhe für die mittlere Größenklasse auf dieser Website. Wegen seines langen Körpers braucht er meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/?breed=cardigan-welsh-corgi). Für die Flugzeugkabine ist ein Cardigan zu schwer.
+Ein Cardigan misst etwa 27–32 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber lang und kräftig gebaut: Rüden wiegen etwa 13,5–17 kg, Hündinnen 11,5–15,5 kg. Das reicht trotz seiner geringen Höhe für die mittlere Größenklasse auf dieser Website. Wegen seines langen Körpers braucht er meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=cardigan-welsh-corgi). Für die Flugzeugkabine ist ein Cardigan zu schwer.
 
 ### Cardigan und Pembroke
 

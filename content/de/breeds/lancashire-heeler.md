@@ -2,7 +2,7 @@ Der Lancashire Heeler ist ein kleiner Treibhund aus der Gegend um Ormskirk in La
 
 ### Was die Größe eines Lancashire Heelers im Alltag bedeutet
 
-Der AKC-Standard verlangt 25,5–30,5 cm Schulterhöhe, und Heeler wiegen etwa 4–7,5 kg. Einem Erwachsenen reicht ein Heeler etwa bis zur Mitte des Schienbeins. Wegen seines langen Körpers braucht er meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=lancashire-heeler). Ein leichter Heeler passt womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=lancashire-heeler).
+Der AKC-Standard verlangt 25,5–30,5 cm Schulterhöhe, und Heeler wiegen etwa 4–7,5 kg. Einem Erwachsenen reicht ein Heeler etwa bis zur Mitte des Schienbeins. Wegen seines langen Körpers braucht er meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=lancashire-heeler). Ein leichter Heeler passt womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=lancashire-heeler).
 
 ### Lancashire Heeler und Welsh Corgi Pembroke
 

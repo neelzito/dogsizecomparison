@@ -11,7 +11,7 @@ Ein „Standard“-Dackel in den USA und ein Teckel in Normalgröße in Deutschl
 
 ### Was die Größe eines Dackels im Alltag bedeutet
 
-Ein Dackel in Normalgröße misst nur etwa 20–23 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber viel länger als hoch. Berücksichtige diese Länge bei Bett und Box: Eine Box von etwa 76 cm Länge (30 Zoll) passt meist, wie der [Hundebox-Rechner](/calculators/crate-size/?breed=dachshund-standard) zeigt. Für eine Wohnung hat er eine gute Größe, für die meisten Flugzeugkabinen ist ein normaler Dackel aber zu schwer. Ein Zwergdackel passt oft in die Kabine.
+Ein Dackel in Normalgröße misst nur etwa 20–23 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber viel länger als hoch. Berücksichtige diese Länge bei Bett und Box: Eine Box von etwa 76 cm Länge (30 Zoll) passt meist, wie der [Hundebox-Rechner](/calculators/crate-size/#breed=dachshund-standard) zeigt. Für eine Wohnung hat er eine gute Größe, für die meisten Flugzeugkabinen ist ein normaler Dackel aber zu schwer. Ein Zwergdackel passt oft in die Kabine.
 
 ### Den Rücken schützen
 

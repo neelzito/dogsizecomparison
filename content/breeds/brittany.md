@@ -2,7 +2,7 @@ The Brittany comes from the region of Brittany in north-western France, where it
 
 ### What a Brittany's size means at home
 
-The AKC standard calls for 17.5–20.5 in (44.5–52 cm) at the shoulder. Brittanies weigh about 13.5–18 kg (30–40 lb). A Brittany reaches roughly an adult's knee. It's a compact, leggy and athletic gundog that fits well in most homes and cars, and the [crate size calculator](/calculators/crate-size/?breed=brittany) suggests a 36″ (91 cm) crate for an average adult. It's too heavy for an airline cabin.
+The AKC standard calls for 17.5–20.5 in (44.5–52 cm) at the shoulder. Brittanies weigh about 13.5–18 kg (30–40 lb). A Brittany reaches roughly an adult's knee. It's a compact, leggy and athletic gundog that fits well in most homes and cars, and the [crate size calculator](/calculators/crate-size/#breed=brittany) suggests a 36″ (91 cm) crate for an average adult. It's too heavy for an airline cabin.
 
 ### Brittany vs Toller
 

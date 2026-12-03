@@ -2,7 +2,7 @@ Die Bordeauxdogge ist eine der ältesten französischen Rassen und stammt aus de
 
 ### Was die Größe einer Bordeauxdogge im Alltag bedeutet
 
-Der AKC-Standard verlangt 60–68,5 cm Schulterhöhe für Rüden und 58,5–66 cm für Hündinnen. Er nennt Mindestgewichte von 50 kg für Rüden und 45 kg für Hündinnen, und viele Hunde sind schwerer. Einem Erwachsenen reicht eine Bordeauxdogge etwa bis zur Mitte des Oberschenkels. Ihr Kopf gehört im Verhältnis zum Körper zu den größten aller Rassen. Sie ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Sie braucht ein großes Auto und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=dogue-de-bordeaux).
+Der AKC-Standard verlangt 60–68,5 cm Schulterhöhe für Rüden und 58,5–66 cm für Hündinnen. Er nennt Mindestgewichte von 50 kg für Rüden und 45 kg für Hündinnen, und viele Hunde sind schwerer. Einem Erwachsenen reicht eine Bordeauxdogge etwa bis zur Mitte des Oberschenkels. Ihr Kopf gehört im Verhältnis zum Körper zu den größten aller Rassen. Sie ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Sie braucht ein großes Auto und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dogue-de-bordeaux).
 
 ### Bordeauxdogge und Bullmastiff
 

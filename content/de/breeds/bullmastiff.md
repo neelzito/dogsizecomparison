@@ -2,7 +2,7 @@ Der Bullmastiff entstand im 19. Jahrhundert in England als „Nachthund des Wild
 
 ### Was die Größe eines Bullmastiffs im Alltag bedeutet
 
-Der AKC-Standard verlangt 63,5–68,5 cm und 50–59 kg für Rüden sowie 61–66 cm und 45,5–54,5 kg für Hündinnen. Einem Erwachsenen reicht ein Bullmastiff etwa bis zur Mitte des Oberschenkels. Mit seinem Gewicht gehört er auf dieser Website zur Klasse der sehr großen Rassen. Er ist breit, muskulös und sehr kräftig. Er braucht ein großes Auto, eine Rampe, damit du ihn nicht heben musst, und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bullmastiff).
+Der AKC-Standard verlangt 63,5–68,5 cm und 50–59 kg für Rüden sowie 61–66 cm und 45,5–54,5 kg für Hündinnen. Einem Erwachsenen reicht ein Bullmastiff etwa bis zur Mitte des Oberschenkels. Mit seinem Gewicht gehört er auf dieser Website zur Klasse der sehr großen Rassen. Er ist breit, muskulös und sehr kräftig. Er braucht ein großes Auto, eine Rampe, damit du ihn nicht heben musst, und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bullmastiff).
 
 ### Bullmastiff, Bordeauxdogge und Mastiff
 

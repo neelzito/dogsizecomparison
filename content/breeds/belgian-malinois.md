@@ -6,7 +6,7 @@ The FCI treats the Belgian Shepherd as **one breed with four coat varieties**. T
 
 ### What a Malinois's size means at home
 
-A male Malinois stands about 61–66 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 27–36 kg (60–80 lb). Females are about 56–61 cm and 18–27 kg. It's lean, square and athletic. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=belgian-malinois).
+A male Malinois stands about 61–66 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 27–36 kg (60–80 lb). Females are about 56–61 cm and 18–27 kg. It's lean, square and athletic. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=belgian-malinois).
 
 ### Malinois vs German Shepherd and Dutch Shepherd
 

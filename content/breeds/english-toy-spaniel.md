@@ -2,7 +2,7 @@ The English Toy Spaniel is called the King Charles Spaniel in the UK. It descend
 
 ### What an English Toy Spaniel's size means at home
 
-The AKC standard calls for about 8–14 lb (3.5–6.5 kg). English Toy Spaniels stand about 23–25.5 cm at the shoulder, around mid-shin on an adult. They're compact and cobby. They suit any home and usually need an 18″ (46 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=english-toy-spaniel). They fit the airline cabin weight limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=english-toy-spaniel).
+The AKC standard calls for about 8–14 lb (3.5–6.5 kg). English Toy Spaniels stand about 23–25.5 cm at the shoulder, around mid-shin on an adult. They're compact and cobby. They suit any home and usually need an 18″ (46 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=english-toy-spaniel). They fit the airline cabin weight limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=english-toy-spaniel).
 
 ### English Toy vs Cavalier King Charles Spaniel
 

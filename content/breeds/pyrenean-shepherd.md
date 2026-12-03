@@ -2,7 +2,7 @@ The Pyrenean Shepherd (*Berger des Pyrénées*) is the smallest French herding d
 
 ### What a Pyrenean Shepherd's size means at home
 
-The AKC standard calls for about 15.5–21 in (39.5–53.5 cm) at the shoulder for males and 15–20.5 in (38–52 cm) for females, with the smooth-faced type allowed a little taller. Pyr Sheps weigh about 7–13.5 kg (15–30 lb). One reaches roughly an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=pyrenean-shepherd). It's too heavy for an airline cabin.
+The AKC standard calls for about 15.5–21 in (39.5–53.5 cm) at the shoulder for males and 15–20.5 in (38–52 cm) for females, with the smooth-faced type allowed a little taller. Pyr Sheps weigh about 7–13.5 kg (15–30 lb). One reaches roughly an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=pyrenean-shepherd). It's too heavy for an airline cabin.
 
 ### Pyrenean Shepherd vs Mudi
 

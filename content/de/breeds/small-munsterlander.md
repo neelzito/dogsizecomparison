@@ -2,7 +2,7 @@ Der Kleine Münsterländer ist ein deutscher Vorstehhund aus dem Münsterland, e
 
 ### Was die Größe eines Kleinen Münsterländers im Alltag bedeutet
 
-Der FCI-Standard verlangt 50–56 cm Schulterhöhe, und Kleine Münsterländer wiegen etwa 18–27 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=small-munsterlander). Für die Flugzeugkabine ist er zu schwer.
+Der FCI-Standard verlangt 50–56 cm Schulterhöhe, und Kleine Münsterländer wiegen etwa 18–27 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=small-munsterlander). Für die Flugzeugkabine ist er zu schwer.
 
 ### Kleiner Münsterländer und Griffon Korthals
 

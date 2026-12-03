@@ -2,7 +2,7 @@ Der American Hairless Terrier entstand 1972 in Louisiana, als in einem Wurf von 
 
 ### Leichter, sportlicher Terrier
 
-Mit **30,5–40,5 cm** Schulterhöhe und **5,4–12,7 kg** Gewicht ist der American Hairless Terrier muskulös, ausgewogen gebaut und sehr wendig. Sehr leichte Hunde um 5,5–6,5 kg passen noch unter die 8-kg-Kabinengrenze im Flugzeug, schwerere Exemplare sind für eine Tasche unter dem Sitz meist zu groß. Für zu Hause passt meist eine M-Box (etwa 76 cm); siehe [Hundebox-Rechner](/calculators/crate-size/?breed=american-hairless-terrier).
+Mit **30,5–40,5 cm** Schulterhöhe und **5,4–12,7 kg** Gewicht ist der American Hairless Terrier muskulös, ausgewogen gebaut und sehr wendig. Sehr leichte Hunde um 5,5–6,5 kg passen noch unter die 8-kg-Kabinengrenze im Flugzeug, schwerere Exemplare sind für eine Tasche unter dem Sitz meist zu groß. Für zu Hause passt meist eine M-Box (etwa 76 cm); siehe [Hundebox-Rechner](/calculators/crate-size/#breed=american-hairless-terrier).
 
 ### Hautpflege statt Fellverlust
 

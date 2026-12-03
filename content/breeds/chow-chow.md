@@ -2,7 +2,7 @@ The Chow Chow is one of the oldest dog breeds, from northern China, where it was
 
 ### What a Chow's size means at home
 
-A Chow Chow stands about 43–51 cm at the shoulder, roughly an adult's knee, and weighs about 20–32 kg (45–70 lb). Its heavy coat makes it look much bigger than it is. It is square and solid, with a broad head and straight, stiff hind legs. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=chow-chow). Chows are too heavy for an airline cabin.
+A Chow Chow stands about 43–51 cm at the shoulder, roughly an adult's knee, and weighs about 20–32 kg (45–70 lb). Its heavy coat makes it look much bigger than it is. It is square and solid, with a broad head and straight, stiff hind legs. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chow-chow). Chows are too heavy for an airline cabin.
 
 ### Chow Chow vs Shar-Pei
 

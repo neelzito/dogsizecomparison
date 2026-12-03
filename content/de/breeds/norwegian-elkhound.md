@@ -2,7 +2,7 @@ Der Norwegische Elchhund (*Norsk Elghund Grå*) ist ein alter nordischer Spitz, 
 
 ### Was die Größe eines Elchhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 52 cm Schulterhöhe und 25 kg für Rüden sowie 49,5 cm und 22 kg für Hündinnen. Einem Erwachsenen reicht ein Elchhund etwa bis zum Knie. Er ist quadratisch, kompakt und robust, mit eng geringelter Rute. Er passt in die meisten Haushalte, und der [Hundebox-Rechner](/calculators/crate-size/?breed=norwegian-elkhound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 52 cm Schulterhöhe und 25 kg für Rüden sowie 49,5 cm und 22 kg für Hündinnen. Einem Erwachsenen reicht ein Elchhund etwa bis zum Knie. Er ist quadratisch, kompakt und robust, mit eng geringelter Rute. Er passt in die meisten Haushalte, und der [Hundebox-Rechner](/calculators/crate-size/#breed=norwegian-elkhound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Elchhund und Harrier
 

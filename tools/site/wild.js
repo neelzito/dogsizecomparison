@@ -9,17 +9,21 @@
  */
 const L = require("./lib");
 const D = require("./de/lang");
-const { esc, avg, round, pct, BREEDS, BY_ID, N, WILD, WILD_BY_ID, WILD_VS, scene, crumbs, faqBlock, COLORS, MALE, FEMALE, bodyLandmark } = L;
+const { esc, avg, round, pct, BREEDS, BY_ID, N, WILD, WILD_BY_ID, WILD_VS, WILD_COYOTE, scene, crumbs, faqBlock, COLORS, MALE, FEMALE, bodyLandmark } = L;
 
 // "the gray wolf" is represented by the two best-known subspecies
 const WOLF_A = WILD_BY_ID["eurasian-wolf"], WOLF_B = WILD_BY_ID["northwestern-wolf"];
+const COYOTE = WILD_BY_ID["coyote"];
 const byHeight = [...WILD].sort((a, b) => b.hAvg - a.hAvg);
 const shorterShare = (hCm) => BREEDS.filter((x) => avg(x.m.h) < hCm).length / N;
 const lighterShare = (wKg) => BREEDS.filter((x) => avg(x.m.w) < wKg).length / N;
 const enUrlVs = (b) => `/compare/${b.id}-vs-wolf/`;
 const deUrlVs = (b) => `/de/vergleich/${D.BREED_SLUG[b.id]}-vs-wolf/`;
-/** Which wolf page a breed links to, or null. */
+const enUrlCoyote = (b) => `/compare/${b.id}-vs-coyote/`;
+const deUrlCoyote = (b) => `/de/vergleich/${D.BREED_SLUG[b.id]}-vs-kojote/`;
+/** Which wolf/coyote page a breed links to, or null. */
 const vsWolf = { en: (b) => (WILD_VS.includes(b) ? enUrlVs(b) : null), de: (b) => (WILD_VS.includes(b) ? deUrlVs(b) : null) };
+const vsCoyote = { en: (b) => (WILD_COYOTE.includes(b) ? enUrlCoyote(b) : null), de: (b) => (WILD_COYOTE.includes(b) ? deUrlCoyote(b) : null) };
 /** Dog used next to an animal on its page: the closest breed by size, plus a German Shepherd (or Labrador) for reference. */
 const refDog = (w) => (L.nearest(w, 1)[0] === BY_ID["german-shepherd-dog"] ? BY_ID["labrador-retriever"] : BY_ID["german-shepherd-dog"]);
 
@@ -78,6 +82,7 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
         [`Which dog breed is the same size as ${L.article(pn(w))} ${pn(w)}?`, `By height and weight, the closest breeds are the ${close.slice(0, 3).map((b) => b.name).join(", the ")}. ${vsSentence(twin, w)}`],
         [`Is ${L.article(pn(w))} ${pn(w)} bigger than a German Shepherd?`, vsSentence(BY_ID["german-shepherd-dog"], w)],
       ], `${w.name} size: common questions`);
+      const og = wildOg(w, twin, `img/og/wolves/${w.id}.png`, "Wolf & wild canid size", w.name, [[`Males  ${H(w.m.h).split(" (")[0]} · ${W(w.m.w).split(" (")[0]}`, "fact"], [`${H(w.m.h).split(" (")[1].replace(")", "")} · ${W(w.m.w).split(" (")[1].replace(")", "")}`, "small"]], w.name, twin.name);
       const body = `${cr.html}
 <header class="page-head">
   <h1>${esc(w.name)} size compared to dogs and humans</h1>
@@ -86,7 +91,7 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
 <section class="card">
   ${scene(dogs, { title: `${w.name} drawn to scale next to a 175 cm person and dog breeds` })}
   <p class="scene-note">Drawn to scale at average shoulder height, next to a 175 cm (5′9″) person, an average male ${esc(twin.name)} (the closest breed in size)${twin === ref ? "" : ` and an average male ${esc(ref.name)}`}.</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[w.id, "both"], [twin.id, "m"], ...(twin === ref ? [] : [[ref.id, "m"]])])}">Compare the ${esc(pn(w))} with any breed →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[w.id, "both"], [twin.id, "m"], ...(twin === ref ? [] : [[ref.id, "m"]])])}">Compare the ${esc(pn(w))} with any breed →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
 <div class="cols">
@@ -103,6 +108,7 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
 <aside class="side">
   <div class="card"><h2>Other wolves and wild canids</h2><ul class="link-list">${others.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a> <span class="muted small">${cm(avg(x.m.h))} cm</span></li>`).join("")}</ul><p><a href="/wolves/">All wolves compared →</a></p></div>
   <div class="card"><h2>Dog breeds vs wolf</h2><ul class="link-list">${WILD_VS.slice(0, 10).map((b) => `<li><a href="${enUrlVs(b)}">${esc(b.name)} vs wolf</a></li>`).join("")}</ul></div>
+  ${w === COYOTE && WILD_COYOTE.length ? `<div class="card"><h2>Dog breeds vs coyote</h2><ul class="link-list">${WILD_COYOTE.map((b) => `<li><a href="${enUrlCoyote(b)}">${esc(b.name)} vs coyote</a></li>`).join("")}</ul></div>` : ""}
 </aside>
 </div>
 <section>
@@ -113,10 +119,10 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
 ${faq.html}`;
       emit(url, page({
         url, current: "/breeds/",
-        title: `${w.name} Size Compared to Dogs and Humans: Height & Weight`,
-        description: `How big is ${L.article(pn(w))} ${pn(w)}? ${w.sameSexes ? `Adults stand ${H(w.m.h)} and weigh ${W(w.m.w)}.` : `Males stand ${H(w.m.h)} and weigh ${W(w.m.w)}; females ${H(w.f.h)}, ${W(w.f.w)}.`} Drawn to scale next to dog breeds and a person.`,
+        title: `${w.name} Size vs Dogs & Humans: Height, Weight & Chart`,
+        description: `How big is ${L.article(pn(w))} ${pn(w)}? ${H1(hm)} tall, ${W1(wm)} avg—taller than ${pct(shorterShare(hm))} of dog breeds. See it drawn to scale next to dogs & humans.`,
         body, ld: [cr.ld, faq.ld],
-        ogImage: wildOg(w, twin, `img/og/wolves/${w.id}.png`, "Wolf & wild canid size", w.name, [[`Males  ${H(w.m.h).split(" (")[0]} · ${W(w.m.w).split(" (")[0]}`, "fact"], [`${H(w.m.h).split(" (")[1].replace(")", "")} · ${W(w.m.w).split(" (")[1].replace(")", "")}`, "small"]], w.name, twin.name),
+        ogImage: og,
         ogAlt: `${w.name} drawn to scale next to a ${twin.name}`,
       }), 0.6);
     }
@@ -140,13 +146,15 @@ ${faq.html}`;
         [`How much does a ${b.name} weigh compared with a wolf?`, `A male ${b.name} weighs ${W(b.m.w)} and a female ${W(b.f.w)}. A male Eurasian wolf weighs ${W(WOLF_A.m.w)} and a male Northwestern wolf ${W(WOLF_B.m.w)}.`],
       ], `${b.name} vs wolf: questions`);
       const more = WILD_VS.filter((x) => x !== b).slice(0, 10);
+      const og = ogJob({ out: `img/og${url.replace(/\/$/, "")}.png`, kind: "compare", kicker: "", title: `${b.name} vs Wolf`, lines: [["Drawn to scale", "fact"], ["average adult males", "fact"]],
+        dogs: [b, WOLF_A].map((x, i) => ogDog(x, avg(x.m.h), x === WOLF_A ? "Eurasian wolf" : x.name, `${cm(avg(x.m.h))} cm (${inch(avg(x.m.h))} in) · ${kg(avg(x.m.w))} kg`, COLORS[i])) });
       const body = `${cr.html}
 <header class="page-head"><h1>${esc(b.name)} vs wolf: size comparison</h1>
 <p class="lede">How does the ${esc(b.name)} measure up to a gray wolf? Shoulder heights and weights against the Eurasian wolf and the larger Northwestern wolf, drawn to scale next to a person.</p></header>
 <section class="card">
   ${scene(dogs, { title: `${b.name} and gray wolves drawn to scale` })}
   <p class="scene-note">Average male and female ${esc(b.name)} next to average male wolves, drawn to scale with a 175 cm (5′9″) person. Solid line = male, dashed = female.</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [WOLF_A.id, "m"], [WOLF_B.id, "m"]])}">Open in the comparison tool →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [WOLF_A.id, "m"], [WOLF_B.id, "m"]])}">Open in the comparison tool →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
 </section>
 <div class="cols">
 <article class="prose">
@@ -167,12 +175,62 @@ ${faq.html}`;
 ${faq.html}`;
       emit(url, page({
         url, current: "/compare/",
-        title: `${b.name} vs Wolf: Size Comparison`,
-        description: `${b.name} vs wolf: ${lead} See it to scale with the Eurasian and Northwestern wolf, with heights and weights.`.slice(0, 300),
+        title: `${b.name} vs Wolf: How Much Bigger Is a Wolf? (To-Scale)`,
+        description: `Compare ${L.aName(b)} (${H1(hb)}, ${W1(wb)}) with Eurasian & Northwestern gray wolves—height, weight & to-scale chart.`,
         body, ld: [cr.ld, faq.ld],
-        ogImage: ogJob({ out: `img/og${url.replace(/\/$/, "")}.png`, kind: "compare", kicker: "", title: `${b.name} vs Wolf`, lines: [["Drawn to scale", "fact"], ["average adult males", "fact"]],
-          dogs: [b, WOLF_A].map((x, i) => ogDog(x, avg(x.m.h), x === WOLF_A ? "Eurasian wolf" : x.name, `${cm(avg(x.m.h))} cm (${inch(avg(x.m.h))} in) · ${kg(avg(x.m.w))} kg`, COLORS[i])) }),
+        ogImage: og,
         ogAlt: `${b.name} and a wolf drawn to scale side by side`,
+      }), 0.6);
+    }
+
+    // ---------- breed vs coyote ----------
+    for (const b of WILD_COYOTE) {
+      const url = enUrlCoyote(b);
+      const cr = crumbs([["/", "Home"], ["/wolves/", "Wolves vs dogs"], [url, `${b.name} vs coyote`]]);
+      const dogs = [...sexDogs(b, COLORS[0]), one(COYOTE, COLORS[1])];
+      const hb = avg(b.m.h), hc = avg(COYOTE.m.h), wb = avg(b.m.w), wc = avg(COYOTE.m.w);
+      const lead = vsSentence(b, COYOTE);
+      const row = (k, fa, fb) => `<tr><td>${k}</td><td>${fa}</td><td>${fb}</td></tr>`;
+      const table = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th></th><th><a href="${b.url}">${esc(b.name)}</a></th><th><a href="${COYOTE.url}">Coyote</a></th></tr></thead><tbody>
+        ${row("Height ♂", H(b.m.h), H(COYOTE.m.h))}${row("Height ♀", H(b.f.h), H(COYOTE.f.h))}
+        ${row("Weight ♂", W(b.m.w), W(COYOTE.m.w))}${row("Weight ♀", W(b.f.w), W(COYOTE.f.w))}</tbody></table></div>`;
+      const faq = faqBlock([
+        [`Is a ${b.name} bigger than a coyote?`, lead],
+        [`How much does a coyote weigh compared to ${L.aName(b)}?`, `A male ${b.name} weighs ${W(b.m.w)} and a female ${W(b.f.w)}. An average male coyote weighs ${W(COYOTE.m.w)} and a female ${W(COYOTE.f.w)}.`],
+      ], `${b.name} vs coyote: questions`);
+      const og = ogJob({ out: `img/og${url.replace(/\/$/, "")}.png`, kind: "compare", kicker: "", title: `${b.name} vs Coyote`, lines: [["Drawn to scale", "fact"], ["average adult males", "fact"]],
+        dogs: [b, COYOTE].map((x, i) => ogDog(x, avg(x.m.h), x.name, `${cm(avg(x.m.h))} cm (${inch(avg(x.m.h))} in) · ${kg(avg(x.m.w))} kg`, COLORS[i])) });
+      const more = WILD_COYOTE.filter((x) => x !== b).slice(0, 10);
+      const body = `${cr.html}
+<header class="page-head"><h1>${esc(b.name)} vs coyote: size comparison</h1>
+<p class="lede">How does ${L.aName(b)} compare in height and weight to a North American coyote? Both drawn to scale next to a person.</p></header>
+<section class="card">
+  ${scene(dogs, { title: `${b.name} and coyote drawn to scale` })}
+  <p class="scene-note">Average male and female ${esc(b.name)} next to an average male coyote, drawn to scale with a 175 cm (5′9″) person. Solid line = male, dashed = female.</p>
+  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [COYOTE.id, "m"]])}">Open in the comparison tool →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
+</section>
+<div class="cols">
+<article class="prose">
+  <h2>Is a ${esc(b.name)} bigger than a coyote?</h2>
+  <p>${esc(lead)}</p>
+  <p>Coyotes are built light and lean for trotting long distances: compared with domestic dogs of the same shoulder height, they usually weigh noticeably less and carry longer, narrower muzzles and bushier tails held low.</p>
+  <h2>Side by side</h2>
+  ${table}
+  <p class="src-note">Dog sizes follow the breed standard; coyote sizes are typical adult ranges from field studies. See the <a href="${COYOTE.url}">coyote size page</a> for sources.</p>
+</article>
+<aside class="side">
+  <div class="card"><h2>Breed and coyote pages</h2>${breedCard(b)}${breedCard(COYOTE)}</div>
+  <div class="card"><h2>More breeds vs coyote</h2><ul class="link-list">${more.map((x) => `<li><a href="${enUrlCoyote(x)}">${esc(x.name)} vs coyote</a></li>`).join("")}</ul><p><a href="/wolves/">All wolves and wild canids →</a></p></div>
+</aside>
+</div>
+${faq.html}`;
+      emit(url, page({
+        url, current: "/compare/",
+        title: `${b.name} vs Coyote: Size Comparison (To-Scale Chart)`,
+        description: `Compare ${L.aName(b)} (${H1(hb)}, ${W1(wb)}) with a coyote (${H1(hc)}, ${W1(wc)})—height, weight & to-scale chart.`,
+        body, ld: [cr.ld, faq.ld],
+        ogImage: og,
+        ogAlt: `${b.name} and a coyote drawn to scale side by side`,
       }), 0.6);
     }
 
@@ -210,7 +268,7 @@ ${faq.html}`;
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Animal</th><th>Height ♂</th><th>Weight ♂</th><th>Lives in</th></tr></thead><tbody>${tableRows}</tbody></table></div>
 <p class="src-note">Typical adult ranges from field studies; wild animals vary a lot by region. Sources on each animal's page.</p></section>
 <section><h2 class="sec-h">Wolves and wild canids</h2>${breedGrid(byHeight)}</section>
-<section class="card"><h2>Dog breeds vs wolf</h2><ul class="link-cols">${vsLinks}</ul></section>
+<section class="card"><h2>Dog breeds vs wolf &amp; coyote</h2><ul class="link-cols">${vsLinks}${WILD_COYOTE.map((b) => `<li><a href="${enUrlCoyote(b)}">${esc(b.name)} vs coyote</a></li>`).join("")}</ul></section>
 ${faq.html}`;
       emit(url, page({
         url, current: "/breeds/",
@@ -273,6 +331,7 @@ ${faq.html}`;
         [`Welche Hunderasse ist so groß wie ${name.ein(w)}?`, `Nach Größe und Gewicht am ähnlichsten sind ${close.slice(0, 3).map((b) => name.der(b)).join(", ")}. ${vsSentence(twin, w)}`],
         [`Ist ${name.ein(w)} größer als ein Deutscher Schäferhund?`, vsSentence(gsd, w)],
       ], `${n(w)}: häufige Fragen zur Größe`);
+      const og = wildOg(w, twin, `img/og/de/woelfe/${D.WILD_SLUG[w.id]}.png`, "Wolf & Wildhund: Größe", n(w), [[`Rüden  ${H(w.m.h)} · ${W(w.m.w)}`, "fact"], [`Fähen  ${H(w.f.h)} · ${W(w.f.w)}`, "fact"]], n(w), n(twin));
       const body = `${cr.html}
 <header class="page-head">
   <h1>${esc(n(w))}: Größe im Vergleich zu Hund und Mensch</h1>
@@ -281,7 +340,7 @@ ${faq.html}`;
 <section class="card">
   ${scene(dogs, { ...SC, title: `${n(w)} maßstabsgetreu neben einem 175 cm großen Menschen und Hunderassen` })}
   <p class="scene-note">Maßstabsgetreu bei durchschnittlicher Schulterhöhe, neben einem 175 cm großen Menschen, einem durchschnittlichen Rüden der Rasse ${esc(n(twin))} (die ähnlichste Rasse)${twin === ref ? "" : ` und einem durchschnittlichen Rüden der Rasse ${esc(n(ref))}`}.</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[w.id, "both"], [twin.id, "m"], ...(twin === ref ? [] : [[ref.id, "m"]])])}">${esc(n(w))} mit jeder Rasse vergleichen →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[w.id, "both"], [twin.id, "m"], ...(twin === ref ? [] : [[ref.id, "m"]])])}">${esc(n(w))} mit jeder Rasse vergleichen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
 <div class="cols">
@@ -298,6 +357,7 @@ ${faq.html}`;
 <aside class="side">
   <div class="card"><h2>Weitere Wölfe und Wildhunde</h2><ul class="link-list">${others.map((x) => `<li><a href="${breedUrl(x)}">${esc(n(x))}</a> <span class="muted small">${cm(avg(x.m.h))} cm</span></li>`).join("")}</ul><p><a href="/de/woelfe/">Alle Wölfe im Vergleich →</a></p></div>
   <div class="card"><h2>Hunderassen vs. Wolf</h2><ul class="link-list">${WILD_VS.slice(0, 10).map((b) => `<li><a href="${deUrlVs(b)}">${esc(n(b))} vs. Wolf</a></li>`).join("")}</ul></div>
+  ${w === COYOTE && WILD_COYOTE.length ? `<div class="card"><h2>Hunderassen vs. Kojote</h2><ul class="link-list">${WILD_COYOTE.map((b) => `<li><a href="${deUrlCoyote(b)}">${esc(n(b))} vs. Kojote</a></li>`).join("")}</ul></div>` : ""}
 </aside>
 </div>
 <section>
@@ -308,10 +368,10 @@ ${faq.html}`;
 ${faq.html}`;
       emitDe(url, page({
         url, current: "/de/rassen/",
-        title: `${n(w)}: Größe & Gewicht im Vergleich zu Hund und Mensch`,
-        description: `Wie groß wird ${name.ein(w)}? ${w.sameSexes ? `Erwachsene: ${H(w.m.h)} Schulterhöhe, ${W(w.m.w)}.` : `Rüden: ${H(w.m.h)}, ${W(w.m.w)}; Fähen: ${H(w.f.h)}, ${W(w.f.w)}.`} Maßstabsgetreu neben Hunderassen und einem Menschen.`,
+        title: `${n(w)}: Größe & Gewicht im Vergleich zu Hunden`,
+        description: `Wie groß ist ${name.ein(w)}? Ø ${H1(hm)} Schulterhöhe, ${W1(wm)} – größer als ${P(shorterShare(hm))} der Hunderassen, maßstabsgetreu im Vergleich.`,
         body, ld: [cr.ld, faq.ld],
-        ogImage: wildOg(w, twin, `img/og/de/woelfe/${D.WILD_SLUG[w.id]}.png`, "Wolf & Wildhund: Größe", n(w), [[`Rüden  ${H(w.m.h)} · ${W(w.m.w)}`, "fact"], [`Fähen  ${H(w.f.h)} · ${W(w.f.w)}`, "fact"]], n(w), n(twin)),
+        ogImage: og,
         ogAlt: `${n(w)} maßstabsgetreu neben ${name.dem(twin)}`,
       }), 0.6, w.url);
     }
@@ -333,13 +393,15 @@ ${faq.html}`;
         [`Wie schwer ist ${name.ein(b)} im Vergleich zum Wolf?`, `Ein Rüde wiegt ${W(b.m.w)}, eine Hündin ${W(b.f.w)}. Ein Eurasischer Wolf (Rüde) wiegt ${W(WOLF_A.m.w)}, ein Mackenzie-Wolf (Rüde) ${W(WOLF_B.m.w)}.`],
       ], `${n(b)} vs. Wolf: Fragen`);
       const more = WILD_VS.filter((x) => x !== b).slice(0, 10);
+      const og = ogJob({ out: `img/og${url.replace(/\/$/, "")}.png`, kind: "compare", kicker: "", title: `${n(b)} vs. Wolf`, lines: [["Maßstabsgetreu", "fact"], ["durchschnittliche Rüden", "fact"]],
+        dogs: [b, WOLF_A].map((x, i) => ogDog(x, avg(x.m.h), n(x), `${cm(avg(x.m.h))} cm · ${kg(avg(x.m.w))} kg`, COLORS[i])) });
       const body = `${cr.html}
 <header class="page-head"><h1>${esc(n(b))} vs. Wolf: Größenvergleich</h1>
 <p class="lede">Wie groß ist ${esc(name.der(b))} im Vergleich zum Wolf? Schulterhöhe und Gewicht neben dem Eurasischen Wolf und dem größeren Mackenzie-Wolf, maßstabsgetreu neben einem Menschen.</p></header>
 <section class="card">
   ${scene(dogs, { ...SC, title: `${n(b)} und Grauwölfe maßstabsgetreu` })}
   <p class="scene-note">Durchschnittlicher Rüde und durchschnittliche Hündin der Rasse ${esc(n(b))} neben durchschnittlichen Wolfsrüden, maßstabsgetreu mit einem 175 cm großen Menschen. Durchgezogen = Rüde, gestrichelt = Hündin.</p>
-  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [WOLF_A.id, "m"], [WOLF_B.id, "m"]])}">Im Vergleichstool öffnen →</a></div>
+  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [WOLF_A.id, "m"], [WOLF_B.id, "m"]])}">Im Vergleichstool öffnen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
 </section>
 <div class="cols">
 <article class="prose">
@@ -360,13 +422,62 @@ ${faq.html}`;
 ${faq.html}`;
       emitDe(url, page({
         url, current: "/de/vergleich/",
-        title: `${n(b)} vs. Wolf: Größenvergleich`,
-        description: `${n(b)} vs. Wolf: ${lead} Maßstabsgetreu neben dem Eurasischen Wolf und dem Mackenzie-Wolf, mit Größe und Gewicht.`.slice(0, 300),
+        title: `${n(b)} vs. Wolf: Wie groß ist der Unterschied? (Maßstab)`,
+        description: `${n(b)} (${H1(hb)}, ${W1(wb)}) im Vergleich zu Eurasischem & Mackenzie-Wolf – Größenunterschied & Gewicht maßstabsgetreu neben einem Menschen.`,
         body, ld: [cr.ld, faq.ld],
-        ogImage: ogJob({ out: `img/og${url.replace(/\/$/, "")}.png`, kind: "compare", kicker: "", title: `${n(b)} vs. Wolf`, lines: [["Maßstabsgetreu", "fact"], ["durchschnittliche Rüden", "fact"]],
-          dogs: [b, WOLF_A].map((x, i) => ogDog(x, avg(x.m.h), n(x), `${cm(avg(x.m.h))} cm · ${kg(avg(x.m.w))} kg`, COLORS[i])) }),
+        ogImage: og,
         ogAlt: `${n(b)} und ein Wolf maßstabsgetreu nebeneinander`,
       }), 0.6, enUrlVs(b));
+    }
+
+    for (const b of WILD_COYOTE) {
+      const url = deUrlCoyote(b);
+      const cr = crumbs([home, hub, [url, `${n(b)} vs. Kojote`]]);
+      const dogs = [...sexDogs(b, COLORS[0]), one(COYOTE, COLORS[1])];
+      const hb = avg(b.m.h), hc = avg(COYOTE.m.h), wb = avg(b.m.w), wc = avg(COYOTE.m.w);
+      const lead = vsSentence(b, COYOTE);
+      const row = (k, fa, fb) => `<tr><td>${k}</td><td>${fa}</td><td>${fb}</td></tr>`;
+      const table = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th></th><th><a href="${breedUrl(b)}">${esc(n(b))}</a></th><th><a href="${breedUrl(COYOTE)}">Kojote</a></th></tr></thead><tbody>
+        ${row("Schulterhöhe ♂", H(b.m.h), H(COYOTE.m.h))}${row("Schulterhöhe ♀", H(b.f.h), H(COYOTE.f.h))}
+        ${row("Gewicht ♂", W(b.m.w), W(COYOTE.m.w))}${row("Gewicht ♀", W(b.f.w), W(COYOTE.f.w))}</tbody></table></div>`;
+      const faq = faqBlock([
+        [`Ist ${name.ein(b)} größer als ein Kojote?`, lead],
+        [`Wie schwer ist ein Kojote im Vergleich zu ${name.einem(b)}?`, `Ein Rüde der Rasse ${n(b)} wiegt ${W(b.m.w)}, eine Hündin ${W(b.f.w)}. Ein durchschnittlicher Kojote wiegt ${W(COYOTE.m.w)} (Rüde) bzw. ${W(COYOTE.f.w)} (Fähe).`],
+      ], `${n(b)} vs. Kojote: Fragen`);
+      const og = ogJob({ out: `img/og${url.replace(/\/$/, "")}.png`, kind: "compare", kicker: "", title: `${n(b)} vs. Kojote`, lines: [["Maßstabsgetreu", "fact"], ["durchschnittliche Rüden", "fact"]],
+        dogs: [b, COYOTE].map((x, i) => ogDog(x, avg(x.m.h), n(x), `${cm(avg(x.m.h))} cm · ${kg(avg(x.m.w))} kg`, COLORS[i])) });
+      const more = WILD_COYOTE.filter((x) => x !== b).slice(0, 10);
+      const body = `${cr.html}
+<header class="page-head"><h1>${esc(n(b))} vs. Kojote: Größenvergleich</h1>
+<p class="lede">Wie groß ist ${esc(name.der(b))} im Vergleich zum nordamerikanischen Kojoten? Beide maßstabsgetreu neben einem Menschen.</p></header>
+<section class="card">
+  ${scene(dogs, { ...SC, title: `${n(b)} und Kojote maßstabsgetreu` })}
+  <p class="scene-note">Durchschnittlicher Rüde und durchschnittliche Hündin der Rasse ${esc(n(b))} neben einem durchschnittlichen Kojoten, maßstabsgetreu mit einem 175 cm großen Menschen. Durchgezogen = Rüde, gestrichelt = Hündin.</p>
+  <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [COYOTE.id, "m"]])}">Im Vergleichstool öffnen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
+</section>
+<div class="cols">
+<article class="prose">
+  <h2>Ist ${esc(name.der(b))} größer als ein Kojote?</h2>
+  <p>${esc(lead)}</p>
+  <p>Kojoten sind leicht und schlank für weite Strecken gebaut: Im Vergleich zu Haushunden mit gleicher Schulterhöhe wiegen sie meist deutlich weniger und haben einen längeren, schmaleren Fang sowie eine buschige, tief getragene Rute.</p>
+  <h2>Im direkten Vergleich</h2>
+  ${table}
+  <p class="src-note">Hundegrößen folgen dem Rassestandard; Kojotenwerte sind typische Bereiche aus Feldstudien. Quellen auf der Seite zum <a href="${breedUrl(COYOTE)}">Kojoten</a>.</p>
+</article>
+<aside class="side">
+  <div class="card"><h2>Rasse und Kojote</h2>${breedCard(b)}${breedCard(COYOTE)}</div>
+  <div class="card"><h2>Weitere Rassen vs. Kojote</h2><ul class="link-list">${more.map((x) => `<li><a href="${deUrlCoyote(x)}">${esc(n(x))} vs. Kojote</a></li>`).join("")}</ul><p><a href="/de/woelfe/">Alle Wölfe und Wildhunde →</a></p></div>
+</aside>
+</div>
+${faq.html}`;
+      emitDe(url, page({
+        url, current: "/de/vergleich/",
+        title: `${n(b)} vs. Kojote: Größenvergleich (Maßstab)`,
+        description: `${n(b)} (${H1(hb)}, ${W1(wb)}) im Vergleich zum Kojoten (${H1(hc)}, ${W1(wc)}) – Schulterhöhe, Gewicht & Maßstab neben einem Menschen.`,
+        body, ld: [cr.ld, faq.ld],
+        ogImage: og,
+        ogAlt: `${n(b)} und ein Kojote maßstabsgetreu nebeneinander`,
+      }), 0.6, enUrlCoyote(b));
     }
 
     {
@@ -401,12 +512,12 @@ ${faq.html}`;
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Schulterhöhe ♂</th><th>Gewicht ♂</th><th>Verbreitung</th></tr></thead><tbody>${tableRows}</tbody></table></div>
 <p class="src-note">Typische Bereiche für erwachsene Tiere aus Feldstudien; Wildtiere schwanken stark je nach Region. Quellen auf der Seite des jeweiligen Tiers.</p></section>
 <section><h2 class="sec-h">Wölfe und Wildhunde</h2>${breedGrid(byHeight)}</section>
-<section class="card"><h2>Hunderassen vs. Wolf</h2><ul class="link-cols">${WILD_VS.map((b) => `<li><a href="${deUrlVs(b)}">${esc(n(b))} vs. Wolf</a></li>`).join("")}</ul></section>
+<section class="card"><h2>Hunderassen vs. Wolf &amp; Kojote</h2><ul class="link-cols">${WILD_VS.map((b) => `<li><a href="${deUrlVs(b)}">${esc(n(b))} vs. Wolf</a></li>`).join("")}${WILD_COYOTE.map((b) => `<li><a href="${deUrlCoyote(b)}">${esc(n(b))} vs. Kojote</a></li>`).join("")}</ul></section>
 ${faq.html}`;
       emitDe(url, page({
         url, current: "/de/rassen/",
         title: `Wolf und Hund im Größenvergleich: ${WILD.length} Wölfe und Wildhunde`,
-        description: `Wie groß ist ein Wolf im Vergleich zum Hund? ${WILD.length} Wölfe und Wildhunde, vom Mackenzie-Wolf bis zum Rothund, maßstabsgetreu neben Hunderassen und einem Menschen, mit Größe und Gewicht.`,
+        description: `Wolf vs. Hund: ${WILD.length} Wölfe & Wildhunde im Maßstab neben Hunderassen und einem Menschen – mit Größe & Gewicht.`,
         body, ld: [cr.ld, faq.ld, { "@type": "ItemList", itemListElement: byHeight.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: L.SITE + breedUrl(x), name: n(x) })) }],
       }), 0.8, "/wolves/");
     }
@@ -422,3 +533,4 @@ ${faq.html}`;
   }
 };
 module.exports.vsWolf = vsWolf;
+module.exports.vsCoyote = vsCoyote;

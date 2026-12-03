@@ -2,7 +2,7 @@ Der Nova Scotia Duck Tolling Retriever, kurz „Toller“, entstand im 19. Jahrh
 
 ### Was die Größe eines Tollers im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–53,5 cm für Rüden und 43–51 cm für Hündinnen bei etwa 16–22,5 kg. Einem Erwachsenen reicht ein Toller etwa bis zum Knie. Er ist kompakt, muskulös und wendig. Der [Hundebox-Rechner](/calculators/crate-size/?breed=nova-scotia-duck-tolling-retriever) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll); ein kleinerer Toller passt womöglich in eine 91-cm-Box. Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 45,5–53,5 cm für Rüden und 43–51 cm für Hündinnen bei etwa 16–22,5 kg. Einem Erwachsenen reicht ein Toller etwa bis zum Knie. Er ist kompakt, muskulös und wendig. Der [Hundebox-Rechner](/calculators/crate-size/#breed=nova-scotia-duck-tolling-retriever) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll); ein kleinerer Toller passt womöglich in eine 91-cm-Box. Für die Flugzeugkabine ist er zu schwer.
 
 ### Toller, Golden Retriever, Breton und Springer
 

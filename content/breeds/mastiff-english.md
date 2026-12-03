@@ -2,7 +2,7 @@ The Mastiff (often called the English Mastiff, or the Old English Mastiff) is on
 
 ### What a Mastiff's size means at home
 
-The AKC standard sets minimum heights of 30 in (76 cm) for males and 27.5 in (70 cm) for females and gives no maximum. Most males stand about 76–91 cm at the shoulder, roughly an adult's hip, and weigh about 73–105 kg (160–230 lb). Females weigh about 55–77 kg (120–170 lb). That's as heavy as a grown man. An average male is too big for standard crates, as the [crate size calculator](/calculators/crate-size/?breed=mastiff-english) shows. It needs a van or very large car, a ramp, and a home with plenty of space. Food, vet and medicine bills are giant-sized too.
+The AKC standard sets minimum heights of 30 in (76 cm) for males and 27.5 in (70 cm) for females and gives no maximum. Most males stand about 76–91 cm at the shoulder, roughly an adult's hip, and weigh about 73–105 kg (160–230 lb). Females weigh about 55–77 kg (120–170 lb). That's as heavy as a grown man. An average male is too big for standard crates, as the [crate size calculator](/calculators/crate-size/#breed=mastiff-english) shows. It needs a van or very large car, a ramp, and a home with plenty of space. Food, vet and medicine bills are giant-sized too.
 
 ### Mastiff vs Great Dane, Saint Bernard and Cane Corso
 

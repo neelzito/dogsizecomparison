@@ -2,11 +2,11 @@ Das Italienische Windspiel ist ein Windhund im Kleinformat, der seit über zweit
 
 ### Was die Größe eines Italienischen Windspiels im Alltag bedeutet
 
-Ein Italienisches Windspiel misst etwa 33–38 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, wiegt aber nur etwa 3–6,5 kg, sehr wenig für seine Größe. Es ist schlank und hochbeinig, deshalb empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=italian-greyhound) wegen der Beinlänge eine Box von etwa 76 cm Länge (30 Zoll). Es passt in Wohnungen und kleine Häuser und liebt ein weiches Sofa und eine Decke.
+Ein Italienisches Windspiel misst etwa 33–38 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, wiegt aber nur etwa 3–6,5 kg, sehr wenig für seine Größe. Es ist schlank und hochbeinig, deshalb empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=italian-greyhound) wegen der Beinlänge eine Box von etwa 76 cm Länge (30 Zoll). Es passt in Wohnungen und kleine Häuser und liebt ein weiches Sofa und eine Decke.
 
 ### Fliegen mit einem Italienischen Windspiel
 
-Ein Windspiel passt meist in die Kabine. Selbst mit Tasche bleibt es unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=italian-greyhound) und such eine Tasche, die hoch genug für die langen Beine ist.
+Ein Windspiel passt meist in die Kabine. Selbst mit Tasche bleibt es unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=italian-greyhound) und such eine Tasche, die hoch genug für die langen Beine ist.
 
 ### Italienisches Windspiel und Whippet
 

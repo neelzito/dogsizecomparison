@@ -2,7 +2,7 @@ The Skye Terrier comes from the Isle of Skye in the Scottish Hebrides, where it 
 
 ### What a Skye's size means at home
 
-The AKC standard calls for about 10 in (25.5 cm) at the shoulder for males and 9.5 in (24 cm) for females, and the dog should be twice as long as it is tall. Skyes are heavy for their height: the figures on this page show about 16–20.5 kg (35–45 lb) for males and 11–14 kg for females, putting them in the medium size class on this site. A Skye reaches around mid-shin on an adult. Because of its length, the [crate size calculator](/calculators/crate-size/?breed=skye-terrier) suggests a 30″ (76 cm) crate.
+The AKC standard calls for about 10 in (25.5 cm) at the shoulder for males and 9.5 in (24 cm) for females, and the dog should be twice as long as it is tall. Skyes are heavy for their height: the figures on this page show about 16–20.5 kg (35–45 lb) for males and 11–14 kg for females, putting them in the medium size class on this site. A Skye reaches around mid-shin on an adult. Because of its length, the [crate size calculator](/calculators/crate-size/#breed=skye-terrier) suggests a 30″ (76 cm) crate.
 
 ### Skye vs Dandie Dinmont and Scottish Terrier
 

@@ -2,7 +2,7 @@ Der Miniatur-Bullterrier ist die kleine Ausgabe des Bullterriers. Kleine Bullter
 
 ### Was die Größe eines Miniatur-Bullterriers im Alltag bedeutet
 
-Der AKC-Standard verlangt 25,5–35,5 cm Schulterhöhe, mit einem Gewicht im Verhältnis zur Größe. Die meisten wiegen etwa 8–12,5 kg. Einem Erwachsenen reicht ein Mini Bull etwa bis zur Mitte des Schienbeins, er ist aber muskulös und massiv, schwer genug für die mittlere Größenklasse auf dieser Website. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=miniature-bull-terrier). Mit Tasche sind die meisten Mini Bulls zu schwer für die 8-kg-Kabinengrenze.
+Der AKC-Standard verlangt 25,5–35,5 cm Schulterhöhe, mit einem Gewicht im Verhältnis zur Größe. Die meisten wiegen etwa 8–12,5 kg. Einem Erwachsenen reicht ein Mini Bull etwa bis zur Mitte des Schienbeins, er ist aber muskulös und massiv, schwer genug für die mittlere Größenklasse auf dieser Website. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=miniature-bull-terrier). Mit Tasche sind die meisten Mini Bulls zu schwer für die 8-kg-Kabinengrenze.
 
 ### Miniatur- und Standard-Bullterrier
 

@@ -2,7 +2,7 @@ Der Irish Terrier ist eine der ältesten Terrierrassen und wurde jahrhundertelan
 
 ### Was die Größe eines Irish Terriers im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe, bei etwa 12 kg für Rüden und 11,5 kg für Hündinnen. Einem Erwachsenen reicht ein Irish Terrier etwa bis zum Knie. Er ist schlank, rassig und für einen Terrier hochbeinig, länger in den Beinen als viele seiner Verwandten. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=irish-terrier). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe, bei etwa 12 kg für Rüden und 11,5 kg für Hündinnen. Einem Erwachsenen reicht ein Irish Terrier etwa bis zum Knie. Er ist schlank, rassig und für einen Terrier hochbeinig, länger in den Beinen als viele seiner Verwandten. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=irish-terrier). Für die Flugzeugkabine ist er zu schwer.
 
 ### Irish Terrier und andere Terrier
 

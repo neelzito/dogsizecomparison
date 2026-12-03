@@ -7,7 +7,7 @@ The AKC recognises two sizes, measured at the shoulder:
 - **Miniature:** 10–13 in (25.5–33 cm)
 - **Standard:** over 13 in up to 18 in (33–45.5 cm)
 
-Rat Terriers weigh about 4.5–11.5 kg (10–25 lb). A typical one reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/?breed=rat-terrier) suggests a 30″ (76 cm) crate for an average dog. Miniatures may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=rat-terrier).
+Rat Terriers weigh about 4.5–11.5 kg (10–25 lb). A typical one reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=rat-terrier) suggests a 30″ (76 cm) crate for an average dog. Miniatures may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=rat-terrier).
 
 ### Rat Terrier vs Lakeland and Toy Fox Terrier
 

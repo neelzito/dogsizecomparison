@@ -2,7 +2,7 @@ Der Norfolk Terrier ist einer der kleinsten Arbeitsterrier und stammt aus East A
 
 ### Was die Größe eines Norfolks im Alltag bedeutet
 
-Der AKC-Standard verlangt 23–25,5 cm Schulterhöhe und etwa 5–5,5 kg. Einem Erwachsenen reicht ein Norfolk etwa bis zur Mitte des Schienbeins. Er ist kompakt, kurzbeinig und robust. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=norfolk-terrier). Unter die Kabinengrenze passt er meist; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=norfolk-terrier).
+Der AKC-Standard verlangt 23–25,5 cm Schulterhöhe und etwa 5–5,5 kg. Einem Erwachsenen reicht ein Norfolk etwa bis zur Mitte des Schienbeins. Er ist kompakt, kurzbeinig und robust. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=norfolk-terrier). Unter die Kabinengrenze passt er meist; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=norfolk-terrier).
 
 ### Norfolk und Norwich
 

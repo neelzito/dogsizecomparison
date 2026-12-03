@@ -12,11 +12,11 @@ Ein Zwergdackel misst typischerweise nur etwa 13–15 cm an der Schulter und rei
 
 ### Was die Größe eines Zwergdackels im Alltag bedeutet
 
-Ein Zwergdackel passt in jedes Zuhause und braucht meist eine Box von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=dachshund-miniature). Weil er eher lang als hoch ist, muss eine Transporttasche lang genug sein, damit er ausgestreckt liegen kann.
+Ein Zwergdackel passt in jedes Zuhause und braucht meist eine Box von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dachshund-miniature). Weil er eher lang als hoch ist, muss eine Transporttasche lang genug sein, damit er ausgestreckt liegen kann.
 
 ### Fliegen mit einem Zwergdackel
 
-Die meisten Zwergdackel passen in die Kabine und bleiben selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=dachshund-miniature).
+Die meisten Zwergdackel passen in die Kabine und bleiben selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=dachshund-miniature).
 
 ### Den Rücken schützen
 

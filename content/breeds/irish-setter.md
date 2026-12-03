@@ -2,7 +2,7 @@ The Irish Setter was developed in Ireland in the 18th century as a gundog that r
 
 ### What an Irish Setter's size means at home
 
-The AKC standard calls for about 27 in (68.5 cm) and 70 lb (32 kg) for males, and 25 in (63.5 cm) and 60 lb (27 kg) for females. An Irish Setter reaches roughly an adult's mid-thigh. It's tall, lean and racy, with long legs. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=irish-setter) suggests a 54″ (137 cm) crate for an average male. It needs a big boot and space to move.
+The AKC standard calls for about 27 in (68.5 cm) and 70 lb (32 kg) for males, and 25 in (63.5 cm) and 60 lb (27 kg) for females. An Irish Setter reaches roughly an adult's mid-thigh. It's tall, lean and racy, with long legs. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=irish-setter) suggests a 54″ (137 cm) crate for an average male. It needs a big boot and space to move.
 
 ### Irish Setter vs Gordon Setter
 

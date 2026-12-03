@@ -2,7 +2,7 @@ The Cirneco dell'Etna (say "cheer-NEH-ko") is an ancient hunting dog from Sicily
 
 ### What a Cirneco's size means at home
 
-The AKC standard calls for 18–20 in (46–50 cm) at the shoulder for males and 16.5–18 in (42–46 cm) for females. Cirnechi weigh about 9–12.5 kg (20–28 lb) for males and 8.5–11.5 kg (18–25 lb) for females. A Cirneco reaches roughly an adult's knee. It's lean, elegant and light. The [crate size calculator](/calculators/crate-size/?breed=cirneco-dell-etna) suggests a 36″ (91 cm) crate because of its leg length and big ears. It's too heavy for most airline cabins.
+The AKC standard calls for 18–20 in (46–50 cm) at the shoulder for males and 16.5–18 in (42–46 cm) for females. Cirnechi weigh about 9–12.5 kg (20–28 lb) for males and 8.5–11.5 kg (18–25 lb) for females. A Cirneco reaches roughly an adult's knee. It's lean, elegant and light. The [crate size calculator](/calculators/crate-size/#breed=cirneco-dell-etna) suggests a 36″ (91 cm) crate because of its leg length and big ears. It's too heavy for most airline cabins.
 
 ### Cirneco vs Basenji and Whippet
 

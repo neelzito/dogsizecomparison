@@ -2,7 +2,7 @@ Der Dandie Dinmont Terrier stammt aus dem schottischen Grenzland, wo er Otter, D
 
 ### Was die Größe eines Dandies im Alltag bedeutet
 
-Der AKC-Standard verlangt 20,5–28 cm Schulterhöhe und 8–11 kg. Einem Erwachsenen reicht ein Dandie etwa bis zur Mitte des Schienbeins. Er ist lang, niedrig und robust, viel länger als hoch. Wegen seiner Länge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=dandie-dinmont-terrier) für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Die meisten Dandies liegen über der Kabinengrenze für Hund und Tasche.
+Der AKC-Standard verlangt 20,5–28 cm Schulterhöhe und 8–11 kg. Einem Erwachsenen reicht ein Dandie etwa bis zur Mitte des Schienbeins. Er ist lang, niedrig und robust, viel länger als hoch. Wegen seiner Länge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=dandie-dinmont-terrier) für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Die meisten Dandies liegen über der Kabinengrenze für Hund und Tasche.
 
 ### Dandie, Scottish Terrier und Skye Terrier
 

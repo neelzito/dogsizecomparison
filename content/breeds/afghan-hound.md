@@ -2,7 +2,7 @@ The Afghan Hound is an ancient sighthound from the mountains and deserts of Afgh
 
 ### What an Afghan's size means at home
 
-The AKC standard calls for about 27 in (68.5 cm) for males and 25 in (63.5 cm) for females, and around 23–27 kg (50–60 lb). An Afghan reaches roughly an adult's mid-thigh, so it's tall, but it's slim and fine-boned under that coat. That's why its weight puts it in the medium size class on this site. It needs a large boot and, because of its height and long legs, the [crate size calculator](/calculators/crate-size/?breed=afghan-hound) suggests a 48″ (122 cm) crate for an average dog.
+The AKC standard calls for about 27 in (68.5 cm) for males and 25 in (63.5 cm) for females, and around 23–27 kg (50–60 lb). An Afghan reaches roughly an adult's mid-thigh, so it's tall, but it's slim and fine-boned under that coat. That's why its weight puts it in the medium size class on this site. It needs a large boot and, because of its height and long legs, the [crate size calculator](/calculators/crate-size/#breed=afghan-hound) suggests a 48″ (122 cm) crate for an average dog.
 
 ### Afghan Hound vs Sloughi
 

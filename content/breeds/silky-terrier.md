@@ -2,11 +2,11 @@ The Silky Terrier (called the Australian Silky Terrier in many countries) was de
 
 ### What a Silky's size means at home
 
-The AKC standard calls for 9–10 in (23–25.5 cm) at the shoulder and about 8–10 lb (3.5–4.5 kg). The figures on this page show about 4–5 kg. A Silky reaches around mid-shin on an adult. It's fine-boned but sturdy, a little longer than tall. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=silky-terrier).
+The AKC standard calls for 9–10 in (23–25.5 cm) at the shoulder and about 8–10 lb (3.5–4.5 kg). The figures on this page show about 4–5 kg. A Silky reaches around mid-shin on an adult. It's fine-boned but sturdy, a little longer than tall. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=silky-terrier).
 
 ### Flying with a Silky
 
-A Silky Terrier is an easy size for the cabin, staying well under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/?breed=silky-terrier).
+A Silky Terrier is an easy size for the cabin, staying well under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=silky-terrier).
 
 ### Silky vs Yorkshire Terrier, Havanese and Japanese Chin
 

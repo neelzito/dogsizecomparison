@@ -2,7 +2,7 @@ Der Briard (*Berger de Brie*) ist eine alte französische Hütehunderasse aus de
 
 ### Was die Größe eines Briards im Alltag bedeutet
 
-Der AKC-Standard verlangt 58,5–68,5 cm Schulterhöhe für Rüden und 56–65 cm für Hündinnen. Briards wiegen typischerweise etwa 25–45,5 kg. Einem Erwachsenen reicht ein Briard etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=briard).
+Der AKC-Standard verlangt 58,5–68,5 cm Schulterhöhe für Rüden und 56–65 cm für Hündinnen. Briards wiegen typischerweise etwa 25–45,5 kg. Einem Erwachsenen reicht ein Briard etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=briard).
 
 ### Briard, Weißer Schweizer Schäferhund und Saarloos-Wolfhund
 

@@ -2,7 +2,7 @@ The Irish Wolfhound is the tallest dog breed on this site. Giant hounds were pri
 
 ### What a Wolfhound's size means at home
 
-The AKC standard sets minimums of 32 in (81 cm) and 120 lb (54.5 kg) for males, and 30 in (76 cm) and 105 lb (47.5 kg) for females, and calls for great size. Most males stand about 81–90 cm at the shoulder, roughly an adult's hip, and their head is easily level with a kitchen worktop. Standing on its hind legs, a Wolfhound is taller than most people. An average male is too tall for standard crates, as the [crate size calculator](/calculators/crate-size/?breed=irish-wolfhound) shows, so it needs an extra-large giant crate or a custom-built one. It also needs a van-sized vehicle and a lot of floor space. A wagging Wolfhound tail clears coffee tables.
+The AKC standard sets minimums of 32 in (81 cm) and 120 lb (54.5 kg) for males, and 30 in (76 cm) and 105 lb (47.5 kg) for females, and calls for great size. Most males stand about 81–90 cm at the shoulder, roughly an adult's hip, and their head is easily level with a kitchen worktop. Standing on its hind legs, a Wolfhound is taller than most people. An average male is too tall for standard crates, as the [crate size calculator](/calculators/crate-size/#breed=irish-wolfhound) shows, so it needs an extra-large giant crate or a custom-built one. It also needs a van-sized vehicle and a lot of floor space. A wagging Wolfhound tail clears coffee tables.
 
 ### Wolfhound vs Great Dane and Scottish Deerhound
 

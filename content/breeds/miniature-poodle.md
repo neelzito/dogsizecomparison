@@ -2,11 +2,11 @@ The Miniature Poodle is the middle size of the Poodle family in the US and UK. P
 
 ### What a Miniature Poodle's size means at home
 
-The AKC defines a Miniature Poodle as over 10 in (25.5 cm) and up to 15 in (38 cm) at the shoulder. Most weigh about 4.5–7 kg (10–15 lb), and at about 32 cm a typical one reaches mid-shin on an adult. It suits flats and small cars well, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=miniature-poodle).
+The AKC defines a Miniature Poodle as over 10 in (25.5 cm) and up to 15 in (38 cm) at the shoulder. Most weigh about 4.5–7 kg (10–15 lb), and at about 32 cm a typical one reaches mid-shin on an adult. It suits flats and small cars well, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-poodle).
 
 ### Can a Miniature Poodle fly in the cabin?
 
-Often. Most Miniature Poodles plus a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though bigger dogs may not. Check with the [airline cabin check](/calculators/airline-cabin/?breed=miniature-poodle).
+Often. Most Miniature Poodles plus a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though bigger dogs may not. Check with the [airline cabin check](/calculators/airline-cabin/#breed=miniature-poodle).
 
 ### Three (or four) Poodle sizes
 

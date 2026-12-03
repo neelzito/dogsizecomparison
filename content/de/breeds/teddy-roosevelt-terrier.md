@@ -2,7 +2,7 @@ Der Teddy Roosevelt Terrier ist ein amerikanischer Jagd- und Hof-Terrier, benann
 
 ### Kurze Beine, kräftiger Körper
 
-Erwachsene Hunde messen **20,5–35,5 cm** an der Schulter und wiegen **3,6–11,3 kg** – eine große Spanne vom sehr kleinen bis zum kompakten kleinen bis mittelgroßen Hund. Durch den langen, muskulösen Rumpf wiegt ein Teddy Roosevelt Terrier oft mehr als ein hochbeiniger Terrier gleicher Schulterhöhe. Leichtere Hunde passen in die Flugzeugkabine, schwerere überschreiten die 8-kg-Grenze; siehe [Flugzeugkabine-Rechner](/calculators/airline-cabin/?breed=teddy-roosevelt-terrier).
+Erwachsene Hunde messen **20,5–35,5 cm** an der Schulter und wiegen **3,6–11,3 kg** – eine große Spanne vom sehr kleinen bis zum kompakten kleinen bis mittelgroßen Hund. Durch den langen, muskulösen Rumpf wiegt ein Teddy Roosevelt Terrier oft mehr als ein hochbeiniger Terrier gleicher Schulterhöhe. Leichtere Hunde passen in die Flugzeugkabine, schwerere überschreiten die 8-kg-Grenze; siehe [Flugzeugkabine-Rechner](/calculators/airline-cabin/#breed=teddy-roosevelt-terrier).
 
 ### Pflegeleichtes Fell, wacher Arbeitstrieb
 

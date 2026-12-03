@@ -2,11 +2,11 @@ The Chihuahua is the lightest dog breed in the world, named after the Mexican st
 
 ### What a Chihuahua's size means at home
 
-A Chihuahua stands about 13–20 cm at the shoulder, around an adult's ankle, and weighs about 1.4–2.7 kg (3–6 lb). The AKC standard sets 6 lb as the upper limit. It fits into a handbag-sized carrier, an 18″ (46 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=chihuahua)) and almost any home. Next to the biggest breeds, the difference is huge: see how a Chihuahua compares with a [Great Dane](/compare/chihuahua-vs-great-dane/).
+A Chihuahua stands about 13–20 cm at the shoulder, around an adult's ankle, and weighs about 1.4–2.7 kg (3–6 lb). The AKC standard sets 6 lb as the upper limit. It fits into a handbag-sized carrier, an 18″ (46 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=chihuahua)) and almost any home. Next to the biggest breeds, the difference is huge: see how a Chihuahua compares with a [Great Dane](/compare/chihuahua-vs-great-dane/).
 
 ### Flying with a Chihuahua
 
-A Chihuahua is the ideal size for flying in the cabin. Even with its carrier, it weighs far less than the 8 kg (17.6 lb) limit many airlines set for dogs in the cabin. Check your airline's carrier sizes with the [airline cabin check](/calculators/airline-cabin/?breed=chihuahua).
+A Chihuahua is the ideal size for flying in the cabin. Even with its carrier, it weighs far less than the 8 kg (17.6 lb) limit many airlines set for dogs in the cabin. Check your airline's carrier sizes with the [airline cabin check](/calculators/airline-cabin/#breed=chihuahua).
 
 ### Keeping a tiny dog safe
 

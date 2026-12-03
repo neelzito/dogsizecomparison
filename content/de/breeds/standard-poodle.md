@@ -11,7 +11,7 @@ Diese Seite zeigt den Großpudel, typischerweise 50–62 cm Schulterhöhe.
 
 ### Was die Größe eines Großpudels im Alltag bedeutet
 
-Ein Großpudel reicht einem Erwachsenen mit der Schulter etwa bis zum Knie, und sein langer Hals und die hohe Kopfhaltung lassen ihn größer wirken. Er ist leichter, als er aussieht: Rüden wiegen etwa 27–32 kg, und viele sind schlank. Unter dem Fell steckt ein sportlicher, eleganter Hund, der gern rennt und schwimmt. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=standard-poodle).
+Ein Großpudel reicht einem Erwachsenen mit der Schulter etwa bis zum Knie, und sein langer Hals und die hohe Kopfhaltung lassen ihn größer wirken. Er ist leichter, als er aussieht: Rüden wiegen etwa 27–32 kg, und viele sind schlank. Unter dem Fell steckt ein sportlicher, eleganter Hund, der gern rennt und schwimmt. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=standard-poodle).
 
 ### Fellpflege
 

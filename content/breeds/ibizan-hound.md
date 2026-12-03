@@ -2,7 +2,7 @@ The Ibizan Hound (*Podenco Ibicenco*) comes from the Balearic Islands of Spain, 
 
 ### What an Ibizan's size means at home
 
-The AKC standard calls for 23.5–27.5 in (59.5–70 cm) at the shoulder and about 50 lb (22.5 kg) for males, and 22.5–26 in (57–66 cm) and about 45 lb (20.5 kg) for females. An Ibizan reaches roughly an adult's mid-thigh. It's tall and very light for its height, so its weight puts it in the medium size class on this site. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/?breed=ibizan-hound) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 23.5–27.5 in (59.5–70 cm) at the shoulder and about 50 lb (22.5 kg) for males, and 22.5–26 in (57–66 cm) and about 45 lb (20.5 kg) for females. An Ibizan reaches roughly an adult's mid-thigh. It's tall and very light for its height, so its weight puts it in the medium size class on this site. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/#breed=ibizan-hound) suggests a 54″ (137 cm) crate for an average male.
 
 ### Ibizan vs Pharaoh, Podenco Canario and Saluki
 

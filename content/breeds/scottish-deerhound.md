@@ -2,7 +2,7 @@ The Scottish Deerhound is an ancient sighthound from the Scottish Highlands, bre
 
 ### What a Deerhound's size means at home
 
-The AKC standard calls for 30–32 in (76–81.5 cm) and above at the shoulder and 85–110 lb (38.5–50 kg) for males, and from 28 in (71 cm) and 75–95 lb (34–43 kg) for females. A Deerhound reaches roughly an adult's hip. It's very tall but slim and light for its height. It needs a big vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/?breed=scottish-deerhound) suggests a 54″ (137 cm) crate for an average male. A Deerhound's head is easily level with a kitchen worktop, so keep food out of reach.
+The AKC standard calls for 30–32 in (76–81.5 cm) and above at the shoulder and 85–110 lb (38.5–50 kg) for males, and from 28 in (71 cm) and 75–95 lb (34–43 kg) for females. A Deerhound reaches roughly an adult's hip. It's very tall but slim and light for its height. It needs a big vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=scottish-deerhound) suggests a 54″ (137 cm) crate for an average male. A Deerhound's head is easily level with a kitchen worktop, so keep food out of reach.
 
 ### Deerhound vs Irish Wolfhound and Borzoi
 

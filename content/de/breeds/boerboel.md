@@ -2,7 +2,7 @@ Der Boerboel ist ein großer südafrikanischer Mastiff, den niederländische, de
 
 ### Was die Größe eines Boerboels im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–68,5 cm Schulterhöhe für Rüden und 56–63,5 cm für Hündinnen. Boerboels wiegen typischerweise etwa 68–90,5 kg. Damit gehört er zu den schwersten Rassen auf dieser Website, obwohl er nicht besonders groß ist: Er reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Er ist extrem muskulös und massiv. Er braucht ein großes Auto, eine Rampe und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=boerboel).
+Der AKC-Standard verlangt 61–68,5 cm Schulterhöhe für Rüden und 56–63,5 cm für Hündinnen. Boerboels wiegen typischerweise etwa 68–90,5 kg. Damit gehört er zu den schwersten Rassen auf dieser Website, obwohl er nicht besonders groß ist: Er reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Er ist extrem muskulös und massiv. Er braucht ein großes Auto, eine Rampe und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=boerboel).
 
 ### Boerboel und Tosa Inu
 

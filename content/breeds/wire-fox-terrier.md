@@ -2,7 +2,7 @@ The Wire Fox Terrier was developed in England in the 19th century to go to groun
 
 ### What a Wire Fox Terrier's size means at home
 
-The AKC standard says males should not exceed 15.5 in (39.5 cm) at the shoulder, and calls for about 18 lb (8 kg) for males and 15–17 lb (7–7.5 kg) for females. A Wire reaches just below an adult's knee. It's square, leggy and athletic. It suits most homes and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=wire-fox-terrier). Most adults are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+The AKC standard says males should not exceed 15.5 in (39.5 cm) at the shoulder, and calls for about 18 lb (8 kg) for males and 15–17 lb (7–7.5 kg) for females. A Wire reaches just below an adult's knee. It's square, leggy and athletic. It suits most homes and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=wire-fox-terrier). Most adults are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
 
 ### Wire vs Smooth Fox Terrier
 

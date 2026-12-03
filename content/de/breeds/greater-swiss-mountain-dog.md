@@ -2,7 +2,7 @@ Der Große Schweizer Sennenhund ist der größte und wahrscheinlich älteste der
 
 ### Was die Größe eines Großen Schweizers im Alltag bedeutet
 
-Der AKC-Standard verlangt 65–72,5 cm Schulterhöhe für Rüden und 60–68,5 cm für Hündinnen. Große Schweizer wiegen etwa 52–63,5 kg (Rüden) und 38,5–50 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, und wegen Größe und Masse empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=greater-swiss-mountain-dog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 65–72,5 cm Schulterhöhe für Rüden und 60–68,5 cm für Hündinnen. Große Schweizer wiegen etwa 52–63,5 kg (Rüden) und 38,5–50 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, und wegen Größe und Masse empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=greater-swiss-mountain-dog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Großer Schweizer, Berner und Bullmastiff
 

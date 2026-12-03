@@ -2,7 +2,7 @@ The Staffordshire Bull Terrier comes from the Black Country around Staffordshire
 
 ### What a Staffie's size means at home
 
-A Staffie stands about 36–41 cm at the shoulder, just below an adult's knee, but it is heavily muscled for its height: males weigh about 13–17 kg (28–37 lb), females about 11–15.5 kg (24–34 lb). It suits most homes, including flats, as long as it gets daily exercise and company. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=staffordshire-bull-terrier). Staffies are strong pullers, so lead training and a well-fitting harness help.
+A Staffie stands about 36–41 cm at the shoulder, just below an adult's knee, but it is heavily muscled for its height: males weigh about 13–17 kg (28–37 lb), females about 11–15.5 kg (24–34 lb). It suits most homes, including flats, as long as it gets daily exercise and company. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=staffordshire-bull-terrier). Staffies are strong pullers, so lead training and a well-fitting harness help.
 
 ### Staffie vs American Pit Bull Terrier
 

@@ -2,7 +2,7 @@ Der Whippet entstand im 19. Jahrhundert im Norden Englands, vor allem bei Arbeit
 
 ### Was die Größe eines Whippets im Alltag bedeutet
 
-Ein Whippet-Rüde misst etwa 48–56 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und beide Geschlechter wiegen etwa 11–18 kg. Er ist schlank und hochbeinig, wirkt also größer, als sein Gewicht vermuten lässt, und rollt sich überraschend klein zusammen. Wegen der langen Beine und der Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=whippet) eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist ein Whippet zu schwer.
+Ein Whippet-Rüde misst etwa 48–56 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und beide Geschlechter wiegen etwa 11–18 kg. Er ist schlank und hochbeinig, wirkt also größer, als sein Gewicht vermuten lässt, und rollt sich überraschend klein zusammen. Wegen der langen Beine und der Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=whippet) eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist ein Whippet zu schwer.
 
 ### Whippet, Greyhound und Italienisches Windspiel
 

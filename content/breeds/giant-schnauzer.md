@@ -2,7 +2,7 @@ The Giant Schnauzer was developed in Bavaria in southern Germany from the Standa
 
 ### What a Giant Schnauzer's size means at home
 
-The AKC standard calls for 25.5–27.5 in (65–70 cm) at the shoulder for males and 23.5–25.5 in (60–65 cm) for females. Giants weigh about 34–43 kg (75–95 lb) for males and 25–36.5 kg (55–80 lb) for females. A Giant reaches roughly an adult's mid-thigh. It's big, square and strong. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/?breed=giant-schnauzer) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 25.5–27.5 in (65–70 cm) at the shoulder for males and 23.5–25.5 in (60–65 cm) for females. Giants weigh about 34–43 kg (75–95 lb) for males and 25–36.5 kg (55–80 lb) for females. A Giant reaches roughly an adult's mid-thigh. It's big, square and strong. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=giant-schnauzer) suggests a 54″ (137 cm) crate for an average male.
 
 ### Three Schnauzer sizes
 

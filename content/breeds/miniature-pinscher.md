@@ -2,11 +2,11 @@ The Miniature Pinscher, or "Min Pin", is often called a miniature Doberman, but 
 
 ### What a Min Pin's size means at home
 
-The AKC standard calls for 10–12.5 in (25.5–32 cm) at the shoulder, around mid-shin on an adult. Min Pins weigh only about 3.5–4.5 kg (8–10 lb). They are compact, muscular and fine-boned, and they move with a distinctive high-stepping "hackney" gait. A Min Pin fits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=miniature-pinscher).
+The AKC standard calls for 10–12.5 in (25.5–32 cm) at the shoulder, around mid-shin on an adult. Min Pins weigh only about 3.5–4.5 kg (8–10 lb). They are compact, muscular and fine-boned, and they move with a distinctive high-stepping "hackney" gait. A Min Pin fits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-pinscher).
 
 ### Flying with a Min Pin
 
-A Min Pin is a good size for cabin travel. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/?breed=miniature-pinscher).
+A Min Pin is a good size for cabin travel. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/#breed=miniature-pinscher).
 
 ### Min Pin vs Doberman and Chihuahua
 

@@ -2,7 +2,7 @@ Der Scottish Terrier, kurz „Scottie“, stammt aus den schottischen Highlands,
 
 ### Was die Größe eines Scotties im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe und 8,5–10 kg für Rüden sowie 8–9,5 kg für Hündinnen. Einem Erwachsenen reicht ein Scottie etwa bis zur Mitte des Schienbeins, für seine Größe ist er aber schwer: niedrig, kräftig und massiv. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=scottish-terrier). Die meisten erwachsenen Scotties liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe und 8,5–10 kg für Rüden sowie 8–9,5 kg für Hündinnen. Einem Erwachsenen reicht ein Scottie etwa bis zur Mitte des Schienbeins, für seine Größe ist er aber schwer: niedrig, kräftig und massiv. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=scottish-terrier). Die meisten erwachsenen Scotties liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
 
 ### Scottie, Westie und andere schottische Terrier
 

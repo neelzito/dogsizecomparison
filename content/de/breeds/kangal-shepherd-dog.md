@@ -2,7 +2,7 @@ Der Kangal ist der Nationalhund der Türkei, benannt nach der Stadt Kangal in de
 
 ### Was die Größe eines Kangals im Alltag bedeutet
 
-Der FCI-Standard verlangt 72–78 cm Schulterhöhe und etwa 48–60 kg für Rüden sowie 65–73 cm und etwa 40–50 kg für Hündinnen. Einem Erwachsenen reicht ein Kangal etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und sportlich, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=kangal-shepherd-dog)) und ein großes, sicher eingezäuntes Grundstück.
+Der FCI-Standard verlangt 72–78 cm Schulterhöhe und etwa 48–60 kg für Rüden sowie 65–73 cm und etwa 40–50 kg für Hündinnen. Einem Erwachsenen reicht ein Kangal etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und sportlich, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=kangal-shepherd-dog)) und ein großes, sicher eingezäuntes Grundstück.
 
 ### Kangal, Anatolischer Hirtenhund und Pyrenäenberghund
 

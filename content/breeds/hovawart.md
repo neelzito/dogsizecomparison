@@ -2,7 +2,7 @@ The Hovawart is a German guardian breed whose name comes from Middle High German
 
 ### What a Hovawart's size means at home
 
-The FCI standard calls for 63–70 cm at the shoulder for males and 58–65 cm for females. The figures on this page, about 58.5–71 cm and 29.5–41 kg (65–90 lb), cover both sexes. A Hovawart reaches roughly an adult's mid-thigh. It's strong, athletic and a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=hovawart).
+The FCI standard calls for 63–70 cm at the shoulder for males and 58–65 cm for females. The figures on this page, about 58.5–71 cm and 29.5–41 kg (65–90 lb), cover both sexes. A Hovawart reaches roughly an adult's mid-thigh. It's strong, athletic and a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=hovawart).
 
 ### Hovawart vs Giant Schnauzer, Doberman and Malamute
 

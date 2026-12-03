@@ -8,11 +8,11 @@ Die Größe hängt vor allem vom Pudel-Elternteil ab:
 - **Medium:** etwa 43–53 cm
 - **Miniatur:** etwa 33–43 cm
 
-Züchter verwenden auch Begriffe wie „Petite“ oder „Toy“ für sehr kleine Hunde, diese sind aber nicht einheitlich. Diese Seite zeigt den Standard-Goldendoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Er ist in der Größe nah an einem [Golden Retriever](/compare/golden-retriever-vs-goldendoodle-standard/) und im Schnitt etwas größer als ein [Labradoodle](/compare/goldendoodle-standard-vs-labradoodle-standard/). Der [Welpen-Rechner](/calculators/puppy-weight/?breed=goldendoodle-standard) gibt eine grobe Schätzung, frag den Züchter aber auch nach der Größe beider Elterntiere.
+Züchter verwenden auch Begriffe wie „Petite“ oder „Toy“ für sehr kleine Hunde, diese sind aber nicht einheitlich. Diese Seite zeigt den Standard-Goldendoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Er ist in der Größe nah an einem [Golden Retriever](/compare/golden-retriever-vs-goldendoodle-standard/) und im Schnitt etwas größer als ein [Labradoodle](/compare/goldendoodle-standard-vs-labradoodle-standard/). Der [Welpen-Rechner](/calculators/puppy-weight/#breed=goldendoodle-standard) gibt eine grobe Schätzung, frag den Züchter aber auch nach der Größe beider Elterntiere.
 
 ### Was die Größe eines Goldendoodles im Alltag bedeutet
 
-Ein Standard-Goldendoodle ist ein großer, quirliger Hund. Er braucht einen großen Kofferraum, eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=goldendoodle-standard)) und täglich viel Bewegung. Goldendoodles sind zu fast allen freundlich und keine guten Wachhunde. Für die Flugzeugkabine sind sie zu schwer.
+Ein Standard-Goldendoodle ist ein großer, quirliger Hund. Er braucht einen großen Kofferraum, eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=goldendoodle-standard)) und täglich viel Bewegung. Goldendoodles sind zu fast allen freundlich und keine guten Wachhunde. Für die Flugzeugkabine sind sie zu schwer.
 
 ### F1, F1B und Multigen
 

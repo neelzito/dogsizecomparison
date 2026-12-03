@@ -2,7 +2,7 @@ The Kai Ken comes from the mountains of Yamanashi Prefecture (formerly Kai provi
 
 ### What a Kai Ken's size means at home
 
-The breed standard calls for about 18.5–19.5 in (47–49.5 cm) at the shoulder for males and 15.5–17 in (39.5–43 cm) for females. Kai Ken weigh about 13.5–18 kg (30–40 lb) for males and 11.5–16 kg (25–35 lb) for females. A Kai reaches roughly an adult's knee. It's lean, agile and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=kai-ken). It's too heavy for an airline cabin.
+The breed standard calls for about 18.5–19.5 in (47–49.5 cm) at the shoulder for males and 15.5–17 in (39.5–43 cm) for females. Kai Ken weigh about 13.5–18 kg (30–40 lb) for males and 11.5–16 kg (25–35 lb) for females. A Kai reaches roughly an adult's knee. It's lean, agile and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=kai-ken). It's too heavy for an airline cabin.
 
 ### Kai Ken vs Shiba, Shikoku and Klee Kai
 

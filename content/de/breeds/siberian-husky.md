@@ -2,7 +2,7 @@ Der Siberian Husky wurde vom Volk der Tschuktschen im Nordosten Sibiriens als Sc
 
 ### Was die Größe eines Huskys im Alltag bedeutet
 
-Ein Siberian Husky ist ein mittelgroßer Hund: Rüden messen etwa 53–60 cm an der Schulter, reichen einem Erwachsenen also etwa bis zum Knie, und wiegen 20–27 kg. Er ist auf Tempo und Ausdauer gebaut, nicht auf Kraft: leicht, sportlich und schlank. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=siberian-husky). Für die Flugzeugkabine sind Huskys zu schwer.
+Ein Siberian Husky ist ein mittelgroßer Hund: Rüden messen etwa 53–60 cm an der Schulter, reichen einem Erwachsenen also etwa bis zum Knie, und wiegen 20–27 kg. Er ist auf Tempo und Ausdauer gebaut, nicht auf Kraft: leicht, sportlich und schlank. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=siberian-husky). Für die Flugzeugkabine sind Huskys zu schwer.
 
 ### Husky und Malamute
 

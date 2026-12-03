@@ -2,7 +2,7 @@ The Doberman (Dobermann in Europe) was created in the 1890s by Karl Friedrich Lo
 
 ### What a Doberman's size means at home
 
-A male Doberman stands about 66–71 cm at the shoulder, roughly an adult's mid-thigh, and weighs 34–45 kg (75–100 lb). Females stand about 61–66 cm and weigh less. It is tall, muscular and elegant, with a short coat that needs very little grooming but offers little warmth, so a coat helps in cold weather. With its long legs and deep chest, the [crate size calculator](/calculators/crate-size/?breed=doberman-pinscher) suggests a 54″ (137 cm) crate for an average male.
+A male Doberman stands about 66–71 cm at the shoulder, roughly an adult's mid-thigh, and weighs 34–45 kg (75–100 lb). Females stand about 61–66 cm and weigh less. It is tall, muscular and elegant, with a short coat that needs very little grooming but offers little warmth, so a coat helps in cold weather. With its long legs and deep chest, the [crate size calculator](/calculators/crate-size/#breed=doberman-pinscher) suggests a 54″ (137 cm) crate for an average male.
 
 ### Doberman vs Rottweiler and German Shepherd
 

@@ -2,7 +2,7 @@ Der Black and Tan Coonhound ist ein amerikanischer Laufhund, der in den Appalach
 
 ### Was die Größe eines Coonhounds im Alltag bedeutet
 
-Der AKC-Standard verlangt 63,5–68,5 cm Schulterhöhe für Rüden und 58,5–63,5 cm für Hündinnen. Das Gewicht schwankt stark, von etwa 29,5 bis 50 kg. Einem Erwachsenen reicht ein Black and Tan etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und langohrig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=black-and-tan-coonhound).
+Der AKC-Standard verlangt 63,5–68,5 cm Schulterhöhe für Rüden und 58,5–63,5 cm für Hündinnen. Das Gewicht schwankt stark, von etwa 29,5 bis 50 kg. Einem Erwachsenen reicht ein Black and Tan etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und langohrig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=black-and-tan-coonhound).
 
 ### Black and Tan, Bloodhound und Rhodesian Ridgeback
 

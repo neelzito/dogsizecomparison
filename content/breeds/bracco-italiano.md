@@ -2,7 +2,7 @@ The Bracco Italiano is an ancient Italian pointing dog. Dogs like it appear in R
 
 ### What a Bracco's size means at home
 
-The FCI standard calls for 58–67 cm at the shoulder for males and 55–62 cm for females. The figures on this page, about 53.5–68.5 cm and 25–41 kg (55–90 lb), cover both sexes. A Bracco reaches roughly an adult's mid-thigh. It's solid, muscular and square. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bracco-italiano).
+The FCI standard calls for 58–67 cm at the shoulder for males and 55–62 cm for females. The figures on this page, about 53.5–68.5 cm and 25–41 kg (55–90 lb), cover both sexes. A Bracco reaches roughly an adult's mid-thigh. It's solid, muscular and square. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bracco-italiano).
 
 ### Bracco vs Spinone
 

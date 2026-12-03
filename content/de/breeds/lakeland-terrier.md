@@ -2,7 +2,7 @@ Der Lakeland Terrier stammt aus dem Lake District im Nordwesten Englands, wo Bau
 
 ### Was die Größe eines Lakelands im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 37 cm Schulterhöhe für Rüden, Hündinnen sind etwas kleiner, und etwa 7,7 kg für Rüden. Einem Erwachsenen reicht ein Lakeland bis knapp unter das Knie. Er ist quadratisch, schmal und wendig. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=lakeland-terrier). Leichtere Lakelands in einer leichten Tasche passen womöglich unter die 8-kg-Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=lakeland-terrier).
+Der AKC-Standard verlangt etwa 37 cm Schulterhöhe für Rüden, Hündinnen sind etwas kleiner, und etwa 7,7 kg für Rüden. Einem Erwachsenen reicht ein Lakeland bis knapp unter das Knie. Er ist quadratisch, schmal und wendig. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=lakeland-terrier). Leichtere Lakelands in einer leichten Tasche passen womöglich unter die 8-kg-Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=lakeland-terrier).
 
 ### Lakeland, Welsh Terrier und Rat Terrier
 

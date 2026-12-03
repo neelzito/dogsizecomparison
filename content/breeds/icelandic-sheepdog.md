@@ -2,7 +2,7 @@ The Icelandic Sheepdog is Iceland's only native dog breed. Its ancestors came to
 
 ### What an Icelandic Sheepdog's size means at home
 
-The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 16.5 in (42 cm) for females, with typical weights around 13.5 kg (30 lb) for males and 11.5 kg (25 lb) for females. An Icelandic Sheepdog reaches roughly an adult's knee. It's a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=icelandic-sheepdog). It's too heavy for an airline cabin.
+The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 16.5 in (42 cm) for females, with typical weights around 13.5 kg (30 lb) for males and 11.5 kg (25 lb) for females. An Icelandic Sheepdog reaches roughly an adult's knee. It's a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=icelandic-sheepdog). It's too heavy for an airline cabin.
 
 ### Icelandic Sheepdog vs Pumi and Buhund
 

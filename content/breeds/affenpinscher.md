@@ -2,7 +2,7 @@ The Affenpinscher is a small German terrier-type dog. Its name means "monkey ter
 
 ### What an Affenpinscher's size means at home
 
-The AKC standard calls for 9–11.5 in (23–29 cm) at the shoulder, and Affenpinschers weigh about 3–4.5 kg (7–10 lb). An Affen reaches around mid-shin on an adult. It's sturdy and square, with a rough, shaggy coat. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=affenpinscher). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=affenpinscher).
+The AKC standard calls for 9–11.5 in (23–29 cm) at the shoulder, and Affenpinschers weigh about 3–4.5 kg (7–10 lb). An Affen reaches around mid-shin on an adult. It's sturdy and square, with a rough, shaggy coat. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=affenpinscher). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=affenpinscher).
 
 ### Affenpinscher vs Japanese Chin and Brussels Griffon
 

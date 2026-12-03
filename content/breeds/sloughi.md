@@ -2,7 +2,7 @@ The Sloughi is an ancient sighthound from North Africa, especially Morocco, Alge
 
 ### What a Sloughi's size means at home
 
-The AKC standard calls for 26–29 in (66–73.5 cm) at the shoulder for males and 24–27 in (61–68.5 cm) for females. Sloughis weigh about 18–29.5 kg (40–65 lb). A Sloughi reaches roughly an adult's mid-thigh. It's very lean for its height, so its weight puts it in the medium size class on this site. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=sloughi) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 26–29 in (66–73.5 cm) at the shoulder for males and 24–27 in (61–68.5 cm) for females. Sloughis weigh about 18–29.5 kg (40–65 lb). A Sloughi reaches roughly an adult's mid-thigh. It's very lean for its height, so its weight puts it in the medium size class on this site. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=sloughi) suggests a 54″ (137 cm) crate for an average male.
 
 ### Sloughi vs Saluki and Afghan Hound
 

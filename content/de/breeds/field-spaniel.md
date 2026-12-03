@@ -2,7 +2,7 @@ Der Field Spaniel entstand im 19. Jahrhundert in England aus denselben Linien wi
 
 ### Was die Größe eines Field Spaniels im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 43 cm für Hündinnen. Field Spaniels wiegen etwa 16–22,5 kg. Einem Erwachsenen reicht ein Field etwa bis zum Knie. Er ist etwas länger als hoch, kräftig und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=field-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 43 cm für Hündinnen. Field Spaniels wiegen etwa 16–22,5 kg. Einem Erwachsenen reicht ein Field etwa bis zum Knie. Er ist etwas länger als hoch, kräftig und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=field-spaniel). Für die Flugzeugkabine ist er zu schwer.
 
 ### Field, Welsh Springer und Cocker
 

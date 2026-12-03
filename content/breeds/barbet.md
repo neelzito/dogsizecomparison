@@ -2,7 +2,7 @@ The Barbet (French Water Dog) is an ancient French sporting breed named for its 
 
 ### Medium-to-large water dog
 
-Adults stand **48.5–62 cm (19–24.5 in)** at the shoulder and weigh **15.9–29.5 kg (35–65 lb)**, putting the Barbet in the same broad size bracket as a mid-sized retriever or [Spanish Water Dog](/breeds/spanish-water-dog/). Most adults need a 36″ or 42″ crate; check the [crate size calculator](/calculators/crate-size/?breed=barbet).
+Adults stand **48.5–62 cm (19–24.5 in)** at the shoulder and weigh **15.9–29.5 kg (35–65 lb)**, putting the Barbet in the same broad size bracket as a mid-sized retriever or [Spanish Water Dog](/breeds/spanish-water-dog/). Most adults need a 36″ or 42″ crate; check the [crate size calculator](/calculators/crate-size/#breed=barbet).
 
 ### Curly, low-shedding coat
 

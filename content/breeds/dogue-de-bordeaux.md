@@ -2,7 +2,7 @@ The Dogue de Bordeaux, or French Mastiff, is one of the oldest French breeds, fr
 
 ### What a Dogue's size means at home
 
-The AKC standard calls for 23.5–27 in (60–68.5 cm) at the shoulder for males and 23–26 in (58.5–66 cm) for females. It sets minimum weights of 110 lb (50 kg) for males and 99 lb (45 kg) for females, and many dogs are heavier. A Dogue reaches roughly an adult's mid-thigh. Its head is one of the largest of any breed relative to body size. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=dogue-de-bordeaux).
+The AKC standard calls for 23.5–27 in (60–68.5 cm) at the shoulder for males and 23–26 in (58.5–66 cm) for females. It sets minimum weights of 110 lb (50 kg) for males and 99 lb (45 kg) for females, and many dogs are heavier. A Dogue reaches roughly an adult's mid-thigh. Its head is one of the largest of any breed relative to body size. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dogue-de-bordeaux).
 
 ### Dogue vs Bullmastiff
 

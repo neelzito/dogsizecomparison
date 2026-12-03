@@ -2,7 +2,7 @@ Der Mastino Napoletano stammt von den massigen Molossern des alten Rom ab, die i
 
 ### Was die Größe eines Mastinos im Alltag bedeutet
 
-Der AKC-Standard verlangt 66–78,5 cm Schulterhöhe und etwa 68 kg für Rüden sowie 61–73,5 cm und etwa 50 kg für Hündinnen. Viele sind schwerer. Einem Erwachsenen reicht ein Mastino etwa bis zur Mitte des Oberschenkels. Mit seinem massigen Kopf, den schweren Knochen und den Falten loser Haut wirkt er noch größer, als er ist. Er braucht ein großes Auto, eine Rampe und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=neapolitan-mastiff). Rechne mit viel Sabber.
+Der AKC-Standard verlangt 66–78,5 cm Schulterhöhe und etwa 68 kg für Rüden sowie 61–73,5 cm und etwa 50 kg für Hündinnen. Viele sind schwerer. Einem Erwachsenen reicht ein Mastino etwa bis zur Mitte des Oberschenkels. Mit seinem massigen Kopf, den schweren Knochen und den Falten loser Haut wirkt er noch größer, als er ist. Er braucht ein großes Auto, eine Rampe und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=neapolitan-mastiff). Rechne mit viel Sabber.
 
 ### Mastino, Neufundländer und andere Riesen
 

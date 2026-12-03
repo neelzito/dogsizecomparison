@@ -2,7 +2,7 @@ Der Leonberger stammt aus der Stadt Leonberg bei Stuttgart. In den 1840er-Jahren
 
 ### Was die Größe eines Leonbergers im Alltag bedeutet
 
-Ein Leonberger-Rüde misst etwa 71–80 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Hüfte, und wiegt etwa 50–77 kg. Hündinnen messen etwa 65–75 cm und wiegen 41–64 kg. Mit seiner dichten Mähne wirkt er noch größer. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=leonberger)) und viel Platz. Leonberger lehnen sich gern an ihre Menschen, und bei diesem Gewicht merkt man das.
+Ein Leonberger-Rüde misst etwa 71–80 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Hüfte, und wiegt etwa 50–77 kg. Hündinnen messen etwa 65–75 cm und wiegen 41–64 kg. Mit seiner dichten Mähne wirkt er noch größer. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=leonberger)) und viel Platz. Leonberger lehnen sich gern an ihre Menschen, und bei diesem Gewicht merkt man das.
 
 ### Leonberger, Neufundländer und Landseer
 

@@ -2,7 +2,7 @@ The Appenzeller Sennenhund comes from the Appenzell region of north-eastern Swit
 
 ### What an Appenzeller's size means at home
 
-The FCI standard calls for 52–56 cm at the shoulder for males and 50–54 cm for females, and Appenzellers weigh about 22–32 kg (48–70 lb). An Appenzeller reaches roughly an adult's knee. It's square, muscular and agile. Its weight puts it at the lower end of the large size class on this site. The [crate size calculator](/calculators/crate-size/?breed=appenzeller-sennenhund) suggests a 42″ (107 cm) crate for an average adult.
+The FCI standard calls for 52–56 cm at the shoulder for males and 50–54 cm for females, and Appenzellers weigh about 22–32 kg (48–70 lb). An Appenzeller reaches roughly an adult's knee. It's square, muscular and agile. Its weight puts it at the lower end of the large size class on this site. The [crate size calculator](/calculators/crate-size/#breed=appenzeller-sennenhund) suggests a 42″ (107 cm) crate for an average adult.
 
 ### Appenzeller vs other Swiss mountain dogs
 

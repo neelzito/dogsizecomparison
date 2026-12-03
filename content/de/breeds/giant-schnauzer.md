@@ -2,7 +2,7 @@ Der Riesenschnauzer entstand in Bayern aus dem Mittelschnauzer, vermutlich gekre
 
 ### Was die Größe eines Riesenschnauzers im Alltag bedeutet
 
-Der AKC-Standard verlangt 65–70 cm Schulterhöhe für Rüden und 60–65 cm für Hündinnen. Riesenschnauzer wiegen etwa 34–43 kg (Rüden) und 25–36,5 kg (Hündinnen). Einem Erwachsenen reicht ein Riesenschnauzer etwa bis zur Mitte des Oberschenkels. Er ist groß, quadratisch und kräftig. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=giant-schnauzer) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 65–70 cm Schulterhöhe für Rüden und 60–65 cm für Hündinnen. Riesenschnauzer wiegen etwa 34–43 kg (Rüden) und 25–36,5 kg (Hündinnen). Einem Erwachsenen reicht ein Riesenschnauzer etwa bis zur Mitte des Oberschenkels. Er ist groß, quadratisch und kräftig. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=giant-schnauzer) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Drei Schnauzergrößen
 

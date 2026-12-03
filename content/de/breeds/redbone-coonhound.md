@@ -2,7 +2,7 @@ Der Redbone Coonhound ist ein amerikanischer Laufhund, gezüchtet in den Südsta
 
 ### Was die Größe eines Redbones im Alltag bedeutet
 
-Der AKC-Standard verlangt 56–68,5 cm Schulterhöhe für Rüden und 53,5–66 cm für Hündinnen. Redbones wiegen etwa 20,5–32 kg. Einem Erwachsenen reicht ein Redbone etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und schnell. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=redbone-coonhound).
+Der AKC-Standard verlangt 56–68,5 cm Schulterhöhe für Rüden und 53,5–66 cm für Hündinnen. Redbones wiegen etwa 20,5–32 kg. Einem Erwachsenen reicht ein Redbone etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und schnell. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=redbone-coonhound).
 
 ### Redbone, Treeing Walker und Bluetick
 

@@ -2,7 +2,7 @@ Der Shetland Sheepdog, kurz „Sheltie“, stammt von den Shetlandinseln nördli
 
 ### Was die Größe eines Shelties im Alltag bedeutet
 
-Der AKC-Standard verlangt 33–40,5 cm Schulterhöhe, einem Erwachsenen also bis knapp unter das Knie. Die meisten wiegen etwa 7–11,5 kg. Sein dichtes Fell lässt ihn größer wirken, als er ist. Er passt in Wohnungen und Häuser und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=shetland-sheepdog). Mit Tasche sind die meisten Shelties zu schwer für die Kabine.
+Der AKC-Standard verlangt 33–40,5 cm Schulterhöhe, einem Erwachsenen also bis knapp unter das Knie. Die meisten wiegen etwa 7–11,5 kg. Sein dichtes Fell lässt ihn größer wirken, als er ist. Er passt in Wohnungen und Häuser und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=shetland-sheepdog). Mit Tasche sind die meisten Shelties zu schwer für die Kabine.
 
 ### Sheltie und Langhaarcollie
 

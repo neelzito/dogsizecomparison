@@ -2,7 +2,7 @@ Der Kromfohrländer ist eine junge deutsche Rasse. Sie begann nach dem Zweiten W
 
 ### Was die Größe eines Kromfohrländers im Alltag bedeutet
 
-Der FCI-Standard verlangt 38–46 cm Schulterhöhe, und Kromfohrländer wiegen etwa 9–16 kg. Einem Erwachsenen reicht er bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=kromfohrlander). Für die Flugzeugkabine ist er zu schwer.
+Der FCI-Standard verlangt 38–46 cm Schulterhöhe, und Kromfohrländer wiegen etwa 9–16 kg. Einem Erwachsenen reicht er bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=kromfohrlander). Für die Flugzeugkabine ist er zu schwer.
 
 ### Kromfohrländer, Irish Terrier und Staffordshire Bullterrier
 

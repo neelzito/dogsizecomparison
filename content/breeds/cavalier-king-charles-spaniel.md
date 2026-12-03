@@ -2,11 +2,11 @@ The Cavalier King Charles Spaniel is named after King Charles II of England, who
 
 ### What a Cavalier's size means at home
 
-A Cavalier stands about 30–33 cm at the shoulder, around mid-shin on an adult, and weighs about 6–8 kg (13–18 lb). That makes it a small, easy dog for a flat, a small car or a lap. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=cavalier-king-charles-spaniel). It's sturdier than many toy breeds and happy on long walks.
+A Cavalier stands about 30–33 cm at the shoulder, around mid-shin on an adult, and weighs about 6–8 kg (13–18 lb). That makes it a small, easy dog for a flat, a small car or a lap. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cavalier-king-charles-spaniel). It's sturdier than many toy breeds and happy on long walks.
 
 ### Can a Cavalier fly in the cabin?
 
-Sometimes. Many airlines limit dog and carrier together to 8 kg (17.6 lb), so a light Cavalier of about 6 kg in a light carrier may fit, but heavier dogs won't. Use the [airline cabin check](/calculators/airline-cabin/?breed=cavalier-king-charles-spaniel) for your dog and airline.
+Sometimes. Many airlines limit dog and carrier together to 8 kg (17.6 lb), so a light Cavalier of about 6 kg in a light carrier may fit, but heavier dogs won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=cavalier-king-charles-spaniel) for your dog and airline.
 
 ### Cavalier vs King Charles Spaniel and Cavapoo
 

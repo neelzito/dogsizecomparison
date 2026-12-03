@@ -2,7 +2,7 @@ The Sealyham Terrier was developed in the mid-19th century by Captain John Edwar
 
 ### What a Sealyham's size means at home
 
-The AKC standard calls for about 10.5 in (26.5 cm) at the shoulder and about 23–24 lb (10.5–11 kg) for males, with females slightly lighter. A Sealyham reaches around mid-shin on an adult. It's low, sturdy and heavy for its size. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=sealyham-terrier). It's too heavy for the airline cabin.
+The AKC standard calls for about 10.5 in (26.5 cm) at the shoulder and about 23–24 lb (10.5–11 kg) for males, with females slightly lighter. A Sealyham reaches around mid-shin on an adult. It's low, sturdy and heavy for its size. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=sealyham-terrier). It's too heavy for the airline cabin.
 
 ### Sealyham vs Scottish Terrier and Mini Bull Terrier
 

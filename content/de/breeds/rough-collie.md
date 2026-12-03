@@ -2,7 +2,7 @@ Der Langhaarcollie entstand aus Hütehunden der schottischen Highlands. Im 19. J
 
 ### Was die Größe eines Langhaarcollies im Alltag bedeutet
 
-Die Größe hängt vom Standard ab. Der AKC verlangt für Rüden 61–66 cm Schulterhöhe und 27–34 kg, für Hündinnen 56–61 cm und 22,5–29,5 kg. Das sind die Werte auf dieser Seite. Einem Erwachsenen reicht ein Rüde etwa bis zur Mitte des Oberschenkels. Die Standards von Kennel Club und FCI sind kleiner, mit etwa 56–61 cm für Rüden und 51–56 cm für Hündinnen, europäische Collies sind also oft deutlich kleiner als amerikanische. Ein Langhaarcollie braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=rough-collie).
+Die Größe hängt vom Standard ab. Der AKC verlangt für Rüden 61–66 cm Schulterhöhe und 27–34 kg, für Hündinnen 56–61 cm und 22,5–29,5 kg. Das sind die Werte auf dieser Seite. Einem Erwachsenen reicht ein Rüde etwa bis zur Mitte des Oberschenkels. Die Standards von Kennel Club und FCI sind kleiner, mit etwa 56–61 cm für Rüden und 51–56 cm für Hündinnen, europäische Collies sind also oft deutlich kleiner als amerikanische. Ein Langhaarcollie braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=rough-collie).
 
 ### Langhaarcollie, Kurzhaarcollie, Border Collie und Sheltie
 

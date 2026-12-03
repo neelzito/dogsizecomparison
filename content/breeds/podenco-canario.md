@@ -2,7 +2,7 @@ The Podenco Canario (Canarian Warren Hound) comes from the Canary Islands, where
 
 ### What a Podenco Canario's size means at home
 
-The FCI standard gives heights of 55–64 cm at the shoulder for males and 53–60 cm for females, but no weights. Typical weights are around 20–25 kg for males and 17–21 kg for females. A Podenco Canario reaches roughly an adult's mid-thigh. It's lean, long-legged and fine-boned, light for its height, so its weight puts it in the medium size class on this site. Because of its height and very large upright ears, the [crate size calculator](/calculators/crate-size/?breed=podenco-canario) suggests a 48″ (122 cm) crate for an average male.
+The FCI standard gives heights of 55–64 cm at the shoulder for males and 53–60 cm for females, but no weights. Typical weights are around 20–25 kg for males and 17–21 kg for females. A Podenco Canario reaches roughly an adult's mid-thigh. It's lean, long-legged and fine-boned, light for its height, so its weight puts it in the medium size class on this site. Because of its height and very large upright ears, the [crate size calculator](/calculators/crate-size/#breed=podenco-canario) suggests a 48″ (122 cm) crate for an average male.
 
 ### Podenco Canario vs Pharaoh, Ibizan and Valenciano
 

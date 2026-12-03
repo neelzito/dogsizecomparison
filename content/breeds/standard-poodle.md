@@ -11,7 +11,7 @@ This page shows the Standard Poodle, typically 50–62 cm at the shoulder.
 
 ### What a Standard Poodle's size means at home
 
-A Standard Poodle reaches roughly an adult's knee height at the shoulder, and its long neck and head carriage make it look taller than that. It is lighter than it looks: males weigh about 27–32 kg (60–70 lb), and many are lean. Under the coat it is an athletic, elegant dog that likes to run and swim. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=standard-poodle).
+A Standard Poodle reaches roughly an adult's knee height at the shoulder, and its long neck and head carriage make it look taller than that. It is lighter than it looks: males weigh about 27–32 kg (60–70 lb), and many are lean. Under the coat it is an athletic, elegant dog that likes to run and swim. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=standard-poodle).
 
 ### Coat care
 

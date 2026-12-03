@@ -2,7 +2,7 @@ Der Volpino Italiano ist ein kleiner italienischer Spitz, der jahrhundertelang a
 
 ### Was die Größe eines Volpinos im Alltag bedeutet
 
-Der FCI-Standard verlangt 27–30 cm Schulterhöhe für Rüden und 25–28 cm für Hündinnen. Volpini wiegen etwa 4,5–7,5 kg. Einem Erwachsenen reicht ein Volpino etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=volpino-italiano). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=volpino-italiano).
+Der FCI-Standard verlangt 27–30 cm Schulterhöhe für Rüden und 25–28 cm für Hündinnen. Volpini wiegen etwa 4,5–7,5 kg. Einem Erwachsenen reicht ein Volpino etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=volpino-italiano). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=volpino-italiano).
 
 ### Volpino, Schipperke und Tibet-Spaniel
 

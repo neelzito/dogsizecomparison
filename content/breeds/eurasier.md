@@ -2,7 +2,7 @@ The Eurasier was developed in Germany in the 1960s by Julius Wipfel. His aim was
 
 ### What a Eurasier's size means at home
 
-The breed standard gives about 52–60 cm at the shoulder for males and 48–56 cm for females. The figures on this page, about 48.5–61 cm and 18–32 kg (40–70 lb), cover both sexes. A Eurasier reaches roughly an adult's knee, and its thick coat makes it look larger. Its weight puts it at the lower end of the large size class on this site. It needs a medium-to-large car boot, and the [crate size calculator](/calculators/crate-size/?breed=eurasier) suggests a 42″ (107 cm) crate for an average adult.
+The breed standard gives about 52–60 cm at the shoulder for males and 48–56 cm for females. The figures on this page, about 48.5–61 cm and 18–32 kg (40–70 lb), cover both sexes. A Eurasier reaches roughly an adult's knee, and its thick coat makes it look larger. Its weight puts it at the lower end of the large size class on this site. It needs a medium-to-large car boot, and the [crate size calculator](/calculators/crate-size/#breed=eurasier) suggests a 42″ (107 cm) crate for an average adult.
 
 ### Eurasier vs Chow Chow, Keeshond and Samoyed
 

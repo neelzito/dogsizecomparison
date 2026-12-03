@@ -2,7 +2,7 @@ The Podenco Valenciano, known locally as the Xarnego Valenciano, is a hunting do
 
 ### What a Podenco Valenciano's size means at home
 
-The RSCE standard gives heights of 55–61 cm at the shoulder for males and 50–57 cm for females, and weights of about 20 kg for males and 18 kg for females, varying by up to 4 kg with the hunting season. A Podenco Valenciano reaches roughly an adult's mid-thigh. It's lean and athletic, light for its height, so its weight puts it in the medium size class on this site. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/?breed=podenco-valenciano) suggests a 48″ (122 cm) crate for an average male.
+The RSCE standard gives heights of 55–61 cm at the shoulder for males and 50–57 cm for females, and weights of about 20 kg for males and 18 kg for females, varying by up to 4 kg with the hunting season. A Podenco Valenciano reaches roughly an adult's mid-thigh. It's lean and athletic, light for its height, so its weight puts it in the medium size class on this site. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/#breed=podenco-valenciano) suggests a 48″ (122 cm) crate for an average male.
 
 ### Valenciano vs Podenco Canario and Podenco Andaluz
 

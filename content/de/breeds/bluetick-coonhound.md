@@ -2,7 +2,7 @@ Der Bluetick Coonhound entstand im Süden der USA, vor allem in Louisiana und Te
 
 ### Was die Größe eines Blueticks im Alltag bedeutet
 
-Der AKC-Standard verlangt 56–68,5 cm Schulterhöhe für Rüden und 53,5–63,5 cm für Hündinnen. Rüden wiegen etwa 25–36,5 kg, Hündinnen 20,5–29,5 kg. Einem Erwachsenen reicht ein Bluetick etwa bis zur Mitte des Oberschenkels. Er ist sportlich und muskulös. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bluetick-coonhound).
+Der AKC-Standard verlangt 56–68,5 cm Schulterhöhe für Rüden und 53,5–63,5 cm für Hündinnen. Rüden wiegen etwa 25–36,5 kg, Hündinnen 20,5–29,5 kg. Einem Erwachsenen reicht ein Bluetick etwa bis zur Mitte des Oberschenkels. Er ist sportlich und muskulös. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bluetick-coonhound).
 
 ### Bluetick und Treeing Walker
 

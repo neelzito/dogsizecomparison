@@ -2,11 +2,11 @@ The Pekingese is an ancient breed from China, where it was kept for centuries as
 
 ### What a Pekingese's size means at home
 
-The AKC standard sets a maximum weight of 14 lb (6.4 kg), and most Pekes weigh about 3–6 kg. They stand only about 15–23 cm at the shoulder, around ankle height on an adult. They're low, heavy-fronted and longer than tall, and surprisingly heavy when you pick them up. A Peke suits any home and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/?breed=pekingese).
+The AKC standard sets a maximum weight of 14 lb (6.4 kg), and most Pekes weigh about 3–6 kg. They stand only about 15–23 cm at the shoulder, around ankle height on an adult. They're low, heavy-fronted and longer than tall, and surprisingly heavy when you pick them up. A Peke suits any home and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=pekingese).
 
 ### Flying with a Pekingese
 
-A Pekingese usually fits the cabin weight limit. Even with a carrier, it stays under the 8 kg (17.6 lb) many airlines set. Check with the [airline cabin check](/calculators/airline-cabin/?breed=pekingese). Because of its very flat face, the cabin is usually the only option: many airlines don't accept snub-nosed breeds in the hold.
+A Pekingese usually fits the cabin weight limit. Even with a carrier, it stays under the 8 kg (17.6 lb) many airlines set. Check with the [airline cabin check](/calculators/airline-cabin/#breed=pekingese). Because of its very flat face, the cabin is usually the only option: many airlines don't accept snub-nosed breeds in the hold.
 
 ### Pekingese vs Brussels Griffon
 

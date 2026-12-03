@@ -9,7 +9,7 @@ Nach dem Zweiten Weltkrieg wurden die in die USA gebrachten Akitas zu einem grö
 
 ### Was die Größe eines Akitas im Alltag bedeutet
 
-Ein Rüde des Japanischen Akitas misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–34 kg. Hündinnen messen etwa 57–64 cm und wiegen 25–30 kg. Er braucht Platz, einen großen Kofferraum und wegen seiner Größe und tiefen Brust eine große Box: Der [Hundebox-Rechner](/calculators/crate-size/?breed=akita-inu-japanese) empfiehlt für einen durchschnittlichen Rüden etwa 137 cm Länge (54 Zoll). Neben einem [Shiba Inu](/compare/shiba-inu-vs-akita-inu-japanese/), seinem kleinen Verwandten, ist ein Akita etwa 25 cm größer und dreimal so schwer.
+Ein Rüde des Japanischen Akitas misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–34 kg. Hündinnen messen etwa 57–64 cm und wiegen 25–30 kg. Er braucht Platz, einen großen Kofferraum und wegen seiner Größe und tiefen Brust eine große Box: Der [Hundebox-Rechner](/calculators/crate-size/#breed=akita-inu-japanese) empfiehlt für einen durchschnittlichen Rüden etwa 137 cm Länge (54 Zoll). Neben einem [Shiba Inu](/compare/shiba-inu-vs-akita-inu-japanese/), seinem kleinen Verwandten, ist ein Akita etwa 25 cm größer und dreimal so schwer.
 
 ### Wesen
 

@@ -2,7 +2,7 @@ Der Japan-Spitz entstand in den 1920er- und 30er-Jahren in Japan aus weißen Deu
 
 ### Was die Größe eines Japan-Spitzes im Alltag bedeutet
 
-Der FCI-Standard verlangt etwa 30–38 cm Schulterhöhe, und Japan-Spitze wiegen etwa 4,5–11,5 kg. Einem Erwachsenen reicht ein Japan-Spitz bis knapp unter das Knie. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=japanese-spitz). Leichtere Hunde in einer leichten Tasche bleiben womöglich unter der 8-kg-Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=japanese-spitz).
+Der FCI-Standard verlangt etwa 30–38 cm Schulterhöhe, und Japan-Spitze wiegen etwa 4,5–11,5 kg. Einem Erwachsenen reicht ein Japan-Spitz bis knapp unter das Knie. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=japanese-spitz). Leichtere Hunde in einer leichten Tasche bleiben womöglich unter der 8-kg-Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=japanese-spitz).
 
 ### Japan-Spitz, Deutscher Spitz, Samojede und Eskie
 

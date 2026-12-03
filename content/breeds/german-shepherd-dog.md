@@ -2,7 +2,7 @@ The German Shepherd Dog is one of the youngest of the famous working breeds. In 
 
 ### What a German Shepherd's size means at home
 
-A male German Shepherd stands about 61–66 cm at the shoulder, roughly an adult's mid-thigh. Females are about 5 cm smaller and noticeably lighter. With their long body, a German Shepherd needs a big boot and usually a 48″ (122 cm) crate. See the [crate size calculator](/calculators/crate-size/?breed=german-shepherd-dog). It is a large dog that wants to be close to its people, so expect it to follow you from room to room.
+A male German Shepherd stands about 61–66 cm at the shoulder, roughly an adult's mid-thigh. Females are about 5 cm smaller and noticeably lighter. With their long body, a German Shepherd needs a big boot and usually a 48″ (122 cm) crate. See the [crate size calculator](/calculators/crate-size/#breed=german-shepherd-dog). It is a large dog that wants to be close to its people, so expect it to follow you from room to room.
 
 ### Show lines and working lines
 

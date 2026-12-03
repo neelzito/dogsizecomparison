@@ -2,7 +2,7 @@ Der Thai Ridgeback ist eine alte Rasse aus Thailand, vor allem aus dem Osten des
 
 ### Was die Größe eines Thai Ridgebacks im Alltag bedeutet
 
-Der Rassestandard verlangt etwa 56–61 cm Schulterhöhe für Rüden und 51–56 cm für Hündinnen. Die Werte auf dieser Seite zeigen etwa 16–34 kg. Einem Erwachsenen reicht ein Thai Ridgeback etwa bis zum Knie. Er ist muskulös und wendig, und sein Durchschnittsgewicht stellt ihn auf dieser Website in die Klasse der großen Rassen. Der [Hundebox-Rechner](/calculators/crate-size/?breed=thai-ridgeback) empfiehlt eine Box von etwa 107 cm Länge (42 Zoll).
+Der Rassestandard verlangt etwa 56–61 cm Schulterhöhe für Rüden und 51–56 cm für Hündinnen. Die Werte auf dieser Seite zeigen etwa 16–34 kg. Einem Erwachsenen reicht ein Thai Ridgeback etwa bis zum Knie. Er ist muskulös und wendig, und sein Durchschnittsgewicht stellt ihn auf dieser Website in die Klasse der großen Rassen. Der [Hundebox-Rechner](/calculators/crate-size/#breed=thai-ridgeback) empfiehlt eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Thai Ridgeback, Rhodesian Ridgeback und Plott
 

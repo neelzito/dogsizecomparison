@@ -2,11 +2,11 @@ The Havanese is Cuba's national dog and its only native breed. It descends from 
 
 ### What a Havanese's size means at home
 
-A Havanese stands about 22–29 cm at the shoulder, around mid-shin on an adult, and weighs about 3–6 kg (7–13 lb). It is sturdy for a toy breed and slightly longer than it is tall. It fits easily into a flat or a small car and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=havanese). It enjoys walks and play but doesn't need a lot of exercise.
+A Havanese stands about 22–29 cm at the shoulder, around mid-shin on an adult, and weighs about 3–6 kg (7–13 lb). It is sturdy for a toy breed and slightly longer than it is tall. It fits easily into a flat or a small car and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=havanese). It enjoys walks and play but doesn't need a lot of exercise.
 
 ### Flying with a Havanese
 
-A Havanese usually fits in the cabin, because even with a carrier it stays under the 8 kg (17.6 lb) limit many airlines set. Check your airline's carrier sizes with the [airline cabin check](/calculators/airline-cabin/?breed=havanese).
+A Havanese usually fits in the cabin, because even with a carrier it stays under the 8 kg (17.6 lb) limit many airlines set. Check your airline's carrier sizes with the [airline cabin check](/calculators/airline-cabin/#breed=havanese).
 
 ### Havanese vs Bichon Frise
 

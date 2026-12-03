@@ -2,11 +2,11 @@ Der Cairn Terrier ist einer der ältesten schottischen Terrier und stammt aus de
 
 ### Was die Größe eines Cairns im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 25,5 cm und 6,4 kg für Rüden sowie 24 cm und 5,9 kg für Hündinnen. Einem Erwachsenen reicht ein Cairn etwa bis zur Mitte des Schienbeins. Er ist kompakt und robust mit kurzen Beinen und passt in Wohnungen und kleine Häuser. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=cairn-terrier).
+Der AKC-Standard verlangt etwa 25,5 cm und 6,4 kg für Rüden sowie 24 cm und 5,9 kg für Hündinnen. Einem Erwachsenen reicht ein Cairn etwa bis zur Mitte des Schienbeins. Er ist kompakt und robust mit kurzen Beinen und passt in Wohnungen und kleine Häuser. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=cairn-terrier).
 
 ### Fliegen mit einem Cairn
 
-Ein Cairn Terrier passt meist in die Kabine. Mit einer leichten Tasche bleibt er unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=cairn-terrier).
+Ein Cairn Terrier passt meist in die Kabine. Mit einer leichten Tasche bleibt er unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=cairn-terrier).
 
 ### Cairn, Westie und Norwich
 

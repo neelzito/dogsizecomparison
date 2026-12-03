@@ -2,7 +2,7 @@ The Löwchen ("little lion dog") is a small European companion dog, related to t
 
 ### What a Löwchen's size means at home
 
-The AKC standard calls for 12–14 in (30.5–35.5 cm) at the shoulder, and Löwchen weigh about 6.5–7 kg (15 lb). A Löwchen reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=lowchen). With a carrier it's usually just over the 8 kg (17.6 lb) cabin limit.
+The AKC standard calls for 12–14 in (30.5–35.5 cm) at the shoulder, and Löwchen weigh about 6.5–7 kg (15 lb). A Löwchen reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lowchen). With a carrier it's usually just over the 8 kg (17.6 lb) cabin limit.
 
 ### Löwchen vs Japanese Spitz and Bichon
 

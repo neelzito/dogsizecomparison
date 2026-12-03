@@ -2,7 +2,7 @@ The Leonberger comes from the town of Leonberg near Stuttgart in Germany. In the
 
 ### What a Leonberger's size means at home
 
-A male Leonberger stands about 71–80 cm at the shoulder, roughly an adult's hip, and weighs about 50–77 kg (110–170 lb). Females stand about 65–75 cm and weigh 41–64 kg (90–140 lb). With its thick mane, it looks even bigger. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=leonberger)) and lots of space. Leonbergers often like to lean against their people, and at that weight it is noticeable.
+A male Leonberger stands about 71–80 cm at the shoulder, roughly an adult's hip, and weighs about 50–77 kg (110–170 lb). Females stand about 65–75 cm and weigh 41–64 kg (90–140 lb). With its thick mane, it looks even bigger. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=leonberger)) and lots of space. Leonbergers often like to lean against their people, and at that weight it is noticeable.
 
 ### Leonberger vs Newfoundland and Landseer
 

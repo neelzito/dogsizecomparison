@@ -2,7 +2,7 @@ The Standard Schnauzer is the original Schnauzer, from which the Miniature and G
 
 ### What a Standard Schnauzer's size means at home
 
-The AKC standard calls for 18.5–19.5 in (47–49.5 cm) at the shoulder for males and 17.5–18.5 in (44.5–47 cm) for females. Standards weigh about 16–22.5 kg (35–50 lb) for males and 13.5–20.5 kg (30–45 lb) for females. A Standard reaches roughly an adult's knee. It's square, robust and medium-sized. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=standard-schnauzer). It's too heavy for an airline cabin.
+The AKC standard calls for 18.5–19.5 in (47–49.5 cm) at the shoulder for males and 17.5–18.5 in (44.5–47 cm) for females. Standards weigh about 16–22.5 kg (35–50 lb) for males and 13.5–20.5 kg (30–45 lb) for females. A Standard reaches roughly an adult's knee. It's square, robust and medium-sized. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=standard-schnauzer). It's too heavy for an airline cabin.
 
 ### Three Schnauzer sizes
 

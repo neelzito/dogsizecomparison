@@ -2,7 +2,7 @@ The Boerboel is a large South African mastiff, developed by Dutch, German and Fr
 
 ### What a Boerboel's size means at home
 
-The AKC standard calls for 24–27 in (61–68.5 cm) at the shoulder for males and 22–25 in (56–63.5 cm) for females. Boerboels typically weigh about 68–90.5 kg (150–200 lb). That makes it one of the heaviest breeds on this site, even though it isn't especially tall: it reaches roughly an adult's mid-thigh. It's extremely muscular and solid. It needs a large vehicle, a ramp, and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=boerboel).
+The AKC standard calls for 24–27 in (61–68.5 cm) at the shoulder for males and 22–25 in (56–63.5 cm) for females. Boerboels typically weigh about 68–90.5 kg (150–200 lb). That makes it one of the heaviest breeds on this site, even though it isn't especially tall: it reaches roughly an adult's mid-thigh. It's extremely muscular and solid. It needs a large vehicle, a ramp, and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=boerboel).
 
 ### Boerboel vs Tosa
 

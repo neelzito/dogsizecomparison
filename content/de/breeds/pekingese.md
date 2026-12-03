@@ -2,11 +2,11 @@ Der Pekingese ist eine alte Rasse aus China, wo er jahrhundertelang als Begleite
 
 ### Was die Größe eines Pekingesen im Alltag bedeutet
 
-Der AKC-Standard setzt ein Höchstgewicht von 6,4 kg, und die meisten Pekingesen wiegen etwa 3–6 kg. Sie messen nur etwa 15–23 cm an der Schulter und reichen einem Erwachsenen etwa bis zum Knöchel. Sie sind niedrig, vorne schwer und länger als hoch, und überraschend schwer, wenn man sie hochhebt. Ein Pekingese passt in jedes Zuhause und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=pekingese).
+Der AKC-Standard setzt ein Höchstgewicht von 6,4 kg, und die meisten Pekingesen wiegen etwa 3–6 kg. Sie messen nur etwa 15–23 cm an der Schulter und reichen einem Erwachsenen etwa bis zum Knöchel. Sie sind niedrig, vorne schwer und länger als hoch, und überraschend schwer, wenn man sie hochhebt. Ein Pekingese passt in jedes Zuhause und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pekingese).
 
 ### Fliegen mit einem Pekingesen
 
-Ein Pekingese passt meist unter die Gewichtsgrenze für die Kabine. Selbst mit Tasche bleibt er unter den 8 kg, die viele Airlines setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=pekingese). Wegen seines sehr flachen Gesichts ist die Kabine meist die einzige Möglichkeit, denn viele Airlines nehmen kurznasige Rassen nicht im Frachtraum mit.
+Ein Pekingese passt meist unter die Gewichtsgrenze für die Kabine. Selbst mit Tasche bleibt er unter den 8 kg, die viele Airlines setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=pekingese). Wegen seines sehr flachen Gesichts ist die Kabine meist die einzige Möglichkeit, denn viele Airlines nehmen kurznasige Rassen nicht im Frachtraum mit.
 
 ### Pekingese und Brüsseler Griffon
 

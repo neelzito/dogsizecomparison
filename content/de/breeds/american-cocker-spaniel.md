@@ -2,7 +2,7 @@ Der American Cocker Spaniel (in den USA einfach Cocker Spaniel genannt) stammt v
 
 ### Was die Größe eines American Cockers im Alltag bedeutet
 
-Der AKC-Standard nennt als Idealgröße 38 cm für Rüden und 35,5 cm für Hündinnen, mit geringer Toleranz. Die meisten messen etwa 34,5–39,5 cm an der Schulter und reichen einem Erwachsenen damit bis knapp unter das Knie. Rüden wiegen etwa 11,5–13,5 kg, Hündinnen 9–11,5 kg. Er passt in Wohnung und Haus und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=american-cocker-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard nennt als Idealgröße 38 cm für Rüden und 35,5 cm für Hündinnen, mit geringer Toleranz. Die meisten messen etwa 34,5–39,5 cm an der Schulter und reichen einem Erwachsenen damit bis knapp unter das Knie. Rüden wiegen etwa 11,5–13,5 kg, Hündinnen 9–11,5 kg. Er passt in Wohnung und Haus und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=american-cocker-spaniel). Für die Flugzeugkabine ist er zu schwer.
 
 ### American und English Cocker
 

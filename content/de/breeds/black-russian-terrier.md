@@ -2,7 +2,7 @@ Der Schwarze Russische Terrier wurde in den 1940er- und 50er-Jahren von der sowj
 
 ### Was die Größe eines Schwarzen Russischen Terriers im Alltag bedeutet
 
-Der AKC-Standard verlangt 68,5–76 cm Schulterhöhe für Rüden und 66–73,5 cm für Hündinnen. Die Hunde wiegen etwa 36,5–59 kg, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels, und sein dichtes schwarzes Fell lässt ihn noch größer wirken. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=black-russian-terrier) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 68,5–76 cm Schulterhöhe für Rüden und 66–73,5 cm für Hündinnen. Die Hunde wiegen etwa 36,5–59 kg, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels, und sein dichtes schwarzes Fell lässt ihn noch größer wirken. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=black-russian-terrier) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Schwarzer Russischer Terrier, Komondor und Kuvasz
 

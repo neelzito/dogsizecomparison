@@ -2,7 +2,7 @@ Der English Setter ist eine der ältesten Jagdhunderassen. Schon im 14. Jahrhund
 
 ### Was die Größe eines English Setters im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 63,5 cm für Rüden und 61 cm für Hündinnen; die Werte auf dieser Seite umfassen etwa 63,5–68,5 cm und 29,5–36,5 kg für Rüden sowie 58,5–63,5 cm und 20,5–25 kg für Hündinnen. Einem Erwachsenen reicht ein English Setter etwa bis zur Mitte des Oberschenkels. Er ist elegant, sportlich und hochbeinig. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=english-setter).
+Der AKC-Standard verlangt etwa 63,5 cm für Rüden und 61 cm für Hündinnen; die Werte auf dieser Seite umfassen etwa 63,5–68,5 cm und 29,5–36,5 kg für Rüden sowie 58,5–63,5 cm und 20,5–25 kg für Hündinnen. Einem Erwachsenen reicht ein English Setter etwa bis zur Mitte des Oberschenkels. Er ist elegant, sportlich und hochbeinig. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=english-setter).
 
 ### English, Irish und Gordon Setter
 

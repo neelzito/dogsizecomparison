@@ -2,7 +2,7 @@ Der Bearded Collie ist ein Hütehund aus den schottischen Highlands und dem Gren
 
 ### Was die Größe eines Beardies im Alltag bedeutet
 
-Der AKC-Standard verlangt 53,5–56 cm Schulterhöhe für Rüden und 51–53,5 cm für Hündinnen. Beardies wiegen etwa 20,5–25 kg. Einem Erwachsenen reicht ein Beardie etwa bis zum Knie, und sein langes Fell lässt ihn größer wirken. Er braucht einen mittelgroßen bis großen Kofferraum, und der [Hundebox-Rechner](/calculators/crate-size/?breed=bearded-collie) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 53,5–56 cm Schulterhöhe für Rüden und 51–53,5 cm für Hündinnen. Beardies wiegen etwa 20,5–25 kg. Einem Erwachsenen reicht ein Beardie etwa bis zum Knie, und sein langes Fell lässt ihn größer wirken. Er braucht einen mittelgroßen bis großen Kofferraum, und der [Hundebox-Rechner](/calculators/crate-size/#breed=bearded-collie) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Beardie, Australian Shepherd und Bobtail
 

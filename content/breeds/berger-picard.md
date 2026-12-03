@@ -2,7 +2,7 @@ The Berger Picard (say "bare-ZHAY pee-CAR") is one of France's oldest herding do
 
 ### What a Picard's size means at home
 
-The AKC standard calls for 23.5–25.5 in (60–65 cm) at the shoulder for males and 21.5–23.5 in (55–60 cm) for females. Picards weigh about 22.5–32 kg (50–70 lb). A Picard reaches roughly an adult's mid-thigh. It's lean, athletic and a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=berger-picard).
+The AKC standard calls for 23.5–25.5 in (60–65 cm) at the shoulder for males and 21.5–23.5 in (55–60 cm) for females. Picards weigh about 22.5–32 kg (50–70 lb). A Picard reaches roughly an adult's mid-thigh. It's lean, athletic and a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=berger-picard).
 
 ### Picard vs Malinois and Dutch Shepherd
 

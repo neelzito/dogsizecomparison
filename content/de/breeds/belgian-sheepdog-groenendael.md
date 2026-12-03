@@ -6,7 +6,7 @@ Die FCI führt den Belgischen Schäferhund als eine Rasse mit vier Fellvarietät
 
 ### Was die Größe eines Groenendaels im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen. Groenendaels wiegen etwa 25–34 kg (Rüden) und 20,5–27 kg (Hündinnen). Einem Erwachsenen reicht ein Groenendael etwa bis zur Mitte des Oberschenkels, und sein langes Fell lässt ihn größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=belgian-sheepdog-groenendael).
+Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen. Groenendaels wiegen etwa 25–34 kg (Rüden) und 20,5–27 kg (Hündinnen). Einem Erwachsenen reicht ein Groenendael etwa bis zur Mitte des Oberschenkels, und sein langes Fell lässt ihn größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=belgian-sheepdog-groenendael).
 
 ### Wesen und Bewegung
 

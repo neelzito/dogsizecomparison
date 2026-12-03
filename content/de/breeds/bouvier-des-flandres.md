@@ -2,7 +2,7 @@ Der Bouvier des Flandres stammt aus Flandern, der Region zwischen Nordfrankreich
 
 ### Was die Größe eines Bouviers im Alltag bedeutet
 
-Der AKC-Standard verlangt 62–70 cm Schulterhöhe für Rüden und 59,5–67,5 cm für Hündinnen. Bouviers wiegen etwa 32–50 kg. Einem Erwachsenen reicht ein Bouvier etwa bis zur Mitte des Oberschenkels. Er ist kompakt, quadratisch und sehr kräftig, und sein zotteliges Fell lässt ihn noch größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bouvier-des-flandres).
+Der AKC-Standard verlangt 62–70 cm Schulterhöhe für Rüden und 59,5–67,5 cm für Hündinnen. Bouviers wiegen etwa 32–50 kg. Einem Erwachsenen reicht ein Bouvier etwa bis zur Mitte des Oberschenkels. Er ist kompakt, quadratisch und sehr kräftig, und sein zotteliges Fell lässt ihn noch größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bouvier-des-flandres).
 
 ### Bouvier und Beauceron
 

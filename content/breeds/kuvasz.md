@@ -2,7 +2,7 @@ The Kuvasz is a large white guardian breed from Hungary, used for centuries to p
 
 ### What a Kuvasz's size means at home
 
-The AKC standard calls for 28–30 in (71–76 cm) at the shoulder and about 100–115 lb (45.5–52 kg) for males, and 26–28 in (66–71 cm) and about 70–90 lb (32–41 kg) for females. A Kuvasz reaches roughly an adult's mid-thigh. It's tall, muscular and athletic. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/?breed=kuvasz) suggests a 54″ (137 cm) crate for an average male.
+The AKC standard calls for 28–30 in (71–76 cm) at the shoulder and about 100–115 lb (45.5–52 kg) for males, and 26–28 in (66–71 cm) and about 70–90 lb (32–41 kg) for females. A Kuvasz reaches roughly an adult's mid-thigh. It's tall, muscular and athletic. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=kuvasz) suggests a 54″ (137 cm) crate for an average male.
 
 ### Kuvasz vs Komondor, Great Pyrenees and Black Russian
 

@@ -2,7 +2,7 @@ The German Spitz is one of Europe's oldest dog types, kept for centuries as a fa
 
 ### What a Medium German Spitz's size means at home
 
-The FCI standard calls for 30–38 cm at the shoulder, with weight in proportion. Most weigh about 7–11.5 kg (15–25 lb). A Medium Spitz reaches just below an adult's knee. Its thick, stand-off coat makes it look round and fluffy. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=german-spitz-mittel). Most are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+The FCI standard calls for 30–38 cm at the shoulder, with weight in proportion. Most weigh about 7–11.5 kg (15–25 lb). A Medium Spitz reaches just below an adult's knee. Its thick, stand-off coat makes it look round and fluffy. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=german-spitz-mittel). Most are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
 
 ### German Spitz sizes and relatives
 

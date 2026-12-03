@@ -2,7 +2,7 @@ Der Irish Glen of Imaal Terrier stammt aus dem abgelegenen Glen of Imaal im Coun
 
 ### Was die Größe eines Glens im Alltag bedeutet
 
-Der AKC-Standard verlangt 32–35,5 cm Schulterhöhe und etwa 16 kg für Rüden, Hündinnen sind etwas leichter. Einem Erwachsenen reicht ein Glen bis knapp unter das Knie, für seine Größe ist er aber sehr schwer, was ihn auf dieser Website in die mittlere Größenklasse stellt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=glen-of-imaal-terrier). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 32–35,5 cm Schulterhöhe und etwa 16 kg für Rüden, Hündinnen sind etwas leichter. Einem Erwachsenen reicht ein Glen bis knapp unter das Knie, für seine Größe ist er aber sehr schwer, was ihn auf dieser Website in die mittlere Größenklasse stellt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=glen-of-imaal-terrier). Für die Flugzeugkabine ist er zu schwer.
 
 ### Glen und Staffordshire Bullterrier
 

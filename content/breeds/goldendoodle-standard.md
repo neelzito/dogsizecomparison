@@ -8,11 +8,11 @@ The size depends mostly on the Poodle parent:
 - **Medium:** about 43–53 cm
 - **Miniature:** about 33–43 cm
 
-Breeders also use terms like "petite" or "toy" for very small ones, but these aren't standardised. This page shows the Standard Goldendoodle, which reaches roughly mid-thigh on an adult. It is close to a [Golden Retriever](/compare/golden-retriever-vs-goldendoodle-standard/) in size and a little taller than a [Labradoodle](/compare/goldendoodle-standard-vs-labradoodle-standard/) on average. The [puppy weight calculator](/calculators/puppy-weight/?breed=goldendoodle-standard) gives a rough estimate, but ask the breeder about both parents' size too.
+Breeders also use terms like "petite" or "toy" for very small ones, but these aren't standardised. This page shows the Standard Goldendoodle, which reaches roughly mid-thigh on an adult. It is close to a [Golden Retriever](/compare/golden-retriever-vs-goldendoodle-standard/) in size and a little taller than a [Labradoodle](/compare/goldendoodle-standard-vs-labradoodle-standard/) on average. The [puppy weight calculator](/calculators/puppy-weight/#breed=goldendoodle-standard) gives a rough estimate, but ask the breeder about both parents' size too.
 
 ### What a Goldendoodle's size means at home
 
-A Standard Goldendoodle is a large, bouncy dog. It needs a big boot, a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=goldendoodle-standard)) and plenty of daily exercise. Goldendoodles are friendly with almost everyone and don't make good guard dogs. They are too heavy for an airline cabin.
+A Standard Goldendoodle is a large, bouncy dog. It needs a big boot, a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=goldendoodle-standard)) and plenty of daily exercise. Goldendoodles are friendly with almost everyone and don't make good guard dogs. They are too heavy for an airline cabin.
 
 ### F1, F1B and multigen
 

@@ -2,7 +2,7 @@ The English Setter is one of the oldest gundog breeds. Setting spaniels were use
 
 ### What an English Setter's size means at home
 
-The AKC standard calls for about 25 in (63.5 cm) for males and 24 in (61 cm) for females, and the figures on this page cover about 63.5–68.5 cm and 29.5–36.5 kg (65–80 lb) for males, and 58.5–63.5 cm and 20.5–25 kg (45–55 lb) for females. An English Setter reaches roughly an adult's mid-thigh. It's elegant, athletic and long-legged. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=english-setter).
+The AKC standard calls for about 25 in (63.5 cm) for males and 24 in (61 cm) for females, and the figures on this page cover about 63.5–68.5 cm and 29.5–36.5 kg (65–80 lb) for males, and 58.5–63.5 cm and 20.5–25 kg (45–55 lb) for females. An English Setter reaches roughly an adult's mid-thigh. It's elegant, athletic and long-legged. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=english-setter).
 
 ### English vs Irish and Gordon Setter
 

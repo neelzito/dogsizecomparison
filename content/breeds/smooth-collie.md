@@ -2,7 +2,7 @@ The Smooth Collie is the short-coated version of the Collie, developed from the 
 
 ### What a Smooth Collie's size means at home
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder and 60–75 lb (27–34 kg) for males, and 22–24 in (56–61 cm) and 50–65 lb (22.5–29.5 kg) for females. A Smooth Collie reaches roughly an adult's mid-thigh. The UK and FCI standards are a little smaller. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=smooth-collie).
+The AKC standard calls for 24–26 in (61–66 cm) at the shoulder and 60–75 lb (27–34 kg) for males, and 22–24 in (56–61 cm) and 50–65 lb (22.5–29.5 kg) for females. A Smooth Collie reaches roughly an adult's mid-thigh. The UK and FCI standards are a little smaller. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=smooth-collie).
 
 ### Smooth vs Rough Collie
 

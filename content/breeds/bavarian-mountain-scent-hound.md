@@ -2,7 +2,7 @@ The Bavarian Mountain Scent Hound (*Bayerischer Gebirgsschweisshund*) was develo
 
 ### What a Bavarian's size means at home
 
-The FCI standard calls for 47–52 cm at the shoulder for males and 44–48 cm for females, and Bavarians weigh about 17–30 kg (37–66 lb). A Bavarian reaches roughly an adult's knee. It's lean, light and agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bavarian-mountain-scent-hound).
+The FCI standard calls for 47–52 cm at the shoulder for males and 44–48 cm for females, and Bavarians weigh about 17–30 kg (37–66 lb). A Bavarian reaches roughly an adult's knee. It's lean, light and agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bavarian-mountain-scent-hound).
 
 ### Bavarian vs Basset, GBGV and Elkhound
 

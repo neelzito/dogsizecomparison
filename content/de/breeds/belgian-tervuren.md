@@ -6,7 +6,7 @@ Die FCI führt den Belgischen Schäferhund als eine Rasse mit vier Fellvarietät
 
 ### Was die Größe eines Tervueren im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen. Tervueren wiegen etwa 25–34 kg (Rüden) und 20,5–27 kg (Hündinnen). Einem Erwachsenen reicht ein Tervueren etwa bis zur Mitte des Oberschenkels. Er ist elegant, quadratisch und sportlich, und sein Fell lässt ihn größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=belgian-tervuren).
+Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen. Tervueren wiegen etwa 25–34 kg (Rüden) und 20,5–27 kg (Hündinnen). Einem Erwachsenen reicht ein Tervueren etwa bis zur Mitte des Oberschenkels. Er ist elegant, quadratisch und sportlich, und sein Fell lässt ihn größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=belgian-tervuren).
 
 ### Wesen und Bewegung
 

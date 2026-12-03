@@ -8,11 +8,11 @@ Size depends mainly on the Poodle parent. Labradoodles are usually described as:
 - **Medium:** about 43–51 cm
 - **Miniature:** about 35–43 cm
 
-This page shows the Standard Labradoodle, which reaches about knee height on an adult. It is a little shorter and lighter than a [Labrador](/compare/labrador-retriever-vs-labradoodle-standard/) on average, and very close to a [Standard Poodle](/compare/standard-poodle-vs-labradoodle-standard/). Puppies from the same litter can vary a lot, so ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=labradoodle-standard) as a rough guide.
+This page shows the Standard Labradoodle, which reaches about knee height on an adult. It is a little shorter and lighter than a [Labrador](/compare/labrador-retriever-vs-labradoodle-standard/) on average, and very close to a [Standard Poodle](/compare/standard-poodle-vs-labradoodle-standard/). Puppies from the same litter can vary a lot, so ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=labradoodle-standard) as a rough guide.
 
 ### What a Labradoodle's size means at home
 
-A Standard Labradoodle is a medium-sized, active dog that needs an estate car or SUV boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=labradoodle-standard). It needs daily exercise and is far too heavy for an airline cabin.
+A Standard Labradoodle is a medium-sized, active dog that needs an estate car or SUV boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=labradoodle-standard). It needs daily exercise and is far too heavy for an airline cabin.
 
 ### Coat: low-shedding isn't guaranteed
 

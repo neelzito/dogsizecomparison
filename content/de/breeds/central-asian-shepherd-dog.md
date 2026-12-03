@@ -2,7 +2,7 @@ Der Zentralasiatische Owtscharka ist ein uralter Herdenschutzhund aus den Steppe
 
 ### Was die Größe eines Zentralasiatischen Owtscharkas im Alltag bedeutet
 
-Der AKC nennt Mindestgrößen von etwa 70 cm für Rüden und 65 cm für Hündinnen, und viele Hunde sind größer. Rüden wiegen typischerweise etwa 50–79 kg, Hündinnen 40–65 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=central-asian-shepherd-dog)) und ein großes, sicheres Grundstück.
+Der AKC nennt Mindestgrößen von etwa 70 cm für Rüden und 65 cm für Hündinnen, und viele Hunde sind größer. Rüden wiegen typischerweise etwa 50–79 kg, Hündinnen 40–65 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=central-asian-shepherd-dog)) und ein großes, sicheres Grundstück.
 
 ### Zentralasiate, Bernhardiner und Mastino Napoletano
 

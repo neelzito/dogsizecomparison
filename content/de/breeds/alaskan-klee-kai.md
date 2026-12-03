@@ -8,11 +8,11 @@ Den Klee Kai gibt es in drei Größen, gemessen an der Schulter:
 - **Miniature:** über 33 bis 38 cm
 - **Standard:** über 38 bis 44,5 cm
 
-Das Gewicht reicht von etwa 2,7 bis 11,5 kg. Ein typischer Klee Kai reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/?breed=alaskan-klee-kai) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 76 cm Länge (30 Zoll); ein Toy braucht womöglich eine kleinere.
+Das Gewicht reicht von etwa 2,7 bis 11,5 kg. Ein typischer Klee Kai reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=alaskan-klee-kai) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 76 cm Länge (30 Zoll); ein Toy braucht womöglich eine kleinere.
 
 ### Darf ein Klee Kai in die Flugzeugkabine?
 
-Toy und kleine Miniature Klee Kai oft schon, sie bleiben unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Standard-Klee-Kai meist nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=alaskan-klee-kai).
+Toy und kleine Miniature Klee Kai oft schon, sie bleiben unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Standard-Klee-Kai meist nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=alaskan-klee-kai).
 
 ### Klee Kai und Siberian Husky
 

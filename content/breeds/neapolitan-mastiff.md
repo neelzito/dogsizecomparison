@@ -2,7 +2,7 @@ The Neapolitan Mastiff (*Mastino Napoletano*) descends from the massive molosser
 
 ### What a Neo's size means at home
 
-The AKC standard calls for 26–31 in (66–78.5 cm) at the shoulder and about 150 lb (68 kg) for males, and 24–29 in (61–73.5 cm) and about 110 lb (50 kg) for females. Many are heavier. A Neo reaches roughly an adult's mid-thigh. With its massive head, heavy bone and folds of loose skin, it looks even bigger than it is. It needs a large vehicle, a ramp, and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=neapolitan-mastiff). Expect a lot of drool.
+The AKC standard calls for 26–31 in (66–78.5 cm) at the shoulder and about 150 lb (68 kg) for males, and 24–29 in (61–73.5 cm) and about 110 lb (50 kg) for females. Many are heavier. A Neo reaches roughly an adult's mid-thigh. With its massive head, heavy bone and folds of loose skin, it looks even bigger than it is. It needs a large vehicle, a ramp, and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=neapolitan-mastiff). Expect a lot of drool.
 
 ### Neo vs Newfoundland and other giants
 

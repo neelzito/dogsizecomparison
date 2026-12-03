@@ -2,7 +2,7 @@ Der Pyrenäen-Mastiff (*Mastín del Pirineo*) ist ein riesiger Herdenschutzhund 
 
 ### Was die Größe eines Pyrenäen-Mastiffs im Alltag bedeutet
 
-Der Rassestandard nennt Mindestgrößen von etwa 77 cm für Rüden und 72 cm für Hündinnen. Die meisten wiegen etwa 54,5–86 kg. Einem Erwachsenen reicht ein Pyrenäen-Mastiff etwa bis zur Hüfte, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=pyrenean-mastiff)) und ein großes, sicheres Grundstück.
+Der Rassestandard nennt Mindestgrößen von etwa 77 cm für Rüden und 72 cm für Hündinnen. Die meisten wiegen etwa 54,5–86 kg. Einem Erwachsenen reicht ein Pyrenäen-Mastiff etwa bis zur Hüfte, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=pyrenean-mastiff)) und ein großes, sicheres Grundstück.
 
 ### Pyrenäen-Mastiff, Deutsche Dogge und Spanischer Mastiff
 

@@ -2,7 +2,7 @@ Der Spanische Wasserhund (*Perro de Agua Español*) ist ein vielseitiger Arbeits
 
 ### Was die Größe eines Spanischen Wasserhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 44,5–50 cm Schulterhöhe und 18–22 kg für Rüden sowie 40–45,5 cm und 14–18 kg für Hündinnen. Einem Erwachsenen reicht ein Spanischer Wasserhund etwa bis zum Knie. Er ist sportlich, rustikal und robust, etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=spanish-water-dog). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 44,5–50 cm Schulterhöhe und 18–22 kg für Rüden sowie 40–45,5 cm und 14–18 kg für Hündinnen. Einem Erwachsenen reicht ein Spanischer Wasserhund etwa bis zum Knie. Er ist sportlich, rustikal und robust, etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=spanish-water-dog). Für die Flugzeugkabine ist er zu schwer.
 
 ### Spanischer Wasserhund, Portugiesischer Wasserhund und PON
 

@@ -2,7 +2,7 @@ Der Grand Basset Griffon Vendéen (GBGV) ist ein französischer Laufhund aus der
 
 ### Was die Größe eines GBGV im Alltag bedeutet
 
-Der AKC-Standard verlangt 39,5–45,5 cm Schulterhöhe, und GBGVs wiegen etwa 18–20,5 kg. Einem Erwachsenen reicht ein GBGV bis knapp unter das Knie. Er ist länger als hoch und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=grand-basset-griffon-vendeen). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 39,5–45,5 cm Schulterhöhe, und GBGVs wiegen etwa 18–20,5 kg. Einem Erwachsenen reicht ein GBGV bis knapp unter das Knie. Er ist länger als hoch und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=grand-basset-griffon-vendeen). Für die Flugzeugkabine ist er zu schwer.
 
 ### GBGV, PBGV und Bayerischer Gebirgsschweißhund
 

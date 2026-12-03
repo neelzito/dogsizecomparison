@@ -6,7 +6,7 @@ Das Markenzeichen der Rasse ist der Ridge: ein Haarstreifen entlang des Rückens
 
 ### Was die Größe eines Ridgebacks im Alltag bedeutet
 
-Der AKC-Standard nennt einen Größenbereich und ein Idealgewicht: Rüden messen etwa 64–69 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und sollten etwa 38,5 kg wiegen. Hündinnen messen etwa 61–66 cm und wiegen etwa 32 kg. Ridgebacks sind muskulös und sportlich. Sie brauchen einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=rhodesian-ridgeback).
+Der AKC-Standard nennt einen Größenbereich und ein Idealgewicht: Rüden messen etwa 64–69 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und sollten etwa 38,5 kg wiegen. Hündinnen messen etwa 61–66 cm und wiegen etwa 32 kg. Ridgebacks sind muskulös und sportlich. Sie brauchen einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=rhodesian-ridgeback).
 
 ### Ridgeback und Magyar Vizsla
 

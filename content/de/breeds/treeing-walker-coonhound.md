@@ -2,7 +2,7 @@ Der Treeing Walker Coonhound stammt von den Walker-Foxhounds ab, die John W. Wal
 
 ### Was die Größe eines Treeing Walkers im Alltag bedeutet
 
-Der AKC-Standard verlangt 56–68,5 cm Schulterhöhe für Rüden und 51–63,5 cm für Hündinnen. Treeing Walker wiegen typischerweise etwa 22,5–32 kg. Einem Erwachsenen reicht ein Treeing Walker etwa bis zur Mitte des Oberschenkels. Er ist schlank und schnell. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=treeing-walker-coonhound).
+Der AKC-Standard verlangt 56–68,5 cm Schulterhöhe für Rüden und 51–63,5 cm für Hündinnen. Treeing Walker wiegen typischerweise etwa 22,5–32 kg. Einem Erwachsenen reicht ein Treeing Walker etwa bis zur Mitte des Oberschenkels. Er ist schlank und schnell. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=treeing-walker-coonhound).
 
 ### Treeing Walker, Bluetick und Redbone
 

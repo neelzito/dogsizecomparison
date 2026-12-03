@@ -2,7 +2,7 @@ Der Dalmatiner ist nach Dalmatien benannt, der Küstenregion im heutigen Kroatie
 
 ### Was die Größe eines Dalmatiners im Alltag bedeutet
 
-Ein Dalmatiner misst etwa 48–61 cm an der Schulter, reicht einem Erwachsenen also bis zum Knie oder etwas darüber, und wiegt etwa 20–32 kg. Er ist muskulös, sportlich und auf Ausdauer gebaut. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=dalmatian)) und viel Bewegung. Für die Flugzeugkabine sind Dalmatiner zu schwer.
+Ein Dalmatiner misst etwa 48–61 cm an der Schulter, reicht einem Erwachsenen also bis zum Knie oder etwas darüber, und wiegt etwa 20–32 kg. Er ist muskulös, sportlich und auf Ausdauer gebaut. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dalmatian)) und viel Bewegung. Für die Flugzeugkabine sind Dalmatiner zu schwer.
 
 ### Dalmatiner und Labrador
 

@@ -2,7 +2,7 @@ Der Große Münsterländer stammt aus dem Münsterland im Nordwesten Deutschland
 
 ### Was die Größe eines Großen Münsterländers im Alltag bedeutet
 
-Der FCI-Standard verlangt 60–65 cm Schulterhöhe für Rüden und 58–63 cm für Hündinnen, und Große Münsterländer wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=large-munsterlander).
+Der FCI-Standard verlangt 60–65 cm Schulterhöhe für Rüden und 58–63 cm für Hündinnen, und Große Münsterländer wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=large-munsterlander).
 
 ### Großer Münsterländer, Deutsch Drahthaar und Pointer
 

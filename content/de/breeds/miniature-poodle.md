@@ -2,11 +2,11 @@ Der Kleinpudel ist in den USA und Großbritannien die mittlere Größe der Pudel
 
 ### Was die Größe eines Kleinpudels im Alltag bedeutet
 
-Der AKC definiert den Miniature Poodle mit über 25,5 bis 38 cm Schulterhöhe. Die meisten wiegen etwa 4,5–7 kg, und mit etwa 32 cm reicht ein typischer einem Erwachsenen bis zur Mitte des Schienbeins. Er passt gut in Wohnungen und Kleinwagen und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=miniature-poodle).
+Der AKC definiert den Miniature Poodle mit über 25,5 bis 38 cm Schulterhöhe. Die meisten wiegen etwa 4,5–7 kg, und mit etwa 32 cm reicht ein typischer einem Erwachsenen bis zur Mitte des Schienbeins. Er passt gut in Wohnungen und Kleinwagen und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=miniature-poodle).
 
 ### Darf ein Kleinpudel in die Flugzeugkabine?
 
-Oft schon. Die meisten Kleinpudel bleiben mit leichter Tasche unter der 8-kg-Grenze vieler Airlines, größere Hunde womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=miniature-poodle).
+Oft schon. Die meisten Kleinpudel bleiben mit leichter Tasche unter der 8-kg-Grenze vieler Airlines, größere Hunde womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=miniature-poodle).
 
 ### Drei (oder vier) Pudelgrößen
 

@@ -2,7 +2,7 @@ The Shetland Sheepdog, or "Sheltie", comes from the Shetland Islands north of ma
 
 ### What a Sheltie's size means at home
 
-The AKC standard calls for 13–16 in (33–40.5 cm) at the shoulder, around just below an adult's knee. Most weigh about 7–11.5 kg (15–25 lb). Its thick coat makes it look bigger than it is. It suits flats and houses and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=shetland-sheepdog). Most Shelties are too heavy for the cabin once you add a carrier.
+The AKC standard calls for 13–16 in (33–40.5 cm) at the shoulder, around just below an adult's knee. Most weigh about 7–11.5 kg (15–25 lb). Its thick coat makes it look bigger than it is. It suits flats and houses and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=shetland-sheepdog). Most Shelties are too heavy for the cabin once you add a carrier.
 
 ### Sheltie vs Rough Collie
 

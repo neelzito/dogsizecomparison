@@ -2,7 +2,7 @@ Der Berner Sennenhund ist ein Bauernhund aus dem Kanton Bern in der Schweiz. Bau
 
 ### Was die Größe eines Berners im Alltag bedeutet
 
-Ein Berner Rüde misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 36–52 kg. Hündinnen messen etwa 59–66 cm und wiegen 32–43 kg. Sein dichtes Fell lässt ihn noch größer wirken. Er braucht viel Platz, einen Kombi oder Transporter, und der [Hundebox-Rechner](/calculators/crate-size/?breed=bernese-mountain-dog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Hitze macht einem Berner viel mehr zu schaffen als Kälte: Er liebt Schnee, braucht an heißen Tagen aber Schatten und Ruhe.
+Ein Berner Rüde misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 36–52 kg. Hündinnen messen etwa 59–66 cm und wiegen 32–43 kg. Sein dichtes Fell lässt ihn noch größer wirken. Er braucht viel Platz, einen Kombi oder Transporter, und der [Hundebox-Rechner](/calculators/crate-size/#breed=bernese-mountain-dog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Hitze macht einem Berner viel mehr zu schaffen als Kälte: Er liebt Schnee, braucht an heißen Tagen aber Schatten und Ruhe.
 
 ### Berner, Großer Schweizer, Bernhardiner und Bernedoodle
 

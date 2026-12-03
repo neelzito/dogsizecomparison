@@ -6,7 +6,7 @@ The relationship between the Anatolian Shepherd and the [Kangal Shepherd Dog](/c
 
 ### What an Anatolian's size means at home
 
-The AKC standard sets minimum heights of 29 in (73.5 cm) for males and 27 in (68.5 cm) for females, with weights of about 50–68 kg (110–150 lb) for males and 36.5–54.5 kg (80–120 lb) for females. An Anatolian reaches roughly an adult's mid-thigh. It's tall, powerful and athletic, heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/?breed=anatolian-shepherd-dog)) and a large, securely fenced property.
+The AKC standard sets minimum heights of 29 in (73.5 cm) for males and 27 in (68.5 cm) for females, with weights of about 50–68 kg (110–150 lb) for males and 36.5–54.5 kg (80–120 lb) for females. An Anatolian reaches roughly an adult's mid-thigh. It's tall, powerful and athletic, heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=anatolian-shepherd-dog)) and a large, securely fenced property.
 
 ### Anatolian vs Great Pyrenees
 

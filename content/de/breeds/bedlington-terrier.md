@@ -2,7 +2,7 @@ Der Bedlington Terrier stammt aus der Bergbaustadt Bedlington in Northumberland 
 
 ### Was die Größe eines Bedlingtons im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 42 cm Schulterhöhe für Rüden und 39,5 cm für Hündinnen bei etwa 7,5–10,5 kg. Einem Erwachsenen reicht ein Bedlington bis knapp unter das Knie. Er ist schlank, anmutig und hochbeinig, mit gewölbtem Rücken. Wegen seiner Beinlänge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=bedlington-terrier) für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist er zu schwer.
+Der AKC-Standard verlangt etwa 42 cm Schulterhöhe für Rüden und 39,5 cm für Hündinnen bei etwa 7,5–10,5 kg. Einem Erwachsenen reicht ein Bedlington bis knapp unter das Knie. Er ist schlank, anmutig und hochbeinig, mit gewölbtem Rücken. Wegen seiner Beinlänge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=bedlington-terrier) für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist er zu schwer.
 
 ### Bedlington, Welsh Terrier und Whippet
 

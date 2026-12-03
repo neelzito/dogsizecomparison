@@ -2,7 +2,7 @@ Der Landseer ist ein großer schwarz-weißer Wasserhund, benannt nach dem englis
 
 ### Was die Größe eines Landseers im Alltag bedeutet
 
-Der FCI-Standard verlangt 72–80 cm Schulterhöhe für Rüden und 67–72 cm für Hündinnen, bei etwa 50–70 kg für Rüden und 45–60 kg für Hündinnen. Einem Erwachsenen reicht ein Landseer etwa bis zur Hüfte, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=landseer-european)) und viel Platz.
+Der FCI-Standard verlangt 72–80 cm Schulterhöhe für Rüden und 67–72 cm für Hündinnen, bei etwa 50–70 kg für Rüden und 45–60 kg für Hündinnen. Einem Erwachsenen reicht ein Landseer etwa bis zur Hüfte, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=landseer-european)) und viel Platz.
 
 ### Landseer, Leonberger und Neufundländer
 

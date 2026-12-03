@@ -8,7 +8,7 @@ The AKC recognises three sizes, measured at the shoulder:
 - **Miniature:** over 12 in up to 15 in (30.5–38 cm)
 - **Standard:** over 15 in up to 19 in (38–48.5 cm)
 
-This page shows the Standard size, which weighs about 11.5–16 kg (25–35 lb) and reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/?breed=american-eskimo-dog) suggests a 36″ (91 cm) crate for an average Standard Eskie. Toys and Miniatures need smaller crates, and many Toys fit an airline cabin carrier.
+This page shows the Standard size, which weighs about 11.5–16 kg (25–35 lb) and reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=american-eskimo-dog) suggests a 36″ (91 cm) crate for an average Standard Eskie. Toys and Miniatures need smaller crates, and many Toys fit an airline cabin carrier.
 
 ### Eskie vs Finnish Spitz and German Spitz
 

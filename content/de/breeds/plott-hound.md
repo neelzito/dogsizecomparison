@@ -2,7 +2,7 @@ Der Plott Hound ist nach Johannes Plott benannt, einem deutschen Auswanderer, de
 
 ### Was die Größe eines Plotts im Alltag bedeutet
 
-Der AKC-Standard verlangt 51–63,5 cm Schulterhöhe und 22,5–27 kg für Rüden sowie 51–58,5 cm und 18–25 kg für Hündinnen. Einem Erwachsenen reicht ein Plott etwa bis zum Knie. Der [Hundebox-Rechner](/calculators/crate-size/?breed=plott-hound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Der AKC-Standard verlangt 51–63,5 cm Schulterhöhe und 22,5–27 kg für Rüden sowie 51–58,5 cm und 18–25 kg für Hündinnen. Einem Erwachsenen reicht ein Plott etwa bis zum Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=plott-hound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Plott, Pharaonenhund und Thai Ridgeback
 

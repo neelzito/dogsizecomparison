@@ -2,7 +2,7 @@ The Mudi (say "MOO-dee") is a Hungarian herding dog, one of three Hungarian herd
 
 ### What a Mudi's size means at home
 
-The AKC standard calls for 15–18.5 in (38–47 cm) at the shoulder, and Mudik weigh about 8–13 kg (18–29 lb). A Mudi reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=mudi). It's too heavy for an airline cabin.
+The AKC standard calls for 15–18.5 in (38–47 cm) at the shoulder, and Mudik weigh about 8–13 kg (18–29 lb). A Mudi reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=mudi). It's too heavy for an airline cabin.
 
 ### Mudi vs Pumi, Pyrenean Shepherd and Sheltie
 

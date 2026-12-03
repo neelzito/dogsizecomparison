@@ -2,7 +2,7 @@ Der Amerikanische Akita stammt von japanischen Akitas ab, die nach dem Zweiten W
 
 ### Was die Größe eines Amerikanischen Akitas im Alltag bedeutet
 
-Der AKC-Standard verlangt 66–71 cm Schulterhöhe für Rüden und 61–66 cm für Hündinnen. Typisch sind etwa 45,5–59 kg für Rüden und 32–45,5 kg für Hündinnen. Einem Erwachsenen reicht ein Amerikanischer Akita etwa bis zur Mitte des Oberschenkels. Er ist massig und breitbrüstig, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, und wegen Größe und Masse empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=akita-american) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 66–71 cm Schulterhöhe für Rüden und 61–66 cm für Hündinnen. Typisch sind etwa 45,5–59 kg für Rüden und 32–45,5 kg für Hündinnen. Einem Erwachsenen reicht ein Amerikanischer Akita etwa bis zur Mitte des Oberschenkels. Er ist massig und breitbrüstig, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, und wegen Größe und Masse empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=akita-american) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Amerikanischer und Japanischer Akita
 

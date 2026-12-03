@@ -2,7 +2,7 @@ The Spinone Italiano is an ancient Italian pointing breed, probably from the Pie
 
 ### What a Spinone's size means at home
 
-The AKC standard calls for 23–27 in (58.5–68.5 cm) at the shoulder for males and 22–25 in (56–63.5 cm) for females. Males weigh about 34–39 kg (75–86 lb), females about 28–32 kg (62–71 lb). A Spinone reaches roughly an adult's mid-thigh. It's square, muscular and solid. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=spinone-italiano).
+The AKC standard calls for 23–27 in (58.5–68.5 cm) at the shoulder for males and 22–25 in (56–63.5 cm) for females. Males weigh about 34–39 kg (75–86 lb), females about 28–32 kg (62–71 lb). A Spinone reaches roughly an adult's mid-thigh. It's square, muscular and solid. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=spinone-italiano).
 
 ### Spinone vs Bracco and Weimaraner
 

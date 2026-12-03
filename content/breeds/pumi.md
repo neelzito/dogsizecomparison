@@ -2,7 +2,7 @@ The Pumi is a Hungarian herding dog, developed in the 17th and 18th centuries by
 
 ### What a Pumi's size means at home
 
-The AKC standard calls for 16–18.5 in (40.5–47 cm) at the shoulder for males and 15–17.5 in (38–44.5 cm) for females, with weights of about 12–13 kg (27–29 lb) for males and 10–11 kg for females. A Pumi reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=pumi). It's too heavy for an airline cabin.
+The AKC standard calls for 16–18.5 in (40.5–47 cm) at the shoulder for males and 15–17.5 in (38–44.5 cm) for females, with weights of about 12–13 kg (27–29 lb) for males and 10–11 kg for females. A Pumi reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=pumi). It's too heavy for an airline cabin.
 
 ### Pumi vs Mudi, Puli and Icelandic Sheepdog
 

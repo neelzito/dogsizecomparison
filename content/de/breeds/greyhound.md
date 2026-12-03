@@ -2,7 +2,7 @@ Der Greyhound ist einer der ältesten Hundetypen. Greyhound-ähnliche Windhunde 
 
 ### Was die Größe eines Greyhounds im Alltag bedeutet
 
-Ein Greyhound-Rüde misst etwa 71–76 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–32 kg. Hündinnen messen etwa 69–71 cm und wiegen 27–30 kg. Renn-Greyhounds sind oft etwas kleiner als Ausstellungs-Greyhounds. Er ist groß und hochbeinig, aber schlank, und faltet sich auf dem Sofa überraschend klein zusammen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=greyhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Ein Greyhound-Rüde misst etwa 71–76 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–32 kg. Hündinnen messen etwa 69–71 cm und wiegen 27–30 kg. Renn-Greyhounds sind oft etwas kleiner als Ausstellungs-Greyhounds. Er ist groß und hochbeinig, aber schlank, und faltet sich auf dem Sofa überraschend klein zusammen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=greyhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Greyhound und Whippet
 

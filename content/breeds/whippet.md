@@ -2,7 +2,7 @@ The Whippet was developed in the north of England in the 19th century, mainly by
 
 ### What a Whippet's size means at home
 
-A male Whippet stands about 48–56 cm at the shoulder, roughly an adult's knee, and both sexes weigh about 11–18 kg (25–40 lb). It is lean and long-legged, so it looks bigger than its weight suggests, and it curls up surprisingly small. The [crate size calculator](/calculators/crate-size/?breed=whippet) suggests a 42″ (107 cm) crate because of its long legs and height. A Whippet is too heavy for an airline cabin.
+A male Whippet stands about 48–56 cm at the shoulder, roughly an adult's knee, and both sexes weigh about 11–18 kg (25–40 lb). It is lean and long-legged, so it looks bigger than its weight suggests, and it curls up surprisingly small. The [crate size calculator](/calculators/crate-size/#breed=whippet) suggests a 42″ (107 cm) crate because of its long legs and height. A Whippet is too heavy for an airline cabin.
 
 ### Whippet vs Greyhound and Italian Greyhound
 

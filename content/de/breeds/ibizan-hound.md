@@ -2,7 +2,7 @@ Der Podenco Ibicenco stammt von den Balearen, vor allem von Ibiza, wo er seit Ja
 
 ### Was die Größe eines Podenco Ibicenco im Alltag bedeutet
 
-Der AKC-Standard verlangt 59,5–70 cm Schulterhöhe und etwa 22,5 kg für Rüden sowie 57–66 cm und etwa 20,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist groß und für seine Größe sehr leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=ibizan-hound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 59,5–70 cm Schulterhöhe und etwa 22,5 kg für Rüden sowie 57–66 cm und etwa 20,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist groß und für seine Größe sehr leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=ibizan-hound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Podenco Ibicenco, Pharaonenhund, Podenco Canario und Saluki
 

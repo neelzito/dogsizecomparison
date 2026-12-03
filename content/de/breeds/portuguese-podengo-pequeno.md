@@ -2,11 +2,11 @@ Der kleine Podengo Português (Pequeno) ist der kleinste der portugiesischen Kan
 
 ### Was die Größe eines Pequeno im Alltag bedeutet
 
-Der AKC-Standard verlangt 20,5–30,5 cm Schulterhöhe und etwa 4–6 kg. Einem Erwachsenen reicht ein Pequeno etwa bis zur Mitte des Schienbeins. Er ist etwas länger als hoch, robust und wendig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=portuguese-podengo-pequeno).
+Der AKC-Standard verlangt 20,5–30,5 cm Schulterhöhe und etwa 4–6 kg. Einem Erwachsenen reicht ein Pequeno etwa bis zur Mitte des Schienbeins. Er ist etwas länger als hoch, robust und wendig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=portuguese-podengo-pequeno).
 
 ### Fliegen mit einem Pequeno
 
-Ein Pequeno hat eine gute Größe für Reisen in der Kabine und bleibt selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=portuguese-podengo-pequeno).
+Ein Pequeno hat eine gute Größe für Reisen in der Kabine und bleibt selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=portuguese-podengo-pequeno).
 
 ### Pequeno, Chihuahua, Zwergdackel und Lundehund
 

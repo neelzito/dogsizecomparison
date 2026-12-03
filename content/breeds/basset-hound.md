@@ -2,7 +2,7 @@ The Basset Hound comes from France, where the word *bas* means "low". Short-legg
 
 ### What a Basset's size means at home
 
-The AKC standard says a Basset should not be over 14 in (35.5 cm) at the shoulder. Most stand about 28–38 cm, just below an adult's knee, but they're very heavy for their height: about 18–29.5 kg (40–65 lb). That's more than a Border Collie, which stands almost 20 cm taller. Bassets are long, deep-chested and heavy-boned, so the [crate size calculator](/calculators/crate-size/?breed=basset-hound) suggests a 42″ (107 cm) crate because of their length. Lifting a Basset into a car takes effort, so a ramp helps, and it's too heavy for an airline cabin.
+The AKC standard says a Basset should not be over 14 in (35.5 cm) at the shoulder. Most stand about 28–38 cm, just below an adult's knee, but they're very heavy for their height: about 18–29.5 kg (40–65 lb). That's more than a Border Collie, which stands almost 20 cm taller. Bassets are long, deep-chested and heavy-boned, so the [crate size calculator](/calculators/crate-size/#breed=basset-hound) suggests a 42″ (107 cm) crate because of their length. Lifting a Basset into a car takes effort, so a ramp helps, and it's too heavy for an airline cabin.
 
 ### Basset vs Beagle
 

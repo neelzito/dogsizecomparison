@@ -2,7 +2,7 @@ Der Basset Hound stammt aus Frankreich, wo *bas* „niedrig“ bedeutet. Kurzbei
 
 ### Was die Größe eines Bassets im Alltag bedeutet
 
-Laut AKC-Standard sollte ein Basset nicht höher als 35,5 cm an der Schulter sein. Die meisten messen etwa 28–38 cm und reichen einem Erwachsenen bis knapp unter das Knie, sind für ihre Größe aber sehr schwer: etwa 18–29,5 kg. Das ist mehr als ein Border Collie, der fast 20 cm größer ist. Bassets sind lang, tiefbrüstig und schwer in den Knochen, deshalb empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=basset-hound) wegen ihrer Länge eine Box von etwa 107 cm (42 Zoll). Einen Basset ins Auto zu heben ist anstrengend, eine Rampe hilft, und für die Flugzeugkabine ist er zu schwer.
+Laut AKC-Standard sollte ein Basset nicht höher als 35,5 cm an der Schulter sein. Die meisten messen etwa 28–38 cm und reichen einem Erwachsenen bis knapp unter das Knie, sind für ihre Größe aber sehr schwer: etwa 18–29,5 kg. Das ist mehr als ein Border Collie, der fast 20 cm größer ist. Bassets sind lang, tiefbrüstig und schwer in den Knochen, deshalb empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=basset-hound) wegen ihrer Länge eine Box von etwa 107 cm (42 Zoll). Einen Basset ins Auto zu heben ist anstrengend, eine Rampe hilft, und für die Flugzeugkabine ist er zu schwer.
 
 ### Basset und Beagle
 

@@ -6,7 +6,7 @@ The Tosa is banned or restricted in many countries. In the UK, it's one of the f
 
 ### What a Tosa's size means at home
 
-Tosas vary a lot in size. Japanese fighting lines can be much smaller than Western show lines. The figures on this page cover about 55–82 cm at the shoulder and 45.5–90.5 kg (100–200 lb). A Tosa reaches roughly an adult's mid-thigh. It's massive and powerful, and its weight puts it in the giant size class on this site. It needs a large vehicle and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=tosa).
+Tosas vary a lot in size. Japanese fighting lines can be much smaller than Western show lines. The figures on this page cover about 55–82 cm at the shoulder and 45.5–90.5 kg (100–200 lb). A Tosa reaches roughly an adult's mid-thigh. It's massive and powerful, and its weight puts it in the giant size class on this site. It needs a large vehicle and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tosa).
 
 ### Tosa vs Boerboel and Caucasian Shepherd
 

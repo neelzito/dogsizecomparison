@@ -2,7 +2,7 @@ The Polish Lowland Sheepdog (*Polski Owczarek Nizinny*, or "PON") is a herding d
 
 ### What a PON's size means at home
 
-The AKC standard calls for 18–20 in (45.5–51 cm) at the shoulder for males and 17–19 in (43–48 cm) for females. PONs weigh about 13.5–22.5 kg (30–50 lb). A PON reaches roughly an adult's knee. It's compact, muscular and a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=polish-lowland-sheepdog). It's too heavy for an airline cabin.
+The AKC standard calls for 18–20 in (45.5–51 cm) at the shoulder for males and 17–19 in (43–48 cm) for females. PONs weigh about 13.5–22.5 kg (30–50 lb). A PON reaches roughly an adult's knee. It's compact, muscular and a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=polish-lowland-sheepdog). It's too heavy for an airline cabin.
 
 ### PON vs Spanish Water Dog and Bearded Collie
 

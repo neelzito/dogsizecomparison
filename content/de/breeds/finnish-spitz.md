@@ -2,7 +2,7 @@ Der Finnenspitz ist der Nationalhund Finnlands, eine alte Jagdrasse, mit der Fed
 
 ### Was die Größe eines Finnenspitzes im Alltag bedeutet
 
-Der AKC-Standard verlangt 44,5–51 cm Schulterhöhe für Rüden und 39,5–45,5 cm für Hündinnen. Rüden wiegen etwa 11,5–15 kg, Hündinnen etwa 9–12,5 kg. Einem Erwachsenen reicht ein Finnenspitz etwa bis zum Knie. Er ist quadratisch, schlank und wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=finnish-spitz). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 44,5–51 cm Schulterhöhe für Rüden und 39,5–45,5 cm für Hündinnen. Rüden wiegen etwa 11,5–15 kg, Hündinnen etwa 9–12,5 kg. Einem Erwachsenen reicht ein Finnenspitz etwa bis zum Knie. Er ist quadratisch, schlank und wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=finnish-spitz). Für die Flugzeugkabine ist er zu schwer.
 
 ### Finnenspitz, American Eskimo und Shiba
 

@@ -2,7 +2,7 @@ Der Welsh Springer Spaniel ist ein Jagdhund aus Wales, der seit Jahrhunderten ei
 
 ### Was die Größe eines Welsh Springers im Alltag bedeutet
 
-Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe für Rüden und 43–45,5 cm für Hündinnen. Welsh Springer wiegen etwa 18–25 kg (Rüden) und 16–22,5 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zum Knie. Er ist kompakt, sportlich und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=welsh-springer-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe für Rüden und 43–45,5 cm für Hündinnen. Welsh Springer wiegen etwa 18–25 kg (Rüden) und 16–22,5 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zum Knie. Er ist kompakt, sportlich und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=welsh-springer-spaniel). Für die Flugzeugkabine ist er zu schwer.
 
 ### Welsh Springer, English Springer und Field Spaniel
 

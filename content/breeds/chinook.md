@@ -2,7 +2,7 @@ The Chinook was developed in New Hampshire in the 1910s by Arthur Walden, who cr
 
 ### What a Chinook's size means at home
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males and 22–24 in (56–61 cm) for females, with weights of about 25–41 kg (55–90 lb) for males and 22.5–29.5 kg (50–65 lb) for females. A Chinook reaches roughly an adult's mid-thigh. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=chinook).
+The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males and 22–24 in (56–61 cm) for females, with weights of about 25–41 kg (55–90 lb) for males and 22.5–29.5 kg (50–65 lb) for females. A Chinook reaches roughly an adult's mid-thigh. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chinook).
 
 ### Chinook vs Akita and Boxer
 

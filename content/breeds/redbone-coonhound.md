@@ -2,7 +2,7 @@ The Redbone Coonhound is an American scent hound bred in the southern states to 
 
 ### What a Redbone's size means at home
 
-The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 21–26 in (53.5–66 cm) for females. Redbones weigh about 20.5–32 kg (45–70 lb). A Redbone reaches roughly an adult's mid-thigh. It's lean, athletic and fast. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=redbone-coonhound).
+The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 21–26 in (53.5–66 cm) for females. Redbones weigh about 20.5–32 kg (45–70 lb). A Redbone reaches roughly an adult's mid-thigh. It's lean, athletic and fast. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=redbone-coonhound).
 
 ### Redbone vs Treeing Walker and Bluetick
 

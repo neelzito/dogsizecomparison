@@ -2,7 +2,7 @@ The Tibetan Spaniel isn't really a spaniel. It's an ancient companion dog from t
 
 ### What a Tibbie's size means at home
 
-The AKC standard calls for about 10 in (25.5 cm) at the shoulder, and Tibbies weigh about 4–7 kg (9–15 lb). A Tibbie reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=tibetan-spaniel). Lighter Tibbies may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=tibetan-spaniel).
+The AKC standard calls for about 10 in (25.5 cm) at the shoulder, and Tibbies weigh about 4–7 kg (9–15 lb). A Tibbie reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tibetan-spaniel). Lighter Tibbies may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=tibetan-spaniel).
 
 ### Tibetan Spaniel vs Volpino and Pekingese
 

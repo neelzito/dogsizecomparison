@@ -2,11 +2,11 @@ Der Coton de Tuléar ist ein kleiner weißer Gesellschaftshund aus Madagaskar, b
 
 ### Was die Größe eines Cotons im Alltag bedeutet
 
-Der AKC-Standard verlangt 25,5–28 cm Schulterhöhe und 4–7 kg für Rüden sowie 23–25,5 cm und 3,5–6 kg für Hündinnen. Einem Erwachsenen reicht ein Coton etwa bis zur Mitte des Schienbeins. Er ist klein, robust und etwas länger als hoch. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=coton-de-tulear).
+Der AKC-Standard verlangt 25,5–28 cm Schulterhöhe und 4–7 kg für Rüden sowie 23–25,5 cm und 3,5–6 kg für Hündinnen. Einem Erwachsenen reicht ein Coton etwa bis zur Mitte des Schienbeins. Er ist klein, robust und etwas länger als hoch. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=coton-de-tulear).
 
 ### Darf ein Coton in die Flugzeugkabine?
 
-Meistens ja. Die meisten Cotons bleiben mit leichter Tasche unter der 8-kg-Grenze vieler Airlines, die schwersten Rüden womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=coton-de-tulear).
+Meistens ja. Die meisten Cotons bleiben mit leichter Tasche unter der 8-kg-Grenze vieler Airlines, die schwersten Rüden womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=coton-de-tulear).
 
 ### Coton, Shih Tzu und Bichon
 

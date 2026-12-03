@@ -2,7 +2,7 @@ Der Komondor ist ein großer ungarischer Herdenschutzhund, den vermutlich vor Ja
 
 ### Was die Größe eines Komondors im Alltag bedeutet
 
-Der AKC-Standard nennt Mindestgrößen: 70 cm für Rüden und 65 cm für Hündinnen. Rüden wiegen mindestens 45,5 kg und oft mehr, Hündinnen mindestens 36,5 kg. Einem Erwachsenen reicht ein Komondor etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=komondor)) und ein großes, sicher eingezäuntes Grundstück.
+Der AKC-Standard nennt Mindestgrößen: 70 cm für Rüden und 65 cm für Hündinnen. Rüden wiegen mindestens 45,5 kg und oft mehr, Hündinnen mindestens 36,5 kg. Einem Erwachsenen reicht ein Komondor etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=komondor)) und ein großes, sicher eingezäuntes Grundstück.
 
 ### Komondor, Pyrenäenberghund und Schwarzer Russischer Terrier
 

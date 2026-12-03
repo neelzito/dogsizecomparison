@@ -2,7 +2,7 @@ Der Saluki ist eine der ältesten Hunderassen, ein Windhund aus dem Nahen Osten,
 
 ### Was die Größe eines Salukis im Alltag bedeutet
 
-Der AKC-Standard verlangt 58,5–71 cm Schulterhöhe für Rüden, Hündinnen sind deutlich kleiner. Salukis wiegen etwa 18–29,5 kg. Einem Erwachsenen reicht ein Saluki etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und für seine Größe sehr leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der langen Beine empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=saluki) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Der AKC-Standard verlangt 58,5–71 cm Schulterhöhe für Rüden, Hündinnen sind deutlich kleiner. Salukis wiegen etwa 18–29,5 kg. Einem Erwachsenen reicht ein Saluki etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und für seine Größe sehr leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der langen Beine empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=saluki) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
 
 ### Befedert oder glatt
 

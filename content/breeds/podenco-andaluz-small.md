@@ -2,7 +2,7 @@ The small Podenco Andaluz (*Podenco Andaluz chico*) is the smallest of the three
 
 ### What a small Podenco's size means at home
 
-The RSCE standard (No. 401) calls for 35–42 cm at the shoulder for males and 32–41 cm for females, and about 8 kg ± 3 kg. A small Podenco reaches just below an adult's knee. Because of its legs and big ears, the [crate size calculator](/calculators/crate-size/?breed=podenco-andaluz-small) suggests a 36″ (91 cm) crate for an average dog. Lighter dogs may fit the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=podenco-andaluz-small).
+The RSCE standard (No. 401) calls for 35–42 cm at the shoulder for males and 32–41 cm for females, and about 8 kg ± 3 kg. A small Podenco reaches just below an adult's knee. Because of its legs and big ears, the [crate size calculator](/calculators/crate-size/#breed=podenco-andaluz-small) suggests a 36″ (91 cm) crate for an average dog. Lighter dogs may fit the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=podenco-andaluz-small).
 
 ### Small Podenco vs Lundehund and Maneto
 

@@ -2,7 +2,7 @@ The Portuguese Podengo Grande is the largest of the three sizes of Portuguese wa
 
 ### What a Podengo Grande's size means at home
 
-The FCI standard calls for 55–70 cm at the shoulder and 20–30 kg. A Grande reaches roughly an adult's mid-thigh. It's lean, athletic and strong. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/?breed=portuguese-podengo-large) suggests a 54″ (137 cm) crate for an average dog.
+The FCI standard calls for 55–70 cm at the shoulder and 20–30 kg. A Grande reaches roughly an adult's mid-thigh. It's lean, athletic and strong. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/#breed=portuguese-podengo-large) suggests a 54″ (137 cm) crate for an average dog.
 
 ### Podengo Grande vs Saluki
 

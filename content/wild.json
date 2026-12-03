@@ -24,7 +24,27 @@
   "doberman-pinscher",
   "boerboel",
   "central-asian-shepherd-dog",
-  "leonberger"
+  "leonberger",
+  "golden-retriever",
+  "border-collie",
+  "australian-shepherd",
+  "great-pyrenees",
+  "newfoundland",
+  "bernese-mountain-dog",
+  "samoyed",
+  "boxer"
+ ],
+ "vsCoyote": [
+  "german-shepherd-dog",
+  "golden-retriever",
+  "labrador-retriever",
+  "siberian-husky",
+  "australian-shepherd",
+  "border-collie",
+  "beagle",
+  "french-bulldog",
+  "chihuahua",
+  "cavalier-king-charles-spaniel"
  ],
  "animals": {
   "northwestern-wolf": {

@@ -2,7 +2,7 @@ Der Irish Red Setter entstand im 18. Jahrhundert in Irland als Jagdhund, der vor
 
 ### Was die Größe eines Irish Setters im Alltag bedeutet
 
-Der AKC-Standard verlangt etwa 68,5 cm und 32 kg für Rüden sowie 63,5 cm und 27 kg für Hündinnen. Einem Erwachsenen reicht ein Irish Setter etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und rassig, mit langen Beinen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=irish-setter) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Er braucht einen großen Kofferraum und Platz zum Bewegen.
+Der AKC-Standard verlangt etwa 68,5 cm und 32 kg für Rüden sowie 63,5 cm und 27 kg für Hündinnen. Einem Erwachsenen reicht ein Irish Setter etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und rassig, mit langen Beinen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=irish-setter) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Er braucht einen großen Kofferraum und Platz zum Bewegen.
 
 ### Irish Setter und Gordon Setter
 

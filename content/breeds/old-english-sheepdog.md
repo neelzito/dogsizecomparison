@@ -2,7 +2,7 @@ The Old English Sheepdog was developed in the west of England in the 18th and 19
 
 ### What an Old English Sheepdog's size means at home
 
-The AKC standard sets minimum heights: 22 in (56 cm) and up for males, and 21 in (53.5 cm) and up for females. Most weigh about 27–45.5 kg (60–100 lb). An Old English Sheepdog reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It's a big, heavy-boned dog with a distinctive rolling, bear-like gait. It needs a large boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=old-english-sheepdog).
+The AKC standard sets minimum heights: 22 in (56 cm) and up for males, and 21 in (53.5 cm) and up for females. Most weigh about 27–45.5 kg (60–100 lb). An Old English Sheepdog reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It's a big, heavy-boned dog with a distinctive rolling, bear-like gait. It needs a large boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=old-english-sheepdog).
 
 ### OES, Bearded Collie and Sheepadoodle
 

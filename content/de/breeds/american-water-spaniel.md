@@ -2,7 +2,7 @@ Der American Water Spaniel entstand im 19. Jahrhundert rund um die Großen Seen,
 
 ### Was die Größe eines American Water Spaniels im Alltag bedeutet
 
-Der AKC-Standard verlangt 38–45,5 cm Schulterhöhe, bei etwa 13,5–20,5 kg für Rüden und 11,5–18 kg für Hündinnen. Einem Erwachsenen reicht er bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=american-water-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 38–45,5 cm Schulterhöhe, bei etwa 13,5–20,5 kg für Rüden und 11,5–18 kg für Hündinnen. Einem Erwachsenen reicht er bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=american-water-spaniel). Für die Flugzeugkabine ist er zu schwer.
 
 ### American Water Spaniel, Boykin und Sussex Spaniel
 

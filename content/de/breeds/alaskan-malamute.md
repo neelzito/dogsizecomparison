@@ -2,7 +2,7 @@ Der Alaskan Malamute ist einer der ältesten arktischen Schlittenhunde. Benannt 
 
 ### Was die Größe eines Malamutes im Alltag bedeutet
 
-Der AKC-Standard nennt eine „wünschenswerte Größe für den Lastentransport“: etwa 64 cm und 38,5 kg für Rüden und 58,5 cm und 34 kg für Hündinnen. Viele Malamutes sind größer, besonders Familien- und Ausstellungshunde. Einem Erwachsenen reicht ein Rüde etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum, eine Box von etwa 122 cm Länge (48 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=alaskan-malamute)) und eine kräftige Person an der Leine. Ein Malamute, der ziehen will, nimmt einen Erwachsenen leicht mit.
+Der AKC-Standard nennt eine „wünschenswerte Größe für den Lastentransport“: etwa 64 cm und 38,5 kg für Rüden und 58,5 cm und 34 kg für Hündinnen. Viele Malamutes sind größer, besonders Familien- und Ausstellungshunde. Einem Erwachsenen reicht ein Rüde etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum, eine Box von etwa 122 cm Länge (48 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=alaskan-malamute)) und eine kräftige Person an der Leine. Ein Malamute, der ziehen will, nimmt einen Erwachsenen leicht mit.
 
 ### Malamute und Siberian Husky
 

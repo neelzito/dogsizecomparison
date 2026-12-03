@@ -2,7 +2,7 @@ Der Drahthaarige Magyar Vizsla (*Drótszőrű Magyar Vizsla*) wurde in den 1930e
 
 ### Was die Größe eines Drahthaarigen Vizslas im Alltag bedeutet
 
-Der AKC-Standard verlangt 58,5–63,5 cm Schulterhöhe für Rüden und 54,5–58,5 cm für Hündinnen. Drahthaarige Vizslas wiegen etwa 25–29,5 kg (Rüden) und 20,5–25 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank, muskulös und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=wirehaired-vizsla).
+Der AKC-Standard verlangt 58,5–63,5 cm Schulterhöhe für Rüden und 54,5–58,5 cm für Hündinnen. Drahthaarige Vizslas wiegen etwa 25–29,5 kg (Rüden) und 20,5–25 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank, muskulös und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=wirehaired-vizsla).
 
 ### Drahthaariger und kurzhaariger Vizsla und Deutsch Kurzhaar
 

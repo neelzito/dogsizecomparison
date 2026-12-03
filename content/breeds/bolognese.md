@@ -2,7 +2,7 @@ The Bolognese is a small white Italian companion dog from the Bichon family, nam
 
 ### What a Bolognese's size means at home
 
-The FCI standard calls for about 27–30 cm at the shoulder for males and 25–28 cm for females, and Bolognese weigh about 2.5–4.5 kg (6–10 lb). A Bolognese reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bolognese). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=bolognese).
+The FCI standard calls for about 27–30 cm at the shoulder for males and 25–28 cm for females, and Bolognese weigh about 2.5–4.5 kg (6–10 lb). A Bolognese reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bolognese). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=bolognese).
 
 ### Bolognese vs Bichon, Maltese and Havanese
 

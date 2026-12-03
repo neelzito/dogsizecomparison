@@ -6,7 +6,7 @@ Das Verhältnis zwischen Anatolischem Hirtenhund und [Kangal](/compare/kangal-sh
 
 ### Was die Größe eines Anatolischen Hirtenhunds im Alltag bedeutet
 
-Der AKC-Standard nennt Mindestgrößen von 73,5 cm für Rüden und 68,5 cm für Hündinnen, bei etwa 50–68 kg für Rüden und 36,5–54,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und sportlich, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=anatolian-shepherd-dog)) und ein großes, sicher eingezäuntes Grundstück.
+Der AKC-Standard nennt Mindestgrößen von 73,5 cm für Rüden und 68,5 cm für Hündinnen, bei etwa 50–68 kg für Rüden und 36,5–54,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und sportlich, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=anatolian-shepherd-dog)) und ein großes, sicher eingezäuntes Grundstück.
 
 ### Anatolischer Hirtenhund und Pyrenäenberghund
 

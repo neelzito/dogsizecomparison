@@ -2,7 +2,7 @@ The Welsh Terrier is one of the oldest terrier breeds, from the hills of Wales, 
 
 ### What a Welsh Terrier's size means at home
 
-The AKC standard calls for about 15 in (38 cm) at the shoulder and about 20 lb (9 kg) for males, with females a little smaller. A Welsh Terrier reaches just below an adult's knee. It's square, sturdy and athletic. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=welsh-terrier). It's too heavy for most airline cabins.
+The AKC standard calls for about 15 in (38 cm) at the shoulder and about 20 lb (9 kg) for males, with females a little smaller. A Welsh Terrier reaches just below an adult's knee. It's square, sturdy and athletic. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=welsh-terrier). It's too heavy for most airline cabins.
 
 ### Welsh Terrier vs Airedale and Bedlington
 

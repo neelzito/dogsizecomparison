@@ -2,7 +2,7 @@ Der Spanische Mastiff (*Mastín Español*) gehört zu den größten Hunderassen 
 
 ### Was die Größe eines Spanischen Mastiffs im Alltag bedeutet
 
-Der FCI-Standard nennt Mindestgrößen von 77 cm für Rüden und 72 cm für Hündinnen, und viele Hunde sind größer. Spanische Mastiffs wiegen typischerweise etwa 63,5–90,5 kg, manche Rüden mehr. Einem Erwachsenen reicht ein Spanischer Mastiff etwa bis zur Hüfte. Er ist massig, mit breitem Kopf, loser Haut und schweren Knochen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=spanish-mastiff)) und ein großes, sicheres Grundstück.
+Der FCI-Standard nennt Mindestgrößen von 77 cm für Rüden und 72 cm für Hündinnen, und viele Hunde sind größer. Spanische Mastiffs wiegen typischerweise etwa 63,5–90,5 kg, manche Rüden mehr. Einem Erwachsenen reicht ein Spanischer Mastiff etwa bis zur Hüfte. Er ist massig, mit breitem Kopf, loser Haut und schweren Knochen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=spanish-mastiff)) und ein großes, sicheres Grundstück.
 
 ### Spanischer Mastiff und Mastiff
 

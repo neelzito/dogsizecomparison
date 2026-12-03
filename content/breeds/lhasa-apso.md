@@ -2,11 +2,11 @@ The Lhasa Apso is an ancient breed from Tibet, named after the holy city of Lhas
 
 ### What a Lhasa's size means at home
 
-The AKC standard gives about 10–11 in (25.5–28 cm) at the shoulder for males, with females slightly smaller. Lhasas weigh about 5.5–8 kg (12–18 lb). A typical Lhasa reaches mid-shin on an adult. It is sturdier than it looks under its long coat. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=lhasa-apso).
+The AKC standard gives about 10–11 in (25.5–28 cm) at the shoulder for males, with females slightly smaller. Lhasas weigh about 5.5–8 kg (12–18 lb). A typical Lhasa reaches mid-shin on an adult. It is sturdier than it looks under its long coat. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lhasa-apso).
 
 ### Can a Lhasa Apso fly in the cabin?
 
-Sometimes. A light Lhasa in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but heavier ones won't. Use the [airline cabin check](/calculators/airline-cabin/?breed=lhasa-apso).
+Sometimes. A light Lhasa in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but heavier ones won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=lhasa-apso).
 
 ### Lhasa Apso vs Shih Tzu and Bichon
 

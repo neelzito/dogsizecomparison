@@ -2,7 +2,7 @@ The Nederlandse Kooikerhondje (say "KOY-ker-hond-yuh") is a small Dutch spaniel 
 
 ### What a Kooikerhondje's size means at home
 
-The AKC standard calls for about 16 in (40.5 cm) at the shoulder for males and 15 in (38 cm) for females. Kooikers weigh about 9–13.5 kg (20–30 lb). A Kooiker reaches just below an adult's knee. It's compact, athletic and elegant. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=nederlandse-kooikerhondje). It's too heavy for most airline cabins.
+The AKC standard calls for about 16 in (40.5 cm) at the shoulder for males and 15 in (38 cm) for females. Kooikers weigh about 9–13.5 kg (20–30 lb). A Kooiker reaches just below an adult's knee. It's compact, athletic and elegant. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=nederlandse-kooikerhondje). It's too heavy for most airline cabins.
 
 ### Kooikerhondje vs Cocker Spaniel and Toller
 

@@ -2,7 +2,7 @@ Der Mastiff (oft English Mastiff oder Old English Mastiff genannt) gehört zu de
 
 ### Was die Größe eines Mastiffs im Alltag bedeutet
 
-Der AKC-Standard nennt Mindestgrößen von 76 cm für Rüden und 70 cm für Hündinnen und kein Maximum. Die meisten Rüden messen etwa 76–91 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Hüfte, und wiegen etwa 73–105 kg. Hündinnen wiegen etwa 55–77 kg. Das ist so schwer wie ein erwachsener Mann. Für normale Boxen ist ein durchschnittlicher Rüde zu groß, wie der [Hundebox-Rechner](/calculators/crate-size/?breed=mastiff-english) zeigt. Er braucht einen Transporter oder ein sehr großes Auto, eine Rampe und ein Zuhause mit viel Platz. Auch Futter-, Tierarzt- und Medikamentenkosten sind riesig.
+Der AKC-Standard nennt Mindestgrößen von 76 cm für Rüden und 70 cm für Hündinnen und kein Maximum. Die meisten Rüden messen etwa 76–91 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Hüfte, und wiegen etwa 73–105 kg. Hündinnen wiegen etwa 55–77 kg. Das ist so schwer wie ein erwachsener Mann. Für normale Boxen ist ein durchschnittlicher Rüde zu groß, wie der [Hundebox-Rechner](/calculators/crate-size/#breed=mastiff-english) zeigt. Er braucht einen Transporter oder ein sehr großes Auto, eine Rampe und ein Zuhause mit viel Platz. Auch Futter-, Tierarzt- und Medikamentenkosten sind riesig.
 
 ### Mastiff, Deutsche Dogge, Bernhardiner und Cane Corso
 

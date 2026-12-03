@@ -6,7 +6,7 @@ Der Tosa Inu ist in vielen Ländern verboten oder nur mit Auflagen erlaubt. In G
 
 ### Was die Größe eines Tosa im Alltag bedeutet
 
-Tosas sind sehr unterschiedlich groß. Japanische Kampflinien können viel kleiner sein als westliche Ausstellungslinien. Die Werte auf dieser Seite umfassen etwa 55–82 cm Schulterhöhe und 45,5–90,5 kg. Einem Erwachsenen reicht ein Tosa etwa bis zur Mitte des Oberschenkels. Er ist massig und kraftvoll, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=tosa).
+Tosas sind sehr unterschiedlich groß. Japanische Kampflinien können viel kleiner sein als westliche Ausstellungslinien. Die Werte auf dieser Seite umfassen etwa 55–82 cm Schulterhöhe und 45,5–90,5 kg. Einem Erwachsenen reicht ein Tosa etwa bis zur Mitte des Oberschenkels. Er ist massig und kraftvoll, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=tosa).
 
 ### Tosa, Boerboel und Kaukasischer Owtscharka
 

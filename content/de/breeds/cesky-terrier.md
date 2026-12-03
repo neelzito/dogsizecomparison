@@ -2,7 +2,7 @@ Der Tschechische Terrier (Český teriér) entstand Ende der 1940er-Jahre in der
 
 ### Niedrig und kompakt
 
-Tschechische Terrier messen **25,5–33 cm** an der Schulter und wiegen **6,4–10,9 kg** bei Rüden und Hündinnen. Sie sind deutlich länger als hoch, reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins und brauchen meist eine S- oder M-Box; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=cesky-terrier). Nur die leichtesten Exemplare bleiben mit Tasche unter der 8-kg-Kabinengrenze im Flugzeug.
+Tschechische Terrier messen **25,5–33 cm** an der Schulter und wiegen **6,4–10,9 kg** bei Rüden und Hündinnen. Sie sind deutlich länger als hoch, reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins und brauchen meist eine S- oder M-Box; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=cesky-terrier). Nur die leichtesten Exemplare bleiben mit Tasche unter der 8-kg-Kabinengrenze im Flugzeug.
 
 ### Seidiges Fell und ruhigeres Wesen
 

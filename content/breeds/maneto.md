@@ -2,7 +2,7 @@ The Maneto is a rare short-legged Podenco from Andalusia in southern Spain, espe
 
 ### What a Maneto's size means at home
 
-The RSCE standard gives a height of 30–35 cm at the shoulder for both sexes and a weight of about 10 kg (± 1.5 kg). A Maneto reaches around mid-shin on an adult, but it's long-bodied and solid. Its weight puts it in the medium size class on this site, even though it's short. Because of its long body and very large upright ears, the [crate size calculator](/calculators/crate-size/?breed=maneto) suggests a 42″ (107 cm) crate. Measure your own dog to be sure. A Maneto is too heavy for most airline cabins.
+The RSCE standard gives a height of 30–35 cm at the shoulder for both sexes and a weight of about 10 kg (± 1.5 kg). A Maneto reaches around mid-shin on an adult, but it's long-bodied and solid. Its weight puts it in the medium size class on this site, even though it's short. Because of its long body and very large upright ears, the [crate size calculator](/calculators/crate-size/#breed=maneto) suggests a 42″ (107 cm) crate. Measure your own dog to be sure. A Maneto is too heavy for most airline cabins.
 
 ### Maneto vs Dachshund, Beagle and Podenco Andaluz
 

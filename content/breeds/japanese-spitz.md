@@ -2,7 +2,7 @@ The Japanese Spitz was developed in Japan in the 1920s and 30s from white German
 
 ### What a Japanese Spitz's size means at home
 
-The FCI standard calls for about 30–38 cm at the shoulder, and Japanese Spitzes weigh about 4.5–11.5 kg (10–25 lb). A Japanese Spitz reaches just below an adult's knee. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=japanese-spitz). Lighter dogs in a light carrier may stay within the 8 kg (17.6 lb) cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=japanese-spitz).
+The FCI standard calls for about 30–38 cm at the shoulder, and Japanese Spitzes weigh about 4.5–11.5 kg (10–25 lb). A Japanese Spitz reaches just below an adult's knee. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=japanese-spitz). Lighter dogs in a light carrier may stay within the 8 kg (17.6 lb) cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=japanese-spitz).
 
 ### Japanese Spitz vs German Spitz, Samoyed and Eskie
 

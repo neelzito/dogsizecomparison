@@ -2,7 +2,7 @@ The Chesapeake Bay Retriever is an American breed, from the shores of Chesapeake
 
 ### What a Chessie's size means at home
 
-The AKC standard calls for 23–26 in (58.5–66 cm) and 65–80 lb (29.5–36.5 kg) for males, and 21–24 in (53.5–61 cm) and 55–70 lb (25–32 kg) for females. A Chessie reaches roughly an adult's mid-thigh. It's powerful and solidly built. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=chesapeake-bay-retriever).
+The AKC standard calls for 23–26 in (58.5–66 cm) and 65–80 lb (29.5–36.5 kg) for males, and 21–24 in (53.5–61 cm) and 55–70 lb (25–32 kg) for females. A Chessie reaches roughly an adult's mid-thigh. It's powerful and solidly built. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chesapeake-bay-retriever).
 
 ### Chessie vs Labrador
 

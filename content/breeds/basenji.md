@@ -2,7 +2,7 @@ The Basenji is an ancient hunting dog from Central Africa, where people in the C
 
 ### What a Basenji's size means at home
 
-The AKC standard calls for about 17 in (43 cm) and 24 lb (11 kg) for males, and 16 in (40.5 cm) and 22 lb (10 kg) for females. A Basenji reaches just below an adult's knee. It's light, elegant and square, with a curled tail and a wrinkled forehead. It suits flats and houses, as long as it gets enough exercise, and the [crate size calculator](/calculators/crate-size/?breed=basenji) suggests a 36″ (91 cm) crate because of its leg length. A Basenji is too heavy for most airline cabins.
+The AKC standard calls for about 17 in (43 cm) and 24 lb (11 kg) for males, and 16 in (40.5 cm) and 22 lb (10 kg) for females. A Basenji reaches just below an adult's knee. It's light, elegant and square, with a curled tail and a wrinkled forehead. It suits flats and houses, as long as it gets enough exercise, and the [crate size calculator](/calculators/crate-size/#breed=basenji) suggests a 36″ (91 cm) crate because of its leg length. A Basenji is too heavy for most airline cabins.
 
 ### Basenji vs Cirneco and Podengo
 

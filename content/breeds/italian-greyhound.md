@@ -2,11 +2,11 @@ The Italian Greyhound is a miniature sighthound kept as a companion for more tha
 
 ### What an Italian Greyhound's size means at home
 
-An Italian Greyhound stands about 33–38 cm at the shoulder, just below an adult's knee, but it weighs only about 3–6.5 kg (7–14 lb), very light for its height. It's slim and long-legged, so the [crate size calculator](/calculators/crate-size/?breed=italian-greyhound) suggests a 30″ (76 cm) crate because of its leg length. It suits flats and small homes, and loves a soft sofa and a blanket.
+An Italian Greyhound stands about 33–38 cm at the shoulder, just below an adult's knee, but it weighs only about 3–6.5 kg (7–14 lb), very light for its height. It's slim and long-legged, so the [crate size calculator](/calculators/crate-size/#breed=italian-greyhound) suggests a 30″ (76 cm) crate because of its leg length. It suits flats and small homes, and loves a soft sofa and a blanket.
 
 ### Flying with an Italian Greyhound
 
-An Italian Greyhound usually fits in the cabin. Even with a carrier, it stays under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/?breed=italian-greyhound), and look for a carrier tall enough for its long legs.
+An Italian Greyhound usually fits in the cabin. Even with a carrier, it stays under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/#breed=italian-greyhound), and look for a carrier tall enough for its long legs.
 
 ### Italian Greyhound vs Whippet
 

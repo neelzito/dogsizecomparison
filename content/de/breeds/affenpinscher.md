@@ -2,7 +2,7 @@ Der Affenpinscher ist ein kleiner deutscher Hund vom Pinscher-Typ. Seinen Namen 
 
 ### Was die Größe eines Affenpinschers im Alltag bedeutet
 
-Der AKC-Standard verlangt 23–29 cm Schulterhöhe, und Affenpinscher wiegen etwa 3–4,5 kg. Einem Erwachsenen reicht er ungefähr bis zur Mitte des Schienbeins. Er ist robust und quadratisch gebaut, mit rauem, zotteligem Fell. Er passt in jede Wohnung und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=affenpinscher). Unter die Gewichtsgrenze für die Flugzeugkabine passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=affenpinscher).
+Der AKC-Standard verlangt 23–29 cm Schulterhöhe, und Affenpinscher wiegen etwa 3–4,5 kg. Einem Erwachsenen reicht er ungefähr bis zur Mitte des Schienbeins. Er ist robust und quadratisch gebaut, mit rauem, zotteligem Fell. Er passt in jede Wohnung und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=affenpinscher). Unter die Gewichtsgrenze für die Flugzeugkabine passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=affenpinscher).
 
 ### Affenpinscher, Japan-Chin und Brüsseler Griffon
 

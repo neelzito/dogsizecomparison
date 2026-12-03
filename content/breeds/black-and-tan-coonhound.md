@@ -2,7 +2,7 @@ The Black and Tan Coonhound is an American scent hound developed in the Appalach
 
 ### What a Coonhound's size means at home
 
-The AKC standard calls for 25–27 in (63.5–68.5 cm) at the shoulder for males and 23–25 in (58.5–63.5 cm) for females. Weights range widely, from about 29.5 to 50 kg (65–110 lb). A Black and Tan reaches roughly an adult's mid-thigh. It's tall, powerful and long-eared. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=black-and-tan-coonhound).
+The AKC standard calls for 25–27 in (63.5–68.5 cm) at the shoulder for males and 23–25 in (58.5–63.5 cm) for females. Weights range widely, from about 29.5 to 50 kg (65–110 lb). A Black and Tan reaches roughly an adult's mid-thigh. It's tall, powerful and long-eared. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=black-and-tan-coonhound).
 
 ### Black and Tan vs Bloodhound and Ridgeback
 

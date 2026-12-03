@@ -2,7 +2,7 @@ The Saarloos Wolfdog was created in the Netherlands in the 1930s by Leendert Saa
 
 ### What a Saarloos's size means at home
 
-The FCI standard calls for 65–75 cm at the shoulder for males and 60–70 cm for females. Typical weights are about 36–41 kg for males and 30–35 kg for females. A Saarloos reaches roughly an adult's mid-thigh. It's lean, long-legged and athletic. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=saarloos-wolfdog) suggests a 54″ (137 cm) crate for an average male.
+The FCI standard calls for 65–75 cm at the shoulder for males and 60–70 cm for females. Typical weights are about 36–41 kg for males and 30–35 kg for females. A Saarloos reaches roughly an adult's mid-thigh. It's lean, long-legged and athletic. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=saarloos-wolfdog) suggests a 54″ (137 cm) crate for an average male.
 
 ### Saarloos vs Briard and Czechoslovakian Wolfdog
 

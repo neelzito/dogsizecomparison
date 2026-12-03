@@ -2,7 +2,7 @@ The Tibetan Terrier isn't really a terrier. It's an ancient herding and companio
 
 ### What a Tibetan Terrier's size means at home
 
-The AKC standard calls for about 15–16 in (38–40.5 cm) at the shoulder, with weights of about 8–13.5 kg (18–30 lb). The figures on this page cover about 35.5–43 cm. A Tibetan Terrier reaches just below an adult's knee. It's square and sturdy, with large, flat, round feet that act like snowshoes. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=tibetan-terrier). It's too heavy for most airline cabins.
+The AKC standard calls for about 15–16 in (38–40.5 cm) at the shoulder, with weights of about 8–13.5 kg (18–30 lb). The figures on this page cover about 35.5–43 cm. A Tibetan Terrier reaches just below an adult's knee. It's square and sturdy, with large, flat, round feet that act like snowshoes. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tibetan-terrier). It's too heavy for most airline cabins.
 
 ### Tibetan Terrier vs Lhasa Apso and Shiba
 

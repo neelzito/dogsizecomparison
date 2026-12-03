@@ -2,7 +2,7 @@ The Lakeland Terrier comes from the Lake District in north-west England, where f
 
 ### What a Lakeland's size means at home
 
-The AKC standard calls for about 14.5 in (37 cm) at the shoulder for males, with females a little smaller, and about 17 lb (7.7 kg) for males. A Lakeland reaches just below an adult's knee. It's square, narrow and agile. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=lakeland-terrier). Lighter Lakelands in a light carrier may fit the 8 kg (17.6 lb) cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=lakeland-terrier).
+The AKC standard calls for about 14.5 in (37 cm) at the shoulder for males, with females a little smaller, and about 17 lb (7.7 kg) for males. A Lakeland reaches just below an adult's knee. It's square, narrow and agile. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lakeland-terrier). Lighter Lakelands in a light carrier may fit the 8 kg (17.6 lb) cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=lakeland-terrier).
 
 ### Lakeland vs Welsh and Rat Terrier
 

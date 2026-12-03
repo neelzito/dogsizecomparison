@@ -6,7 +6,7 @@ The breed's trademark is the ridge: a strip of hair along the back that grows in
 
 ### What a Ridgeback's size means at home
 
-The AKC standard gives a height range and one ideal weight: males stand about 64–69 cm at the shoulder, roughly an adult's mid-thigh, and should weigh about 38.5 kg (85 lb). Females stand about 61–66 cm and weigh about 32 kg (70 lb). Ridgebacks are muscular and athletic. They need a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=rhodesian-ridgeback).
+The AKC standard gives a height range and one ideal weight: males stand about 64–69 cm at the shoulder, roughly an adult's mid-thigh, and should weigh about 38.5 kg (85 lb). Females stand about 61–66 cm and weigh about 32 kg (70 lb). Ridgebacks are muscular and athletic. They need a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=rhodesian-ridgeback).
 
 ### Ridgeback vs Vizsla
 

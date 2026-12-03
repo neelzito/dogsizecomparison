@@ -2,7 +2,7 @@ Der Magyar Vizsla, auch Ungarischer Vorstehhund genannt, ist Ungarns nationaler 
 
 ### Was die Größe eines Vizslas im Alltag bedeutet
 
-Ein Vizsla-Rüde misst etwa 56–61 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 25–27 kg. Hündinnen messen etwa 53–59 cm und wiegen 20–25 kg. Er ist schlank und sportlich und für seine Größe leichter, als er aussieht. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=vizsla)) und ein Zuhause mit Platz und Zugang zu offener Landschaft.
+Ein Vizsla-Rüde misst etwa 56–61 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 25–27 kg. Hündinnen messen etwa 53–59 cm und wiegen 20–25 kg. Er ist schlank und sportlich und für seine Größe leichter, als er aussieht. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=vizsla)) und ein Zuhause mit Platz und Zugang zu offener Landschaft.
 
 ### Der „Klettverschluss-Hund“
 

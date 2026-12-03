@@ -2,7 +2,7 @@ The Smooth Fox Terrier is one of the oldest fox terrier breeds, developed in Eng
 
 ### What a Smooth Fox Terrier's size means at home
 
-The AKC standard says males should not exceed 15.5 in (39.5 cm) at the shoulder and calls for about 18 lb (8 kg), with females a little smaller and lighter. A Smooth Fox Terrier reaches just below an adult's knee. It's square, leggy and athletic. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=smooth-fox-terrier). Most adults are over the cabin limit for dog and carrier.
+The AKC standard says males should not exceed 15.5 in (39.5 cm) at the shoulder and calls for about 18 lb (8 kg), with females a little smaller and lighter. A Smooth Fox Terrier reaches just below an adult's knee. It's square, leggy and athletic. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=smooth-fox-terrier). Most adults are over the cabin limit for dog and carrier.
 
 ### Smooth vs Wire Fox Terrier and Manchester
 

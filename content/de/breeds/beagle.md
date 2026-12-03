@@ -2,7 +2,7 @@ Der Beagle ist ein kleiner englischer Laufhund, gezüchtet, um in der Meute Kani
 
 ### Zwei Größen in den USA
 
-Der AKC teilt Beagles nach der Schulterhöhe in zwei Varietäten: **bis 33 cm** und **über 33 bis 38 cm**. Die Standards von Kennel Club und FCI nennen einen Bereich von 33–40 cm. Diese Seite zeigt den AKC-Bereich von 33–38 cm. In dieser Größe reicht ein Beagle einem Erwachsenen bis knapp unter das Knie. Damit ist er ein handlicher mittelgroßer Hund für Wohnung und Familienauto. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/?breed=beagle).
+Der AKC teilt Beagles nach der Schulterhöhe in zwei Varietäten: **bis 33 cm** und **über 33 bis 38 cm**. Die Standards von Kennel Club und FCI nennen einen Bereich von 33–40 cm. Diese Seite zeigt den AKC-Bereich von 33–38 cm. In dieser Größe reicht ein Beagle einem Erwachsenen bis knapp unter das Knie. Damit ist er ein handlicher mittelgroßer Hund für Wohnung und Familienauto. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=beagle).
 
 ### Schwerer, als er aussieht
 

@@ -2,11 +2,11 @@ The Pomeranian is the smallest of the spitz family, and its ancestors were much 
 
 ### What a Pomeranian's size means at home
 
-A Pomeranian stands only about 15–18 cm at the shoulder, around ankle height on an adult, and weighs 1.4–3.2 kg (3–7 lb). Its thick coat makes it look much bigger than it is. It suits any home, including small flats, and it usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/?breed=pomeranian). Being so small, it can be hurt by a jump or fall from furniture or arms, or by rough play with bigger dogs or young children.
+A Pomeranian stands only about 15–18 cm at the shoulder, around ankle height on an adult, and weighs 1.4–3.2 kg (3–7 lb). Its thick coat makes it look much bigger than it is. It suits any home, including small flats, and it usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=pomeranian). Being so small, it can be hurt by a jump or fall from furniture or arms, or by rough play with bigger dogs or young children.
 
 ### Flying with a Pomeranian
 
-A Pomeranian is one of the easiest breeds to fly in the cabin. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set. Check the rules for your airline with the [airline cabin check](/calculators/airline-cabin/?breed=pomeranian).
+A Pomeranian is one of the easiest breeds to fly in the cabin. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set. Check the rules for your airline with the [airline cabin check](/calculators/airline-cabin/#breed=pomeranian).
 
 ### Pomeranian vs Chihuahua and Pomsky
 

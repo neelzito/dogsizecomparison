@@ -2,7 +2,7 @@ Der Azawakh ist ein Windhund aus der Sahelzone Westafrikas, benannt nach dem Aza
 
 ### Was die Größe eines Azawakhs im Alltag bedeutet
 
-Der AKC-Standard verlangt 63,5–73,5 cm Schulterhöhe für Rüden und 59,5–70 cm für Hündinnen. Azawakhs wiegen nur etwa 20–25 kg (Rüden) und 15–20 kg (Hündinnen). Einem Erwachsenen reicht ein Azawakh etwa bis zur Mitte des Oberschenkels. Für seine Größe ist er so leicht, dass er wegen seines Gewichts auf dieser Website in der mittleren Größenklasse steht, und Knochen und Muskeln zeichnen sich deutlich unter der Haut ab. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=azawakh) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Der AKC-Standard verlangt 63,5–73,5 cm Schulterhöhe für Rüden und 59,5–70 cm für Hündinnen. Azawakhs wiegen nur etwa 20–25 kg (Rüden) und 15–20 kg (Hündinnen). Einem Erwachsenen reicht ein Azawakh etwa bis zur Mitte des Oberschenkels. Für seine Größe ist er so leicht, dass er wegen seines Gewichts auf dieser Website in der mittleren Größenklasse steht, und Knochen und Muskeln zeichnen sich deutlich unter der Haut ab. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=azawakh) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
 
 ### Azawakh, Podenco Ibicenco und Sloughi
 

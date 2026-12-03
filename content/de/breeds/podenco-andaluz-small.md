@@ -2,7 +2,7 @@ Der kleine Podenco Andaluz (*Podenco Andaluz chico*) ist die kleinste der drei G
 
 ### Was die Größe eines kleinen Podencos im Alltag bedeutet
 
-Der RSCE-Standard (Nr. 401) verlangt 35–42 cm Schulterhöhe für Rüden und 32–41 cm für Hündinnen bei etwa 8 kg ± 3 kg. Einem Erwachsenen reicht ein kleiner Podenco bis knapp unter das Knie. Wegen der Beine und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=podenco-andaluz-small) für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/?breed=podenco-andaluz-small).
+Der RSCE-Standard (Nr. 401) verlangt 35–42 cm Schulterhöhe für Rüden und 32–41 cm für Hündinnen bei etwa 8 kg ± 3 kg. Einem Erwachsenen reicht ein kleiner Podenco bis knapp unter das Knie. Wegen der Beine und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=podenco-andaluz-small) für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=podenco-andaluz-small).
 
 ### Kleiner Podenco, Lundehund und Maneto
 

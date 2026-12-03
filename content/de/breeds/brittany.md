@@ -2,7 +2,7 @@ Der Epagneul Breton stammt aus der Bretagne im Nordwesten Frankreichs, wo er sei
 
 ### Was die Größe eines Bretons im Alltag bedeutet
 
-Der AKC-Standard verlangt 44,5–52 cm Schulterhöhe. Bretons wiegen etwa 13,5–18 kg. Einem Erwachsenen reicht ein Breton etwa bis zum Knie. Er ist ein kompakter, hochbeiniger und sportlicher Jagdhund, der gut in die meisten Wohnungen und Autos passt, und der [Hundebox-Rechner](/calculators/crate-size/?breed=brittany) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 44,5–52 cm Schulterhöhe. Bretons wiegen etwa 13,5–18 kg. Einem Erwachsenen reicht ein Breton etwa bis zum Knie. Er ist ein kompakter, hochbeiniger und sportlicher Jagdhund, der gut in die meisten Wohnungen und Autos passt, und der [Hundebox-Rechner](/calculators/crate-size/#breed=brittany) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die Flugzeugkabine ist er zu schwer.
 
 ### Breton und Toller
 

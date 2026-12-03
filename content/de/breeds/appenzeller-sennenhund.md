@@ -2,7 +2,7 @@ Der Appenzeller Sennenhund stammt aus dem Appenzellerland im Nordosten der Schwe
 
 ### Was die Größe eines Appenzellers im Alltag bedeutet
 
-Der FCI-Standard verlangt 52–56 cm Schulterhöhe für Rüden und 50–54 cm für Hündinnen, und Appenzeller wiegen etwa 22–32 kg. Einem Erwachsenen reicht ein Appenzeller etwa bis zum Knie. Er ist quadratisch, muskulös und wendig. Mit seinem Gewicht liegt er am unteren Ende der Klasse der großen Rassen auf dieser Website. Der [Hundebox-Rechner](/calculators/crate-size/?breed=appenzeller-sennenhund) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
+Der FCI-Standard verlangt 52–56 cm Schulterhöhe für Rüden und 50–54 cm für Hündinnen, und Appenzeller wiegen etwa 22–32 kg. Einem Erwachsenen reicht ein Appenzeller etwa bis zum Knie. Er ist quadratisch, muskulös und wendig. Mit seinem Gewicht liegt er am unteren Ende der Klasse der großen Rassen auf dieser Website. Der [Hundebox-Rechner](/calculators/crate-size/#breed=appenzeller-sennenhund) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Appenzeller und die anderen Sennenhunde
 

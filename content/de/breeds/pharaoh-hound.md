@@ -2,7 +2,7 @@ Der Pharaonenhund ist der Nationalhund Maltas, wo er *Kelb tal-Fenek* heißt, �
 
 ### Was die Größe eines Pharaonenhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 58,5–63,5 cm Schulterhöhe für Rüden und 53,5–61 cm für Hündinnen. Pharaonenhunde wiegen etwa 20,5–25 kg. Einem Erwachsenen reicht ein Pharaonenhund etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und elegant, für seine Größe leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Stehohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=pharaoh-hound) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Der AKC-Standard verlangt 58,5–63,5 cm Schulterhöhe für Rüden und 53,5–61 cm für Hündinnen. Pharaonenhunde wiegen etwa 20,5–25 kg. Einem Erwachsenen reicht ein Pharaonenhund etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und elegant, für seine Größe leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Stehohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=pharaoh-hound) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
 
 ### Pharaonenhund, Podenco Ibicenco und Podenco Canario
 

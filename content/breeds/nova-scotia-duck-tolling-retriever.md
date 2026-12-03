@@ -2,7 +2,7 @@ The Nova Scotia Duck Tolling Retriever, or "Toller", was developed in the 19th c
 
 ### What a Toller's size means at home
 
-The AKC standard calls for 18–21 in (45.5–53.5 cm) for males and 17–20 in (43–51 cm) for females, and about 16–22.5 kg (35–50 lb). A Toller reaches roughly an adult's knee. It's compact, muscular and agile. The [crate size calculator](/calculators/crate-size/?breed=nova-scotia-duck-tolling-retriever) suggests a 42″ (107 cm) crate for an average adult, and a smaller Toller may fit a 36″ crate. It's too heavy for an airline cabin.
+The AKC standard calls for 18–21 in (45.5–53.5 cm) for males and 17–20 in (43–51 cm) for females, and about 16–22.5 kg (35–50 lb). A Toller reaches roughly an adult's knee. It's compact, muscular and agile. The [crate size calculator](/calculators/crate-size/#breed=nova-scotia-duck-tolling-retriever) suggests a 42″ (107 cm) crate for an average adult, and a smaller Toller may fit a 36″ crate. It's too heavy for an airline cabin.
 
 ### Toller vs Golden Retriever, Brittany and Springer
 

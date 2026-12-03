@@ -2,7 +2,7 @@ Der Podenco Orito Español ist ein mittelgroßer spanischer Jagdhund, mit dem vo
 
 ### Was die Größe eines Oritos im Alltag bedeutet
 
-Weil es keinen endgültigen Standard gibt, schwanken die veröffentlichten Größen. Die Werte auf dieser Seite, etwa 40–50 cm Schulterhöhe und 14–22 kg, sind häufig genannte Bereiche, keine offiziellen. Einem Erwachsenen reicht ein Orito bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/?breed=podenco-orito-espanol) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll).
+Weil es keinen endgültigen Standard gibt, schwanken die veröffentlichten Größen. Die Werte auf dieser Seite, etwa 40–50 cm Schulterhöhe und 14–22 kg, sind häufig genannte Bereiche, keine offiziellen. Einem Erwachsenen reicht ein Orito bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=podenco-orito-espanol) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll).
 
 ### Orito, Podengo Português und GBGV
 

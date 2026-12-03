@@ -2,7 +2,7 @@ The Finnish Lapphund comes from Lapland, in the far north of Finland, Sweden and
 
 ### What a Lappie's size means at home
 
-The AKC standard calls for 18–21 in (46–52 cm) at the shoulder for males and 16–19 in (41–47 cm) for females. Lappies weigh about 15–24 kg (33–53 lb). A Lappie reaches roughly an adult's knee, and its thick coat makes it look bigger. The [crate size calculator](/calculators/crate-size/?breed=finnish-lapphund) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
+The AKC standard calls for 18–21 in (46–52 cm) at the shoulder for males and 16–19 in (41–47 cm) for females. Lappies weigh about 15–24 kg (33–53 lb). A Lappie reaches roughly an adult's knee, and its thick coat makes it look bigger. The [crate size calculator](/calculators/crate-size/#breed=finnish-lapphund) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
 
 ### Lapphund vs Australian Cattle Dog
 

@@ -2,7 +2,7 @@ The Wirehaired Pointing Griffon was developed in the 1870s by Eduard Korthals, a
 
 ### What a Griffon's size means at home
 
-The AKC standard calls for 22–24 in (56–61 cm) at the shoulder for males and 20–22 in (51–56 cm) for females. Males weigh about 22.5–32 kg (50–70 lb), females 16–22.5 kg (35–50 lb). A Griffon reaches roughly an adult's mid-thigh. It's sturdy and a little longer than tall. The [crate size calculator](/calculators/crate-size/?breed=wirehaired-pointing-griffon) suggests a 42″ (107 cm) crate.
+The AKC standard calls for 22–24 in (56–61 cm) at the shoulder for males and 20–22 in (51–56 cm) for females. Males weigh about 22.5–32 kg (50–70 lb), females 16–22.5 kg (35–50 lb). A Griffon reaches roughly an adult's mid-thigh. It's sturdy and a little longer than tall. The [crate size calculator](/calculators/crate-size/#breed=wirehaired-pointing-griffon) suggests a 42″ (107 cm) crate.
 
 ### Griffon vs Vizsla and Small Munsterlander
 

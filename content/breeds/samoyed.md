@@ -2,7 +2,7 @@ The Samoyed is named after the Samoyedic peoples of north-western Siberia, espec
 
 ### What a Samoyed's size means at home
 
-A male Samoyed stands about 53–60 cm at the shoulder, roughly an adult's knee, and weighs about 20–30 kg (45–65 lb). Females are about 48–53 cm and 16–23 kg. Its huge coat makes it look much bigger than it is. It needs a medium-sized car and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=samoyed). Samoyeds are too heavy for an airline cabin.
+A male Samoyed stands about 53–60 cm at the shoulder, roughly an adult's knee, and weighs about 20–30 kg (45–65 lb). Females are about 48–53 cm and 16–23 kg. Its huge coat makes it look much bigger than it is. It needs a medium-sized car and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=samoyed). Samoyeds are too heavy for an airline cabin.
 
 ### Samoyed vs Siberian Husky
 

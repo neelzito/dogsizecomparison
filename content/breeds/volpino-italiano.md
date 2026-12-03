@@ -2,7 +2,7 @@ The Volpino Italiano is a small Italian spitz, kept for centuries as a watchdog 
 
 ### What a Volpino's size means at home
 
-The FCI standard calls for 27–30 cm at the shoulder for males and 25–28 cm for females. Volpini weigh about 4.5–7.5 kg (10–16 lb). A Volpino reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=volpino-italiano). Lighter dogs may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/?breed=volpino-italiano).
+The FCI standard calls for 27–30 cm at the shoulder for males and 25–28 cm for females. Volpini weigh about 4.5–7.5 kg (10–16 lb). A Volpino reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=volpino-italiano). Lighter dogs may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=volpino-italiano).
 
 ### Volpino vs Schipperke and Tibetan Spaniel
 

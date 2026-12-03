@@ -2,7 +2,7 @@ Der American Foxhound ist eine der ältesten amerikanischen Rassen. Er stammt vo
 
 ### Was die Größe eines American Foxhounds im Alltag bedeutet
 
-Der AKC-Standard verlangt 56–63,5 cm Schulterhöhe für Rüden und 53,5–61 cm für Hündinnen. Typisch sind etwa 27–32 kg. Einem Erwachsenen reicht ein American Foxhound etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/?breed=american-foxhound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Der AKC-Standard verlangt 56–63,5 cm Schulterhöhe für Rüden und 53,5–61 cm für Hündinnen. Typisch sind etwa 27–32 kg. Einem Erwachsenen reicht ein American Foxhound etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/#breed=american-foxhound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
 
 ### American und English Foxhound
 

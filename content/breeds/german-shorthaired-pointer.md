@@ -2,7 +2,7 @@ The German Shorthaired Pointer was developed in Germany in the 19th century as a
 
 ### What a GSP's size means at home
 
-A male GSP stands about 58–64 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 25–32 kg (55–70 lb). Females are about 53–59 cm and 20–27 kg. It is lean, muscular and athletic. It usually needs a 48″ (122 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=german-shorthaired-pointer)) and a big boot.
+A male GSP stands about 58–64 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 25–32 kg (55–70 lb). Females are about 53–59 cm and 20–27 kg. It is lean, muscular and athletic. It usually needs a 48″ (122 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=german-shorthaired-pointer)) and a big boot.
 
 ### GSP vs Vizsla and Wirehaired Vizsla
 

@@ -2,7 +2,7 @@ The Kromfohrländer is a young German breed. It began after the Second World War
 
 ### What a Kromfohrländer's size means at home
 
-The FCI standard calls for 38–46 cm at the shoulder, and Kromfohrländers weigh about 9–16 kg (20–35 lb). One reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=kromfohrlander). It's too heavy for an airline cabin.
+The FCI standard calls for 38–46 cm at the shoulder, and Kromfohrländers weigh about 9–16 kg (20–35 lb). One reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=kromfohrlander). It's too heavy for an airline cabin.
 
 ### Kromfohrländer vs Irish Terrier and Staffie
 

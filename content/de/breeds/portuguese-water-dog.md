@@ -2,7 +2,7 @@ Der Portugiesische Wasserhund (*Cão de Água Português*) arbeitete jahrhundert
 
 ### Was die Größe eines Portugiesischen Wasserhunds im Alltag bedeutet
 
-Der AKC-Standard verlangt 51–58,5 cm Schulterhöhe und 19–27 kg für Rüden sowie 43–53,5 cm und 16–22,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zum Knie. Er ist ein kräftiger, muskulöser, sportlicher Hund. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=portuguese-water-dog). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 51–58,5 cm Schulterhöhe und 19–27 kg für Rüden sowie 43–53,5 cm und 16–22,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zum Knie. Er ist ein kräftiger, muskulöser, sportlicher Hund. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=portuguese-water-dog). Für die Flugzeugkabine ist er zu schwer.
 
 ### Löwenschur oder Retrieverschur
 

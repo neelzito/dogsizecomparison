@@ -2,7 +2,7 @@ Der Labrador Retriever ist der klassische Familienhund: freundlich, arbeitswilli
 
 ### Was die Größe eines Labradors im Alltag bedeutet
 
-Ein Labrador ist ein kräftig gebauter großer Hund. Mit etwa 60 cm Schulterhöhe ist sein Rücken etwa auf Höhe der Mitte des Oberschenkels eines Erwachsenen, und sein Kopf reicht mühelos an die Küchenarbeitsplatte, Essen an der Kante ist also nicht sicher. Die meisten Labradore brauchen einen Kombi- oder SUV-Kofferraum oder eine Box von etwa 107 cm Länge (42 Zoll). Mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=labrador-retriever) kannst du das für deinen Hund prüfen. Für die Flugzeugkabine ist er viel zu schwer, er fliegt im Frachtraum.
+Ein Labrador ist ein kräftig gebauter großer Hund. Mit etwa 60 cm Schulterhöhe ist sein Rücken etwa auf Höhe der Mitte des Oberschenkels eines Erwachsenen, und sein Kopf reicht mühelos an die Küchenarbeitsplatte, Essen an der Kante ist also nicht sicher. Die meisten Labradore brauchen einen Kombi- oder SUV-Kofferraum oder eine Box von etwa 107 cm Länge (42 Zoll). Mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=labrador-retriever) kannst du das für deinen Hund prüfen. Für die Flugzeugkabine ist er viel zu schwer, er fliegt im Frachtraum.
 
 ### Showlinien und Arbeitslinien
 
@@ -10,7 +10,7 @@ Labradore gibt es in zwei recht unterschiedlichen Typen. Labradore aus **Showlin
 
 ### Wie schnell ein Labradorwelpe wächst
 
-Labradore wachsen in den ersten sechs Monaten schnell und erreichen ihre Endgröße meist mit etwa 12 Monaten. Danach legen sie bis etwa 18 Monate oder 2 Jahre an Brust und Muskeln zu. Der [Welpen-Rechner](/calculators/puppy-weight/?breed=labrador-retriever) schätzt das Endgewicht aus dem aktuellen Gewicht deines Welpen.
+Labradore wachsen in den ersten sechs Monaten schnell und erreichen ihre Endgröße meist mit etwa 12 Monaten. Danach legen sie bis etwa 18 Monate oder 2 Jahre an Brust und Muskeln zu. Der [Welpen-Rechner](/calculators/puppy-weight/#breed=labrador-retriever) schätzt das Endgewicht aus dem aktuellen Gewicht deines Welpen.
 
 ### Gewicht und Gesundheit
 

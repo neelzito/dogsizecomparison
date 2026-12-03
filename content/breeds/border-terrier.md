@@ -2,11 +2,11 @@ The Border Terrier comes from the hills on the border between England and Scotla
 
 ### What a Border Terrier's size means at home
 
-The Kennel Club standard sets weights rather than heights: about 5.9–7 kg (13–15.5 lb) for males and 5.1–6.4 kg (11.5–14 lb) for females. Most stand about 30–38 cm at the shoulder, just below an adult's knee. A Border suits flats and houses and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=border-terrier).
+The Kennel Club standard sets weights rather than heights: about 5.9–7 kg (13–15.5 lb) for males and 5.1–6.4 kg (11.5–14 lb) for females. Most stand about 30–38 cm at the shoulder, just below an adult's knee. A Border suits flats and houses and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=border-terrier).
 
 ### Can a Border Terrier fly in the cabin?
 
-Sometimes. A lighter Border in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but heavier ones won't. Use the [airline cabin check](/calculators/airline-cabin/?breed=border-terrier).
+Sometimes. A lighter Border in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but heavier ones won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=border-terrier).
 
 ### Border vs Parson Russell and Patterdale
 

@@ -2,7 +2,7 @@ The Estrela Mountain Dog (*Cão da Serra da Estrela*) is one of Portugal's oldes
 
 ### What an Estrela's size means at home
 
-The FCI standard calls for 65–72 cm at the shoulder for males and 62–68 cm for females. Estrelas weigh about 35–60 kg (77–132 lb). An Estrela reaches roughly an adult's mid-thigh, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/?breed=estrela-mountain-dog)) and a large, secure property.
+The FCI standard calls for 65–72 cm at the shoulder for males and 62–68 cm for females. Estrelas weigh about 35–60 kg (77–132 lb). An Estrela reaches roughly an adult's mid-thigh, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=estrela-mountain-dog)) and a large, secure property.
 
 ### Estrela vs Tibetan Mastiff
 

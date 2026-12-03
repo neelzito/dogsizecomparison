@@ -8,7 +8,7 @@ Because there is no standard, a Cockapoo's size depends mainly on the size of it
 - **Miniature Cockapoo** (Miniature Poodle parent): usually about 28–38 cm and 6–10 kg
 - **Maxi or Standard Cockapoo** (larger Poodle parent): bigger still, up to around 15 kg or more
 
-These are informal terms used by breeders, not official sizes. The figures on this page show the typical range for the common Miniature type: about 25–38 cm at the shoulder, around mid-shin on an adult, and 5–11 kg. Puppies from the same litter can end up quite different in size, so ask the breeder about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=cockapoo) as a rough guide.
+These are informal terms used by breeders, not official sizes. The figures on this page show the typical range for the common Miniature type: about 25–38 cm at the shoulder, around mid-shin on an adult, and 5–11 kg. Puppies from the same litter can end up quite different in size, so ask the breeder about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=cockapoo) as a rough guide.
 
 ### English or American Cocker?
 
@@ -16,7 +16,7 @@ Both Cocker Spaniel breeds are used. UK Cockapoos are usually bred from the [Eng
 
 ### What a Cockapoo's size means at home
 
-A typical Cockapoo suits flats as well as houses and fits easily in a small car, usually in a 24″ (61 cm) crate. See the [crate size calculator](/calculators/crate-size/?breed=cockapoo). Smaller Cockapoos may fit an airline cabin carrier, but most are over the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Cockapoos are lively, sociable dogs that need daily walks and play, and they don't like being left alone for long.
+A typical Cockapoo suits flats as well as houses and fits easily in a small car, usually in a 24″ (61 cm) crate. See the [crate size calculator](/calculators/crate-size/#breed=cockapoo). Smaller Cockapoos may fit an airline cabin carrier, but most are over the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Cockapoos are lively, sociable dogs that need daily walks and play, and they don't like being left alone for long.
 
 ### Coat care
 

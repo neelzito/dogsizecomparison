@@ -8,11 +8,11 @@ Size depends mainly on the Poodle parent:
 - **Mini Bernedoodle:** about 45–56 cm
 - **Tiny or Toy Bernedoodle:** about 30–43 cm
 
-These are informal breeder terms. This page shows the Standard Bernedoodle, which reaches roughly mid-thigh on an adult. Next to a [Bernese Mountain Dog](/compare/bernese-mountain-dog-vs-bernedoodle-standard/), a Standard Bernedoodle is about as tall but usually lighter. The [Sheepadoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) is a little smaller. Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=bernedoodle-standard) as a rough guide.
+These are informal breeder terms. This page shows the Standard Bernedoodle, which reaches roughly mid-thigh on an adult. Next to a [Bernese Mountain Dog](/compare/bernese-mountain-dog-vs-bernedoodle-standard/), a Standard Bernedoodle is about as tall but usually lighter. The [Sheepadoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) is a little smaller. Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=bernedoodle-standard) as a rough guide.
 
 ### What a Bernedoodle's size means at home
 
-A Standard Bernedoodle is a big, bouncy dog that needs a large vehicle and plenty of space. The [crate size calculator](/calculators/crate-size/?breed=bernedoodle-standard) suggests a 54″ (137 cm) crate for an average adult. It needs daily exercise and is far too heavy for an airline cabin.
+A Standard Bernedoodle is a big, bouncy dog that needs a large vehicle and plenty of space. The [crate size calculator](/calculators/crate-size/#breed=bernedoodle-standard) suggests a 54″ (137 cm) crate for an average adult. It needs daily exercise and is far too heavy for an airline cabin.
 
 ### Coat and care
 

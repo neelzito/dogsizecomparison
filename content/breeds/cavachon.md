@@ -2,17 +2,17 @@ The Cavachon is a cross between a Cavalier King Charles Spaniel and a Bichon Fri
 
 ### How big does a Cavachon get?
 
-Most Cavachons stand about 28–33 cm at the shoulder, around mid-shin on an adult, and weigh about 5.5–9 kg (12–20 lb). Because both parent breeds are small and fairly close in size, Cavachons vary less than doodle crosses, but puppies can still differ. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/?breed=cavachon) as a guide.
+Most Cavachons stand about 28–33 cm at the shoulder, around mid-shin on an adult, and weigh about 5.5–9 kg (12–20 lb). Because both parent breeds are small and fairly close in size, Cavachons vary less than doodle crosses, but puppies can still differ. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=cavachon) as a guide.
 
 Next to a [Cavapoo](/compare/cavachon-vs-cavapoo/), a Cavachon is usually a little taller on average and similar in weight. A [Cockapoo](/compare/cavachon-vs-cockapoo/) and a [Miniature Schnoodle](/compare/cavachon-vs-schnoodle-miniature/) are similar in size.
 
 ### What a Cavachon's size means at home
 
-A Cavachon suits flats, small houses and small cars. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=cavachon). It enjoys daily walks and play but doesn't need a lot of exercise, and it loves being close to its people.
+A Cavachon suits flats, small houses and small cars. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cavachon). It enjoys daily walks and play but doesn't need a lot of exercise, and it loves being close to its people.
 
 ### Can a Cavachon fly in the cabin?
 
-Sometimes. A lighter Cavachon in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Heavier ones won't. Check with the [airline cabin check](/calculators/airline-cabin/?breed=cavachon).
+Sometimes. A lighter Cavachon in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Heavier ones won't. Check with the [airline cabin check](/calculators/airline-cabin/#breed=cavachon).
 
 ### Coat care
 

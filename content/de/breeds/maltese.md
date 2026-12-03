@@ -2,11 +2,11 @@ Der Malteser ist eine der ältesten Zwerghunderassen, ein kleiner weißer Gesell
 
 ### Was die Größe eines Maltesers im Alltag bedeutet
 
-Ein Malteser misst etwa 18–23 cm an der Schulter und reicht einem Erwachsenen etwa bis zum Knöchel. Der AKC verlangt unter 3,2 kg, und die meisten wiegen 2–3 kg. Er passt in jedes Zuhause, auch in kleine Wohnungen, und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=maltese). Wegen seiner geringen Größe kann er sich bei Stürzen oder grobem Umgang verletzen; bring Kindern also bei, sich zum Halten hinzusetzen.
+Ein Malteser misst etwa 18–23 cm an der Schulter und reicht einem Erwachsenen etwa bis zum Knöchel. Der AKC verlangt unter 3,2 kg, und die meisten wiegen 2–3 kg. Er passt in jedes Zuhause, auch in kleine Wohnungen, und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=maltese). Wegen seiner geringen Größe kann er sich bei Stürzen oder grobem Umgang verletzen; bring Kindern also bei, sich zum Halten hinzusetzen.
 
 ### Fliegen mit einem Malteser
 
-Ein Malteser gehört zu den Hunden, die sich am leichtesten in die Flugzeugkabine mitnehmen lassen. Selbst mit Tasche liegt er weit unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenregeln deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=maltese).
+Ein Malteser gehört zu den Hunden, die sich am leichtesten in die Flugzeugkabine mitnehmen lassen. Selbst mit Tasche liegt er weit unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenregeln deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=maltese).
 
 ### Malteser, Bichon, Shih Tzu und Yorkie
 

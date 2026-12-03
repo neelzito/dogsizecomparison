@@ -2,7 +2,7 @@ Der Curly Coated Retriever ist eine der ältesten Retrieverrassen und entstand b
 
 ### Was die Größe eines Curlys im Alltag bedeutet
 
-Der AKC-Standard verlangt 63,5–68,5 cm Schulterhöhe für Rüden und 58,5–63,5 cm für Hündinnen. Curlys wiegen etwa 27–43 kg. Einem Erwachsenen reicht ein Curly etwa bis zur Mitte des Oberschenkels. Er ist groß, sportlich und elegant. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=curly-coated-retriever).
+Der AKC-Standard verlangt 63,5–68,5 cm Schulterhöhe für Rüden und 58,5–63,5 cm für Hündinnen. Curlys wiegen etwa 27–43 kg. Einem Erwachsenen reicht ein Curly etwa bis zur Mitte des Oberschenkels. Er ist groß, sportlich und elegant. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=curly-coated-retriever).
 
 ### Curly, Labrador und Weimaraner
 

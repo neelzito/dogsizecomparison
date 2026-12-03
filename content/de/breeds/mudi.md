@@ -2,7 +2,7 @@ Der Mudi (gesprochen „Mudi“ mit langem u) ist ein ungarischer Hütehund, ein
 
 ### Was die Größe eines Mudis im Alltag bedeutet
 
-Der AKC-Standard verlangt 38–47 cm Schulterhöhe, und Mudis wiegen etwa 8–13 kg. Einem Erwachsenen reicht ein Mudi bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=mudi). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 38–47 cm Schulterhöhe, und Mudis wiegen etwa 8–13 kg. Einem Erwachsenen reicht ein Mudi bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=mudi). Für die Flugzeugkabine ist er zu schwer.
 
 ### Mudi, Pumi, Pyrenäen-Schäferhund und Sheltie
 

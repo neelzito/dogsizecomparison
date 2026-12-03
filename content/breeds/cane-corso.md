@@ -2,7 +2,7 @@ The Cane Corso is an Italian mastiff, a descendant of the Roman war and guard do
 
 ### What a Cane Corso's size means at home
 
-A male Cane Corso stands about 64–70 cm at the shoulder, roughly an adult's mid-thigh, and females about 60–66 cm. The AKC standard only says weight should be in proportion to height. Typical weights are around 45–50 kg (99–110 lb) for males and 40–45 kg (88–99 lb) for females, and many dogs are heavier. That's heavy enough to put it in the giant size class on this site. It needs a large vehicle and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=cane-corso). Its strength on the lead is considerable, so training from puppyhood is essential.
+A male Cane Corso stands about 64–70 cm at the shoulder, roughly an adult's mid-thigh, and females about 60–66 cm. The AKC standard only says weight should be in proportion to height. Typical weights are around 45–50 kg (99–110 lb) for males and 40–45 kg (88–99 lb) for females, and many dogs are heavier. That's heavy enough to put it in the giant size class on this site. It needs a large vehicle and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cane-corso). Its strength on the lead is considerable, so training from puppyhood is essential.
 
 ### Cane Corso vs Rottweiler, Mastiff and Dogo Argentino
 

@@ -2,7 +2,7 @@ The Bull Terrier was created in England in the 1850s and 60s by James Hinks of B
 
 ### What a Bull Terrier's size means at home
 
-Unusually, the Bull Terrier's breed standards set no height or weight limits. They ask only that the dog be as substantial as possible for its size. Most stand about 53–56 cm at the shoulder, roughly an adult's knee, and weigh about 22.5–32 kg (50–70 lb). Muscular and solid, it's heavy enough to put it in the large size class on this site. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bull-terrier). There is also a separate Miniature Bull Terrier breed, which stands no more than about 35.5 cm.
+Unusually, the Bull Terrier's breed standards set no height or weight limits. They ask only that the dog be as substantial as possible for its size. Most stand about 53–56 cm at the shoulder, roughly an adult's knee, and weigh about 22.5–32 kg (50–70 lb). Muscular and solid, it's heavy enough to put it in the large size class on this site. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bull-terrier). There is also a separate Miniature Bull Terrier breed, which stands no more than about 35.5 cm.
 
 ### Bull Terrier vs Airedale
 

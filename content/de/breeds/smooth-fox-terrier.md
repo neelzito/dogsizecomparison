@@ -2,7 +2,7 @@ Der Foxterrier (Glatthaar) ist eine der ältesten Foxterrierrassen, entstanden i
 
 ### Was die Größe eines Glatthaar-Foxterriers im Alltag bedeutet
 
-Laut AKC-Standard sollten Rüden 39,5 cm Schulterhöhe nicht überschreiten und etwa 8 kg wiegen, Hündinnen sind etwas kleiner und leichter. Einem Erwachsenen reicht ein Foxterrier bis knapp unter das Knie. Er ist quadratisch, hochbeinig und sportlich. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=smooth-fox-terrier). Die meisten erwachsenen Hunde liegen über der Kabinengrenze für Hund und Tasche.
+Laut AKC-Standard sollten Rüden 39,5 cm Schulterhöhe nicht überschreiten und etwa 8 kg wiegen, Hündinnen sind etwas kleiner und leichter. Einem Erwachsenen reicht ein Foxterrier bis knapp unter das Knie. Er ist quadratisch, hochbeinig und sportlich. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=smooth-fox-terrier). Die meisten erwachsenen Hunde liegen über der Kabinengrenze für Hund und Tasche.
 
 ### Glatthaar-Foxterrier, Drahthaar-Foxterrier und Manchester
 

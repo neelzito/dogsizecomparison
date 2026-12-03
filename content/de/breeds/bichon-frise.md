@@ -2,11 +2,11 @@ Der Bichon Frisé gehört zu einer alten Familie kleiner weißer Gesellschaftshu
 
 ### Was die Größe eines Bichons im Alltag bedeutet
 
-Ein Bichon Frisé misst etwa 24–29 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 5,5–8 kg. Er ist eher robust als zart, und sein Puderquasten-Fell lässt ihn größer wirken, als er ist. Er passt in Wohnungen und kleine Häuser, mag tägliche Spaziergänge und Spiel und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/?breed=bichon-frise).
+Ein Bichon Frisé misst etwa 24–29 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 5,5–8 kg. Er ist eher robust als zart, und sein Puderquasten-Fell lässt ihn größer wirken, als er ist. Er passt in Wohnungen und kleine Häuser, mag tägliche Spaziergänge und Spiel und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=bichon-frise).
 
 ### Darf ein Bichon in die Flugzeugkabine?
 
-Manchmal. Kleinere Bichons bleiben mit Tasche unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere nicht. Prüfe das für deinen Hund mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=bichon-frise).
+Manchmal. Kleinere Bichons bleiben mit Tasche unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere nicht. Prüfe das für deinen Hund mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=bichon-frise).
 
 ### Bichon, Malteser und Havaneser
 

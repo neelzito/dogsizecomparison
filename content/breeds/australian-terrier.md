@@ -2,7 +2,7 @@ The Australian Terrier is one of the smallest working terriers and one of the fi
 
 ### What an Aussie Terrier's size means at home
 
-The AKC standard calls for 10–11 in (25.5–28 cm) at the shoulder, and Australian Terriers weigh about 7–9 kg (15–20 lb). One reaches around mid-shin on an adult. It's sturdy and a little longer than tall. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=australian-terrier). Most adults are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+The AKC standard calls for 10–11 in (25.5–28 cm) at the shoulder, and Australian Terriers weigh about 7–9 kg (15–20 lb). One reaches around mid-shin on an adult. It's sturdy and a little longer than tall. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=australian-terrier). Most adults are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
 
 ### Australian Terrier vs Westie and Silky
 

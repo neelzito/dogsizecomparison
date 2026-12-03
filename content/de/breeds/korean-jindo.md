@@ -2,7 +2,7 @@ Der Jindo stammt von der Insel Jindo vor der Südwestküste Südkoreas, wo er se
 
 ### Was die Größe eines Jindos im Alltag bedeutet
 
-Der Rassestandard verlangt 49,5–56 cm Schulterhöhe für Rüden und 45,5–52 cm für Hündinnen. Jindos wiegen etwa 18–22,5 kg (Rüden) und 13,5–18 kg (Hündinnen). Einem Erwachsenen reicht ein Jindo etwa bis zum Knie. Er ist ein mittelgroßer, sportlicher Spitz. Der [Hundebox-Rechner](/calculators/crate-size/?breed=korean-jindo) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Der Rassestandard verlangt 49,5–56 cm Schulterhöhe für Rüden und 45,5–52 cm für Hündinnen. Jindos wiegen etwa 18–22,5 kg (Rüden) und 13,5–18 kg (Hündinnen). Einem Erwachsenen reicht ein Jindo etwa bis zum Knie. Er ist ein mittelgroßer, sportlicher Spitz. Der [Hundebox-Rechner](/calculators/crate-size/#breed=korean-jindo) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Jindo, Shiba und Mittelschnauzer
 

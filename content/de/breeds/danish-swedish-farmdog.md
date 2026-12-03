@@ -2,7 +2,7 @@ Der Dänisch-Schwedische Farmhund (*Dansk-Svensk Gårdshund*) ist ein kleiner, w
 
 ### Kleiner, robuster Arbeitshund
 
-Mit **32–37 cm** Schulterhöhe und **6,8–9,1 kg** Gewicht ist er etwas hochbeiniger und leichter als ein [Jack Russell Terrier](/breeds/jack-russell-terrier/), mit kompaktem, kräftigem Körperbau für Sprungkraft und Wendigkeit. Für zu Hause passt meist eine S- oder M-Box; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=danish-swedish-farmdog). Mit 7–9 kg liegen die meisten erwachsenen Hunde samt Tasche knapp über der 8-kg-Grenze für die Flugzeugkabine.
+Mit **32–37 cm** Schulterhöhe und **6,8–9,1 kg** Gewicht ist er etwas hochbeiniger und leichter als ein [Jack Russell Terrier](/breeds/jack-russell-terrier/), mit kompaktem, kräftigem Körperbau für Sprungkraft und Wendigkeit. Für zu Hause passt meist eine S- oder M-Box; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=danish-swedish-farmdog). Mit 7–9 kg liegen die meisten erwachsenen Hunde samt Tasche knapp über der 8-kg-Grenze für die Flugzeugkabine.
 
 ### Anpassungsfähig und lernfreudig
 

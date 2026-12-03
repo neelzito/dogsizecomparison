@@ -2,7 +2,7 @@ The Field Spaniel was developed in England in the 19th century from the same sto
 
 ### What a Field Spaniel's size means at home
 
-The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 17 in (43 cm) for females. Field Spaniels weigh about 16–22.5 kg (35–50 lb). A Field reaches roughly an adult's knee. It's a little longer than tall, solid and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=field-spaniel). It's too heavy for an airline cabin.
+The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 17 in (43 cm) for females. Field Spaniels weigh about 16–22.5 kg (35–50 lb). A Field reaches roughly an adult's knee. It's a little longer than tall, solid and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=field-spaniel). It's too heavy for an airline cabin.
 
 ### Field vs Welsh Springer and Cocker
 

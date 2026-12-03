@@ -2,7 +2,7 @@ The Greyhound is one of the oldest dog types. Greyhound-like sighthounds appear 
 
 ### What a Greyhound's size means at home
 
-A male Greyhound stands about 71–76 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 30–32 kg (65–70 lb). Females are about 69–71 cm and 27–30 kg. Racing Greyhounds are often a little smaller than show Greyhounds. It's tall and long-legged but slim, and it folds up surprisingly small on a sofa. Because of its height, the [crate size calculator](/calculators/crate-size/?breed=greyhound) suggests a 54″ (137 cm) crate for an average male.
+A male Greyhound stands about 71–76 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 30–32 kg (65–70 lb). Females are about 69–71 cm and 27–30 kg. Racing Greyhounds are often a little smaller than show Greyhounds. It's tall and long-legged but slim, and it folds up surprisingly small on a sofa. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=greyhound) suggests a 54″ (137 cm) crate for an average male.
 
 ### Greyhound vs Whippet
 

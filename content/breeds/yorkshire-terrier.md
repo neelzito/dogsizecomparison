@@ -2,11 +2,11 @@ The Yorkshire Terrier was developed in Yorkshire and Lancashire, in the north of
 
 ### What a Yorkie's size means at home
 
-A Yorkshire Terrier stands about 18–20 cm at the shoulder, around ankle height on an adult, and weighs about 2–3 kg. The AKC standard sets an upper limit of 7 lb (3.2 kg). It is one of the smallest breeds and fits easily into a flat, a car seat or a lap. It usually needs an 18″ (46 cm) crate or carrier. See the [crate size calculator](/calculators/crate-size/?breed=yorkshire-terrier). Its tiny size also means it can be hurt by a fall from a sofa or arms, or by being stepped on, so supervise it with young children and bigger dogs.
+A Yorkshire Terrier stands about 18–20 cm at the shoulder, around ankle height on an adult, and weighs about 2–3 kg. The AKC standard sets an upper limit of 7 lb (3.2 kg). It is one of the smallest breeds and fits easily into a flat, a car seat or a lap. It usually needs an 18″ (46 cm) crate or carrier. See the [crate size calculator](/calculators/crate-size/#breed=yorkshire-terrier). Its tiny size also means it can be hurt by a fall from a sofa or arms, or by being stepped on, so supervise it with young children and bigger dogs.
 
 ### Flying with a Yorkie
 
-A Yorkie is one of the easiest breeds to take on a plane. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set for dogs in the cabin, so it can usually travel at your feet. Use the [airline cabin check](/calculators/airline-cabin/?breed=yorkshire-terrier) for your airline, and get your Yorkie used to its carrier before the trip.
+A Yorkie is one of the easiest breeds to take on a plane. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set for dogs in the cabin, so it can usually travel at your feet. Use the [airline cabin check](/calculators/airline-cabin/#breed=yorkshire-terrier) for your airline, and get your Yorkie used to its carrier before the trip.
 
 ### Coat care
 

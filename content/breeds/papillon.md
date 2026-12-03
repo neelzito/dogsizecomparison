@@ -2,11 +2,11 @@ The Papillon is a toy spaniel whose name means "butterfly" in French, after its 
 
 ### What a Papillon's size means at home
 
-A Papillon stands about 20–28 cm at the shoulder, around mid-shin on an adult, and weighs about 2.5–4.5 kg (5–10 lb). Under its silky coat it is fine-boned and light. It fits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=papillon). Its small size means it can be hurt by falls from furniture or arms, so teach children to sit down when holding one.
+A Papillon stands about 20–28 cm at the shoulder, around mid-shin on an adult, and weighs about 2.5–4.5 kg (5–10 lb). Under its silky coat it is fine-boned and light. It fits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=papillon). Its small size means it can be hurt by falls from furniture or arms, so teach children to sit down when holding one.
 
 ### Flying with a Papillon
 
-A Papillon is an ideal size for cabin travel. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/?breed=papillon).
+A Papillon is an ideal size for cabin travel. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/#breed=papillon).
 
 ### Papillon vs Chihuahua and Japanese Chin
 

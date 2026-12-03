@@ -2,7 +2,7 @@ The Spanish Water Dog (*Perro de Agua Español*) is a versatile working dog from
 
 ### What a Spanish Water Dog's size means at home
 
-The AKC standard calls for 17.5–19.75 in (44.5–50 cm) at the shoulder and 40–49 lb (18–22 kg) for males, and 15.75–18 in (40–45.5 cm) and 31–40 lb (14–18 kg) for females. A Spanish Water Dog reaches roughly an adult's knee. It's athletic, rustic and sturdy, a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=spanish-water-dog). It's too heavy for an airline cabin.
+The AKC standard calls for 17.5–19.75 in (44.5–50 cm) at the shoulder and 40–49 lb (18–22 kg) for males, and 15.75–18 in (40–45.5 cm) and 31–40 lb (14–18 kg) for females. A Spanish Water Dog reaches roughly an adult's knee. It's athletic, rustic and sturdy, a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=spanish-water-dog). It's too heavy for an airline cabin.
 
 ### Spanish Water Dog vs Portuguese Water Dog and PON
 

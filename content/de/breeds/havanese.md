@@ -2,11 +2,11 @@ Der Havaneser ist Kubas Nationalhund und die einzige einheimische Rasse der Inse
 
 ### Was die Größe eines Havanesers im Alltag bedeutet
 
-Ein Havaneser misst etwa 22–29 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 3–6 kg. Für einen Zwerghund ist er robust und etwas länger als hoch. Er passt problemlos in eine Wohnung oder einen Kleinwagen und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=havanese). Er mag Spaziergänge und Spiel, braucht aber nicht viel Bewegung.
+Ein Havaneser misst etwa 22–29 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 3–6 kg. Für einen Zwerghund ist er robust und etwas länger als hoch. Er passt problemlos in eine Wohnung oder einen Kleinwagen und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=havanese). Er mag Spaziergänge und Spiel, braucht aber nicht viel Bewegung.
 
 ### Fliegen mit einem Havaneser
 
-Ein Havaneser passt meist in die Kabine, denn selbst mit Tasche bleibt er unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=havanese).
+Ein Havaneser passt meist in die Kabine, denn selbst mit Tasche bleibt er unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=havanese).
 
 ### Havaneser und Bichon Frisé
 

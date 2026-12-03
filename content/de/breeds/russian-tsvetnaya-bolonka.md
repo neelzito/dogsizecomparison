@@ -2,7 +2,7 @@ Die Bolonka Zwetna ist ein kleiner Begleithund, der in den 1950er-Jahren in Leni
 
 ### Kompakte Größe für die Wohnung
 
-Der AKC-Standard nennt eine Schulterhöhe von **28 cm** (der russische bzw. FCI-nahe Standard liegt teils bis 26 cm) und ein Gewicht von **2,7–4,1 kg** für Rüden und Hündinnen. Damit reicht der Hund einem Erwachsenen etwa bis zum Knöchel und bleibt samt Tasche deutlich unter der 8-kg-Kabinengrenze europäischer Airlines. Meist passt eine kleine Box der Größe XS oder S; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=russian-tsvetnaya-bolonka).
+Der AKC-Standard nennt eine Schulterhöhe von **28 cm** (der russische bzw. FCI-nahe Standard liegt teils bis 26 cm) und ein Gewicht von **2,7–4,1 kg** für Rüden und Hündinnen. Damit reicht der Hund einem Erwachsenen etwa bis zum Knöchel und bleibt samt Tasche deutlich unter der 8-kg-Kabinengrenze europäischer Airlines. Meist passt eine kleine Box der Größe XS oder S; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=russian-tsvetnaya-bolonka).
 
 ### Fell und Wesen
 

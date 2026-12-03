@@ -2,7 +2,7 @@ The Pembroke Welsh Corgi is a small cattle dog from Pembrokeshire in south-west 
 
 ### What a corgi's size means at home
 
-A Pembroke stands only about 25–30 cm at the shoulder, around mid-shin on an adult, but it is long and solid: males weigh up to about 14 kg (30 lb). It is small enough for a flat or a small car, and it usually needs a 30″ (76 cm) crate because of its long body. See the [crate size calculator](/calculators/crate-size/?breed=pembroke-welsh-corgi). Even small adults weigh well over the 8 kg (17.6 lb) cabin limit many airlines set for dog and carrier.
+A Pembroke stands only about 25–30 cm at the shoulder, around mid-shin on an adult, but it is long and solid: males weigh up to about 14 kg (30 lb). It is small enough for a flat or a small car, and it usually needs a 30″ (76 cm) crate because of its long body. See the [crate size calculator](/calculators/crate-size/#breed=pembroke-welsh-corgi). Even small adults weigh well over the 8 kg (17.6 lb) cabin limit many airlines set for dog and carrier.
 
 ### Pembroke vs Cardigan
 

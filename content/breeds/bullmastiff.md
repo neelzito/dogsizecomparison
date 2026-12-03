@@ -2,7 +2,7 @@ The Bullmastiff was developed in England in the 19th century as the "gamekeeper'
 
 ### What a Bullmastiff's size means at home
 
-The AKC standard calls for 25–27 in (63.5–68.5 cm) and 110–130 lb (50–59 kg) for males, and 24–26 in (61–66 cm) and 100–120 lb (45.5–54.5 kg) for females. A Bullmastiff reaches roughly an adult's mid-thigh. Its weight puts it in the giant size class on this site. It's broad, muscular and very strong. It needs a large vehicle, a ramp to save lifting, and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=bullmastiff).
+The AKC standard calls for 25–27 in (63.5–68.5 cm) and 110–130 lb (50–59 kg) for males, and 24–26 in (61–66 cm) and 100–120 lb (45.5–54.5 kg) for females. A Bullmastiff reaches roughly an adult's mid-thigh. Its weight puts it in the giant size class on this site. It's broad, muscular and very strong. It needs a large vehicle, a ramp to save lifting, and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bullmastiff).
 
 ### Bullmastiff vs Dogue de Bordeaux and Mastiff
 

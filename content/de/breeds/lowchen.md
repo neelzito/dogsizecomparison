@@ -2,7 +2,7 @@ Das Löwchen ist ein kleiner europäischer Gesellschaftshund aus der Bichon-Fami
 
 ### Was die Größe eines Löwchens im Alltag bedeutet
 
-Der AKC-Standard verlangt 30,5–35,5 cm Schulterhöhe, und Löwchen wiegen etwa 6,5–7 kg. Einem Erwachsenen reicht ein Löwchen etwa bis zur Mitte des Schienbeins. Es passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=lowchen). Mit Tasche liegt es meist knapp über der Kabinengrenze von 8 kg.
+Der AKC-Standard verlangt 30,5–35,5 cm Schulterhöhe, und Löwchen wiegen etwa 6,5–7 kg. Einem Erwachsenen reicht ein Löwchen etwa bis zur Mitte des Schienbeins. Es passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=lowchen). Mit Tasche liegt es meist knapp über der Kabinengrenze von 8 kg.
 
 ### Löwchen, Japan-Spitz und Bichon
 

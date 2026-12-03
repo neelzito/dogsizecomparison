@@ -2,7 +2,7 @@ Der Deutsche Schäferhund ist eine der jüngsten unter den berühmten Arbeitsras
 
 ### Was die Größe eines Deutschen Schäferhunds im Alltag bedeutet
 
-Ein Schäferhund-Rüde misst etwa 61–66 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Hündinnen sind etwa 5 cm kleiner und spürbar leichter. Mit seinem langen Körper braucht ein Schäferhund einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/?breed=german-shepherd-dog). Er ist ein großer Hund, der nah bei seinen Menschen sein will, rechne also damit, dass er dir von Raum zu Raum folgt.
+Ein Schäferhund-Rüde misst etwa 61–66 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Hündinnen sind etwa 5 cm kleiner und spürbar leichter. Mit seinem langen Körper braucht ein Schäferhund einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=german-shepherd-dog). Er ist ein großer Hund, der nah bei seinen Menschen sein will, rechne also damit, dass er dir von Raum zu Raum folgt.
 
 ### Showlinien und Arbeitslinien
 

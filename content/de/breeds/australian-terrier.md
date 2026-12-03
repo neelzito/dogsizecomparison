@@ -2,7 +2,7 @@ Der Australian Terrier ist einer der kleinsten Arbeitsterrier und eine der erste
 
 ### Was die Größe eines Australian Terriers im Alltag bedeutet
 
-Der AKC-Standard verlangt 25,5–28 cm Schulterhöhe, und Australian Terrier wiegen etwa 7–9 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er ist robust und etwas länger als hoch. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=australian-terrier). Die meisten erwachsenen Hunde liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Der AKC-Standard verlangt 25,5–28 cm Schulterhöhe, und Australian Terrier wiegen etwa 7–9 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er ist robust und etwas länger als hoch. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=australian-terrier). Die meisten erwachsenen Hunde liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
 
 ### Australian Terrier, Westie und Silky Terrier
 

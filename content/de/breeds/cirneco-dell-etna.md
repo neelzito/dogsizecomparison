@@ -2,7 +2,7 @@ Der Cirneco dell'Etna (gesprochen etwa „Tschir-NE-ko“) ist ein uralter Jagdh
 
 ### Was die Größe eines Cirnecos im Alltag bedeutet
 
-Der AKC-Standard verlangt 46–50 cm Schulterhöhe für Rüden und 42–46 cm für Hündinnen. Cirnechi wiegen etwa 9–12,5 kg (Rüden) und 8,5–11,5 kg (Hündinnen). Einem Erwachsenen reicht ein Cirneco etwa bis zum Knie. Er ist schlank, elegant und leicht. Wegen seiner Beinlänge und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/?breed=cirneco-dell-etna) eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist er zu schwer.
+Der AKC-Standard verlangt 46–50 cm Schulterhöhe für Rüden und 42–46 cm für Hündinnen. Cirnechi wiegen etwa 9–12,5 kg (Rüden) und 8,5–11,5 kg (Hündinnen). Einem Erwachsenen reicht ein Cirneco etwa bis zum Knie. Er ist schlank, elegant und leicht. Wegen seiner Beinlänge und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=cirneco-dell-etna) eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist er zu schwer.
 
 ### Cirneco, Basenji und Whippet
 

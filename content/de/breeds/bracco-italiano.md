@@ -2,7 +2,7 @@ Der Bracco Italiano ist ein uralter italienischer Vorstehhund. Hunde wie er ersc
 
 ### Was die Größe eines Braccos im Alltag bedeutet
 
-Der FCI-Standard verlangt 58–67 cm Schulterhöhe für Rüden und 55–62 cm für Hündinnen. Die Werte auf dieser Seite, etwa 53,5–68,5 cm und 25–41 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Bracco etwa bis zur Mitte des Oberschenkels. Er ist kräftig, muskulös und quadratisch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=bracco-italiano).
+Der FCI-Standard verlangt 58–67 cm Schulterhöhe für Rüden und 55–62 cm für Hündinnen. Die Werte auf dieser Seite, etwa 53,5–68,5 cm und 25–41 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Bracco etwa bis zur Mitte des Oberschenkels. Er ist kräftig, muskulös und quadratisch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bracco-italiano).
 
 ### Bracco und Spinone
 

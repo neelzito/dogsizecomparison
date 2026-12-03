@@ -2,7 +2,7 @@ Der Chesapeake Bay Retriever ist eine amerikanische Rasse von den Ufern der Ches
 
 ### Was die Größe eines Chessies im Alltag bedeutet
 
-Der AKC-Standard verlangt 58,5–66 cm und 29,5–36,5 kg für Rüden sowie 53,5–61 cm und 25–32 kg für Hündinnen. Einem Erwachsenen reicht ein Chessie etwa bis zur Mitte des Oberschenkels. Er ist kraftvoll und kräftig gebaut. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=chesapeake-bay-retriever).
+Der AKC-Standard verlangt 58,5–66 cm und 29,5–36,5 kg für Rüden sowie 53,5–61 cm und 25–32 kg für Hündinnen. Einem Erwachsenen reicht ein Chessie etwa bis zur Mitte des Oberschenkels. Er ist kraftvoll und kräftig gebaut. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chesapeake-bay-retriever).
 
 ### Chessie und Labrador
 

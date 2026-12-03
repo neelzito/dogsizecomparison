@@ -2,7 +2,7 @@ Der Welsh Corgi Pembroke ist ein kleiner Treibhund aus Pembrokeshire im Südwest
 
 ### Was die Größe eines Corgis im Alltag bedeutet
 
-Ein Pembroke misst nur etwa 25–30 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber lang und massiv: Rüden wiegen bis etwa 14 kg. Er ist klein genug für eine Wohnung oder einen Kleinwagen und braucht wegen seines langen Körpers meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/?breed=pembroke-welsh-corgi). Selbst kleine erwachsene Corgis liegen deutlich über der 8-kg-Kabinengrenze, die viele Airlines für Hund und Tasche setzen.
+Ein Pembroke misst nur etwa 25–30 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber lang und massiv: Rüden wiegen bis etwa 14 kg. Er ist klein genug für eine Wohnung oder einen Kleinwagen und braucht wegen seines langen Körpers meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=pembroke-welsh-corgi). Selbst kleine erwachsene Corgis liegen deutlich über der 8-kg-Kabinengrenze, die viele Airlines für Hund und Tasche setzen.
 
 ### Pembroke und Cardigan
 

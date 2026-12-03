@@ -2,7 +2,7 @@ Der Kaukasische Owtscharka (*Kawkasskaja Owtscharka*) ist ein großer Herdenschu
 
 ### Was die Größe eines Kaukasischen Owtscharkas im Alltag bedeutet
 
-Der AKC nennt typische Größen von etwa 58,5–76 cm Schulterhöhe und Gewichte von etwa 45–77 kg, und viele Rüden sind schwerer. Einem Erwachsenen reicht ein Kaukase etwa bis zur Mitte des Oberschenkels. Mit seinem dichten Fell und dem breiten Kopf wirkt er riesig, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, ein sehr sicheres Grundstück und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=caucasian-shepherd-dog).
+Der AKC nennt typische Größen von etwa 58,5–76 cm Schulterhöhe und Gewichte von etwa 45–77 kg, und viele Rüden sind schwerer. Einem Erwachsenen reicht ein Kaukase etwa bis zur Mitte des Oberschenkels. Mit seinem dichten Fell und dem breiten Kopf wirkt er riesig, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, ein sehr sicheres Grundstück und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=caucasian-shepherd-dog).
 
 ### Kaukase, Tibet-Mastiff, Mastino Napoletano und Tosa Inu
 

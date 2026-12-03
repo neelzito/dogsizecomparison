@@ -2,7 +2,7 @@ Der Irish Water Spaniel ist der größte und einer der ältesten Spaniels. Entwi
 
 ### Was die Größe eines Irish Water Spaniels im Alltag bedeutet
 
-Der AKC-Standard verlangt 56–61 cm Schulterhöhe und 25–31 kg für Rüden sowie 53,5–58,5 cm und 20,5–26,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und gut bemuskelt. Der [Hundebox-Rechner](/calculators/crate-size/?breed=irish-water-spaniel) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Der AKC-Standard verlangt 56–61 cm Schulterhöhe und 25–31 kg für Rüden sowie 53,5–58,5 cm und 20,5–26,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und gut bemuskelt. Der [Hundebox-Rechner](/calculators/crate-size/#breed=irish-water-spaniel) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
 
 ### Irish Water Spaniel, Magyar Vizsla und Kurzhaar
 

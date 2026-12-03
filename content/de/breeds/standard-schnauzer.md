@@ -2,7 +2,7 @@ Der Mittelschnauzer ist der ursprüngliche Schnauzer, aus dem später Zwerg- und
 
 ### Was die Größe eines Mittelschnauzers im Alltag bedeutet
 
-Der AKC-Standard verlangt 47–49,5 cm Schulterhöhe für Rüden und 44,5–47 cm für Hündinnen. Mittelschnauzer wiegen etwa 16–22,5 kg (Rüden) und 13,5–20,5 kg (Hündinnen). Einem Erwachsenen reicht ein Mittelschnauzer etwa bis zum Knie. Er ist quadratisch, robust und mittelgroß. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=standard-schnauzer). Für die Flugzeugkabine ist er zu schwer.
+Der AKC-Standard verlangt 47–49,5 cm Schulterhöhe für Rüden und 44,5–47 cm für Hündinnen. Mittelschnauzer wiegen etwa 16–22,5 kg (Rüden) und 13,5–20,5 kg (Hündinnen). Einem Erwachsenen reicht ein Mittelschnauzer etwa bis zum Knie. Er ist quadratisch, robust und mittelgroß. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=standard-schnauzer). Für die Flugzeugkabine ist er zu schwer.
 
 ### Drei Schnauzergrößen
 

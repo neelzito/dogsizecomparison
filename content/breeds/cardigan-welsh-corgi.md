@@ -2,7 +2,7 @@ The Cardigan Welsh Corgi is the older of the two Welsh corgi breeds, from Cardig
 
 ### What a Cardigan's size means at home
 
-A Cardigan stands about 27–32 cm at the shoulder, around mid-shin on an adult, but it is long and solidly built: males weigh about 13.5–17 kg (30–38 lb) and females 11.5–15.5 kg (25–34 lb). That's heavy enough to put it in the medium size class on this site, even though it's short. It usually needs a 30″ (76 cm) crate because of its long body. See the [crate size calculator](/calculators/crate-size/?breed=cardigan-welsh-corgi). A Cardigan is too heavy for an airline cabin.
+A Cardigan stands about 27–32 cm at the shoulder, around mid-shin on an adult, but it is long and solidly built: males weigh about 13.5–17 kg (30–38 lb) and females 11.5–15.5 kg (25–34 lb). That's heavy enough to put it in the medium size class on this site, even though it's short. It usually needs a 30″ (76 cm) crate because of its long body. See the [crate size calculator](/calculators/crate-size/#breed=cardigan-welsh-corgi). A Cardigan is too heavy for an airline cabin.
 
 ### Cardigan vs Pembroke
 

@@ -2,7 +2,7 @@ The Belgian Laekenois (pronounced *LAH-ken-wah*) is the rarest of the four Belgi
 
 ### Lean, athletic herding size
 
-Males stand **61–66 cm (24–26 in)** at the shoulder and females **56–61 cm (22–24 in)**, with adults typically weighing **24.9–29.5 kg (55–65 lb)**. Square-proportioned and agile rather than heavy-boned, it reaches roughly mid-thigh to hip height on an adult and needs a 42″ (XL) crate; see the [crate size calculator](/calculators/crate-size/?breed=belgian-laekenois).
+Males stand **61–66 cm (24–26 in)** at the shoulder and females **56–61 cm (22–24 in)**, with adults typically weighing **24.9–29.5 kg (55–65 lb)**. Square-proportioned and agile rather than heavy-boned, it reaches roughly mid-thigh to hip height on an adult and needs a 42″ (XL) crate; see the [crate size calculator](/calculators/crate-size/#breed=belgian-laekenois).
 
 ### Rough, wiry coat and intense drive
 

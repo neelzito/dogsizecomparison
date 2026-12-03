@@ -2,7 +2,7 @@ The Harrier is an English pack hound bred to hunt hares, followed by hunters on 
 
 ### What a Harrier's size means at home
 
-The AKC standard calls for 19–21 in (48.5–53.5 cm) at the shoulder, and Harriers weigh about 20.5–27 kg (45–60 lb). A Harrier reaches roughly an adult's knee. It's sturdy, muscular and athletic. The [crate size calculator](/calculators/crate-size/?breed=harrier) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
+The AKC standard calls for 19–21 in (48.5–53.5 cm) at the shoulder, and Harriers weigh about 20.5–27 kg (45–60 lb). A Harrier reaches roughly an adult's knee. It's sturdy, muscular and athletic. The [crate size calculator](/calculators/crate-size/#breed=harrier) suggests a 42″ (107 cm) crate for an average adult. It's too heavy for an airline cabin.
 
 ### Harrier vs Beagle and Elkhound
 

@@ -38,6 +38,13 @@ const round = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
 const list = (xs) => (xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1]);
 const pct = (v) => `${Math.round(v * 100)}%`;
 const article = (word) => (/^[aeiou]/i.test(word) && !/^(eu|uni|one)/i.test(word) ? "an" : "a");
+function clipDesc(s, max = 155) {
+  const clean = String(s).replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > 90 ? cut.slice(0, sp) : cut).replace(/[,;:\-–—]+$/, "") + "…";
+}
 
 // ---------- formatting (same rules as app.js) ----------
 const range = (r, f, unit) => (f(r[0]) === f(r[1]) ? `${f(r[0])} ${unit}` : `${f(r[0])}–${f(r[1])} ${unit}`);
@@ -114,6 +121,7 @@ const WILD = window.WILD_ROWS.map((r) => {
 });
 const WILD_BY_ID = Object.fromEntries(WILD.map((b) => [b.id, b]));
 const WILD_VS = WILD_DATA.vsBreeds.map((id) => { if (!BY_ID[id]) throw new Error(`content/wild.json vsBreeds: unknown breed ${id}`); return BY_ID[id]; });
+const WILD_COYOTE = (WILD_DATA.vsCoyote || []).map((id) => { if (!BY_ID[id]) throw new Error(`content/wild.json vsCoyote: unknown breed ${id}`); return BY_ID[id]; });
 const N = BREEDS.length;
 const GROUPS = [...new Set(BREEDS.map((b) => b.group))].sort();
 const groupSlug = (g) => slug(g === "Designer / Mixed" ? "designer-mixed" : g);
@@ -377,14 +385,27 @@ function crumbs(items) {
   return { html, ld };
 }
 function page({ url, title, description, body, ld = [], current = "", ogImage = "/img/og-image.png", ogAlt = "", scripts = [], noindex = false, lang = "en", topbarHtml, footerHtml, defaultOgAlt = "Illustrated dog breeds from Chihuahua to Irish Wolfhound standing side by side to scale", siteName = SITE_NAME }) {
-  const graph = { "@context": "https://schema.org", "@graph": ld };
+  const chartLd = ogImage && ogImage !== "/img/og-image.png" && ogImage !== "/img/og-image-de.png"
+    ? {
+        "@type": "ImageObject",
+        contentUrl: SITE + ogImage,
+        width: 1200,
+        height: 630,
+        name: ogAlt || title,
+        license: `${SITE}/about/#copyright`,
+        acquireLicensePage: `${SITE}/about/#copyright`,
+        copyrightNotice: `© ${new Date().getFullYear()} MILIVON`,
+        creator: { "@type": "Organization", name: "MILIVON" },
+      }
+    : null;
+  const graph = { "@context": "https://schema.org", "@graph": [...ld, ...(chartLd ? [chartLd] : [])] };
   return `<!doctype html>
 <html lang="${lang}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${esc(title)}</title>
-  <meta name="description" content="${esc(description)}" />
+  <meta name="description" content="${esc(clipDesc(description))}" />
   <meta name="copyright" content="© ${new Date().getFullYear()} MILIVON" />
   <link rel="canonical" href="${SITE}${url}" />
   ${HREFLANG}${noindex ? '\n  <meta name="robots" content="noindex" />' : ""}
@@ -397,13 +418,13 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
   <meta property="og:site_name" content="${esc(siteName)}" />${lang === "de" ? '\n  <meta property="og:locale" content="de_DE" />' : ""}
   <meta property="og:url" content="${SITE}${url}" />
   <meta property="og:title" content="${esc(title)}" />
-  <meta property="og:description" content="${esc(description)}" />
+  <meta property="og:description" content="${esc(clipDesc(description))}" />
   <meta property="og:image" content="${SITE}${ogImage}" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="${esc(ogImage === "/img/og-image.png" || !ogAlt ? defaultOgAlt : ogAlt)}" />
   <meta name="twitter:card" content="summary_large_image" />
-  ${ld.length ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>` : ""}
+  ${graph["@graph"].length ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>` : ""}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
@@ -568,9 +589,9 @@ module.exports = {
   analyticsTag, TRAIT_KEYS, TRAIT_INFO,
   GROWTH, growthShare, GROWTH_AGES, growthRows, DOG_YEARS, dogYears, CRATES,
   ROOT, SITE, SITE_NAME, fs, path,
-  slug, esc, avg, round, list, pct, article, aName, place,
+  slug, esc, avg, round, list, pct, article, aName, place, clipDesc,
   cm, inch, kg, lb, H, W, H1, W1, feetIn, FT, life,
-  SIZES, SIZE_INFO, sizeOf, BREEDS, BY_ID, N, WILD, WILD_BY_ID, WILD_VS, GROUPS, groupUrl, groupSlug, groupLabel, sizeUrl, sizeWord,
+  SIZES, SIZE_INFO, sizeOf, BREEDS, BY_ID, N, WILD, WILD_BY_ID, WILD_VS, WILD_COYOTE, GROUPS, groupUrl, groupSlug, groupLabel, sizeUrl, sizeWord,
   COUNTRIES, COUNTRY_COUNTS, countryUrl,
   CABIN, CABIN_MAX_DOG, cabin, cabinFor,
   shapeOf, bodyUnits, share, distance, nearest, bodyLandmark,

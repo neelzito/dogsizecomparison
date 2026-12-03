@@ -2,7 +2,7 @@ The Siberian Husky was bred by the Chukchi people of north-eastern Siberia as a 
 
 ### What a Husky's size means at home
 
-A Siberian Husky is a medium-sized dog: males stand about 53–60 cm at the shoulder, roughly knee height on an adult, and weigh 20–27 kg (45–60 lb). It is built for speed and endurance, not strength: light, athletic and lean. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=siberian-husky). Huskies are too heavy for an airline cabin.
+A Siberian Husky is a medium-sized dog: males stand about 53–60 cm at the shoulder, roughly knee height on an adult, and weigh 20–27 kg (45–60 lb). It is built for speed and endurance, not strength: light, athletic and lean. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=siberian-husky). Huskies are too heavy for an airline cabin.
 
 ### Husky vs Malamute
 

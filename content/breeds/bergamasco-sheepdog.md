@@ -2,7 +2,7 @@ The Bergamasco Sheepdog comes from the Alps around Bergamo in northern Italy, wh
 
 ### What a Bergamasco's size means at home
 
-The AKC standard calls for about 23.5 in (59.5 cm) at the shoulder for males and 22 in (56 cm) for females, with weights of about 32–38 kg (70–84 lb) for males and 26–32 kg (57–71 lb) for females. A Bergamasco reaches roughly an adult's mid-thigh. It's strong and solidly built. The [crate size calculator](/calculators/crate-size/?breed=bergamasco-sheepdog) suggests a 42″ (107 cm) crate for an average male.
+The AKC standard calls for about 23.5 in (59.5 cm) at the shoulder for males and 22 in (56 cm) for females, with weights of about 32–38 kg (70–84 lb) for males and 26–32 kg (57–71 lb) for females. A Bergamasco reaches roughly an adult's mid-thigh. It's strong and solidly built. The [crate size calculator](/calculators/crate-size/#breed=bergamasco-sheepdog) suggests a 42″ (107 cm) crate for an average male.
 
 ### Bergamasco vs Catahoula and Komondor
 

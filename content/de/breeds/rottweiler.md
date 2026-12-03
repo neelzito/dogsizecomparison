@@ -2,7 +2,7 @@ Der Rottweiler ist nach Rottweil benannt, einer Marktstadt in Südwestdeutschlan
 
 ### Was die Größe eines Rottweilers im Alltag bedeutet
 
-Ein Rottweiler-Rüde misst etwa 61–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt 43–61 kg. Damit ist er schwer genug für die Klasse der sehr großen Rassen auf dieser Website, obwohl er nicht besonders groß ist. Hündinnen sind kleiner und viel leichter, mit etwa 36–46 kg. Ein Rottweiler braucht einen großen Kofferraum, eine Box von etwa 122 cm Länge (48 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/?breed=rottweiler)) und einen kräftigen Menschen an der Leine: Bei vollem Gewicht bringt er einen Erwachsenen leicht aus dem Gleichgewicht.
+Ein Rottweiler-Rüde misst etwa 61–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt 43–61 kg. Damit ist er schwer genug für die Klasse der sehr großen Rassen auf dieser Website, obwohl er nicht besonders groß ist. Hündinnen sind kleiner und viel leichter, mit etwa 36–46 kg. Ein Rottweiler braucht einen großen Kofferraum, eine Box von etwa 122 cm Länge (48 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=rottweiler)) und einen kräftigen Menschen an der Leine: Bei vollem Gewicht bringt er einen Erwachsenen leicht aus dem Gleichgewicht.
 
 ### Rottweiler und Dobermann
 

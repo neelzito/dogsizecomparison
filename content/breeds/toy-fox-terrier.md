@@ -2,7 +2,7 @@ The Toy Fox Terrier was developed in the US in the early 20th century by crossin
 
 ### What a Toy Fox Terrier's size means at home
 
-The AKC standard calls for 8.5–11.5 in (21.5–29 cm) at the shoulder, and Toy Fox Terriers weigh about 2–4 kg (3.5–9 lb). One reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=toy-fox-terrier). It's ideal for cabin travel. Check with the [airline cabin check](/calculators/airline-cabin/?breed=toy-fox-terrier).
+The AKC standard calls for 8.5–11.5 in (21.5–29 cm) at the shoulder, and Toy Fox Terriers weigh about 2–4 kg (3.5–9 lb). One reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=toy-fox-terrier). It's ideal for cabin travel. Check with the [airline cabin check](/calculators/airline-cabin/#breed=toy-fox-terrier).
 
 ### Toy Fox Terrier vs Papillon and Rat Terrier
 

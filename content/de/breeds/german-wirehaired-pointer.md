@@ -2,7 +2,7 @@ Der Deutsch Drahthaar entstand Ende des 19. Jahrhunderts in Deutschland. Jäger 
 
 ### Was die Größe eines Deutsch Drahthaar im Alltag bedeutet
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden; Hündinnen sind kleiner, aber nicht unter 56 cm. Drahthaar wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht ein Drahthaar etwa bis zur Mitte des Oberschenkels. Er ist muskulös und sportlich und braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=german-wirehaired-pointer).
+Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden; Hündinnen sind kleiner, aber nicht unter 56 cm. Drahthaar wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht ein Drahthaar etwa bis zur Mitte des Oberschenkels. Er ist muskulös und sportlich und braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=german-wirehaired-pointer).
 
 ### Drahthaar und Kurzhaar
 

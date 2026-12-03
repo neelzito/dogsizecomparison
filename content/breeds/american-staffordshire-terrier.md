@@ -2,7 +2,7 @@ The American Staffordshire Terrier ("AmStaff") shares its roots with the America
 
 ### What an AmStaff's size means at home
 
-The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder for males and 17–18 in (43–45.5 cm) for females. AmStaffs weigh about 25–32 kg (55–70 lb) for males and 18–25 kg (40–55 lb) for females. Very muscular for its height, it reaches roughly an adult's knee but is heavy enough to put it in the large size class on this site. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=american-staffordshire-terrier).
+The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder for males and 17–18 in (43–45.5 cm) for females. AmStaffs weigh about 25–32 kg (55–70 lb) for males and 18–25 kg (40–55 lb) for females. Very muscular for its height, it reaches roughly an adult's knee but is heavy enough to put it in the large size class on this site. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=american-staffordshire-terrier).
 
 ### AmStaff vs Pit Bull and Staffie
 

@@ -2,11 +2,11 @@ Der Australian Silky Terrier entstand Ende des 19. Jahrhunderts in Australien au
 
 ### Was die Größe eines Silkys im Alltag bedeutet
 
-Der AKC-Standard verlangt 23–25,5 cm Schulterhöhe und etwa 3,5–4,5 kg. Die Werte auf dieser Seite zeigen etwa 4–5 kg. Einem Erwachsenen reicht ein Silky etwa bis zur Mitte des Schienbeins. Er ist feingliedrig, aber robust, etwas länger als hoch. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/?breed=silky-terrier).
+Der AKC-Standard verlangt 23–25,5 cm Schulterhöhe und etwa 3,5–4,5 kg. Die Werte auf dieser Seite zeigen etwa 4–5 kg. Einem Erwachsenen reicht ein Silky etwa bis zur Mitte des Schienbeins. Er ist feingliedrig, aber robust, etwas länger als hoch. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=silky-terrier).
 
 ### Fliegen mit einem Silky
 
-Ein Silky Terrier hat eine bequeme Größe für die Kabine und bleibt selbst mit Tasche deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/?breed=silky-terrier).
+Ein Silky Terrier hat eine bequeme Größe für die Kabine und bleibt selbst mit Tasche deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=silky-terrier).
 
 ### Silky, Yorkshire Terrier, Havaneser und Japan-Chin
 

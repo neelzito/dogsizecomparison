@@ -2,7 +2,7 @@ The Great Dane is one of the tallest dog breeds in the world, and also one of th
 
 ### What a Great Dane's size means at home
 
-A male Great Dane stands about 76–81 cm at the shoulder, roughly an adult's hip height, and can easily rest its head on a dining table. On its hind legs it can be taller than most people. Everything about owning one is large: a crate of 54″ (137 cm) or bigger (try the [crate size calculator](/calculators/crate-size/?breed=great-dane)), a large estate car or van, a big bed and a big food bill. Its long, swinging tail can clear a coffee table. Because it is so heavy, it flies in the hold, and many airlines need a special giant-size travel crate for it.
+A male Great Dane stands about 76–81 cm at the shoulder, roughly an adult's hip height, and can easily rest its head on a dining table. On its hind legs it can be taller than most people. Everything about owning one is large: a crate of 54″ (137 cm) or bigger (try the [crate size calculator](/calculators/crate-size/#breed=great-dane)), a large estate car or van, a big bed and a big food bill. Its long, swinging tail can clear a coffee table. Because it is so heavy, it flies in the hold, and many airlines need a special giant-size travel crate for it.
 
 ### How fast a Great Dane puppy grows
 
@@ -12,7 +12,7 @@ Great Danes grow extremely fast: from about 1 kg at birth to 45 kg (100 lb) or m
 - Keep puppies lean rather than chubby.
 - Avoid long runs, lots of jumping and endless stairs until the growth plates close.
 
-The [puppy weight calculator](/calculators/puppy-weight/?breed=great-dane) estimates adult weight from your puppy's current weight.
+The [puppy weight calculator](/calculators/puppy-weight/#breed=great-dane) estimates adult weight from your puppy's current weight.
 
 ### Bloat and life span
 

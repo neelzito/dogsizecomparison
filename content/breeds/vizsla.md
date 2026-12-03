@@ -2,7 +2,7 @@ The Vizsla, also called the Magyar Vizsla or Hungarian Pointer, is Hungary's nat
 
 ### What a Vizsla's size means at home
 
-A male Vizsla stands about 56–61 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 25–27 kg (55–60 lb). Females stand about 53–59 cm and weigh 20–25 kg. It is lean and athletic, lighter than it looks for its height. It usually needs a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/?breed=vizsla)) and a home with space and access to open countryside.
+A male Vizsla stands about 56–61 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 25–27 kg (55–60 lb). Females stand about 53–59 cm and weigh 20–25 kg. It is lean and athletic, lighter than it looks for its height. It usually needs a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=vizsla)) and a home with space and access to open countryside.
 
 ### The "Velcro dog"
 

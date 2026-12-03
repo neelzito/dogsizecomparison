@@ -2,7 +2,7 @@ The English Springer Spaniel is a British gundog bred to find game birds and "sp
 
 ### What a Springer's size means at home
 
-An English Springer stands about 51 cm at the shoulder (males) and 48 cm (females), roughly an adult's knee. The AKC standard gives one ideal height per sex. Males weigh around 22–23 kg (50 lb), females about 18 kg (40 lb). It is a medium-sized, athletic dog that needs space and lots of exercise. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=english-springer-spaniel). Springers are too heavy for an airline cabin.
+An English Springer stands about 51 cm at the shoulder (males) and 48 cm (females), roughly an adult's knee. The AKC standard gives one ideal height per sex. Males weigh around 22–23 kg (50 lb), females about 18 kg (40 lb). It is a medium-sized, athletic dog that needs space and lots of exercise. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=english-springer-spaniel). Springers are too heavy for an airline cabin.
 
 ### Working Springers vs show Springers
 

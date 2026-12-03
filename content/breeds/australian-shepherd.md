@@ -2,7 +2,7 @@ Despite its name, the Australian Shepherd was developed in the United States. It
 
 ### What an Aussie's size means at home
 
-A male Australian Shepherd stands about 51–58 cm at the shoulder, roughly an adult's knee, and weighs 22–30 kg (50–65 lb). Females are smaller and lighter, at about 46–53 cm and 18–25 kg. It is a medium-sized, well-muscled dog that is slightly longer than tall. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/?breed=australian-shepherd). It is too heavy for an airline cabin.
+A male Australian Shepherd stands about 51–58 cm at the shoulder, roughly an adult's knee, and weighs 22–30 kg (50–65 lb). Females are smaller and lighter, at about 46–53 cm and 18–25 kg. It is a medium-sized, well-muscled dog that is slightly longer than tall. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=australian-shepherd). It is too heavy for an airline cabin.
 
 ### Aussie vs Miniature American Shepherd
 
