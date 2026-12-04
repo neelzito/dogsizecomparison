@@ -21,7 +21,7 @@ const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
 const { vsWolf, vsCoyote } = require("./site/wild");
 const SPEED = require("./site/speed");
 
-const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "suggest-a-breed", "breed-finder", "photo-credits", "posters", "wolves", "speed", "de"];
+const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "de"];
 const REPO = "neelzito/dogsizecomparison";
 const pages = []; // { url, html, priority }
 const emit = (url, html, priority = 0.6) => pages.push({ url, html, priority });
@@ -841,6 +841,7 @@ function finderPage() {
   const sel = (name, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${name}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
   const body = `${cr.html}
 <header class="page-head"><h1>Dog breed finder</h1><p class="lede">Filter ${N} breeds by size, energy, shedding and lifestyle, then shortlist your favourites to compare side by side.</p></header>
+<div class="card quiz-banner"><div><strong>Not sure which traits to filter?</strong><br><span class="muted small">Answer 8 quick lifestyle questions to see your top breed matches drawn to scale.</span></div><a class="btn" href="/breed-quiz/">Take the Breed Match Quiz →</a></div>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Breed filters">
   <label class="ff"><span class="ff-k">Search</span><input type="search" name="q" placeholder="Breed or other name…" autocomplete="off"></label>
@@ -872,6 +873,35 @@ ${faq.html}
     description: `Find the right dog breed: filter ${N} breeds by size, energy, shedding, grooming, apartment living, children and first-time owners.`,
     body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog breed finder", url: L.SITE + url, applicationCategory: "ReferenceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
   }), 0.8);
+}
+
+// ======================================================================
+// Breed match quiz (/breed-quiz/)
+// ======================================================================
+function quizPage() {
+  const url = "/breed-quiz/";
+  const cr = crumbs([["/", "Home"], ["/breed-finder/", "Breed finder"], [url, "Breed match quiz"]]);
+  const faq = faqBlock([
+    ["How does the breed match quiz work?", `It scores all ${N} breeds on this site across your living space, household, daily energy, dog experience, preferred size, airplane cabin needs, shedding tolerance, and grooming time — then draws your top 3 matches to scale next to a person.`],
+    ["Is the quiz completely free?", "Yes — no email, no sign-up, and no paywall. You can copy your results link or open your top 3 matches directly in the comparison tool."],
+    ["How should I use the results?", "Use your top matches as a shortlist, then open each breed profile to check exact heights, weights, lifespan, and temperament notes before talking to breeders or rescues."],
+  ], "Breed match quiz: common questions");
+  const body = `${cr.html}
+<header class="page-head"><h1>Which dog breed fits you best?</h1><p class="lede">Answer 8 quick questions about your home, daily pace, and preferences to match with the right breeds out of ${N} — with your top 3 drawn to scale.</p></header>
+<div id="quiz-app"></div>
+<aside class="disclaimer" role="note">Matches reflect general breed tendencies summarised from kennel-club descriptions. Individual dogs vary widely by upbringing and genetics; always meet the dog and consult breeders, rescues, or your vet. <a href="/about/#disclaimer">Disclaimer</a>.</aside>
+${faq.html}
+<script src="/js/breeds.js" defer></script>
+<script src="/js/breed-extras.js" defer></script>
+<script src="/js/dog-images.js" defer></script>
+<script src="/js/dog-renderer.js" defer></script>
+<script src="/js/quiz.js" defer></script>`;
+  emit(url, page({
+    url, current: "/breed-finder/",
+    title: "Dog Breed Quiz: Find the Right Dog Breed for Your Lifestyle",
+    description: `Free 8-question dog breed quiz across ${N} breeds: match by home, kids, energy, shedding & size — see your top 3 breeds drawn to scale.`,
+    body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog breed match quiz", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
+  }), 0.85);
 }
 
 // ======================================================================
@@ -1060,6 +1090,7 @@ postersPage();
 calcPages();
 suggestPage();
 finderPage();
+quizPage();
 racePage();
 
 // German pages (/de/…), built from the same data; returns its pages and the EN → DE URL pairs

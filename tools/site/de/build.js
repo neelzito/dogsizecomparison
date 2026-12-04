@@ -809,6 +809,7 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
     const sel = (nm, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${nm}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
     const body = `${cr.html}
 <header class="page-head"><h1>Rassefinder für Hunde</h1><p class="lede">Filtere ${N} Rassen nach Größe, Energie, Haaren und Lebensstil und merk dir deine Favoriten für den direkten Größenvergleich vor.</p></header>
+<div class="card quiz-banner"><div><strong>Unsicher, welche Filter passen?</strong><br><span class="muted small">Beantworte 8 kurze Alltagsfragen und sieh deine Top-Rassen maßstabsgetreu im Vergleich.</span></div><a class="btn" href="/de/rassen-quiz/">Zum Rassen-Quiz →</a></div>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Rassefilter">
   <label class="ff"><span class="ff-k">Suche</span><input type="search" name="q" placeholder="Rasse oder anderer Name …" autocomplete="off"></label>
@@ -841,6 +842,33 @@ ${faq.html}
       description: `Finde die passende Hunderasse: Filtere ${N} Rassen nach Größe, Energie, Haaren, Fellpflege, Wohnungstauglichkeit, Kindern und Eignung für Anfänger.`,
       body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Rassefinder für Hunde", inLanguage: "de", url: L.SITE + url, applicationCategory: "ReferenceApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
     }), 0.8, "/breed-finder/");
+  }
+
+  function quizPage() {
+    const url = "/de/rassen-quiz/";
+    const cr = crumbs([home, ["/de/rassefinder/", "Rassefinder"], [url, "Rassen-Quiz"]]);
+    const faq = faqBlock([
+      ["Wie funktioniert das Rassen-Quiz?", `Es bewertet alle ${N} Hunderassen auf dieser Website anhand von Wohnsituation, Haushalt, Bewegungslevel, Hundeerfahrung, Wunschgröße, Flugkabine, Haaren und Pflegeaufwand – und zeigt deine Top 3 maßstabsgetreu neben einem Menschen.`],
+      ["Ist der Test kostenlos?", "Ja, komplett kostenlos, ohne E-Mail-Zwang und ohne Bezahlschranke. Du kannst deinen Ergebnis-Link direkt kopieren oder deine Top 3 im Vergleichstool öffnen."],
+      ["Wie nutze ich das Ergebnis am besten?", "Nutze deine besten Treffer als engere Auswahl und lies dir die Detailprofile zu Größe, Gewicht, Lebenserwartung und Wesen durch, bevor du Kontakt zu Züchtern oder dem Tierschutz aufnimmst."],
+    ], "Rassen-Quiz: häufige Fragen");
+    const body = `${cr.html}
+<header class="page-head"><h1>Welche Hunderasse passt zu dir?</h1><p class="lede">Beantworte 8 kurze Fragen zu Zuhause, Alltag und Wünschen – finde deine passenden Rassen aus ${N} Hunderassen, mit deinen Top 3 im Maßstab.</p></header>
+<div id="quiz-app"></div>
+<aside class="disclaimer" role="note">Die Treffer basieren auf typischen Rassemerkmalen laut Zuchtverbänden. Einzelne Hunde variieren je nach Erziehung und Genetik stark; lerne den Hund vorab kennen und sprich mit Züchtern, Tierschutz oder Tierarzt. <a href="/de/ueber-die-daten/#haftungsausschluss">Haftungsausschluss</a>.</aside>
+${faq.html}
+<script src="/js/breeds.js" defer></script>
+<script src="/js/i18n-de.js" defer></script>
+<script src="/js/breed-extras.js" defer></script>
+<script src="/js/dog-images.js" defer></script>
+<script src="/js/dog-renderer.js" defer></script>
+<script src="/js/quiz.js" defer></script>`;
+    emit(url, page({
+      url, current: "/de/rassefinder/",
+      title: "Hunderassen-Quiz: Welche Hunderasse passt zu mir?",
+      description: `Kostenloser Hunderassen-Test über ${N} Rassen: 8 Fragen zu Wohnung, Kindern, Aktivität & Pflege – inklusive Top-3-Größenvergleich im Maßstab.`,
+      body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunderassen-Quiz", inLanguage: "de", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
+    }), 0.85, "/breed-quiz/");
   }
 
   // ======================================================================
@@ -1025,6 +1053,7 @@ ${extra}`;
   calcPages();
   suggestPage();
   finderPage();
+  quizPage();
   racePage();
   pairs["/"] = "/de/";
   // Links to English pages (e.g. in content/de/*.md, which may keep English URLs) point to
