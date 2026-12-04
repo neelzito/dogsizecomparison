@@ -24,24 +24,39 @@ from scipy import ndimage
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "img", "dogs")
 OUT = os.path.join(SRC, "web")
-MAX_W = 640
+MAX_W = 720
 THUMB = (144, 100)   # list thumbnails are shown at up to 72 x 50 px
 THUMB_DIR = os.path.join(SRC, "thumb")
-BG_MAX_DARK = 9      # a pixel is background-ish if 255 - min(r,g,b) <= this
-EDGE_SOFT = 24       # darkness at which an edge pixel becomes fully opaque
+BG_MAX_DARK = 14     # a pixel is background-ish if 255 - min(r,g,b) <= this
+EDGE_SOFT = 40       # darkness above BG_MAX_DARK at which an edge pixel becomes fully opaque
 
 
 def cutout(im):
     rgb = np.asarray(im.convert("RGB")).astype(np.float32)
     dark = 255 - rgb.min(axis=2)
     cand = dark <= BG_MAX_DARK
-    lab, _ = ndimage.label(cand)
-    border = np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))
-    bg = np.isin(lab, border[border > 0])
+    lab, n_bg = ndimage.label(cand)
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
+    bg = np.isin(lab, [b for b in border if b > 0])
+    # Also remove enclosed pure-white gaps trapped between legs near the ground
+    h_im = cand.shape[0]
+    lum = rgb.mean(axis=2)
+    for k in range(1, n_bg + 1):
+        if k in border:
+            continue
+        m = lab == k
+        if int(m.sum()) < 150:
+            continue
+        ys = np.where(m)[0]
+        if ys.mean() / h_im <= 0.77:
+            continue
+        ring = ndimage.binary_dilation(m, iterations=3) & ~m
+        if float(np.median(lum[ring])) < 200:
+            bg |= m
     alpha = np.where(bg, 0.0, 1.0)
     # soft 2px band just inside the background edge
     band = ndimage.binary_dilation(bg, iterations=2) & ~bg
-    a = np.clip(dark / EDGE_SOFT, 0, 1)
+    a = np.clip((dark - BG_MAX_DARK) / EDGE_SOFT, 0, 1)
     alpha[band] = a[band]
     # un-mix white from semi-transparent edge pixels
     am = np.maximum(alpha, 1e-3)[..., None]

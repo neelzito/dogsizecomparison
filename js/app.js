@@ -54,7 +54,7 @@
   const imageShape = (id) => {
     const [aspect, wy, wx] = DOG_IMAGES[id];
     const h = 1 / wy, w = aspect * h;
-    return { img: `/img/dogs/web/${id}.webp`, minX: 0, maxX: w, maxY: h, withersX: wx * w };
+    return { img: `/img/dogs/web/${id}.webp?v=2`, minX: 0, maxX: w, maxY: h, withersX: wx * w };
   };
   const shapeCache = {};
 

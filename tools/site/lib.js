@@ -92,7 +92,7 @@ const BREEDS = window.BREED_ROWS.map((r) => {
   b.url = `/breeds/${b.id}/`;
   b.aliases = (window.BREED_ALIASES || {})[b.name] || [];
   b.source = (window.BREED_SOURCES || {})[b.name] || null;
-  b.img = `/img/dogs/web/${b.id}.webp`;
+  b.img = `/img/dogs/web/${b.id}.webp?v=2`;
   const t = TRAITS[b.id];
   if (!t) throw new Error(`content/traits.json: no entry for ${b.id}`);
   b.traits = Object.fromEntries(TRAIT_KEYS.map((k, i) => [k, t[i]]));
@@ -115,7 +115,7 @@ const WILD = window.WILD_ROWS.map((r) => {
   b.size = sizeOf(b.wAvg);
   b.sameSexes = b.m.h[0] === b.f.h[0] && b.m.h[1] === b.f.h[1] && b.m.w[0] === b.f.w[0] && b.m.w[1] === b.f.w[1];
   b.url = `/wolves/${b.id}/`;
-  b.img = `/img/dogs/web/${b.id}.webp`;
+  b.img = `/img/dogs/web/${b.id}.webp?v=2`;
   b.photo = null; b.country = null; b.source = null;
   return b;
 });

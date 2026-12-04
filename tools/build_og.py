@@ -17,7 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OG_DIR = os.path.join(ROOT, "img", "og")
 MANIFEST = os.path.join(OG_DIR, "manifest.json")
-VERSION = "3"  # bump to force a full re-render after changing the layout
+VERSION = "5"  # bump to force a full re-render after changing the layout
 
 W, H = 1200, 630
 BG, INK, INK2, INK3, ACCENT, LINE = "#f6f3ee", "#1f1d1a", "#5c564d", "#8c857a", "#c2562b", "#ded8cd"

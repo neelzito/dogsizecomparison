@@ -120,7 +120,7 @@ module.exports = function buildTool(indexHtml, pairs) {
 
   // ---------- generated blocks ----------
   function libraryBlock() {
-    return D.sortDe(BREEDS).map((b) => `<button class="lib-item" data-id="${b.id}" aria-pressed="false"><img class="lib-thumb" src="/img/dogs/thumb/${b.id}.webp" alt="${esc(n(b))}" loading="lazy" decoding="async" width="64" height="44"><span class="meta"><span class="nm" style="display:block">${esc(n(b))}</span>`
+    return D.sortDe(BREEDS).map((b) => `<button class="lib-item" data-id="${b.id}" aria-pressed="false"><img class="lib-thumb" src="/img/dogs/thumb/${b.id}.webp?v=2" alt="${esc(n(b))}" loading="lazy" decoding="async" width="64" height="44"><span class="meta"><span class="nm" style="display:block">${esc(n(b))}</span>`
       + `<span class="st" style="display:block">♂ ${H(b.m.h)} · ${W(b.m.w)}</span><span class="st" style="display:block">♀ ${H(b.f.h)} · ${W(b.f.w)}</span></span><span class="add">+</span></button>`).join("\n");
   }
   function faqs() {

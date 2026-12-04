@@ -29,13 +29,22 @@ def token():
 def api(method, url, body=None, extra=None):
     h = {"Authorization": f"Bearer {token()}", "Content-Type": "application/json", "User-Agent": "dog-size-tool/1.0"}
     h.update(extra or {})
-    req = urllib.request.Request(url, method=method, headers=h,
-                                 data=json.dumps(body).encode() if body else None)
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        sys.exit(f"HTTP {e.code}: {e.read().decode()[:500]}")
+    data = json.dumps(body).encode() if body else None
+    for attempt in range(8):
+        req = urllib.request.Request(url, method=method, headers=h, data=data)
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode()[:500]
+            if e.code == 429 and attempt < 7:
+                try:
+                    wait = float(json.loads(err_body).get("retry_after", 5)) + 1.5
+                except Exception:
+                    wait = 6.0
+                time.sleep(wait)
+                continue
+            sys.exit(f"HTTP {e.code}: {err_body}")
 
 
 def data_uri(path):
