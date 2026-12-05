@@ -21,7 +21,7 @@ const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
 const { vsWolf, vsCoyote } = require("./site/wild");
 const SPEED = require("./site/speed");
 
-const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "de"];
+const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "de"];
 const REPO = "neelzito/dogsizecomparison";
 const pages = []; // { url, html, priority }
 const emit = (url, html, priority = 0.6) => pages.push({ url, html, priority });
@@ -721,6 +721,32 @@ function aboutPage(blocks) {
   emit(url, page({ url, title: meta.title, description: meta.description, body, ld: [cr.ld] }), 0.4);
 }
 
+function legalNoticePage() {
+  const url = "/legal-notice/";
+  const cr = crumbs([["/", "Home"], [url, "Legal notice"]]);
+  const body = `${cr.html}
+<header class="page-head"><h1>Publisher</h1><p class="lede">Dog Size Comparison is published by MILIVON.</p></header>
+<article class="prose prose-wide">
+  <h2>Publisher</h2>
+  <p><strong>MILIVON</strong><br>Sole proprietorship registered in Singapore</p>
+  <p>60 Paya Lebar Road, #06-28<br>Paya Lebar Square<br>Singapore 409051</p>
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:support@milivon.com">support@milivon.com</a></p>
+  <p>Found an inaccuracy in one of our breed measurements or missing a breed? Please let us know by email or <a href="/suggest-a-breed/">suggest a breed</a>. We review corrections openly against kennel-club standards.</p>
+  <h2>Copyright &amp; disclaimer</h2>
+  <p>Text, data compilation and custom breed illustrations are copyright © ${new Date().getFullYear()} MILIVON. Breed photos are used under Wikimedia Commons licences and credited on <a href="/photo-credits/">Photo credits</a>. See <a href="/about/#copyright">About the data &amp; disclaimer</a> for full source and usage notes.</p>
+  <h2>Sister sites</h2>
+  <p>MILIVON also runs <a href="https://animalsize.com/">Animal Size</a> and <a href="https://www.explainmyworld.com/en/">Explain my World</a>.</p>
+</article>`;
+  emit(url, page({
+    url,
+    title: "Publisher · Dog Size Comparison",
+    description: "Legal notice and publisher information for Dog Size Comparison (MILIVON, Singapore).",
+    body,
+    ld: [cr.ld],
+  }), 0.3);
+}
+
 // ======================================================================
 // Photo credits
 // ======================================================================
@@ -1085,6 +1111,7 @@ rankedArticles();
 mdArticles(blocks);
 articlesIndex();
 aboutPage(blocks);
+legalNoticePage();
 photoCreditsPage();
 postersPage();
 calcPages();

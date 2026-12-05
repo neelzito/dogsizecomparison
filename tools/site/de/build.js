@@ -689,6 +689,32 @@ ${letters.map((l) => `<section id="${l}" class="az-sec"><h2 class="sec-h">${l}</
     emit(url, page({ url, title: meta.title, description: meta.description, body, ld: [cr.ld] }), 0.4, "/about/");
   }
 
+  function legalNoticePage() {
+    const url = "/de/impressum/";
+    const cr = crumbs([home, [url, "Impressum"]]);
+    const body = `${cr.html}
+<header class="page-head"><h1>Herausgeber</h1><p class="lede">Dog Size Comparison wird von MILIVON herausgegeben.</p></header>
+<article class="prose prose-wide">
+  <h2>Herausgeber</h2>
+  <p><strong>MILIVON</strong><br>Einzelunternehmen, eingetragen in Singapur</p>
+  <p>60 Paya Lebar Road, #06-28<br>Paya Lebar Square<br>Singapore 409051</p>
+  <h2>Kontakt</h2>
+  <p>E-Mail: <a href="mailto:support@milivon.com">support@milivon.com</a></p>
+  <p>Einen Fehler bei den Rassemaßen entdeckt oder fehlt eine Rasse? Sag uns bitte per E-Mail Bescheid oder <a href="/de/rasse-vorschlagen/">schlag eine Rasse vor</a>. Wir prüfen Korrekturen offen anhand der Zuchtstandards.</p>
+  <h2>Urheberrecht &amp; Haftungsausschluss</h2>
+  <p>Texte, Datenzusammenstellung und eigene Rasse-Illustrationen unterliegen dem Urheberrecht © ${new Date().getFullYear()} MILIVON. Rassefotos stammen von Wikimedia Commons unter ihren jeweiligen Lizenzen und sind unter <a href="/de/bildnachweise/">Bildnachweise</a> aufgeführt. Vollständige Quellen- und Nutzungshinweise findest du unter <a href="/de/ueber-die-daten/#haftungsausschluss">Über die Daten &amp; Haftungsausschluss</a>.</p>
+  <h2>Schwesterseiten</h2>
+  <p>MILIVON betreibt außerdem <a href="https://animalsize.com/">Animal Size</a> und <a href="https://www.explainmyworld.com/de/">Explain my World</a>.</p>
+</article>`;
+    emit(url, page({
+      url,
+      title: "Impressum · Dog Size Comparison",
+      description: "Impressum und Angaben zum Herausgeber von Dog Size Comparison (MILIVON, Singapur).",
+      body,
+      ld: [cr.ld],
+    }), 0.3, "/legal-notice/");
+  }
+
   // ======================================================================
   // Bildnachweise
   // ======================================================================
@@ -1048,6 +1074,7 @@ ${extra}`;
   mdArticles(blocks);
   articlesIndex();
   aboutPage(blocks);
+  legalNoticePage();
   photoCreditsPage();
   postersPage();
   calcPages();
