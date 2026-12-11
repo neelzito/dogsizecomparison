@@ -394,6 +394,7 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
         name: ogAlt || title,
         license: `${SITE}/about/#copyright`,
         acquireLicensePage: `${SITE}/about/#copyright`,
+        creditText: siteName,
         copyrightNotice: `© ${new Date().getFullYear()} MILIVON`,
         creator: { "@type": "Organization", name: "MILIVON" },
       }
