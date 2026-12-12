@@ -199,17 +199,8 @@ const NAV = [
   ["/de/ratgeber/", "Ratgeber"],
   ["/de/poster/", "Poster"],
 ];
-const BRAND_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 10a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4-3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4 3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM12 11c2.6 0 6 3.6 6 6.4 0 2-1.5 2.9-3 2.9-1.2 0-1.9-.6-3-.6s-1.8.6-3 .6c-1.5 0-3-.9-3-2.9C6 14.6 9.4 11 12 11Z"/></svg>`;
 function topbar(current = "") {
-  return `<header class="topbar"><div class="wrap topbar-in">
-    <a class="brand" href="/de/">${BRAND_SVG}${SITE_NAME_DE}</a>
-    <div class="nav-search">
-      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.13l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
-      <input id="nav-search" type="search" placeholder="Rasse suchen…" aria-label="Zum Rasseporträt springen" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
-      <ul id="nav-results" class="quick-results" role="listbox" hidden></ul>
-    </div>
-    <nav class="topnav" aria-label="Hauptmenü">${NAV.map(([u, t]) => `<a href="${u}"${current.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a class="nav-cta" href="/de/">Vergleichstool</a><button type="button" class="theme-btn" id="theme-toggle" aria-label="Design wechseln" title="Design wechseln"></button><a class="lang-switch" href="${L.LANG_ALT}" hreflang="en" lang="en" title="This page in English">EN</a></nav>
-  </div></header>`;
+  return L.topbar(current, NAV, SITE_NAME_DE, true);
 }
 const CALC_NAV = [
   ["/de/rechner/welpengewicht/", "Welpen-Endgewicht"],
@@ -220,7 +211,7 @@ const CALC_NAV = [
 ];
 function siteFooter() {
   const col = (title, links) => `<div><h3>${title}</h3><ul>${links.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ul></div>`;
-  return `<footer class="site-foot"><div class="wrap foot-grid">
+  return `<footer class="site-foot">${L.familyFooter(true)}<div class="wrap foot-grid">
     ${col("Nach Größe", SIZES.map((s) => [sizeUrl(s), SIZE_DE[s].list]))}
     ${col("Nach Gruppe", GROUPS.map((g) => [groupUrl(g), groupName(g)]))}
     ${col("Rechner", CALC_NAV)}

@@ -63,6 +63,28 @@
     });
   }
 
+  const menu = document.querySelector(".menu-btn");
+  const family = document.querySelector(".family");
+  if (menu && family) {
+    const expanded = () => menu.getAttribute("aria-expanded") === "true";
+    const setMenu = open => menu.setAttribute("aria-expanded", String(open));
+    menu.addEventListener("click", () => setMenu(!expanded()));
+    document.addEventListener("click", event => {
+      if (!family.contains(event.target)) family.open = false;
+      if (!event.target.closest(".menu-btn, .topnav")) setMenu(false);
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape") return;
+      if (family.open) {
+        family.open = false;
+        family.querySelector("summary").focus();
+      } else if (expanded()) {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+  }
+
   // ---------- topbar quick-jump breed search ----------
   const input = document.getElementById("nav-search");
   const list = document.getElementById("nav-results");

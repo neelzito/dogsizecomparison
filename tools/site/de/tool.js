@@ -43,6 +43,7 @@ module.exports = function buildTool(indexHtml, pairs) {
 
   put("site:topbar", D.topbar("/de/#"));
   put("site:footer", D.siteFooter());
+  put("site:discover", L.discover("/de/", true));
   put("site:hreflang", L.HREFLANG);
   put("seo:ld", ldBlock());
   put("seo:library", libraryBlock());

@@ -375,7 +375,7 @@
         <div class="bar-track" title="${esc(it.b.dname)} ${sexWord[it.sex]}: ${fmt(r)}">
           <div class="bar-range" style="left:${l}%;width:${Math.max(w, 0.6)}%;background:${it.color}"></div>
           <div class="bar-avg" style="left:${a}%;background:${it.color}"></div>
-          <div class="bar-val" style="left:${l + w}%">${fmt(r)}</div>
+          <div class="bar-val">${fmt(r)}</div>
         </div></div>`;
     };
     hb.innerHTML = its.map((it) => row(it, it.h, maxH, fmtHR)).join("");

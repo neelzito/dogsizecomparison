@@ -349,6 +349,7 @@ function finalizeHtml(html, url, pairs) {
 }
 
 // ---------- layout ----------
+const discover = require("./discover");
 const NAV = [
   ["/breeds/", "Breeds"],
   ["/breed-finder/", "Breed finder"],
@@ -357,24 +358,55 @@ const NAV = [
   ["/articles/", "Articles"],
   ["/posters/", "Posters"],
 ];
-function topbar(current = "") {
-  return `<header class="topbar"><div class="wrap topbar-in">
-    <a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 10a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4-3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm7 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm4 3.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM12 11c2.6 0 6 3.6 6 6.4 0 2-1.5 2.9-3 2.9-1.2 0-1.9-.6-3-.6s-1.8.6-3 .6c-1.5 0-3-.9-3-2.9C6 14.6 9.4 11 12 11Z"/></svg>Dog Size Comparison</a>
+function familyLinks(de) {
+  const world = de ? "https://www.explainmyworld.com/de/" : "https://www.explainmyworld.com/en/";
+  return `<a href="${world}">Explain my World</a>
+    <a href="${world}${de ? "entdecken" : "explore"}/">${de ? "Themen entdecken" : "Explore topics"}</a>
+    <a href="${world}tools/">${de ? "Zum Ausprobieren" : "Interactive tools"}</a>
+    <a href="https://animalsize.com/">Animal Size${de ? " (Englisch)" : ""}</a>`;
+}
+function familyFooter(de = false) {
+  return `<div class="wrap family-strip">
+    <div><a class="brand" href="https://www.explainmyworld.com/${de ? "de" : "en"}/"><img src="/img/star.svg" width="28" height="28" alt="" />Explain my World</a>
+      <p>${de ? "Komplexes, einfach gezeigt." : "Complex things, simply shown."}</p></div>
+    <nav aria-label="${de ? "Unsere Welt entdecken" : "Explore our world"}">${familyLinks(de)}</nav>
+  </div>`;
+}
+function topbar(current = "", nav = NAV, name = "Dog Size Comparison", de = false) {
+  const home = de ? "/de/" : "/";
+  const family = de ? "Unsere Welt entdecken" : "Explore our world";
+  const theme = de ? "Design wechseln" : "Switch theme";
+  const alt = de ? "en" : "de";
+  return `<a class="skip" href="#main">${de ? "Zum Inhalt" : "Skip to content"}</a>
+  <header class="topbar"><div class="wrap topbar-in">
+    <div class="identity">
+      <a class="brand" href="${home}"><img src="/img/star.svg" width="30" height="30" alt="" />${name}</a>
+      <details class="family">
+        <summary>${de ? "Ein Projekt von Explain my World" : "An Explain my World project"}</summary>
+        <nav aria-label="${family}"><strong>${family}</strong>${familyLinks(de)}</nav>
+      </details>
+    </div>
+    <button class="menu-btn" type="button" aria-controls="sections" aria-expanded="false">${de ? "Menü" : "Menu"}</button>
+    <nav class="topnav" id="sections" aria-label="${de ? "Hauptmenü" : "Main"}">
+      <a href="${home}"${current === home + "#" ? ' aria-current="page"' : ""}>${de ? "Vergleichstool" : "Compare tool"}</a>
+      ${nav.map(([u, t]) => `<a href="${u}"${current.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}
+    </nav>
     <div class="nav-search">
       <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.13l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
-      <input id="nav-search" type="search" placeholder="Find breed…" aria-label="Jump to breed profile" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
+      <input id="nav-search" type="search" placeholder="${de ? "Rasse suchen…" : "Find breed…"}" aria-label="${de ? "Zum Rasseporträt springen" : "Jump to breed profile"}" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
       <ul id="nav-results" class="quick-results" role="listbox" hidden></ul>
     </div>
-    <nav class="topnav" aria-label="Main">${NAV.map(([u, t]) => `<a href="${u}"${current.startsWith(u) ? ' aria-current="page"' : ""}>${t}</a>`).join("")}<a class="nav-cta" href="/">Compare tool</a><button type="button" class="theme-btn" id="theme-toggle" aria-label="Switch theme" title="Switch theme"></button><a class="lang-switch" href="${LANG_ALT}" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a></nav>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="${theme}" title="${theme}"></button>
+    <a class="lang-switch" href="${LANG_ALT}" hreflang="${alt}" lang="${alt}" title="${de ? "This page in English" : "Diese Seite auf Deutsch"}">${alt.toUpperCase()}</a>
   </div></header>`;
 }
 function siteFooter() {
   const col = (title, links) => `<div><h3>${title}</h3><ul>${links.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ul></div>`;
-  return `<footer class="site-foot"><div class="wrap foot-grid">
+  return `<footer class="site-foot">${familyFooter()}<div class="wrap foot-grid">
     ${col("By size", SIZES.map((s) => [sizeUrl(s), `${s} dog breeds`]))}
     ${col("By group", GROUPS.map((g) => [groupUrl(g), g === "Designer / Mixed" ? "Designer & mixed" : `${g} group`]))}
     ${col("Calculators", [["/calculators/puppy-weight/", "Puppy adult weight"], ["/calculators/crate-size/", "Crate size"], ["/calculators/airline-cabin/", "Airline cabin check"], ["/calculators/dog-years/", "Dog years to human years"], ["/speed/", "Dog race"]])}
-    ${col("Guides", [["/breed-quiz/", "Breed match quiz"], ["/breed-finder/", "Breed finder"], ["/wolves/", "Wolves vs dogs"], ["/articles/how-to-measure-your-dog/", "How to measure your dog"], ["/articles/dog-size-classes-explained/", "Dog size classes explained"], ["/articles/flying-with-a-dog-in-the-cabin/", "Flying with a dog"], ["/about/", "About the data"], ["/posters/", "Posters"], ["/photo-credits/", "Photo credits"], ["/suggest-a-breed/", "Suggest a breed"], ["/legal-notice/", "Legal notice"], ["https://animalsize.com/", "Animal Size Comparison ↗"]])}
+    ${col("Guides", [["/breed-quiz/", "Breed match quiz"], ["/breed-finder/", "Breed finder"], ["/wolves/", "Wolves vs dogs"], ["/articles/how-to-measure-your-dog/", "How to measure your dog"], ["/articles/dog-size-classes-explained/", "Dog size classes explained"], ["/articles/flying-with-a-dog-in-the-cabin/", "Flying with a dog"], ["/about/", "About the data"], ["/posters/", "Posters"], ["/photo-credits/", "Photo credits"], ["/suggest-a-breed/", "Suggest a breed"], ["/legal-notice/", "Legal notice"]])}
   </div><div class="wrap foot-note"><p>Heights and weights follow kennel-club breed standards (AKC, FCI, The Kennel Club, UKC, RSCE). Individual dogs can fall outside every range shown. <a href="/about/">How we compile the figures</a>.</p>
     <p>All information on this site is general guidance only. It is not veterinary, medical or travel advice, and airline rules, breed standards and other details can change. Always check with your vet, airline or breeder before making decisions. <a href="/about/#disclaimer">Full disclaimer</a>.</p>
     <p class="copyright">© ${new Date().getFullYear()} <a href="https://milivon.com">MILIVON</a>. All rights reserved. Text, data compilation and illustrations may not be reproduced without permission. Breed photos are by Wikimedia Commons contributors and remain under their own licences (CC BY, CC BY-SA, CC0 or public domain); card thumbnails are cropped. <a href="/photo-credits/">Photo credits</a> · <a href="/legal-notice/">Legal notice</a>.</p></div></footer>`;
@@ -410,8 +442,8 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
   <meta name="copyright" content="© ${new Date().getFullYear()} MILIVON" />
   <link rel="canonical" href="${SITE}${url}" />
   ${HREFLANG}${noindex ? '\n  <meta name="robots" content="noindex" />' : ""}
-  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#15140f" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#0b1c32" />
+  <link rel="icon" href="/img/star.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" href="/img/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
@@ -426,17 +458,14 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
   <meta property="og:image:alt" content="${esc(ogImage === "/img/og-image.png" || !ogAlt ? defaultOgAlt : ogAlt)}" />
   <meta name="twitter:card" content="summary_large_image" />
   ${graph["@graph"].length ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>` : ""}
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css" />
   <script>try{var t=localStorage.getItem("dsc_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
   ${analyticsTag()}
 </head>
 <body class="site-page">
   ${topbarHtml || topbar(current)}
-  <main class="wrap content">
-${body}
+  <main id="main" class="wrap content">
+${body}${discover(url, lang === "de")}
   </main>
   ${footerHtml || siteFooter()}
   <script src="/js/site.js" defer></script>
@@ -598,5 +627,5 @@ module.exports = {
   shapeOf, bodyUnits, share, distance, nearest, bodyLandmark,
   MALE, FEMALE, COLORS, scene,
   markdown, frontMatter, inline,
-  topbar, siteFooter, crumbs, page, PHOTO_CREDITS_URL, POSTERS_URL, posterCards, GROUP_KEYS, photoTitle, photoCreditsTable, HREFLANG, LANG_ALT, finalizeHtml, breedCard, breedGrid, toolLink, spanH, spanW, faqBlock,
+  discover, topbar, familyFooter, siteFooter, crumbs, page, PHOTO_CREDITS_URL, POSTERS_URL, posterCards, GROUP_KEYS, photoTitle, photoCreditsTable, HREFLANG, LANG_ALT, finalizeHtml, breedCard, breedGrid, toolLink, spanH, spanW, faqBlock,
 };

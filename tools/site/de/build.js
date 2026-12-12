@@ -265,6 +265,7 @@ module.exports = function buildDe(ctx) {
 </article>
 <aside class="side">
   ${traitsCard(b)}
+${L.discover(url, true, b.id, cu)}
   ${bPairs.length || vsWolf.de(b) || vsCoyote.de(b) ? `<div class="card"><h2>${esc(n(b))} im Vergleich</h2><ul class="link-list">${vsWolf.de(b) ? `<li><a href="${vsWolf.de(b)}">${esc(n(b))} vs. Wolf</a></li>` : ""}${vsCoyote.de(b) ? `<li><a href="${vsCoyote.de(b)}">${esc(n(b))} vs. Kojote</a></li>` : ""}${bPairs.map((p) => `<li><a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a></li>`).join("")}</ul></div>` : ""}
   <div class="card"><h2>Rechner für ${esc(name.den(b))}</h2><ul class="link-list">${calcLinks}<li><a href="/de/rechner/hundebox-groesse/#breed=${b.id}">Passende Hundebox</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/de/rechner/flugzeugkabine/#breed=${b.id}">Darf ${esc(pron(b))} in die Kabine?</a></li>` : ""}<li><a href="/de/rechner/hundejahre/#breed=${b.id}">Alter in Menschenjahren</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Wettrennen gegen andere Rassen</a></li>` : ""}</ul></div>
   <div class="card"><h2>Weitere ${esc(groupName(b.group))}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${breedUrl(x)}">${esc(n(x))}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">Alle ${esc(groupName(b.group))} →</a></p></div>

@@ -304,6 +304,7 @@ function breedPage(b) {
 </article>
 <aside class="side">
   ${traitsCard(b)}
+${L.discover(url, false, b.id, cu)}
   ${pairs.length || vsWolf.en(b) || vsCoyote.en(b) ? `<div class="card"><h2>${esc(b.name)} comparisons</h2><ul class="link-list">${vsWolf.en(b) ? `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>` : ""}${vsCoyote.en(b) ? `<li><a href="${vsCoyote.en(b)}">${esc(b.name)} vs coyote</a></li>` : ""}${pairs.map((p) => `<li><a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a></li>`).join("")}</ul></div>` : ""}
   <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/#breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/crate-size/#breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/#breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/#breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
   <div class="card"><h2>More ${esc(b.group === "Designer / Mixed" ? "designer breeds" : `${b.group} breeds`)}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">All ${esc(b.group === "Designer / Mixed" ? "designer & mixed" : b.group)} breeds →</a></p></div>
@@ -1185,6 +1186,7 @@ const put = (name, content) => {
 };
 put("topbar", L.topbar("/#"));
 put("footer", L.siteFooter());
+put("discover", L.discover("/"));
 put("analytics", L.analyticsTag());
 put("hreflang", L.HREFLANG);
 fs.writeFileSync(indexFile, stamp("/", L.finalizeHtml(index, "/", DE.pairs)));
