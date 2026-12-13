@@ -702,6 +702,9 @@ ${letters.map((l) => `<section id="${l}" class="az-sec"><h2 class="sec-h">${l}</
   <h2>Kontakt</h2>
   <p>E-Mail: <a href="mailto:support@milivon.com">support@milivon.com</a></p>
   <p>Einen Fehler bei den Rassemaßen entdeckt oder fehlt eine Rasse? Sag uns bitte per E-Mail Bescheid oder <a href="/de/rasse-vorschlagen/">schlag eine Rasse vor</a>. Wir prüfen Korrekturen offen anhand der Zuchtstandards.</p>
+  <h2 id="datenschutz">Datenschutz</h2>
+  <p>Dog Size Comparison kommt ohne Werbung, Besucheranalyse und Benutzerkonten aus. Dein Browser speichert das Farbschema und die Maßeinheiten auf diesem Gerät. Lösche die Websitedaten, um sie zurückzusetzen. Prüfe vor dem Teilen, ob dein Vergleichslink Namen oder Maße enthält, die du für dich behalten möchtest.</p>
+  <p>Unser Hostinganbieter erhält bei Seitenaufrufen technische Daten wie deine IP-Adresse. Für andere Websites gelten deren eigene Datenschutzbestimmungen.</p>
   <h2>Urheberrecht &amp; Haftungsausschluss</h2>
   <p>Texte, Datenzusammenstellung und eigene Rasse-Illustrationen unterliegen dem Urheberrecht © ${new Date().getFullYear()} MILIVON. Rassefotos stammen von Wikimedia Commons unter ihren jeweiligen Lizenzen und sind unter <a href="/de/bildnachweise/">Bildnachweise</a> aufgeführt. Vollständige Quellen- und Nutzungshinweise findest du unter <a href="/de/ueber-die-daten/#haftungsausschluss">Über die Daten &amp; Haftungsausschluss</a>.</p>
   <h2>Schwesterseiten</h2>

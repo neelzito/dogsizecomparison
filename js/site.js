@@ -142,23 +142,25 @@
 
   let results = [];
   let active = 0;
-  const close = () => { list.hidden = true; input.setAttribute("aria-expanded", "false"); };
+  const close = () => { list.hidden = true; input.removeAttribute("aria-activedescendant"); input.setAttribute("aria-expanded", "false"); };
   function draw() {
     const raw = input.value.trim();
     const q = slug(raw);
     if (!q) { close(); return; }
     if (!results.length) {
       const suggest = DE ? "/de/rasse-vorschlagen/" : "/suggest-a-breed/";
-      list.innerHTML = `<li class="no-match"><a href="${suggest}?breed=${encodeURIComponent(raw)}">${DE ? `Keine Rasse gefunden. „${esc(raw)}“ vorschlagen →` : `No breed found. Suggest “${esc(raw)}” →`}</a></li>`;
+      list.innerHTML = `<li id="nav-result-suggest" role="option" aria-selected="true" class="no-match" data-url="${suggest}?breed=${encodeURIComponent(raw)}">${DE ? `Keine Rasse gefunden. „${esc(raw)}“ vorschlagen →` : `No breed found. Suggest “${esc(raw)}” →`}</li>`;
+      input.setAttribute("aria-activedescendant", "nav-result-suggest");
       list.hidden = false;
       input.setAttribute("aria-expanded", "true");
       return;
     }
     list.innerHTML = results.map((b, i) => {
       const alias = b.keys.slice(0, DE ? 2 : 1).some((k) => k.includes(q)) ? "" : (b.aliases.find((a) => slug(a).includes(q)) || "");
-      return `<li role="option" data-url="${esc(b.url)}" aria-selected="${i === active}"><span>${esc(b.dname)}${alias ? ` <em class="aka">(${esc(alias)})</em>` : ""}</span><small>${b.wild ? (DE ? "Wildhund" : "Wild") : (DE ? "Profil" : "Breed")}</small></li>`;
+      return `<li id="nav-result-${i}" role="option" data-url="${esc(b.url)}" aria-selected="${i === active}"><span>${esc(b.dname)}${alias ? ` <em class="aka">(${esc(alias)})</em>` : ""}</span><small>${b.wild ? (DE ? "Wildhund" : "Wild") : (DE ? "Profil" : "Breed")}</small></li>`;
     }).join("");
     list.hidden = false;
+    input.setAttribute("aria-activedescendant", `nav-result-${active}`);
     input.setAttribute("aria-expanded", "true");
   }
 
@@ -185,15 +187,14 @@
     if (e.key === "ArrowDown") { active = Math.min(results.length - 1, active + 1); draw(); e.preventDefault(); }
     else if (e.key === "ArrowUp") { active = Math.max(0, active - 1); draw(); e.preventDefault(); }
     else if (e.key === "Enter") {
-      if (!results.length) { const a = list.querySelector(".no-match a"); if (a) location.href = a.href; return; }
+      if (!results.length) { location.href = list.firstElementChild.dataset.url; return; }
       if (results[active]) location.href = results[active].url;
       e.preventDefault();
-    } else if (e.key === "Escape") { close(); input.blur(); }
+    } else if (e.key === "Escape") { close(); }
   });
   list.addEventListener("mousedown", (e) => {
     const li = e.target.closest("li");
     if (!li) return;
-    if (li.classList.contains("no-match")) { location.href = li.querySelector("a").href; return; }
     e.preventDefault();
     location.href = li.dataset.url;
   });

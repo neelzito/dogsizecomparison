@@ -161,6 +161,7 @@ function raceTool(T) {
 </section>
 <section class="card"><h2>${esc(t.presetsTitle)}</h2><div class="pill-row">${T.presets.map(([label, ids]) => `<a class="pill-link" href="${presetHref(ids)}">${esc(label)}</a>`).join("")}</div></section>
 <script type="application/json" id="race-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
+<script src="/js/challenge.js" defer></script>
 <script src="/js/race.js" defer></script>`;
 }
 

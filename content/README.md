@@ -71,15 +71,9 @@ Each breed page shows a real photo from Wikimedia Commons with the credit the li
 
 `content/traits.json` rates every breed 1–3 for `[energy, shedding, grooming, good with children, suits first-time owners, suits apartments]`. The ratings feed the "at a glance" card on breed pages and the filters on `/breed-finder/`. The build fails if a breed has no entry, so add one whenever you add a breed. In the finder, the checkboxes keep only the best rating: shedding or grooming 1, or children, first-time owners or apartments 3.
 
-## Analytics
+## Privacy
 
-`content/site.json` turns on a cookie-free analytics script on every page:
-
-```json
-{ "analytics": { "provider": "cloudflare", "id": "<site token>" } }
-```
-
-`provider` is `cloudflare` (Cloudflare Web Analytics token), `goatcounter` (your GoatCounter code, e.g. `dogsize` for dogsize.goatcounter.com) or `plausible` (the domain, `dogsizecomparison.com`). Leave either field empty to turn analytics off. Rebuild after changing it.
+Keep the analytics provider and ID empty in `content/site.json`. The English and German privacy notices describe the theme and units saved in local storage. Review both notices when changing browser storage or external services.
 
 ## Photo thumbnails
 
@@ -95,3 +89,10 @@ Breed cards use 160 × 120 crops in `img/photos/thumb/`. `tools/fetch_photos.py`
 - **Airline notes:** `content/de/airlines.json` translates the carrier sizes and notes in `content/airlines.json`. The build fails if a new English note has no German entry.
 - **Comparison tool:** the German labels for `index.html` are in `tools/site/de/tool.js`. If you change English text in `index.html`, the build stops and names the text that needs a German counterpart. German breed names and URLs for the scripts are written to `js/i18n-de.js`; `js/app.js`, `js/calc.js` and `js/finder.js` switch to German when it's loaded.
 - **When you change an English breed text,** update the German one in `content/de/breeds/` too, because nothing checks that they stay in step.
+
+## Explain my World comparison library
+
+`node tools/export_comparisons.js` writes JSON to stdout without changing the site.
+The apps repository imports these records using the same breed IDs, German names,
+measurements and source notes as the web tools. Keep existing IDs stable. Update
+the source data here and refresh the library from the apps checkout.

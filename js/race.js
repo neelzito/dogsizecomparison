@@ -56,7 +56,7 @@
   };
 
   var runners = [];
-  function draw() {
+  function draw(starting) {
     var top = metric() === "t";
     subEl.textContent = top ? T.subTop : T.subAvg;
     xBoxes.forEach(function (c) {
@@ -65,6 +65,7 @@
       c.parentNode.classList.toggle("chk-off", off);
     });
     runners = lineup();
+    if (!starting) challenge.lineup(runners);
     resultEl.innerHTML = "";
     clockEl.textContent = fmt(0, 2) + " s";
     goBtn.disabled = runners.length < 1;
@@ -87,6 +88,7 @@
     var ids = selects.map(function (s) { return s.value; }).filter(Boolean);
     var x = checkedX();
     var q = "?b=" + ids.join(",") + (metric() !== "a" ? "&m=" + metric() : "") + (unit() === "imperial" ? "&u=imperial" : "") + (x.join(",") === D.defX.join(",") ? "" : "&x=" + (x.join(",") || "none"));
+    if (new URLSearchParams(location.search).get("guess") === "1") q += "&guess=1";
     try { history.replaceState(null, "", location.pathname + q); } catch (e) { /* file:// or sandbox */ }
   }
 
@@ -141,8 +143,9 @@
 
   function run() {
     cancelAnimationFrame(raf);
-    draw();
+    draw(true);
     if (!runners.length) return;
+    challenge.start();
     lanesEl.classList.add("racing");
     goBtn.disabled = true;
     var end = Math.max.apply(null, runners.map(function (r) { return r.time; }));
@@ -170,6 +173,9 @@
     goBtn.disabled = false;
     goBtn.textContent = T.again;
     results();
+    challenge.finish(runners, "time", document.documentElement.lang === "de"
+      ? "Wechsle die Geschwindigkeitsmessung. Bleibt die Reihenfolge gleich? Erkläre, was sich geändert hat."
+      : "Change the speed measure. Does the order stay the same? Explain what changed.");
   }
 
   function changed() { cancelAnimationFrame(raf); lanesEl.classList.remove("racing"); save(); draw(); }

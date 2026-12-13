@@ -39,6 +39,11 @@ function discover(url, de = false, breed, originUrl) {
     links.push([breed || localBreeds[place[0]], "Explain my World · Atlas", world + atlas + "/",
       de ? `Entdecke ${place[5]} auf der Karte` : `Explore ${place[4]} on the map`]);
   }
+  if (["/", "/de/"].includes(url) || ["chihuahua", "beagle", "great-dane"].includes(breed)) {
+    links.push(["beagle", de ? "Zum Ausdrucken" : "Print and play",
+      world + (de ? "eltern-lehrkraefte/" : "parents-teachers/") + "#sheet-dogs",
+      de ? "Vergleiche die Schulterhöhe von drei Hunden" : "Measure three dogs at the shoulder"]);
+  }
   if (!links.length) return "";
   return `<section class="discover"><h2>${de ? "Weiter entdecken" : "Keep exploring"}</h2><div>
     ${links.map(([image, site, href, title]) => `<a href="${href}">

@@ -393,7 +393,7 @@ function topbar(current = "", nav = NAV, name = "Dog Size Comparison", de = fals
     </nav>
     <div class="nav-search">
       <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.13l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
-      <input id="nav-search" type="search" placeholder="${de ? "Rasse suchen…" : "Find breed…"}" aria-label="${de ? "Zum Rasseporträt springen" : "Jump to breed profile"}" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
+      <input id="nav-search" type="search" role="combobox" placeholder="${de ? "Rasse suchen…" : "Find breed…"}" aria-label="${de ? "Zum Rasseporträt springen" : "Jump to breed profile"}" autocomplete="off" aria-autocomplete="list" aria-controls="nav-results" aria-expanded="false" />
       <ul id="nav-results" class="quick-results" role="listbox" hidden></ul>
     </div>
     <button type="button" class="theme-btn" id="theme-toggle" aria-label="${theme}" title="${theme}"></button>
@@ -409,7 +409,7 @@ function siteFooter() {
     ${col("Guides", [["/breed-quiz/", "Breed match quiz"], ["/breed-finder/", "Breed finder"], ["/wolves/", "Wolves vs dogs"], ["/articles/how-to-measure-your-dog/", "How to measure your dog"], ["/articles/dog-size-classes-explained/", "Dog size classes explained"], ["/articles/flying-with-a-dog-in-the-cabin/", "Flying with a dog"], ["/about/", "About the data"], ["/posters/", "Posters"], ["/photo-credits/", "Photo credits"], ["/suggest-a-breed/", "Suggest a breed"], ["/legal-notice/", "Legal notice"]])}
   </div><div class="wrap foot-note"><p>Heights and weights follow kennel-club breed standards (AKC, FCI, The Kennel Club, UKC, RSCE). Individual dogs can fall outside every range shown. <a href="/about/">How we compile the figures</a>.</p>
     <p>All information on this site is general guidance only. It is not veterinary, medical or travel advice, and airline rules, breed standards and other details can change. Always check with your vet, airline or breeder before making decisions. <a href="/about/#disclaimer">Full disclaimer</a>.</p>
-    <p class="copyright">© ${new Date().getFullYear()} <a href="https://milivon.com">MILIVON</a>. All rights reserved. Text, data compilation and illustrations may not be reproduced without permission. Breed photos are by Wikimedia Commons contributors and remain under their own licences (CC BY, CC BY-SA, CC0 or public domain); card thumbnails are cropped. <a href="/photo-credits/">Photo credits</a> · <a href="/legal-notice/">Legal notice</a>.</p></div></footer>`;
+    <p class="copyright">© ${new Date().getFullYear()} <a href="https://milivon.com">MILIVON</a>. All rights reserved. Text, data compilation and illustrations may not be reproduced without permission. Breed photos are by Wikimedia Commons contributors and remain under their own licences (CC BY, CC BY-SA, CC0 or public domain); card thumbnails are cropped. <a href="/photo-credits/">Photo credits</a> · <a href="/legal-notice/">Legal notice &amp; privacy</a>.</p></div></footer>`;
 }
 function crumbs(items) {
   const html = `<nav class="crumbs" aria-label="Breadcrumb"><ol>${items.map(([u, t], i) => `<li>${i === items.length - 1 ? `<span aria-current="page">${esc(t)}</span>` : `<a href="${u}">${esc(t)}</a>`}</li>`).join("")}</ol></nav>`;
@@ -458,9 +458,9 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
   <meta property="og:image:alt" content="${esc(ogImage === "/img/og-image.png" || !ogAlt ? defaultOgAlt : ogAlt)}" />
   <meta name="twitter:card" content="summary_large_image" />
   ${graph["@graph"].length ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>` : ""}
-  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/styles.css" />${["/speed/", "/de/hunde-wettrennen/"].includes(url) ? '\n  <link rel="stylesheet" href="/css/challenge.css" />' : ""}
   <script>try{var t=localStorage.getItem("dsc_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
-  ${analyticsTag()}
+${analyticsTag()}
 </head>
 <body class="site-page">
   ${topbarHtml || topbar(current)}

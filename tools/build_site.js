@@ -734,6 +734,9 @@ function legalNoticePage() {
   <h2>Contact</h2>
   <p>Email: <a href="mailto:support@milivon.com">support@milivon.com</a></p>
   <p>Found an inaccuracy in one of our breed measurements or missing a breed? Please let us know by email or <a href="/suggest-a-breed/">suggest a breed</a>. We review corrections openly against kennel-club standards.</p>
+  <h2 id="privacy">Privacy</h2>
+  <p>Dog Size Comparison runs without ads, visitor analytics or accounts. Your browser saves your theme and preferred units on this device. Clear site data to reset them. Check your comparison link for any names or measurements you want to keep private before sharing it.</p>
+  <p>Our hosting provider receives ordinary web requests, including your IP address. Other sites have their own privacy policies.</p>
   <h2>Copyright &amp; disclaimer</h2>
   <p>Text, data compilation and custom breed illustrations are copyright © ${new Date().getFullYear()} MILIVON. Breed photos are used under Wikimedia Commons licences and credited on <a href="/photo-credits/">Photo credits</a>. See <a href="/about/#copyright">About the data &amp; disclaimer</a> for full source and usage notes.</p>
   <h2>Sister sites</h2>

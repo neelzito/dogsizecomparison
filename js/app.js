@@ -350,7 +350,7 @@
     const rows = labelSlots.length ? Math.max(...labelSlots.map((s) => s.row)) + 1 : 1;
     const totalH = groundY + 14 + rows * 30;
     el.innerHTML =
-      `<svg viewBox="0 0 ${Wpx} ${totalH}" role="img" aria-label="${tx("Dog size comparison drawn to scale", "Hundegrößen maßstabsgetreu im Vergleich")}">` +
+      `<svg viewBox="0 0 ${Wpx} ${totalH}" role="group" aria-label="${tx("Dog size comparison drawn to scale", "Hundegrößen maßstabsgetreu im Vergleich")}">` +
       grid +
       `<line class="ground" x1="${padL - 6}" x2="${Wpx - padR}" y1="${groundY}" y2="${groundY}"/>` +
       body + labels +
@@ -623,11 +623,42 @@
     return p.has("b");
   }
 
+  function askSize() {
+    const dogs = items();
+    if (dogs.length < 2) return challenge.clear();
+    const sorted = dogs.slice().sort((a, b) => pick(a.h) - pick(b.h));
+    const short = sorted[0], tall = sorted[sorted.length - 1];
+    const low = pick(short.h), high = pick(tall.h);
+    if (!(low > 0) || fmtH(low) === fmtH(high)) return challenge.clear();
+    const label = dog => dog.b.dname + (dogs.some(other => other !== dog && other.b === dog.b)
+      ? " (" + sexWord[dog.sex] + ")" : "");
+    const ratio = high / low;
+    const fact = label(short) + " · " + fmtH(low) + ". " + label(tall) + " · " + fmtH(high) + ".";
+    const next = tx("Point to their shoulders. Can you add a dog whose shoulders fall in between?",
+      "Zeig auf die Schultern. Findest du einen Hund, dessen Schulterhöhe dazwischenliegt?");
+    const scale = {whole: label(tall) + " · " + fmtH(high), unit: label(short) + " · " + fmtH(low), ratio};
+    if (ratio >= 1.5) {
+      const nearest = Math.round(ratio);
+      const options = [...new Set([1, 2, nearest, nearest + 2])].sort((a, b) => a - b);
+      const times = nf(round(ratio, 1));
+      challenge.compare(tx(
+        "How many times does the shoulder height of " + label(short) + " fit into that of " + label(tall) + "? Pick the closest number.",
+        "Wie oft passt die Schulterhöhe von " + label(short) + " in die von " + label(tall) + "? Wähle die nächste ganze Zahl."),
+        options.map(n => n + "×"), options.indexOf(nearest),
+        fact + tx(" That’s about " + times + " times as tall.", " Das ist etwa die " + times + "-fache Schulterhöhe."), next, scale);
+    } else {
+      const pair = dogs.filter(dog => dog === short || dog === tall);
+      challenge.compare(tx("Which dog has the higher shoulders here?", "Welcher Hund hat hier die höhere Schulter?"),
+        pair.map(label), pair.indexOf(tall), fact, next, scale);
+    }
+  }
+
   // ---------- update ----------
   function update({ library = true } = {}) {
     renderChips();
     renderControls();
     renderStage();
+    askSize();
     renderInsight();
     renderBars();
     renderTable();

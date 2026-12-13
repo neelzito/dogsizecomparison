@@ -183,6 +183,7 @@ button, input, select { font: inherit; color: inherit; }
 .runner-emoji { display: block; font-size: 38px; line-height: 46px; }
 .runner-emoji > span, .chk-icon { display: inline-block; transform: scaleX(-1); }
 .race-extras { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin: 14px 0 0; padding: 14px 0 0; border: 0; border-top: 1px solid var(--line); min-width: 0; }
+.race-extras input[type="checkbox"] { width: 24px; height: 24px; }
 .race-extras legend { float: left; padding: 0; margin-right: 4px; font-size: 12px; font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: .05em; }
 .racing .lane:not(.lane-done) .runner > * { animation: race-gallop .3s ease-in-out infinite; transform-origin: 50% 100%; }
 @keyframes race-gallop { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-5px) rotate(-4deg); } }
@@ -208,8 +209,8 @@ button, input, select { font: inherit; color: inherit; }
 .data-table .rel { color: var(--ink-3); }
 .data-table tr.group-start td { border-top: 1px solid var(--line); }
 .cabin { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 999px; white-space: nowrap; vertical-align: 1px; cursor: help; }
-.cabin-yes { background: color-mix(in srgb, #2f8a5a 16%, transparent); color: #2f8a5a; }
-.cabin-some { background: color-mix(in srgb, #b0731a 16%, transparent); color: #b0731a; }
+.cabin-yes { background: color-mix(in srgb, #2f8a5a 16%, transparent); color: light-dark(#175c38, #92e8ba); }
+.cabin-some { background: color-mix(in srgb, #b0731a 16%, transparent); color: light-dark(#754407, #ffdb91); }
 .cabin-no { color: var(--ink-3); font-weight: 500; padding-left: 0; }
 .cabin-rule { margin: -2px 0 12px; font-size: 12.5px; color: var(--ink-3); }
 .data-table td.src { color: var(--ink-3); }
@@ -500,15 +501,15 @@ html { scroll-padding-top: 96px; }
 .disclaimer strong { color: var(--ink); }
 .prose .note strong { color: var(--ink); }
 .foot-note p { margin: 0 0 8px; }
-.foot-note .copyright { color: var(--ink-2); font-weight: 500; }
+.foot-note .copyright { color: inherit; font-weight: 500; }
 .foot-note .copyright a { color: inherit; }
 
 /* ---------- breed info links, aliases, suggestions ---------- */
 a.info { flex: none; display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--ink-3); color: var(--ink-3); font: italic 700 11px/1 Georgia, "Times New Roman", serif; text-decoration: none; }
 a.info:hover, a.info:focus-visible { border-color: var(--accent); background: var(--accent); color: #fff; }
 .lib-cell { position: relative; }
-.lib-cell .lib-item .meta { margin-right: 24px; }
-.lib-cell .lib-info { position: absolute; right: 40px; top: 50%; transform: translateY(-50%); background: var(--surface); }
+.lib-cell .lib-item .meta { margin-right: 32px; }
+.lib-cell .lib-info { width: 26px; height: 26px; position: absolute; right: 40px; top: 50%; transform: translateY(-50%); background: var(--surface); }
 .stage .label-link { cursor: pointer; }
 .stage .label-link:hover .label-name, .stage .label-link:focus .label-name { text-decoration: underline; fill: var(--accent); }
 #insight a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 2px; }
@@ -605,7 +606,7 @@ a.info:hover, a.info:focus-visible { border-color: var(--accent); background: va
   .chip .chip-move button { width: 36px; height: 34px; font-size: 22px; background: var(--surface); }
 }
 .chip-move { display: inline-flex; gap: 1px; }
-.chip-move button { border: 0; background: transparent; cursor: pointer; width: 22px; height: 26px; border-radius: 6px; color: var(--ink-3); font-size: 15px; line-height: 1; padding: 0; }
+.chip-move button { border: 0; background: transparent; cursor: pointer; width: 26px; height: 26px; border-radius: 6px; color: var(--ink-3); font-size: 15px; line-height: 1; padding: 0; }
 .chip-move button:hover:not(:disabled) { background: var(--line); color: var(--ink); }
 .chip-move button:disabled { opacity: .3; cursor: default; }
 .human-presets { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
