@@ -202,6 +202,7 @@ module.exports = function buildDe(ctx) {
     const og = breedOg(b, ref);
 
     const faq = [
+      ...(require("../content-data").EXTRA_FAQ_DE[b.id] || []),
       [`Wie groß wird ${name.ein(b)}?`, b.sameSexes
         ? `${cap(name.ein(b))} erreicht ausgewachsen eine Schulterhöhe (Widerristhöhe) von ${H(b.m.h)} und wiegt ${W(b.m.w)}.`
         : `Ein ausgewachsener Rüde erreicht eine Schulterhöhe (Widerristhöhe) von ${H(b.m.h)} und wiegt ${W(b.m.w)}. Hündinnen messen ${H(b.f.h)} und wiegen ${W(b.f.w)}.`],

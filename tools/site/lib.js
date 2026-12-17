@@ -440,6 +440,8 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
       }
     : null;
   const graph = { "@context": "https://schema.org", "@graph": [...ld, ...(chartLd ? [chartLd] : [])] };
+  const seo = require("./content-data").SEO_OVERRIDES[url];
+  if (seo) { title = seo.title || title; description = seo.description || description; }
   return `<!doctype html>
 <html lang="${lang}">
 <head>

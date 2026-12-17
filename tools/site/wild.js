@@ -175,7 +175,7 @@ ${faq.html}`;
 ${faq.html}`;
       emit(url, page({
         url, current: "/compare/",
-        title: `${b.name} vs Wolf: How Much Bigger Is a Wolf? (To-Scale)`,
+        title: `${b.name} vs Wolf: Which Is Bigger? (To-Scale Chart)`,
         description: `Compare ${L.aName(b)} (${H1(hb)}, ${W1(wb)}) with Eurasian & Northwestern gray wolves—height, weight & to-scale chart.`,
         body, ld: [cr.ld, faq.ld],
         ogImage: og,

@@ -2,7 +2,7 @@ Der Rhodesian Ridgeback entstand im südlichen Afrika bei europäischen Siedlern
 
 ### Der Ridge
 
-Das Markenzeichen der Rasse ist der Ridge: ein Haarstreifen entlang des Rückens, der gegen die Wuchsrichtung des übrigen Fells wächst, mit zwei gleichen Wirbeln („Kronen“) am vorderen Ende. Er geht auf eine Genvariante zurück, und manche Ridgebacks kommen ohne ihn zur Welt. Dieselbe Variante hängt mit dem Dermoid-Sinus zusammen, einem röhrenförmigen Defekt unter der Haut entlang der Wirbelsäule, der sich entzünden kann. Züchter untersuchen die Welpen bei der Geburt darauf, und er lässt sich operativ entfernen.
+Das Markenzeichen der Rasse ist der Ridge: ein Haarstreifen entlang des Rückens, der gegen die Wuchsrichtung des übrigen Fells wächst, mit zwei gleichen Wirbeln („Kronen“) am vorderen Ende. Er geht auf eine Genvariante zurück, und manche Ridgebacks kommen ohne ihn zur Welt. Dieselbe Variante hängt mit dem Dermoid-Sinus zusammen, einem röhrenförmigen Defekt unter der Haut entlang der Wirbelsäule, der sich entzünden kann. Züchter untersuchen die Welpen bei der Geburt darauf, und er lässt sich operativ entfernen. Einen Ridge trägt auch der kleinere [Thai Ridgeback](/de/rassen/thai-ridgeback/) aus Thailand.
 
 ### Was die Größe eines Ridgebacks im Alltag bedeutet
 

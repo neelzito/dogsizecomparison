@@ -139,4 +139,28 @@ const COUNTRY_ADJ = {
   "United States": "American", Wales: "Welsh", Canada: "Canadian", Portugal: "Portuguese", Norway: "Norwegian",
 };
 
-module.exports = { PAIRS_CURATED, PAIRS_KEEP, GROUP_TEXT, COUNTRY_ADJ };
+// Hand-tuned <title> and meta description for single pages, keyed by URL. Use it for
+// Search Console "striking distance" fixes (a query ranks 8–25 but gets no clicks).
+// Every figure must match the page. Log: Governance research/seo/Striking-Distance-Edits_dogsize_2026-12-17.md
+const SEO_OVERRIDES = {
+  "/breeds/great-dane/": {
+    title: "Great Dane Height & Size vs a Human (To-Scale Chart)",
+    description: "Great Danes stand 28–32 in (71–82 cm) at the shoulder, about hip height on an adult. See one to scale next to a person, plus weight and growth chart.",
+  },
+  "/de/rassen/rhodesian-ridgeback/": {
+    title: "Rhodesian Ridgeback: Steckbrief & Größe des Ridgeback-Hundes",
+    description: "Der afrikanische „Löwenhund“: Rüden 64–69 cm und 39 kg, Hündinnen 61–66 cm. Steckbrief mit Herkunft, Ridge, Größenvergleich zum Menschen und Wachstum.",
+  },
+  "/compare/newfoundland-vs-wolf/": {
+    description: "Wolves stand 6.5–12.5 cm (2.6–4.9 in) taller, but a male Newfoundland is heavier: 64 kg vs 47–55 kg. See both drawn to scale next to a person.",
+  },
+};
+
+// Extra FAQ entries for German breed pages, shown first, keyed by breed id.
+const EXTRA_FAQ_DE = {
+  "rhodesian-ridgeback": [
+    ["Welche Ridgeback-Hunde gibt es?", "Zwei von der FCI anerkannte Rassen tragen einen Ridge, den Haarkamm auf dem Rücken: den Rhodesian Ridgeback aus dem südlichen Afrika (Rüden 64–69 cm, 39 kg) und den kleineren Thai Ridgeback aus Thailand (51–61 cm, 16–34 kg). Meist ist mit „Ridgeback“ der Rhodesian Ridgeback gemeint."],
+  ],
+};
+
+module.exports = { PAIRS_CURATED, PAIRS_KEEP, GROUP_TEXT, COUNTRY_ADJ, SEO_OVERRIDES, EXTRA_FAQ_DE };
