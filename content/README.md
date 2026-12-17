@@ -73,7 +73,7 @@ Each breed page shows a real photo from Wikimedia Commons with the credit the li
 
 ## Privacy
 
-Keep the analytics provider and ID empty in `content/site.json`. The English and German privacy notices describe the theme and units saved in local storage. Review both notices when changing browser storage or external services.
+Visitor counts use Cloudflare Web Analytics (`content/site.json`; turned back on 2026-12-17). The English and German privacy notices disclose it and describe the theme and units saved in local storage. If you turn analytics off, remove the Cloudflare paragraph from both notices. Review both notices when changing browser storage or external services.
 
 ## Photo thumbnails
 
