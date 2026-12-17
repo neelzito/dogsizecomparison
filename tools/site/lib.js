@@ -368,7 +368,15 @@ function familyLinks(de) {
 function familyFooter(de = false) {
   return `<div class="wrap family-strip">
     <div><a class="brand" href="https://www.explainmyworld.com/${de ? "de" : "en"}/"><img src="/img/star.svg" width="28" height="28" alt="" />Explain my World</a>
-      <p>${de ? "Komplexes, einfach gezeigt." : "Complex things, simply shown."}</p></div>
+      <p>${de ? "Komplexes, einfach gezeigt." : "Complex things, simply shown."}</p>
+      <div class="app-promo">
+    <img src="/img/app-space-160.webp" width="56" height="56" alt="" loading="lazy" />
+    <div>
+      <strong>${de ? "Explain my World: Weltraum" : "Explain my World: Space"}</strong>
+      <p>${de ? "Flieg durchs Sonnensystem und schau in einen Planeten hinein. Für 5- bis 10-Jährige, offline, ohne Werbung. Für iPad, iPhone und Mac." : "Fly through the solar system and peek inside a planet. For ages 5–10, offline, no ads. For iPad, iPhone and Mac."}</p>
+      <a class="store-btn" href="https://apps.apple.com/app/apple-store/id6845380141?pt=127791179&amp;ct=dogsize-web&amp;mt=8">${de ? "Im App Store ansehen" : "View on the App Store"} <span aria-hidden="true">↗</span></a>
+    </div>
+  </div></div>
     <nav aria-label="${de ? "Unsere Welt entdecken" : "Explore our world"}">${familyLinks(de)}</nav>
   </div>`;
 }
