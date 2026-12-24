@@ -6,3 +6,5 @@ wire-fox-terrier
 smooth-fox-terrier
 bolognese
 pyrenean-mastiff
+coton-de-tulear
+landseer-european

@@ -26,6 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "img", "dogs")
 OUT = os.path.join(SRC, "web")
 MAX_W = 720
+STICKER = {"brittany": 11}   # drawn with a white sticker border this many source pixels wide; it is trimmed off
 THUMB = (144, 100)   # list thumbnails are shown at up to 72 x 50 px
 THUMB_DIR = os.path.join(SRC, "thumb")
 BG_MAX_DARK = 14     # a pixel is background-ish if 255 - min(r,g,b) <= this
@@ -99,6 +100,15 @@ def cutout_gentle(im, gaps=()):
     am = np.maximum(alpha, 1e-3)[..., None]   # un-mix white from the edge, so no light rim shows
     col = np.where(edge[..., None], (rgb - (1 - am) * 255) / am, rgb)
     return Image.fromarray(np.dstack([np.clip(col, 0, 255), alpha * 255]).astype(np.uint8), "RGBA")
+
+
+def trim_border(im, px):
+    """Shrink the cut-out by px all round, with a soft edge."""
+    a = np.array(im)
+    y, x = np.ogrid[-px:px + 1, -px:px + 1]
+    keep = ndimage.binary_erosion(a[..., 3] > 128, structure=x * x + y * y <= px * px)
+    a[..., 3] = (ndimage.uniform_filter(keep.astype(np.float32), 3) * 255).astype(np.uint8)
+    return Image.fromarray(a, "RGBA")
 
 
 def measure(a):
@@ -177,6 +187,8 @@ def main():
             continue
         src = Image.open(os.path.join(SRC, i + ".png"))
         im = cutout_gentle(src, gentle[i]) if i in gentle else cutout(src)
+        if i in STICKER:
+            im = trim_border(im, STICKER[i])
         bbox = im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
         im = im.crop(bbox)
         if im.width > MAX_W:

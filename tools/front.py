@@ -21,6 +21,7 @@ import argparse, base64, glob, html, json, os, re, subprocess, sys, threading
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image
+from scipy import ndimage
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_all import ROOT, breed_names, slug  # noqa: E402
@@ -115,7 +116,15 @@ def cut(i, im):
     """Animals listed in tools/front-gentle.txt (white fur) get the gentle background removal."""
     p = os.path.join(TOOLS, "front-gentle.txt")
     gentle = os.path.exists(p) and i in open(p).read().split()
-    return (cutout_gentle if gentle else cutout)(im)
+    out = (cutout_gentle if gentle else cutout)(im)
+    p = os.path.join(TOOLS, "front-gaps.txt")   # "id x,y": a source pixel inside background enclosed by fur (topknot)
+    points = [tuple(map(int, x[1].split(","))) for x in map(str.split, open(p)) if x and x[0] == i] if os.path.exists(p) else []
+    if points:
+        lab, _ = ndimage.label(255 - np.asarray(im.convert("RGB")).min(axis=2).astype(int) <= 14)
+        a = np.array(out)
+        a[np.isin(lab, [lab[y, x] for x, y in points if lab[y, x]]), 3] = 0
+        out = Image.fromarray(a, "RGBA")
+    return out
 
 
 def white_share(px):
