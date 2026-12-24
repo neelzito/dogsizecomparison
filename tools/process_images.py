@@ -74,6 +74,26 @@ def cutout(im):
     return Image.fromarray(out, "RGBA")
 
 
+def cutout_gentle(im):
+    """For white dogs that cutout() tears patches out of (Bichon, Maltese): their fur is often only 4 to 14 steps
+    off white, the drawing's background at most 3. Only the latter counts as background here, and it doesn't leak
+    through gaps under 7 px. Use it only where checked by eye: where the background is less clean (shadow between
+    the legs), it keeps white spots."""
+    rgb = np.asarray(im.convert("RGB")).astype(np.float32)
+    dark = 255 - rgb.min(axis=2)
+    cand = dark <= 4
+    lab, _ = ndimage.label(~ndimage.binary_dilation(~cand, iterations=3))
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    solid = ~(ndimage.binary_dilation(np.isin(lab, list(border)), iterations=3) & cand)
+    lab, n = ndimage.label(solid)
+    if n > 1:   # drop specks
+        solid &= (ndimage.sum(solid, lab, lab) >= 0.002 * solid.sum())
+    edge = solid & ndimage.binary_dilation(~solid, iterations=2)
+    alpha = np.where(solid, 1.0, 0.0)
+    alpha[edge] = np.clip((dark[edge] - 2) / 12, 0.15, 1)
+    return Image.fromarray(np.dstack([rgb, alpha * 255]).astype(np.uint8), "RGBA")
+
+
 def measure(a):
     """a: alpha array (h, w) of the cropped dog. Returns withers (y_frac, x_frac).
 

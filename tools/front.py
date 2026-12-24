@@ -13,6 +13,7 @@
   .venv/bin/python tools/front.py status
 
 Work files (not in Git): img/test/front/batch/<id>-<n>.png and review.html. Decisions: tools/front-status.json.
+White fur cut away on the review page: add the id to tools/front-gentle.txt, delete its batch/cut/<id>-*, run review.
 Prompt: tools/prompt-front.txt. Details per animal: tools/hints-front.json, else the side-view hints without their tail.
 A drawing with a warning is still shown for review: the checks sort, a person decides.
 """
@@ -23,7 +24,7 @@ from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_all import ROOT, breed_names, slug  # noqa: E402
-from process_images import cutout  # noqa: E402
+from process_images import cutout, cutout_gentle  # noqa: E402
 
 PRICE = 0.034        # dollars per image, google/nano-banana-2-lite on Replicate
 MAX_H = 800          # px, height of a published front view
@@ -110,6 +111,13 @@ def crop(im):
     return im.crop(im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox())
 
 
+def cut(i, im):
+    """Animals listed in tools/front-gentle.txt (white fur) get the gentle background removal."""
+    p = os.path.join(TOOLS, "front-gentle.txt")
+    gentle = os.path.exists(p) and i in open(p).read().split()
+    return (cutout_gentle if gentle else cutout)(im)
+
+
 def white_share(px):
     opaque = px[..., 3] > 200
     return float((opaque & (px[..., :3].min(axis=2) >= 205)).sum() / max(1, opaque.sum()))
@@ -123,7 +131,7 @@ def check(i, path):
     a0 = np.asarray(im.convert("L")) < 200
     if a0[0].any() or a0[-1].any() or a0[:, 0].any() or a0[:, -1].any():
         warn.append("touches the edge")
-    px = np.asarray(crop(cutout(im)))
+    px = np.asarray(crop(cut(i, im)))
     a = px[..., 3] > 128
     h, w = a.shape
     left = np.where(a.any(axis=1), a.argmax(axis=1), w // 2)
@@ -275,7 +283,7 @@ def review(st, ids):
             if d["n"] <= e.get("rejected", 0) or not os.path.exists(src):
                 continue
             if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
-                im = crop(cutout(Image.open(src)))
+                im = crop(cut(i, Image.open(src)))
                 im.thumbnail((900, 700), Image.LANCZOS)
                 im.save(dst, "WEBP", quality=85)
             warn = "".join(f"<em>{html.escape(w)}</em>" for w in d["warnings"])
@@ -379,7 +387,7 @@ def cmd_publish(a, st):
                 g.write(f.read())
         elif not os.path.exists(keep):
             sys.exit(f"{i}: approved drawing {src} is missing")
-        im = crop(cutout(Image.open(keep)))
+        im = crop(cut(i, Image.open(keep)))
         if im.height > MAX_H:
             im = im.resize((round(im.width * MAX_H / im.height), MAX_H), Image.LANCZOS)
         im.save(os.path.join(OUT, "web", i + ".webp"), "WEBP", quality=88, method=6)
