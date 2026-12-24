@@ -56,6 +56,13 @@
     const h = 1 / wy, w = aspect * h;
     return { img: `/img/dogs/web/${id}.webp?v=2`, minX: 0, maxX: w, maxY: h, withersX: wx * w };
   };
+  // Front views (img/dogs/front/web, tools/front.py) exist for some animals only; the rest stay in side view.
+  const DOG_IMAGES_FRONT = window.DOG_IMAGES_FRONT || {};
+  const frontShape = (id) => {
+    const [aspect, wy, wx] = DOG_IMAGES_FRONT[id];
+    const h = 1 / wy, w = aspect * h;
+    return { img: `/img/dogs/front/web/${id}.webp?v=1`, front: true, minX: 0, maxX: w, maxY: h, withersX: wx * w };
+  };
   const shapeCache = {};
 
   // ---------- your own dog ----------
@@ -83,7 +90,9 @@
       };
     });
   }
-  const shapeOf = (b) => (shapeCache[b.id] ||= DOG_IMAGES[b.id] ? imageShape(b.id) : DogRenderer.build(b.type, b.ov));
+  const sideShape = (b) => (shapeCache[b.id] ||= DOG_IMAGES[b.id] ? imageShape(b.id) : DogRenderer.build(b.type, b.ov));
+  const frontCache = {};
+  const shapeOf = (b) => (state.view === "front" && !b.custom && DOG_IMAGES_FRONT[b.id] ? (frontCache[b.id] ||= frontShape(b.id)) : sideShape(b));
 
   // ---------- state ----------
   const state = {
@@ -91,6 +100,7 @@
     defaultSex: "m",
     units: "metric",
     sizeMode: "avg",
+    view: "side", // 'side'|'front'
     human: true,
     humanH: 175,
     ranges: true,
@@ -232,7 +242,19 @@
     return step * pow;
   }
 
+  function renderViewNote() {
+    const note = $("#view-note");
+    if (!note) return;
+    note.hidden = state.view !== "front";
+    if (note.hidden) return;
+    const missing = [...new Set(items().map((it) => it.b))].filter((b) => b.custom || !DOG_IMAGES_FRONT[b.id]).map((b) => b.dname);
+    const list = missing.length > 1 ? `${missing.slice(0, -1).join(", ")} ${tx("and", "und")} ${missing[missing.length - 1]}` : missing[0];
+    note.textContent = tx("Front view: heights are to scale, widths are illustrative.", "Frontansicht: Die Höhen sind maßstabsgetreu, die Breiten nur zur Veranschaulichung.") +
+      (missing.length ? " " + tx(`No front view yet for ${list}: shown from the side.`, `Noch keine Frontansicht für ${list}: von der Seite gezeigt.`) : "");
+  }
+
   function renderStage() {
+    renderViewNote();
     const el = $("#stage");
     el.style.height = "";
     const Wpx = el.clientWidth || 900;
@@ -254,7 +276,8 @@
 
     const maxTopCm = Math.max(...objs.map((o) => o.shape.maxY * o.hCm), 30);
     const maxHCm = Math.max(...objs.map((o) => o.hCm));
-    const gapCm = Math.max(10, maxHCm * 0.18);
+    const front = state.view === "front";
+    const gapCm = Math.max(10, maxHCm * (front ? 0.24 : 0.18)); // front views are narrow: more room for the names
     let widthCm = 0;
     objs.forEach((o, i) => {
       o.wCm = (o.shape.maxX - o.shape.minX) * o.hCm;
@@ -309,12 +332,12 @@
           body += `<g class="${cls}" style="color:${it.color}" transform="translate(${ox} ${groundY}) scale(${s} ${-s})">${o.shape.markup}</g>`;
         }
 
-        // withers marker + range bar
-        const wx = ox + o.shape.withersX * s;
+        // withers marker + range bar; beside a front view, where it would otherwise cross the face
+        const wx = o.shape.front ? ox - 6 : ox + o.shape.withersX * s;
         const wy = groundY - o.hCm * k;
         if (state.ranges) {
           const y0 = groundY - it.h[0] * k, y1 = groundY - it.h[1] * k;
-          body += `<line class="withers-line" x1="${wx - 14}" x2="${wx + 14}" y1="${wy}" y2="${wy}"/>`;
+          body += `<line class="withers-line" x1="${wx - (o.shape.front ? 6 : 14)}" x2="${wx + 14}" y1="${wy}" y2="${wy}"/>`;
           if (y0 - y1 > 1.5) {
             body += `<g><line class="range-halo" x1="${wx}" x2="${wx}" y1="${y0}" y2="${y1}"/><line class="range-bar" x1="${wx}" x2="${wx}" y1="${y0}" y2="${y1}"/>` +
               `<line class="range-bar" x1="${wx - 4}" x2="${wx + 4}" y1="${y0}" y2="${y0}"/><line class="range-bar" x1="${wx - 4}" x2="${wx + 4}" y1="${y1}" y2="${y1}"/></g>`;
@@ -327,7 +350,8 @@
           const spanCm = o.wCm;
           const rightX = ox + o.wCm * k + 4;
           body += `<line class="dim-line" x1="${ox}" x2="${rightX + 6}" y1="${topY}" y2="${topY}"/>`;
-          body += `<text class="dim-label" x="${centerX}" y="${Math.max(10, topY - 26)}" text-anchor="middle">${fmtH(headH)} ↑ · ${fmtH(spanCm)} ↔</text>`;
+          // widths of front views aren't data, so only the height is given
+          body += `<text class="dim-label" x="${centerX}" y="${Math.max(10, topY - 26)}" text-anchor="middle">${fmtH(headH)} ↑${o.shape.front ? "" : ` · ${fmtH(spanCm)} ↔`}</text>`;
         }
         const by = Math.max(12, topY - (state.dims ? 38 : 14));
         labels += `<circle cx="${centerX}" cy="${by}" r="9" fill="${it.color}"/><text class="badge-text" x="${centerX}" y="${by + 4}" text-anchor="middle">${it.idx + 1}</text>`;
@@ -523,7 +547,7 @@
 
   // ---------- library ----------
   function miniSvg(b) {
-    const s = shapeOf(b);
+    const s = sideShape(b); // thumbnails exist for the side view only
     if (s.img) return `<img class="lib-thumb" src="${s.img.replace("/web/", "/thumb/")}" alt="${esc(b.dname)}" loading="lazy" decoding="async" width="64" height="44">`;
     const w = s.maxX - s.minX, h = s.maxY;
     return `<svg viewBox="${s.minX} ${-h} ${w} ${h}" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g transform="scale(1 -1)">${s.markup}</g></svg>`;
@@ -563,6 +587,7 @@
     syncSeg("#sex-all", allSame);
     syncSeg("#units", state.units);
     syncSeg("#size-mode", state.sizeMode);
+    syncSeg("#view", state.view);
     $("#human-on").checked = state.human;
     $("#human-h").value = state.humanH;
     $("#human-h").disabled = !state.human;
@@ -580,6 +605,7 @@
     if (state.entries.length) p.set("b", state.entries.map((e) => `${e.id}:${e.sex}`).join(","));
     if (state.units !== "metric") p.set("u", state.units);
     if (state.sizeMode !== "avg") p.set("s", state.sizeMode);
+    if (state.view === "front") p.set("v", "front");
     if (!state.human) p.set("h", "0"); else if (state.humanH !== 175) p.set("h", state.humanH);
     if (!state.ranges) p.set("r", "0");
     if (state.dims) p.set("d", "1");
@@ -617,6 +643,7 @@
     else if (p.get("u") === "metric") state.units = "metric";
     else if (window.DSC && window.DSC.getUnits()) state.units = window.DSC.getUnits();
     if (["min", "max"].includes(p.get("s"))) state.sizeMode = p.get("s");
+    state.view = p.get("v") === "front" ? "front" : "side";
     if (p.get("h") === "0") state.human = false; else if (+p.get("h")) state.humanH = Math.min(210, Math.max(90, +p.get("h")));
     if (p.get("r") === "0") state.ranges = false;
     state.dims = p.get("d") === "1";
@@ -782,13 +809,13 @@
     let title = names.join(tx(" vs ", " vs. "));
     if (title.length > 70) title = tx(`${names.length} dog breeds compared`, `${names.length} Hunderassen im Vergleich`);
     ctx.fillStyle = v("--ink"); ctx.font = `700 22px Fraunces, Georgia, serif`; ctx.fillText(title, 20, 36);
-    ctx.fillStyle = v("--ink-3"); ctx.font = `13px ${font}`; ctx.fillText(`${tx("Drawn to scale by height at the shoulder", "Maßstabsgetreu nach Schulterhöhe")} · ${state.units === "metric" ? "cm / kg" : "in / lb"}`, 20, 56);
+    ctx.fillStyle = v("--ink-3"); ctx.font = `13px ${font}`; ctx.fillText(`${tx("Drawn to scale by height at the shoulder", "Maßstabsgetreu nach Schulterhöhe")} · ${state.units === "metric" ? "cm / kg" : "in / lb"}${state.view === "front" ? tx(" · widths are illustrative", " · Breiten nur zur Veranschaulichung") : ""}`, 20, 56);
     ctx.drawImage(img, 0, head, W, H);
     ctx.fillStyle = v("--accent"); ctx.font = `600 13px ${font}`; ctx.textAlign = "right"; ctx.fillText("dogsizecomparison.com", W - 18, H + head + 22);
     URL.revokeObjectURL(url);
     return new Promise((res) => canvas.toBlob(res, "image/png"));
   }
-  const fileName = () => `${tx("dog-size-comparison", "hundegroessen-vergleich")}-${state.entries.slice(0, 3).map((e) => e.id).join("-") || "chart"}.png`;
+  const fileName = () => `${tx("dog-size-comparison", "hundegroessen-vergleich")}-${state.entries.slice(0, 3).map((e) => e.id).join("-") || "chart"}${state.view === "front" ? tx("-front", "-vorne") : ""}.png`;
   function setupExport() {
     $("#dl-png").addEventListener("click", async () => {
       try {
@@ -849,6 +876,10 @@
     $("#size-mode").addEventListener("click", (e) => {
       const b = e.target.closest("button"); if (!b) return;
       state.sizeMode = b.dataset.v; update({ library: false });
+    });
+    $("#view").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      state.view = b.dataset.v; update({ library: false });
     });
     $("#human-on").addEventListener("change", (e) => { state.human = e.target.checked; update({ library: false }); });
     $("#human-h").addEventListener("input", (e) => { state.humanH = +e.target.value; update({ library: false }); });

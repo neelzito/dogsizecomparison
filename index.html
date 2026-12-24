@@ -148,9 +148,10 @@
 
     <!-- Stage -->
     <section class="stage-card" aria-label="Size visualisation">
-      <div class="stage-actions"><button type="button" id="dl-png" class="btn-ghost">⤓ Download image</button><button type="button" id="share-png" class="btn-ghost" hidden>Share image</button></div>
+      <div class="stage-actions"><div class="seg view-seg" id="view" role="group" aria-label="View"><button type="button" data-v="side" aria-pressed="true">Side view</button><button type="button" data-v="front" aria-pressed="false">Front view</button></div><button type="button" id="dl-png" class="btn-ghost">⤓ Download image</button><button type="button" id="share-png" class="btn-ghost" hidden>Share image</button></div>
       <div id="stage" class="stage"></div>
       <p class="stage-note">Each dog is scaled by its height at the withers (top of the shoulder). Heads and ears rise above that line, as on a real dog. Illustrations show a typical coat and colour for the breed; the line under each dog matches its number.</p>
+      <p class="stage-note" id="view-note" aria-live="polite" hidden></p>
     </section>
 
     <section id="insight" class="insight" aria-live="polite"></section>
@@ -548,6 +549,7 @@
   <script src="js/breed-extras.js?v=be588e9d" defer></script>
   <script src="js/dog-renderer.js?v=2315e482" defer></script>
   <script src="js/dog-images.js?v=21de3fe1" defer></script>
+  <script src="js/dog-images-front.js" defer></script>
   <script src="js/challenge.js?v=9cc8ee7a" defer></script>
   <script src="js/app.js?v=0333f642" defer></script>
 </body>

@@ -489,6 +489,7 @@ html { scroll-padding-top: 96px; }
 
 /* comparison tool: export + your dog */
 .stage-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; margin: 4px 8px 6px; }
+.stage-actions .view-seg { margin-right: auto; }
 .mydog-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin-top: 12px; padding: 12px; border: 1px dashed var(--line); border-radius: 12px; background: var(--surface-2); }
 .mydog-form[hidden] { display: none; }
 .mydog-form label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: .05em; }
