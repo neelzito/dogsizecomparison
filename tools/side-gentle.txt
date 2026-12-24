@@ -10,3 +10,4 @@ coton-de-tulear
 volpino-italiano
 samoyed
 pomsky
+maltipoo

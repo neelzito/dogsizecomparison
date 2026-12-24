@@ -2,3 +2,7 @@ bichon-frise
 old-english-sheepdog
 maltese
 japanese-spitz
+wire-fox-terrier
+smooth-fox-terrier
+bolognese
+pyrenean-mastiff
