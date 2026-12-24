@@ -1,0 +1,12 @@
+bichon-frise
+west-highland-white-terrier
+bolognese
+wire-fox-terrier
+arctic-wolf 230,597
+japanese-spitz
+alaskan-klee-kai
+papillon
+coton-de-tulear
+volpino-italiano
+samoyed
+pomsky

@@ -12,6 +12,7 @@ and writes js/dog-images.js:
   withersY = withers height above the ground, as a fraction of image height
   withersX = horizontal position of the withers, as a fraction of image width
 
+Animals in tools/side-gentle.txt (white fur; "id [x,y ...]", the pairs are enclosed gaps) get cutout_gentle().
 tools/withers_overrides.json can set {id: {"y": .., "x": ..}} fractions by hand.
 
 Needs Pillow, numpy and scipy:  python3 tools/process_images.py [id ...]
@@ -74,24 +75,30 @@ def cutout(im):
     return Image.fromarray(out, "RGBA")
 
 
-def cutout_gentle(im):
+def cutout_gentle(im, gaps=()):
     """For white dogs that cutout() tears patches out of (Bichon, Maltese): their fur is often only 4 to 14 steps
     off white, the drawing's background at most 3. Only the latter counts as background here, and it doesn't leak
     through gaps under 7 px. Use it only where checked by eye: where the background is less clean (shadow between
-    the legs), it keeps white spots."""
+    the legs), it keeps white spots. gaps: (x, y) source pixels inside enclosed background, to cut out as well."""
     rgb = np.asarray(im.convert("RGB")).astype(np.float32)
     dark = 255 - rgb.min(axis=2)
     cand = dark <= 4
     lab, _ = ndimage.label(~ndimage.binary_dilation(~cand, iterations=3))
     border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
-    solid = ~(ndimage.binary_dilation(np.isin(lab, list(border)), iterations=3) & cand)
+    bg = ndimage.binary_dilation(np.isin(lab, list(border)), iterations=3) & cand
+    if gaps:
+        lab, _ = ndimage.label(cand)
+        bg |= np.isin(lab, [lab[y, x] for x, y in gaps if lab[y, x]])
+    solid = ~bg
     lab, n = ndimage.label(solid)
     if n > 1:   # drop specks
         solid &= (ndimage.sum(solid, lab, lab) >= 0.002 * solid.sum())
     edge = solid & ndimage.binary_dilation(~solid, iterations=2)
     alpha = np.where(solid, 1.0, 0.0)
-    alpha[edge] = np.clip((dark[edge] - 2) / 12, 0.15, 1)
-    return Image.fromarray(np.dstack([rgb, alpha * 255]).astype(np.uint8), "RGBA")
+    alpha[edge] = np.clip((dark[edge] - 2) / 12, 0, 1)
+    am = np.maximum(alpha, 1e-3)[..., None]   # un-mix white from the edge, so no light rim shows
+    col = np.where(edge[..., None], (rgb - (1 - am) * 255) / am, rgb)
+    return Image.fromarray(np.dstack([np.clip(col, 0, 255), alpha * 255]).astype(np.uint8), "RGBA")
 
 
 def measure(a):
@@ -149,6 +156,13 @@ def main():
         txt = open(js_path).read()
         obj = txt[txt.index("{"):txt.rindex("}") + 1]
         data = json.loads(re.sub(r",\s*}$", "}", obj))  # tolerate a trailing comma (valid JS, not JSON)
+    gentle_path = os.path.join(ROOT, "tools", "side-gentle.txt")
+    gentle = {}
+    if os.path.exists(gentle_path):
+        for line in open(gentle_path):
+            if line.split():
+                i, *points = line.split()
+                gentle[i] = [tuple(map(int, p.split(","))) for p in points]
     measure_only = "--measure-only" in sys.argv
     ids = [i for i in ids if not i.startswith("--")]
     if measure_only and not sys.argv[2:]:
@@ -161,7 +175,8 @@ def main():
             o = overrides.get(i, {})
             data[i] = [round(im.width / im.height, 4), round(o.get("y", wy), 4), round(o.get("x", wx), 4)]
             continue
-        im = cutout(Image.open(os.path.join(SRC, i + ".png")))
+        src = Image.open(os.path.join(SRC, i + ".png"))
+        im = cutout_gentle(src, gentle[i]) if i in gentle else cutout(src)
         bbox = im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
         im = im.crop(bbox)
         if im.width > MAX_W:
