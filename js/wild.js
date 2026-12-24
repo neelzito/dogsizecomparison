@@ -30,6 +30,8 @@ window.WILD_ROWS = [
   ["Dingo", "Wild Canids", "Australia", "nordic", 55, 62, 52, 59, 13, 20, 12, 17, null, null],
   ["Dhole", "Wild Canids", "Asia", "nordic", 44, 50, 42, 48, 15, 21, 10, 17, null, null],
   ["Maned Wolf", "Wild Canids", "South America", "sighthound", 85, 95, 85, 95, 20, 30, 20, 30, null, null],
+  // ---------- extinct ----------
+  ["Dire Wolf", "Wild Canids", "Americas (extinct)", "nordic", 75, 90, 75, 90, 50, 70, 50, 70, null, null],
 ];
 
 // Other names, searched in the comparison tool and listed on the animal pages.
@@ -48,4 +50,5 @@ window.WILD_ALIASES = {
   "Dingo": ["Australian wild dog", "Warrigal"],
   "Dhole": ["Asiatic wild dog", "Indian wild dog", "Red dog", "Whistling dog"],
   "Maned Wolf": ["Guar\u00e1", "Aguar\u00e1 guaz\u00fa"],
+  "Dire Wolf": ["Aenocyon dirus", "Canis dirus", "Pleistocene wolf"],
 };

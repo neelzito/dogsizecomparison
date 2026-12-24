@@ -2,6 +2,7 @@
 # "vs wolf" pages count for both wolves they show).
 northwestern-wolf
 eurasian-wolf
+dire-wolf
 siberian-husky
 german-shepherd-dog
 great-dane

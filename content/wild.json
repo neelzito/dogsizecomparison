@@ -311,6 +311,27 @@
    "factsDe": "Weder Wolf noch Fuchs, sondern der einzige Vertreter seiner eigenen Gattung. Seine sehr langen Beine machen ihn zum größten wilden Hundeartigen, trotzdem wiegt er nur etwa 23 kg und frisst viel Obst.",
    "note": "Maned wolf shoulder heights are given as about 90 cm, with some sources citing up to 110 cm.",
    "originDe": "Südamerika"
+  },
+  "dire-wolf": {
+   "latin": "Aenocyon dirus",
+   "de": [
+    "Schreckenswolf",
+    "m"
+   ],
+   "kind": "extinct",
+   "range": "North and South America (extinct, ~10,000 years ago)",
+   "rangeDe": "Nord- und Südamerika (ausgestorben, vor ca. 10.000 Jahren)",
+   "aliasesDe": [
+    "Schattenwolf",
+    "Dire Wolf",
+    "Canis dirus"
+   ],
+   "wiki": "Dire wolf",
+   "wikiDe": "Aenocyon dirus",
+   "facts": "An extinct Ice Age predator best known from thousands of fossils at the La Brea Tar Pits in California. DNA studies in 2021 showed it was not a close relative of the gray wolf but a separate lineage that split off millions of years earlier. It stood about as tall as the largest northern gray wolves, yet had a broader skull, stronger jaws and a heavier, more muscular build — roughly 20–25% heavier for its height.",
+   "factsDe": "Ein ausgestorbener eiszeitlicher Raubjäger, vor allem bekannt durch Tausende Fossilien aus den La-Brea-Teergruben in Kalifornien. DNA-Studien zeigten 2021, dass er kein naher Verwandter des Grauwolfs war, sondern einer eigenen Linie angehörte, die sich schon vor Millionen Jahren abspaltete. Er war etwa so hoch wie die größten nördlichen Grauwölfe, hatte aber einen breiteren Schädel, kräftigere Kiefer und einen deutlich schwereren, gedrungeneren Körperbau – rund 20–25 % schwerer bei gleicher Höhe. In der Popkultur ist er auch als Schattenwolf bekannt.",
+   "note": "Western populations averaged about 60 kg and eastern populations about 68 kg, with little size difference between males and females.",
+   "originDe": "Amerika (ausgestorben)"
   }
  }
 }

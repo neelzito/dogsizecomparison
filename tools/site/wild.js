@@ -37,12 +37,12 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
   function en() {
     const { H, W, H1, W1, FT, cm, kg, inch, breedCard, breedGrid, toolLink, page } = L;
     /** "Eurasian wolf", "coyote": name as used inside a sentence. */
-    const pn = (w) => (w.wild ? (/^(Red|Maned|Coyote|Dingo|Dhole)/.test(w.name) ? w.name.toLowerCase() : w.name.replace(/ Golden/, " golden").replace(/ Wolf$/, " wolf")) : w.name);
-    const kindText = (w) => ({ gray: "gray wolf subspecies", wolf: "wolf species of its own", relative: "wild relative of the wolf" }[w.kind]);
+    const pn = (w) => (w.wild ? (/^(Red|Maned|Dire|Coyote|Dingo|Dhole)/.test(w.name) ? w.name.toLowerCase() : w.name.replace(/ Golden/, " golden").replace(/ Wolf$/, " wolf")) : w.name);
+    const kindText = (w) => ({ gray: "gray wolf subspecies", wolf: "wolf species of its own", relative: "wild relative of the wolf", extinct: "extinct Ice Age canid" }[w.kind]);
     const sexDogs = (x, color) => (x.sameSexes ? ["m"] : ["m", "f"]).map((s) => ({ b: x, hCm: avg(x[s].h), label: `${x.name}${x.sameSexes ? "" : s === "m" ? " ♂" : " ♀"}`, sub: `${cm(avg(x[s].h))} cm · ${kg(avg(x[s].w))} kg`, color: color || (s === "m" ? MALE : FEMALE), dashed: s === "f" }));
     const one = (x, color, muted) => ({ b: x, hCm: avg(x.m.h), label: `${x.name} ♂`, sub: `${cm(avg(x.m.h))} cm · ${kg(avg(x.m.w))} kg`, color: color || "#8c857a", dashed: false, muted });
     const vsLinks = WILD_VS.map((b) => `<li><a href="${enUrlVs(b)}">${esc(b.name)} vs wolf</a></li>`).join("");
-    const sourceLine = (w) => `<p class="src-note">Wild animals have no breed standard: these are typical adult ranges, and size varies a lot between regions and individuals. ${w.info.note ? esc(w.info.note) + " " : ""}Source: <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.info.wiki.replace(/ /g, "_"))}" rel="noopener" target="_blank">Wikipedia, “${esc(w.info.wiki)}”</a>, which summarises published field studies.</p>`;
+    const sourceLine = (w) => `<p class="src-note">${w.kind === "extinct" ? "Sizes for extinct species are estimates from fossil skeletons and varied by region." : "Wild animals have no breed standard: these are typical adult ranges, and size varies a lot between regions and individuals."} ${w.info.note ? esc(w.info.note) + " " : ""}Source: <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.info.wiki.replace(/ /g, "_"))}" rel="noopener" target="_blank">Wikipedia, “${esc(w.info.wiki)}”</a>, which summarises published ${w.kind === "extinct" ? "paleontological studies" : "field studies"}.</p>`;
     /** One-sentence height/weight comparison of a dog and an animal (average males). */
     function vsSentence(b, w) {
       const hb = avg(b.m.h), hw = avg(w.m.h), wb = avg(b.m.w), ww = avg(w.m.w), dh = hw - hb;
@@ -66,7 +66,7 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
         ["Weight", w.sameSexes ? W(w.m.w) : `♂ ${W(w.m.w)}<br>♀ ${W(w.f.w)}`],
         ["Height in feet", w.sameSexes ? FT(w.m.h) : `♂ ${FT(w.m.h)}<br>♀ ${FT(w.f.h)}`],
         ["Scientific name", `<i>${esc(w.latin)}</i>`],
-        ["Lives in", esc(w.info.range)],
+        [w.kind === "extinct" ? "Lived in" : "Lives in", esc(w.info.range)],
         ["Taller than", `${pct(shorterShare(hm))} of dog breeds`],
       ];
       const human = [
@@ -82,11 +82,11 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
         [`Which dog breed is the same size as ${L.article(pn(w))} ${pn(w)}?`, `By height and weight, the closest breeds are the ${close.slice(0, 3).map((b) => b.name).join(", the ")}. ${vsSentence(twin, w)}`],
         [`Is ${L.article(pn(w))} ${pn(w)} bigger than a German Shepherd?`, vsSentence(BY_ID["german-shepherd-dog"], w)],
       ], `${w.name} size: common questions`);
-      const og = wildOg(w, twin, `img/og/wolves/${w.id}.png`, "Wolf & wild canid size", w.name, [[`Males  ${H(w.m.h).split(" (")[0]} · ${W(w.m.w).split(" (")[0]}`, "fact"], [`${H(w.m.h).split(" (")[1].replace(")", "")} · ${W(w.m.w).split(" (")[1].replace(")", "")}`, "small"]], w.name, twin.name);
+      const og = wildOg(w, twin, `img/og/wolves/${w.id}.png`, "Wolf & wild canid size", w.name, [[`${w.kind === "extinct" ? "Adults" : "Males"}  ${H(w.m.h).split(" (")[0]} · ${W(w.m.w).split(" (")[0]}`, "fact"], [`${H(w.m.h).split(" (")[1].replace(")", "")} · ${W(w.m.w).split(" (")[1].replace(")", "")}`, "small"]], w.name, twin.name);
       const body = `${cr.html}
 <header class="page-head">
   <h1>${esc(w.name)} size compared to dogs and humans</h1>
-  <p class="lede">The ${esc(pn(w))} (<i>${esc(w.latin)}</i>) is a ${kindText(w)} from ${esc(w.info.range.replace(/^./, (c) => c.toLowerCase()))}. Height, weight and how it measures up to dog breeds, drawn to scale.</p>
+  <p class="lede">The ${esc(pn(w))} (<i>${esc(w.latin)}</i>) is ${L.article(kindText(w))} ${kindText(w)} from ${esc(w.kind === "extinct" ? w.info.range.replace(/\s*\([^)]*\)$/, "") : w.info.range.replace(/^./, (c) => c.toLowerCase()))}. Height, weight and how it measures up to dog breeds, drawn to scale.</p>
 </header>
 <section class="card">
   ${scene(dogs, { title: `${w.name} drawn to scale next to a 175 cm person and dog breeds` })}
@@ -123,7 +123,7 @@ ${faq.html}`;
         description: `How big is ${L.article(pn(w))} ${pn(w)}? ${H1(hm)} tall, ${W1(wm)} avg—taller than ${pct(shorterShare(hm))} of dog breeds. See it drawn to scale next to dogs & humans.`,
         body, ld: [cr.ld, faq.ld],
         ogImage: og,
-        ogAlt: `${w.name} drawn to scale next to a ${twin.name}`,
+        ogAlt: `${w.name} drawn to scale next to ${L.aName(twin)}`,
       }), 0.6);
     }
 
@@ -285,7 +285,7 @@ ${faq.html}`;
   function de() {
     const { n, name, cap, H, W, H1, W1, cm, kg, pct: dpct, breedCard, breedGrid, toolLink, page, breedUrl } = D;
     const P = (v) => dpct(v);
-    const kindText = (w) => ({ gray: "Unterart des Grauwolfs", wolf: "eigene Wolfsart", relative: "wilder Verwandter des Wolfs" }[w.kind]);
+    const kindText = (w) => ({ gray: "Unterart des Grauwolfs", wolf: "eigene Wolfsart", relative: "wilder Verwandter des Wolfs", extinct: "ausgestorbener eiszeitlicher Wildhund" }[w.kind]);
     const landmark = (hCm, personCm = 175) => { const f = hCm / personCm; return f < 0.12 ? "etwa bis zum Knöchel" : f < 0.19 ? "etwa bis zur Mitte des Schienbeins" : f < 0.26 ? "knapp unter das Knie" : f < 0.33 ? "etwa bis zum Knie" : f < 0.43 ? "etwa bis zur Mitte des Oberschenkels" : f < 0.55 ? "etwa bis zur Hüfte" : "etwa bis zur Taille"; };
     const sexDogs = (x, color) => (x.sameSexes ? ["m"] : ["m", "f"]).map((s) => ({ b: x, hCm: avg(x[s].h), label: `${n(x)}${x.sameSexes ? "" : s === "m" ? " ♂" : " ♀"}`, sub: `${cm(avg(x[s].h))} cm · ${kg(avg(x[s].w))} kg`, color: color || (s === "m" ? MALE : FEMALE), dashed: s === "f" }));
     const one = (x, color) => ({ b: x, hCm: avg(x.m.h), label: `${n(x)} ♂`, sub: `${cm(avg(x.m.h))} cm · ${kg(avg(x.m.w))} kg`, color: color || "#8c857a" });
@@ -300,7 +300,7 @@ ${faq.html}`;
       const wPart = Math.abs(r - 1) < 0.1 ? "etwa gleich schwer" : r > 1 ? (r < 1.95 ? `etwa ${P(r - 1)} schwerer` : `etwa ${D.num(round(r, 1))}-mal so schwer`) : (r > 0.5 ? `etwa ${P(1 - r)} leichter` : "weniger als halb so schwer");
       return `${cap(name.ein(w))} (Rüde: ${H1(hw)}, ${W1(ww)}) ist an der Schulter ${hPart} ${name.ein(b)} (Rüde: ${H1(hb)}, ${W1(wb)}) und ${wPart}.`;
     }
-    const sourceLine = (w) => `<p class="src-note">Wildtiere haben keinen Rassestandard: Die Werte sind typische Bereiche für erwachsene Tiere, und die Größe schwankt stark je nach Region und Tier. Quelle: <a href="https://de.wikipedia.org/wiki/${encodeURIComponent(w.info.wikiDe.replace(/ /g, "_"))}" rel="noopener" target="_blank">Wikipedia, „${esc(w.info.wikiDe)}“</a> und <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.info.wiki.replace(/ /g, "_"))}" rel="noopener" target="_blank">englische Wikipedia</a>, die veröffentlichte Feldstudien zusammenfassen.</p>`;
+    const sourceLine = (w) => `<p class="src-note">${w.kind === "extinct" ? "Größenangaben zu ausgestorbenen Arten sind Schätzungen aus Fossilfunden und schwankten je nach Region." : "Wildtiere haben keinen Rassestandard: Die Werte sind typische Bereiche für erwachsene Tiere, und die Größe schwankt stark je nach Region und Tier."} Quelle: <a href="https://de.wikipedia.org/wiki/${encodeURIComponent(w.info.wikiDe.replace(/ /g, "_"))}" rel="noopener" target="_blank">Wikipedia, „${esc(w.info.wikiDe)}“</a> und <a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.info.wiki.replace(/ /g, "_"))}" rel="noopener" target="_blank">englische Wikipedia</a>, die veröffentlichte ${w.kind === "extinct" ? "paläontologische Studien" : "Feldstudien"} zusammenfassen.</p>`;
 
     for (const w of WILD) {
       const url = breedUrl(w);
@@ -331,11 +331,11 @@ ${faq.html}`;
         [`Welche Hunderasse ist so groß wie ${name.ein(w)}?`, `Nach Größe und Gewicht am ähnlichsten sind ${close.slice(0, 3).map((b) => name.der(b)).join(", ")}. ${vsSentence(twin, w)}`],
         [`Ist ${name.ein(w)} größer als ein Deutscher Schäferhund?`, vsSentence(gsd, w)],
       ], `${n(w)}: häufige Fragen zur Größe`);
-      const og = wildOg(w, twin, `img/og/de/woelfe/${D.WILD_SLUG[w.id]}.png`, "Wolf & Wildhund: Größe", n(w), [[`Rüden  ${H(w.m.h)} · ${W(w.m.w)}`, "fact"], [`Fähen  ${H(w.f.h)} · ${W(w.f.w)}`, "fact"]], n(w), n(twin));
+      const og = wildOg(w, twin, `img/og/de/woelfe/${D.WILD_SLUG[w.id]}.png`, "Wolf & Wildhund: Größe", n(w), w.kind === "extinct" ? [[`Erwachsene  ${H(w.m.h)} · ${W(w.m.w)}`, "fact"], ["Ausgestorben (Pleistozän)", "small"]] : [[`Rüden  ${H(w.m.h)} · ${W(w.m.w)}`, "fact"], [`Fähen  ${H(w.f.h)} · ${W(w.f.w)}`, "fact"]], n(w), n(twin));
       const body = `${cr.html}
 <header class="page-head">
   <h1>${esc(n(w))}: Größe im Vergleich zu Hund und Mensch</h1>
-  <p class="lede">${esc(cap(name.der(w)))} (<i>${esc(w.latin)}</i>) ist ${w.kind === "gray" ? "eine" : "ein"} ${kindText(w)} aus folgendem Gebiet: ${esc(w.info.rangeDe)}. Größe, Gewicht und Vergleich mit Hunderassen, maßstabsgetreu gezeichnet.</p>
+  <p class="lede">${esc(cap(name.der(w)))} (<i>${esc(w.latin)}</i>) ist ${w.kind === "gray" ? "eine" : "ein"} ${kindText(w)} ${w.kind === "extinct" ? `aus ${esc(w.info.rangeDe.replace(/\s*\([^)]*\)$/, ""))}` : `aus folgendem Gebiet: ${esc(w.info.rangeDe)}`}. Größe, Gewicht und Vergleich mit Hunderassen, maßstabsgetreu gezeichnet.</p>
 </header>
 <section class="card">
   ${scene(dogs, { ...SC, title: `${n(w)} maßstabsgetreu neben einem 175 cm großen Menschen und Hunderassen` })}
