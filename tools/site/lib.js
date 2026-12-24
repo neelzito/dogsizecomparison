@@ -612,6 +612,22 @@ for (const [k, g] of Object.entries(GROUP_POSTERS)) {
   POSTERS[k + "En"] = card("en");
   POSTERS[k + "De"] = card("de");
 }
+// Themed, look-alike, front-view and wild-canid posters, rendered by tools/build_themed_posters.py.
+const THEMED_POSTERS = JSON.parse(fs.readFileSync(path.join(__dirname, "themed-posters.json"), "utf8"));
+const THEMED_SECTIONS = { lookalikes: [], front: [], themes: [] };
+for (const [k, g] of Object.entries(THEMED_POSTERS)) {
+  const sec = (g.en || g.de).section;
+  if (THEMED_SECTIONS[sec]) THEMED_SECTIONS[sec].push(k);
+  const card = (lang) => {
+    const v = g[lang], de = lang === "de";
+    return { file: v.file, w: v.w, h: v.h, [lang]: {
+      title: v.title,
+      alt: de ? `Poster: ${v.title}` : `Poster: ${v.title}`,
+      desc: v.desc } };
+  };
+  POSTERS["t_" + k + "En"] = card("en");
+  POSTERS["t_" + k + "De"] = card("de");
+}
 /** One card per poster: preview linking to the full-size JPG, title, description and a download button. */
 function posterCards(keys, lang = "en") {
   const de = lang === "de";
@@ -637,5 +653,5 @@ module.exports = {
   shapeOf, bodyUnits, share, distance, nearest, bodyLandmark,
   MALE, FEMALE, COLORS, scene,
   markdown, frontMatter, inline,
-  discover, topbar, familyFooter, siteFooter, crumbs, page, PHOTO_CREDITS_URL, POSTERS_URL, posterCards, GROUP_KEYS, photoTitle, photoCreditsTable, HREFLANG, LANG_ALT, finalizeHtml, breedCard, breedGrid, toolLink, spanH, spanW, faqBlock,
+  discover, topbar, familyFooter, siteFooter, crumbs, page, PHOTO_CREDITS_URL, POSTERS_URL, posterCards, GROUP_KEYS, THEMED_SECTIONS, photoTitle, photoCreditsTable, HREFLANG, LANG_ALT, finalizeHtml, breedCard, breedGrid, toolLink, spanH, spanW, faqBlock,
 };

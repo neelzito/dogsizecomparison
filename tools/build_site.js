@@ -777,14 +777,20 @@ function postersPage() {
   const url = L.POSTERS_URL.en;
   const cr = crumbs([["/", "Home"], [url, "Posters"]]);
   const body = `${cr.html}
-<header class="page-head"><h1>Dog size posters</h1><p class="lede">Free posters of dog breeds drawn to scale, made with the same illustrations and breed-standard sizes as the <a href="/">comparison tool</a>.</p></header>
+<header class="page-head"><h1>Dog size posters</h1><p class="lede">Free posters of dog breeds and wild canids drawn to scale, made with the same side and front illustrations and breed-standard sizes as the <a href="/">comparison tool</a>.</p></header>
 ${L.posterCards(["akc", "podencosEn", "podencosDe"], "en")}
+<h2 class="sec-h">Look-alikes: side and front view</h2>
+${L.posterCards(L.THEMED_SECTIONS.lookalikes.map((k) => "t_" + k + "En"), "en")}
+<h2 class="sec-h">Seen from the front</h2>
+${L.posterCards(L.THEMED_SECTIONS.front.map((k) => "t_" + k + "En"), "en")}
+<h2 class="sec-h">Wolves, working roles and regional breeds</h2>
+${L.posterCards(L.THEMED_SECTIONS.themes.map((k) => "t_" + k + "En"), "en")}
 <h2 class="sec-h">Breed groups</h2>
 ${L.posterCards(L.GROUP_KEYS.map((k) => k + "En"), "en")}
 <section class="card prose prose-wide"><h2>Sharing and printing</h2>
 <p>You're welcome to print these posters for your home, school or club, and to share them in forums, groups and on social media. Please keep the credit line on the poster, and link to dogsizecomparison.com where you can. For commercial use, please <a href="https://github.com/${REPO}/issues">ask us first</a>.</p>
 <p>The heights are the breed-standard heights at the withers (the top of the shoulder). Individual dogs can be bigger or smaller. See <a href="/about/">about the data</a> for where the figures come from.</p></section>`;
-  emit(url, page({ url, current: url, title: "Dog Size Posters: AKC Breeds, Breed Groups and Podencos, to Scale", description: "Free printable posters of dog breeds drawn to scale: every AKC-recognised breed, terriers, sighthounds, herding dogs, gun dogs and more, and every podenco.", body, ld: [cr.ld] }), 0.5);
+  emit(url, page({ url, current: url, title: "Dog Size Posters: Breeds, Look-Alikes, Front Views & Wolves, to Scale", description: "Free printable posters drawn to scale: look-alike breed guides (side and front views), working mastiffs, guard dogs, wolves and wild canids, breed groups and every AKC breed.", body, ld: [cr.ld] }), 0.5);
 }
 
 // ======================================================================

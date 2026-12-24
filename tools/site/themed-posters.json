@@ -1,0 +1,202 @@
+{
+ "white-breeds": {
+  "en": {
+   "file": "five-white-breeds-compared",
+   "w": 3200,
+   "h": 2766,
+   "title": "Five white breeds: can you tell them apart?",
+   "desc": "Five white spitz and shepherd breeds side by side — profile and front view at one shared scale, with quick visual cues to tell them apart.",
+   "section": "lookalikes",
+   "n": 5
+  },
+  "de": {
+   "file": "fuenf-weisse-hunderassen-im-vergleich",
+   "w": 3200,
+   "h": 2834,
+   "title": "Fünf weiße Rassen: Kannst du sie unterscheiden?",
+   "desc": "Fünf weiße Spitze und Schäferhunde im direkten Vergleich: Seiten- und Frontansicht maßstabsgetreu nebeneinander, mit den wichtigsten Erkennungsmerkmalen.",
+   "section": "lookalikes",
+   "n": 5
+  }
+ },
+ "small-white-dogs": {
+  "en": {
+   "file": "small-white-dogs-compared",
+   "w": 3200,
+   "h": 3250,
+   "title": "Five small white dogs: can you tell them apart?",
+   "desc": "Five look-alike small white breeds shown from the side and the front at one shared scale, with key coat, ear and proportion differences.",
+   "section": "lookalikes",
+   "n": 5
+  },
+  "de": {
+   "file": "kleine-weisse-hunde-im-vergleich",
+   "w": 3200,
+   "h": 3230,
+   "title": "Fünf kleine weiße Hunde: Kannst du sie unterscheiden?",
+   "desc": "Fünf oft verwechselte kleine weiße Hunderassen in Seiten- und Frontansicht maßstabsgetreu nebeneinander, mit den wichtigsten Unterschieden bei Fell, Ohren und Körperbau.",
+   "section": "lookalikes",
+   "n": 5
+  }
+ },
+ "wolf-lookalikes": {
+  "en": {
+   "file": "wolf-lookalikes-vs-wolves",
+   "w": 3200,
+   "h": 3777,
+   "title": "Wolf look-alikes vs. real wolves",
+   "desc": "How closely do Huskies, Malamutes and wolfdogs really match wild wolves? Seven canids side by side, in profile and from the front, drawn to scale.",
+   "section": "lookalikes",
+   "n": 7
+  },
+  "de": {
+   "file": "wolfsaehnliche-hunde-vs-woelfe",
+   "w": 3200,
+   "h": 3777,
+   "title": "Wolfsähnliche Hunde vs. echte Wölfe",
+   "desc": "Wie nah kommen Husky, Malamute und Wolfhunde echten Wölfen? Sieben Hundeartige in Seiten- und Frontansicht maßstabsgetreu nebeneinander.",
+   "section": "lookalikes",
+   "n": 7
+  }
+ },
+ "ten-dogs-front": {
+  "en": {
+   "file": "ten-dogs-from-the-front",
+   "w": 4800,
+   "h": 1935,
+   "title": "From the Chihuahua to the Irish Wolfhound, seen from the front",
+   "desc": "Ten iconic breeds from the Chihuahua to the Irish Wolfhound lined up head-on at one shared scale — showing chest width, stance and height side by side.",
+   "section": "front",
+   "n": 10
+  },
+  "de": {
+   "file": "zehn-hunde-von-vorn",
+   "w": 4800,
+   "h": 1939,
+   "title": "Vom Chihuahua bis zum Irischen Wolfshund, von vorn gesehen",
+   "desc": "Zehn bekannte Rassen vom Chihuahua bis zum Irischen Wolfshund maßstabsgetreu von vorn nebeneinander — Brustbreite, Stand und Schulterhöhe auf einen Blick.",
+   "section": "front",
+   "n": 10
+  }
+ },
+ "mastiffs": {
+  "en": {
+   "file": "working-mastiffs-to-scale",
+   "w": 4200,
+   "h": 2689,
+   "title": "Working mastiffs, drawn to scale",
+   "desc": "Ten mastiff breeds from around the world — from the Spanish and English Mastiff to the Boerboel and Dogue de Bordeaux — seen head-on and drawn to scale.",
+   "section": "front",
+   "n": 10
+  },
+  "de": {
+   "file": "mastiffs-der-welt-massstabsgetreu",
+   "w": 4200,
+   "h": 2689,
+   "title": "Mastiffs der Welt, maßstabsgetreu",
+   "desc": "Zehn Mastiff-Rassen aus aller Welt — vom Spanischen und Englischen Mastiff bis zum Boerboel und zur Bordeauxdogge — maßstabsgetreu von vorn gesehen.",
+   "section": "front",
+   "n": 10
+  }
+ },
+ "guard-dogs": {
+  "en": {
+   "file": "guard-protection-dogs-front",
+   "w": 4600,
+   "h": 2933,
+   "title": "Guard and protection breeds, seen from the front",
+   "desc": "Fourteen guard and protection breeds — from the German Pinscher and Boxer to the Rottweiler, Cane Corso and Kangal — shown from the front at one shared scale.",
+   "section": "front",
+   "n": 14
+  },
+  "de": {
+   "file": "wach-und-schutzhunde-von-vorn",
+   "w": 4600,
+   "h": 2937,
+   "title": "Wach- und Schutzhunde, von vorn gesehen",
+   "desc": "Vierzehn Wach- und Schutzhunderassen — vom Deutschen Pinscher und Boxer bis zu Rottweiler, Cane Corso und Kangal — maßstabsgetreu von vorn nebeneinander.",
+   "section": "front",
+   "n": 14
+  }
+ },
+ "livestock-guardians": {
+  "en": {
+   "file": "livestock-guardian-dogs-to-scale",
+   "w": 4200,
+   "h": 2851,
+   "title": "Livestock guardian dogs, drawn to scale",
+   "desc": "Ten traditional livestock guardian breeds — from the Estrela and Great Pyrenees to the Komondor, Kangal and Spanish Mastiff — drawn head-on to scale.",
+   "section": "front",
+   "n": 10
+  },
+  "de": {
+   "file": "herdenschutzhunde-massstabsgetreu",
+   "w": 4200,
+   "h": 2799,
+   "title": "Herdenschutzhunde, maßstabsgetreu",
+   "desc": "Zehn klassische Herdenschutzhunderassen — vom Estrela-Berghund und Pyrenäenberghund bis zu Komondor, Kangal und Spanischem Mastiff — maßstabsgetreu von vorn.",
+   "section": "front",
+   "n": 10
+  }
+ },
+ "wild-canids": {
+  "en": {
+   "file": "wolves-and-wild-canids-to-scale",
+   "w": 4800,
+   "h": 2382,
+   "title": "Wolves and wild canids, drawn to scale",
+   "desc": "All 15 wolves and wild canids in our database, from the African Golden Wolf and Dhole to the Northwestern Wolf, Maned Wolf and extinct Dire Wolf, drawn to scale.",
+   "section": "themes",
+   "n": 15
+  },
+  "de": {
+   "file": "woelfe-und-wildhunde-massstabsgetreu",
+   "w": 4800,
+   "h": 2385,
+   "title": "Wölfe und Wildhunde, maßstabsgetreu",
+   "desc": "Alle 15 Wölfe und Wildhunde unserer Datenbank, vom Afrikanischen Goldwolf und Rothund bis zu Mackenzie-Wolf, Mähnenwolf und dem ausgestorbenen Schreckenswolf.",
+   "section": "themes",
+   "n": 15
+  }
+ },
+ "northern-jobs": {
+  "en": {
+   "file": "six-northern-dogs-six-jobs",
+   "w": 4800,
+   "h": 1745,
+   "title": "Six northern dogs, six different jobs",
+   "desc": "Six Nordic working breeds drawn to scale alongside their traditional jobs: puffin hunting, bird pointing, reindeer herding, moose tracking, fast sled teams and heavy freight.",
+   "section": "themes",
+   "n": 6
+  },
+  "de": {
+   "file": "sechs-nordische-hunde-sechs-aufgaben",
+   "w": 4800,
+   "h": 1797,
+   "title": "Sechs nordische Hunde, sechs Aufgaben",
+   "desc": "Sechs nordische Arbeitsrassen maßstabsgetreu mit ihren ursprünglichen Aufgaben: Papageitaucherjagd, Vogeljagd, Rentierhüten, Elchjagd, schnelle Schlitten und schwere Lasten.",
+   "section": "themes",
+   "n": 6
+  }
+ },
+ "japanese-breeds": {
+  "en": {
+   "file": "japanese-dog-breeds-to-scale",
+   "w": 4800,
+   "h": 1770,
+   "title": "Japanese dog breeds, drawn to scale",
+   "desc": "Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.",
+   "section": "themes",
+   "n": 7
+  },
+  "de": {
+   "file": "japanische-hunderassen-massstabsgetreu",
+   "w": 4800,
+   "h": 1729,
+   "title": "Japanische Hunderassen, maßstabsgetreu",
+   "desc": "Sieben japanische Hunderassen maßstabsgetreu von klein nach groß, mit ihren ursprünglichen Aufgaben vom Palasthund bis zum Gebirgsjäger.",
+   "section": "themes",
+   "n": 7
+  }
+ }
+}
