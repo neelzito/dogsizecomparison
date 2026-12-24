@@ -1,4 +1,14 @@
 {
+ "affenpinscher": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "afghan-hound": {
   "drawings": [
    {
@@ -7,6 +17,23 @@
    }
   ],
   "pick": 1,
+  "state": "approved"
+ },
+ "african-golden-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?",
+     "white chest, not in the side view?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
   "state": "approved"
  },
  "airedale-terrier": {
@@ -75,6 +102,22 @@
   "pick": 1,
   "state": "approved"
  },
+ "american-english-coonhound": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "review"
+ },
  "american-eskimo-dog": {
   "drawings": [
    {
@@ -94,6 +137,16 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "american-hairless-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "american-pit-bull-terrier": {
   "drawings": [
@@ -121,6 +174,16 @@
   "pick": 2,
   "state": "approved"
  },
+ "american-water-spaniel": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "anatolian-shepherd-dog": {
   "drawings": [
    {
@@ -129,6 +192,42 @@
    }
   ],
   "pick": 1,
+  "state": "approved"
+ },
+ "appenzeller-sennenhund": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "arabian-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "arctic-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
   "state": "approved"
  },
  "aussiedoodle-standard": {
@@ -177,6 +276,55 @@
   "pick": 1,
   "state": "approved"
  },
+ "australian-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "azawakh": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 3,
+    "warnings": [
+     "tail between the legs?",
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 4,
+    "warnings": []
+   }
+  ],
+  "pick": 4,
+  "state": "review"
+ },
+ "barbet": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "basenji": {
   "drawings": [
    {
@@ -213,7 +361,39 @@
   "pick": 1,
   "state": "approved"
  },
+ "bavarian-mountain-scent-hound": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 3,
+    "warnings": []
+   }
+  ],
+  "pick": 3,
+  "state": "approved"
+ },
  "beagle": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "bearded-collie": {
   "drawings": [
    {
     "n": 1,
@@ -251,6 +431,26 @@
   "pick": 4,
   "state": "approved"
  },
+ "bedlington-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "belgian-laekenois": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "belgian-malinois": {
   "drawings": [
    {
@@ -280,6 +480,16 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "bergamasco-sheepdog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "berger-picard": {
   "drawings": [
@@ -383,6 +593,22 @@
   "pick": 1,
   "state": "approved"
  },
+ "bloodhound": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "approved"
+ },
  "bluetick-coonhound": {
   "drawings": [
    {
@@ -471,6 +697,22 @@
   "pick": 1,
   "state": "approved"
  },
+ "bouvier-des-flandres": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "approved"
+ },
  "boxer": {
   "drawings": [
    {
@@ -515,6 +757,22 @@
    }
   ],
   "pick": 3,
+  "state": "approved"
+ },
+ "bracco-italiano": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
   "state": "approved"
  },
  "briard": {
@@ -599,6 +857,16 @@
   "pick": 1,
   "state": "approved"
  },
+ "canaan-dog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "cane-corso": {
   "drawings": [
    {
@@ -608,6 +876,16 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "cardigan-welsh-corgi": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "catahoula-leopard-dog": {
   "drawings": [
@@ -681,6 +959,16 @@
   "pick": 2,
   "state": "approved"
  },
+ "cesky-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "chesapeake-bay-retriever": {
   "drawings": [
    {
@@ -692,6 +980,16 @@
   "state": "approved"
  },
  "chihuahua": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "chinese-crested": {
   "drawings": [
    {
     "n": 1,
@@ -747,6 +1045,26 @@
   "pick": 1,
   "state": "approved"
  },
+ "cirneco-dell-etna": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "clumber-spaniel": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "cockapoo": {
   "drawings": [
    {
@@ -776,6 +1094,22 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "curly-coated-retriever": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "review"
  },
  "czechoslovakian-wolfdog": {
   "drawings": [
@@ -815,6 +1149,48 @@
    }
   ],
   "pick": 1,
+  "state": "approved"
+ },
+ "dandie-dinmont-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "danish-swedish-farmdog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "note": "head should be brown and black like the side view",
+  "pick": 2,
+  "rejected": 1,
+  "state": "review"
+ },
+ "dhole": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
   "state": "approved"
  },
  "dingo": {
@@ -935,6 +1311,64 @@
   "pick": 1,
   "state": "approved"
  },
+ "english-toy-spaniel": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "entlebucher-mountain-dog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "estrela-mountain-dog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "ethiopian-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   },
+   {
+    "n": 2,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 3,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 4,
+    "warnings": []
+   }
+  ],
+  "note": "tail hangs between the legs",
+  "pick": 4,
+  "rejected": 1,
+  "state": "review"
+ },
  "eurasian-wolf": {
   "drawings": [
    {
@@ -955,7 +1389,27 @@
   "pick": 1,
   "state": "approved"
  },
+ "field-spaniel": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "finnish-lapphund": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "finnish-spitz": {
   "drawings": [
    {
     "n": 1,
@@ -976,6 +1430,16 @@
   "state": "approved"
  },
  "french-bulldog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "german-pinscher": {
   "drawings": [
    {
     "n": 1,
@@ -1035,6 +1499,16 @@
   "pick": 1,
   "state": "approved"
  },
+ "glen-of-imaal-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "golden-retriever": {
   "drawings": [
    {
@@ -1064,6 +1538,16 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "grand-basset-griffon-vendeen": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "great-dane": {
   "drawings": [
@@ -1156,6 +1640,26 @@
   "pick": 1,
   "state": "approved"
  },
+ "hovawart": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "iberian-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "ibizan-hound": {
   "drawings": [
    {
@@ -1184,6 +1688,36 @@
   "pick": 4,
   "state": "approved"
  },
+ "icelandic-sheepdog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "indian-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "irish-red-and-white-setter": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "irish-setter": {
   "drawings": [
    {
@@ -1195,6 +1729,16 @@
   "state": "approved"
  },
  "irish-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "irish-water-spaniel": {
   "drawings": [
    {
     "n": 1,
@@ -1225,6 +1769,16 @@
   "state": "approved"
  },
  "jack-russell-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "japanese-chin": {
   "drawings": [
    {
     "n": 1,
@@ -1274,7 +1828,47 @@
   "pick": 1,
   "state": "approved"
  },
+ "kerry-blue-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "komondor": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "korean-jindo": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "kromfohrlander": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "kuvasz": {
   "drawings": [
    {
     "n": 1,
@@ -1324,6 +1918,16 @@
   "pick": 1,
   "state": "approved"
  },
+ "lancashire-heeler": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "landseer-european": {
   "drawings": [
    {
@@ -1364,6 +1968,16 @@
   "pick": 1,
   "state": "approved"
  },
+ "lowchen": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "maltese": {
   "drawings": [
    {
@@ -1384,6 +1998,22 @@
   "pick": 1,
   "state": "approved"
  },
+ "manchester-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "approved"
+ },
  "maned-wolf": {
   "drawings": [
    {
@@ -1393,6 +2023,16 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "maneto": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "mastiff-english": {
   "drawings": [
@@ -1409,6 +2049,16 @@
   ],
   "pick": 2,
   "state": "approved"
+ },
+ "mexican-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "miniature-american-shepherd": {
   "drawings": [
@@ -1466,6 +2116,22 @@
   "pick": 2,
   "state": "approved"
  },
+ "mudi": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "approved"
+ },
  "neapolitan-mastiff": {
   "drawings": [
    {
@@ -1482,7 +2148,27 @@
   "pick": 2,
   "state": "approved"
  },
+ "nederlandse-kooikerhondje": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "newfoundland": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "norfolk-terrier": {
   "drawings": [
    {
     "n": 1,
@@ -1508,7 +2194,37 @@
   "pick": 2,
   "state": "approved"
  },
+ "norwegian-buhund": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "norwegian-elkhound": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "norwegian-lundehund": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "norwich-terrier": {
   "drawings": [
    {
     "n": 1,
@@ -1543,6 +2259,22 @@
   ],
   "pick": 2,
   "state": "approved"
+ },
+ "otterhound": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "review"
  },
  "papillon": {
   "drawings": [
@@ -1815,6 +2547,22 @@
   "pick": 1,
   "state": "approved"
  },
+ "podengo-galego": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "review"
+ },
  "pointer-english": {
   "drawings": [
    {
@@ -1824,6 +2572,16 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "polish-lowland-sheepdog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "pomeranian": {
   "drawings": [
@@ -1867,6 +2625,16 @@
   "state": "approved"
  },
  "portuguese-podengo-medium": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "portuguese-podengo-pequeno": {
   "drawings": [
    {
     "n": 1,
@@ -1928,6 +2696,16 @@
   "pick": 1,
   "state": "approved"
  },
+ "pumi": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "pyrenean-mastiff": {
   "drawings": [
    {
@@ -1936,6 +2714,22 @@
    }
   ],
   "pick": 1,
+  "state": "approved"
+ },
+ "pyrenean-shepherd": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
   "state": "approved"
  },
  "rat-terrier": {
@@ -1947,6 +2741,22 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "red-wolf": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "review"
  },
  "redbone-coonhound": {
   "drawings": [
@@ -2067,6 +2877,32 @@
   "pick": 1,
   "state": "approved"
  },
+ "russian-toy": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "review"
+ },
+ "russian-tsvetnaya-bolonka": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "saarloos-wolfdog": {
   "drawings": [
    {
@@ -2166,6 +3002,26 @@
   "pick": 1,
   "state": "approved"
  },
+ "sealyham-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "sheepadoodle-standard": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "shetland-sheepdog": {
   "drawings": [
    {
@@ -2196,6 +3052,16 @@
   "pick": 1,
   "state": "approved"
  },
+ "shikoku": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "siberian-husky": {
   "drawings": [
    {
@@ -2207,6 +3073,36 @@
   "state": "approved"
  },
  "silken-windhound": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "silky-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "skye-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "sloughi": {
   "drawings": [
    {
     "n": 1,
@@ -2346,7 +3242,57 @@
   "pick": 1,
   "state": "approved"
  },
+ "sussex-spaniel": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "swedish-vallhund": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "teddy-roosevelt-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "thai-ridgeback": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
  "tibetan-mastiff": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "tibetan-spaniel": {
   "drawings": [
    {
     "n": 1,
@@ -2375,6 +3321,26 @@
   ],
   "pick": 1,
   "state": "approved"
+ },
+ "toy-fox-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
+ },
+ "toy-manchester-terrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "review"
  },
  "toy-poodle": {
   "drawings": [
@@ -2424,7 +3390,37 @@
   "pick": 2,
   "state": "approved"
  },
+ "volpino-italiano": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "weimaraner": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "welsh-springer-spaniel": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "welsh-terrier": {
   "drawings": [
    {
     "n": 1,
@@ -2488,6 +3484,45 @@
    }
   ],
   "pick": 1,
+  "state": "approved"
+ },
+ "wirehaired-vizsla": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
+ "xoloitzcuintli-standard": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?",
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 3,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 4,
+    "warnings": []
+   }
+  ],
+  "pick": 4,
   "state": "approved"
  },
  "yorkshire-terrier": {

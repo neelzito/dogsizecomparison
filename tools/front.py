@@ -112,11 +112,25 @@ def crop(im):
     return im.crop(im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox())
 
 
+def restore_white(normal, gentle):
+    """Normal cut-out, plus the gentle one where the normal one tore fur away or left holes.
+    Elsewhere the normal edge stays: the gentle edge shows as a white rim on a dark page."""
+    n, g = np.array(normal.convert("RGBA")), np.array(gentle.convert("RGBA"))
+    torn = ndimage.binary_opening((g[..., 3] > 127) & (n[..., 3] <= 127), iterations=6)
+    area = ndimage.binary_dilation(torn, iterations=10) | ndimage.binary_erosion(g[..., 3] > 127, iterations=5)
+    alpha = ndimage.grey_erosion(g[..., 3], size=5)
+    take = area & (alpha > n[..., 3])
+    n[take, :3] = g[take, :3]
+    n[take, 3] = alpha[take]
+    return Image.fromarray(n, "RGBA")
+
+
 def cut(i, im):
-    """Animals listed in tools/front-gentle.txt (white fur) get the gentle background removal."""
+    """Animals listed in tools/front-gentle.txt (white fur) get torn fur restored from the gentle removal."""
     p = os.path.join(TOOLS, "front-gentle.txt")
-    gentle = os.path.exists(p) and i in open(p).read().split()
-    out = (cutout_gentle if gentle else cutout)(im)
+    out = cutout(im)
+    if os.path.exists(p) and i in open(p).read().split():
+        out = restore_white(out, cutout_gentle(im))
     p = os.path.join(TOOLS, "front-gaps.txt")   # "id x,y": a source pixel inside background enclosed by fur (topknot)
     points = [tuple(map(int, x[1].split(","))) for x in map(str.split, open(p)) if x and x[0] == i] if os.path.exists(p) else []
     if points:

@@ -8,3 +8,8 @@ bolognese
 pyrenean-mastiff
 coton-de-tulear
 landseer-european
+arctic-wolf
+clumber-spaniel
+nederlandse-kooikerhondje
+volpino-italiano
+kuvasz
