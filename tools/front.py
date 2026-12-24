@@ -16,7 +16,7 @@ Work files (not in Git): img/test/front/batch/<id>-<n>.png and review.html. Deci
 Prompt: tools/prompt-front.txt. Details per animal: tools/hints-front.json, else the side-view hints without their tail.
 A drawing with a warning is still shown for review: the checks sort, a person decides.
 """
-import argparse, glob, html, json, os, re, subprocess, sys, threading
+import argparse, base64, glob, html, json, os, re, subprocess, sys, threading
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image
@@ -256,6 +256,12 @@ def picked(e):
 
 
 # ---------- review ----------
+def inline(path):
+    """Images sit inside the page, so it also works in viewers that block linked files."""
+    with open(path, "rb") as f:
+        return "data:image/webp;base64," + base64.b64encode(f.read()).decode()
+
+
 def review(st, ids):
     shots = os.path.join(WORK, "cut")
     os.makedirs(shots, exist_ok=True)
@@ -273,13 +279,13 @@ def review(st, ids):
                 im.thumbnail((900, 700), Image.LANCZOS)
                 im.save(dst, "WEBP", quality=85)
             warn = "".join(f"<em>{html.escape(w)}</em>" for w in d["warnings"])
-            imgs.append(f'<label class="front"><img src="cut/{i}-{d["n"]}.webp" style="height:{H * head:.0f}px" loading="lazy">'
+            imgs.append(f'<label class="front"><img src="{inline(dst)}" style="height:{H * head:.0f}px">'
                         f'<span><input type="radio" name="{i}" value="{d["n"]}"{" checked" if d["n"] == e["pick"] else ""}> drawing {d["n"]} {warn}</span></label>')
         if not imgs:
             continue
         note = f'<p class="old">Last time: {html.escape(e["note"])}</p>' if e.get("note") else ""
-        cards.append(f'<article id="{i}" data-key="{i}:{max(d["n"] for d in e["drawings"])}"><h2>{html.escape(NAMES[i])}</h2>{note}<div class="row"><figure><img src="../../../dogs/web/{i}.webp" '
-                     f'style="height:{H}px" loading="lazy"><figcaption>side view</figcaption></figure>{"".join(imgs)}</div>'
+        cards.append(f'<article id="{i}" data-key="{i}:{max(d["n"] for d in e["drawings"])}"><h2>{html.escape(NAMES[i])}</h2>{note}<div class="row"><figure><img src="{inline(os.path.join(SIDE, "web", i + ".webp"))}" '
+                     f'style="height:{H}px"><figcaption>side view</figcaption></figure>{"".join(imgs)}</div>'
                      f'<div class="act"><button data-v="approve">Approve</button><button data-v="redraw">Redraw</button><input class="note" placeholder="What is wrong? (optional)"></div></article>')
     page = PAGE.replace("{{cards}}", "\n".join(cards)).replace("{{n}}", str(len(cards)))
     p = os.path.join(WORK, "review.html")
@@ -303,13 +309,14 @@ footer{position:sticky;bottom:0;background:#1b1b1b;color:#fff;padding:12px 20px;
 {{cards}}
 <footer><span id="count"></span><textarea id="out" readonly></textarea><button id="copy">Copy decisions</button></footer>
 <script>
-const KEY='front-review',mem=JSON.parse(localStorage.getItem(KEY)||'{}'),cards=[...document.querySelectorAll('article')];
+let mem={};const KEY='front-review';try{mem=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
+const cards=[...document.querySelectorAll('article')];
 function show(){const ap=[],re=[];for(const c of cards){const m=mem[c.dataset.key]||{};c.className=m.v||'';
  if(m.v==='approve')ap.push(c.id+':'+c.querySelector('input[type=radio]:checked').value);
  if(m.v==='redraw')re.push(c.id+(m.note?'='+m.note.replace(/[,="$`\\\\]/g,' ').trim():''))}
  count.textContent=`${ap.length} approved, ${re.length} to redraw, ${cards.length-ap.length-re.length} open`;
  out.value=[ap.length&&`tools/front.py approve "${ap.join(',')}"`,re.length&&`tools/front.py redraw "${re.join(',')}"`].filter(Boolean).join('\\n');
- localStorage.setItem(KEY,JSON.stringify(mem))}
+ try{localStorage.setItem(KEY,JSON.stringify(mem))}catch{}}
 for(const c of cards){const k=c.dataset.key,set=o=>{mem[k]={...mem[k],...o};show()},note=c.querySelector('.note'),m=mem[k]||{};note.value=m.note||'';
  if(m.n){const r=c.querySelector(`input[value="${m.n}"]`);if(r)r.checked=true}
  c.querySelectorAll('.act button').forEach(b=>b.onclick=()=>set({v:(mem[k]||{}).v===b.dataset.v?'':b.dataset.v}));
