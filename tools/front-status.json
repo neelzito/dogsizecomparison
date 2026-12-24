@@ -93,7 +93,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "american-pit-bull-terrier": {
   "drawings": [
@@ -201,7 +201,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "basset-hound": {
   "drawings": [
@@ -249,7 +249,7 @@
    }
   ],
   "pick": 4,
-  "state": "review"
+  "state": "approved"
  },
  "belgian-malinois": {
   "drawings": [
@@ -289,7 +289,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "bernedoodle-standard": {
   "drawings": [
@@ -343,7 +343,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "black-and-tan-coonhound": {
   "drawings": [
@@ -371,7 +371,7 @@
    }
   ],
   "pick": 4,
-  "state": "review"
+  "state": "approved"
  },
  "black-russian-terrier": {
   "drawings": [
@@ -381,7 +381,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "bluetick-coonhound": {
   "drawings": [
@@ -409,7 +409,7 @@
    }
   ],
   "pick": 4,
-  "state": "review"
+  "state": "approved"
  },
  "boerboel": {
   "drawings": [
@@ -531,7 +531,7 @@
    }
   ],
   "pick": 2,
-  "state": "review"
+  "state": "approved"
  },
  "brittany": {
   "drawings": [
@@ -547,7 +547,7 @@
    }
   ],
   "pick": 2,
-  "state": "review"
+  "state": "approved"
  },
  "brussels-griffon": {
   "drawings": [
@@ -557,7 +557,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "bull-terrier": {
   "drawings": [
@@ -689,7 +689,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "chihuahua": {
   "drawings": [
@@ -725,7 +725,7 @@
    }
   ],
   "pick": 2,
-  "state": "review"
+  "state": "approved"
  },
  "chiweenie": {
   "drawings": [
@@ -765,7 +765,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "coyote": {
   "drawings": [
@@ -913,7 +913,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "english-setter": {
   "drawings": [
@@ -923,7 +923,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "english-springer-spaniel": {
   "drawings": [
@@ -963,7 +963,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "flat-coated-retriever": {
   "drawings": [
@@ -973,7 +973,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "french-bulldog": {
   "drawings": [
@@ -1023,7 +1023,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "giant-schnauzer": {
   "drawings": [
@@ -1063,7 +1063,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "great-dane": {
   "drawings": [
@@ -1154,7 +1154,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "ibizan-hound": {
   "drawings": [
@@ -1252,7 +1252,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "kangal-shepherd-dog": {
   "drawings": [
@@ -1272,7 +1272,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "komondor": {
   "drawings": [
@@ -1322,7 +1322,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "landseer-european": {
   "drawings": [
@@ -1332,7 +1332,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "large-munsterlander": {
   "drawings": [
@@ -1342,7 +1342,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "leonberger": {
   "drawings": [
@@ -1418,7 +1418,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "miniature-bull-terrier": {
   "drawings": [
@@ -1516,7 +1516,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "nova-scotia-duck-tolling-retriever": {
   "drawings": [
@@ -1596,7 +1596,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "pembroke-welsh-corgi": {
   "drawings": [
@@ -1616,7 +1616,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "pharaoh-hound": {
   "drawings": [
@@ -1638,7 +1638,7 @@
    }
   ],
   "pick": 3,
-  "state": "review"
+  "state": "approved"
  },
  "plott-hound": {
   "drawings": [
@@ -1661,7 +1661,7 @@
    }
   ],
   "pick": 3,
-  "state": "review"
+  "state": "approved"
  },
  "podenco-andaluz-large": {
   "drawings": [
@@ -1864,7 +1864,7 @@
    }
   ],
   "pick": 2,
-  "state": "review"
+  "state": "approved"
  },
  "portuguese-podengo-medium": {
   "drawings": [
@@ -1874,7 +1874,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "portuguese-water-dog": {
   "drawings": [
@@ -1946,7 +1946,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "redbone-coonhound": {
   "drawings": [
@@ -1974,7 +1974,7 @@
    }
   ],
   "pick": 4,
-  "state": "review"
+  "state": "approved"
  },
  "rhodesian-ridgeback": {
   "drawings": [
@@ -2092,10 +2092,9 @@
     "warnings": []
    }
   ],
-  "note": "drawn as two dogs",
   "pick": 4,
   "rejected": 3,
-  "state": "review"
+  "state": "approved"
  },
  "saint-bernard": {
   "drawings": [
@@ -2115,7 +2114,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "samoyed": {
   "drawings": [
@@ -2135,7 +2134,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "schnoodle-miniature": {
   "drawings": [
@@ -2145,7 +2144,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "scottish-deerhound": {
   "drawings": [
@@ -2225,7 +2224,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "smooth-collie": {
   "drawings": [
@@ -2273,7 +2272,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "spanish-mastiff": {
   "drawings": [
@@ -2283,7 +2282,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "spanish-water-dog": {
   "drawings": [
@@ -2293,7 +2292,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "spinone-italiano": {
   "drawings": [
@@ -2309,7 +2308,7 @@
    }
   ],
   "pick": 2,
-  "state": "review"
+  "state": "approved"
  },
  "staffordshire-bull-terrier": {
   "drawings": [
@@ -2365,7 +2364,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "tosa": {
   "drawings": [
@@ -2375,7 +2374,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "toy-poodle": {
   "drawings": [
@@ -2385,7 +2384,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "treeing-walker-coonhound": {
   "drawings": [
@@ -2407,7 +2406,7 @@
    }
   ],
   "pick": 3,
-  "state": "review"
+  "state": "approved"
  },
  "vizsla": {
   "drawings": [
@@ -2489,7 +2488,7 @@
    }
   ],
   "pick": 1,
-  "state": "review"
+  "state": "approved"
  },
  "yorkshire-terrier": {
   "drawings": [
