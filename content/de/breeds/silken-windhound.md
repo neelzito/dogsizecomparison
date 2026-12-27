@@ -2,7 +2,7 @@ Der Silken Windhound ist eine junge amerikanische Rasse. Francie Stull begann in
 
 ### Was die Größe eines Silken Windhounds im Alltag bedeutet
 
-Der Rassestandard erlaubt für beide Geschlechter 47–59,5 cm Schulterhöhe, also etwa vom Knie bis zur Mitte des Oberschenkels eines Erwachsenen. Rüden wiegen meist etwa 15–25 kg, Hündinnen etwa 10–20 kg; der Standard selbst nennt kein Gewicht. Ein Silken ist damit etwa so groß wie ein [Whippet](/de/rassen/whippet/), wirkt mit seinem langen, seidigen Fell aber wie ein [Barsoi](/de/rassen/borzoi/) im Kleinformat. Ein großer Barsoi-Rüde ist rund 25 cm größer und mehr als doppelt so schwer.
+Der Rassestandard erlaubt für beide Geschlechter 47–59,5 cm Schulterhöhe, also etwa vom Knie bis zur Mitte des Oberschenkels eines Erwachsenen. Rüden wiegen meist etwa 15–25 kg, Hündinnen etwa 10–20 kg; der Standard selbst nennt kein Gewicht. Ein Silken ist damit etwa so groß wie ein [Whippet](/de/rassen/whippet/), wirkt mit seinem langen, seidigen Fell aber wie ein [Barsoi](/breeds/borzoi/) im Kleinformat. Ein großer Barsoi-Rüde ist rund 25 cm größer und mehr als doppelt so schwer.
 
 ### Wesen und Bewegung
 

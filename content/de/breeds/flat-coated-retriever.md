@@ -6,7 +6,7 @@ Der AKC-Standard verlangt 58,5–62 cm Schulterhöhe für Rüden und 56–59,5 c
 
 ### Flat und Golden Retriever
 
-Der [Golden Retriever](/compare/flat-coated-retriever-vs-golden-retriever/) ist etwa gleich groß und meist etwas schwerer, mit üppigerem, goldenem Fell. Der Flat ist schlanker und meist schwarz oder leberbraun, mit glatterem, anliegendem Fell und längerem Kopf.
+Der [Golden Retriever](/compare/golden-retriever-vs-flat-coated-retriever/) ist etwa gleich groß und meist etwas schwerer, mit üppigerem, goldenem Fell. Der Flat ist schlanker und meist schwarz oder leberbraun, mit glatterem, anliegendem Fell und längerem Kopf.
 
 ### Wesen und Bewegung
 

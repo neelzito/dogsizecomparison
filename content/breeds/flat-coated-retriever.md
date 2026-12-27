@@ -6,7 +6,7 @@ The AKC standard calls for 23–24.5 in (58.5–62 cm) at the shoulder for males
 
 ### Flat-Coat vs Golden Retriever
 
-The [Golden Retriever](/compare/flat-coated-retriever-vs-golden-retriever/) is about the same height and usually a little heavier, with a fuller, golden coat. The Flat-Coat is leaner and usually black or liver, with a sleeker, flat-lying coat and a longer head.
+The [Golden Retriever](/compare/golden-retriever-vs-flat-coated-retriever/) is about the same height and usually a little heavier, with a fuller, golden coat. The Flat-Coat is leaner and usually black or liver, with a sleeker, flat-lying coat and a longer head.
 
 ### Temperament and exercise
 
