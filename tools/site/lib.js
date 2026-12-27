@@ -447,7 +447,7 @@ function siteFooter() {
   return `<footer class="site-foot">${familyFooter()}<div class="wrap foot-grid">
     ${col("By size", SIZES.map((s) => [sizeUrl(s), `${s} dog breeds`]))}
     ${col("By group", GROUPS.map((g) => [groupUrl(g), g === "Designer / Mixed" ? "Designer & mixed" : `${g} group`]))}
-    ${col("Calculators", [["/calculators/puppy-weight/", "Puppy adult weight"], ["/calculators/crate-size/", "Crate size"], ["/calculators/airline-cabin/", "Airline cabin check"], ["/calculators/dog-years/", "Dog years to human years"], ["/speed/", "Dog race"]])}
+    ${col("Calculators", [["/calculators/puppy-weight/", "Puppy adult weight"], ["/calculators/dog-cost/", "Dog cost by size"], ["/calculators/crate-size/", "Crate size"], ["/calculators/airline-cabin/", "Airline cabin check"], ["/calculators/dog-years/", "Dog years to human years"], ["/speed/", "Dog race"]])}
     ${col("Guides", [["/breed-quiz/", "Breed match quiz"], ["/breed-finder/", "Breed finder"], ["/wolves/", "Wolves vs dogs"], ["/articles/wolf-vs-dog-size/", "Wolf vs dog size"], ["/articles/dog-size-compared-to-human/", "Dogs compared to a human"], ["/articles/jack-russell-vs-parson-russell-vs-russell-terrier/", "Jack Russell vs Parson Russell"], ["/articles/how-to-measure-your-dog/", "How to measure your dog"], ["/articles/dog-size-classes-explained/", "Dog size classes explained"], ["/articles/flying-with-a-dog-in-the-cabin/", "Flying with a dog"], ["/about/", "About the data"], ["/posters/", "Posters"], ["/photo-credits/", "Photo credits"], ["/suggest-a-breed/", "Suggest a breed"], ["/legal-notice/", "Legal notice"]])}
   </div><div class="wrap foot-note"><p>Heights and weights follow kennel-club breed standards (AKC, FCI, The Kennel Club, UKC, RSCE). Individual dogs can fall outside every range shown. <a href="/about/">How we compile the figures</a>.</p>
     <p>All information on this site is general guidance only. It is not veterinary, medical or travel advice, and airline rules, breed standards and other details can change. Always check with your vet, airline or breeder before making decisions. <a href="/about/#disclaimer">Full disclaimer</a>.</p>
@@ -677,8 +677,51 @@ function posterCards(keys, lang = "en") {
   }).join("\n")}</div>`;
 }
 
+/** Concrete daily exercise, estimated monthly cost range, and honest trade-offs for a breed. */
+function breedReality(b, lang = "en") {
+  const de = lang === "de";
+  const t = b.traits;
+  const kgVal = b.wAvg;
+  const fx = de ? 0.92 : 1.0;
+  const food = (16 + 5.6 * Math.pow(kgVal, 0.75)) * fx;
+  const sizeGroomMult = kgVal < 7 ? 0.8 : kgVal < 20 ? 1.0 : kgVal < 40 ? 1.25 : 1.5;
+  const groom = (t.groom === 3 ? 64 * sizeGroomMult : t.groom === 2 ? 26 * sizeGroomMult : 10) * fx;
+  const vet = (30 + 0.55 * Math.min(kgVal, 85)) * fx;
+  const ins = (kgVal < 10 ? 34 : kgVal < 25 ? 44 : kgVal < 45 ? 58 : 78) * fx;
+  const sup = (16 + 0.35 * Math.min(kgVal, 75)) * fx;
+  const mid = food + groom + vet + ins + sup;
+  const r5 = (v) => Math.round(v / 5) * 5;
+  const lo = r5(mid * 0.85), hi = r5(mid * 1.15);
+  const cost = de ? `~${lo}–${hi} €/Mon.` : `~$${lo}–$${hi}/mo`;
+  const exercise = de
+    ? ["30–45 Min./Tag", "45–75 Min./Tag", "90+ Min./Tag"][t.energy - 1]
+    : ["30–45 min/day", "45–75 min/day", "90+ min/day"][t.energy - 1];
+  const tradeoffs = [];
+  if (t.shed === 1 && t.groom === 3) {
+    tradeoffs.push(de
+      ? "Wenig Haaren heißt meist: alle 6–8 Wochen zum Hundefriseur."
+      : "Low shedding usually means regular professional grooming every 6–8 weeks.");
+  }
+  if ((b.size === "Toy" || b.size === "Small") && t.energy === 3) {
+    tradeoffs.push(de
+      ? "Klein, aber voller Energie – braucht trotz kompakter Größe viel Bewegung und Beschäftigung."
+      : "Small frame, big engine — needs real daily exercise despite its compact size.");
+  }
+  if (b.size === "Giant") {
+    tradeoffs.push(de
+      ? "Höhere laufende Kosten für Futter & Tierarzt bei kürzerer Lebenserwartung."
+      : "Higher monthly food, medication & gear costs with a shorter typical lifespan.");
+  }
+  if (t.novice === 1 && tradeoffs.length < 2) {
+    tradeoffs.push(de
+      ? "Eigenständig oder arbeitsfreudig – am besten für erfahrene Halter."
+      : "Independent or high-drive — rewards consistent training and experienced handlers.");
+  }
+  return { exercise, cost, lo, hi, tradeoffs: tradeoffs.slice(0, 2) };
+}
+
 module.exports = {
-  analyticsTag, TRAIT_KEYS, TRAIT_INFO,
+  analyticsTag, TRAIT_KEYS, TRAIT_INFO, breedReality,
   GROWTH, growthShare, GROWTH_AGES, growthRows, DOG_YEARS, dogYears, CRATES,
   ROOT, SITE, SITE_NAME, fs, path,
   slug, esc, avg, round, list, pct, article, aName, place, clipDesc,

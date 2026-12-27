@@ -719,3 +719,42 @@ a.info:hover, a.info:focus-visible { border-color: var(--accent); background: va
 .poster-hero img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
 .embed-box { margin-top: 10px; }
 .embed-code { width: 100%; font: 12.5px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 10px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-2); color: var(--ink); resize: vertical; }
+
+/* Puppy predictor v2 & Dog cost calculator */
+.calc-more { border: 1px dashed var(--line); border-radius: 10px; padding: 10px 12px; background: var(--surface-2); }
+.calc-more summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.calc-more[open] summary { margin-bottom: 10px; }
+.calc-more .fld + .fld { margin-top: 10px; }
+.calc-thresholds { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 12px 0; }
+.calc-thresholds > div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; font-size: 13px; }
+.calc-thresholds strong { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); }
+.gc-log-line { fill: none; stroke: var(--ink-2); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.gc-log-pt { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+.pup-log { margin: 14px 0 6px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.pup-log-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; }
+.pup-log-btns { display: flex; gap: 6px; }
+.pup-log-btns .btn-ghost { padding: 4px 10px; font-size: 12.5px; }
+.pup-log-list { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.pup-log-list li { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 8px; background: var(--surface-2); font-size: 12.5px; }
+.pup-del { border: 0; background: none; color: var(--ink-3); cursor: pointer; font-size: 15px; line-height: 1; padding: 0 2px; }
+.pup-del:hover { color: var(--ink); }
+.cost-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 10px; margin: 10px 0 12px; }
+.cost-tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+.cost-tile span { font-size: 12px; color: var(--ink-3); font-weight: 600; }
+.cost-tile strong { font-family: var(--font-display); font-size: clamp(20px, 2.4vw, 24px); color: var(--ink); line-height: 1.15; }
+.cost-bar { display: flex; height: 12px; border-radius: 999px; overflow: hidden; background: var(--line); margin: 4px 0 12px; gap: 2px; }
+.cost-bar span { display: block; height: 100%; }
+.cost-notes { margin: 12px 0; padding: 10px 14px; background: var(--surface); border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; font-size: 13.5px; }
+.cost-notes p { margin: 4px 0; }
+
+/* Breed trade-offs & Quiz dealbreakers */
+.tradeoff-list { margin: 10px 0 6px; padding: 8px 12px 8px 26px; background: var(--surface-2); border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; font-size: 13px; color: var(--ink-2); }
+.tradeoff-list li { margin: 3px 0; }
+.quiz-must { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 12px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); font-size: 13px; color: var(--ink-2); cursor: pointer; }
+.quiz-must input { accent-color: var(--accent); width: 15px; height: 15px; margin: 0; }
+.quiz-must-bar { margin-top: 12px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.quiz-must-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.qmust-chip { border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-2); border-radius: 999px; padding: 4px 10px; font: 600 12.5px var(--font); cursor: pointer; }
+.qmust-chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.quiz-tradeoff { margin: 8px 0 0; font-size: 12.5px; color: var(--ink-2); line-height: 1.4; }
+.quiz-match-foot { display: flex; flex-wrap: wrap; gap: 14px; }

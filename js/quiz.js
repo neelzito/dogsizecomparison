@@ -60,7 +60,16 @@
     skip: "Egal / überspringen",
     multiHint: "Mehrfachauswahl möglich",
     resTitle: "Deine besten Rasse-Treffer",
-    resSub: "Nach deinen Antworten bewertet – völlig kostenlos und ohne Anmeldung.",
+    resSub: (nPass, total, hasVeto) => hasVeto
+      ? `${nPass} von ${total} Rassen erfüllen alle deine Muss-Kriterien – kostenlos und ohne Anmeldung.`
+      : `Aus ${total} Rassen nach deinen Antworten bewertet – kostenlos und ohne Anmeldung.`,
+    mustToggle: "Muss-Kriterium (unpassende Rassen strikt ausschließen)",
+    mustBarTitle: "Muss-Kriterien (K.-o.-Filter) live anpassen:",
+    mustNone: "Keine Rasse erfüllt alle gewählten Muss-Kriterien gleichzeitig. Schalte oben einen Filter aus, um passende Alternativen zu sehen.",
+    tradeoffLbl: "Wichtiger Kompromiss",
+    costLink: "Kosten ansehen →",
+    exMin: ["30–45 Min./Tag", "45–75 Min./Tag", "90+ Min./Tag"],
+    qShort: { home: "Wohnung", kids: "Kinder", energy: "Aktivität", novice: "Erfahrung", size: "Größe", cabin: "Kabine", shed: "Haaren", groom: "Pflege" },
     scaleTitle: "Deine Top 3 maßstabsgetreu neben einem Menschen (175 cm)",
     match: "Übereinstimmung",
     profile: "Rasseprofil →",
@@ -91,7 +100,16 @@
     skip: "No preference / skip",
     multiHint: "Select one or more",
     resTitle: "Your top dog breed matches",
-    resSub: "Ranked from 268 breeds using your answers — free, instant, no sign-up.",
+    resSub: (nPass, total, hasVeto) => hasVeto
+      ? `${nPass} of ${total} breeds pass all your dealbreakers — free, instant, no sign-up.`
+      : `Ranked from ${total} breeds using your answers — free, instant, no sign-up.`,
+    mustToggle: "Dealbreaker / must-have (exclude breeds that don't fit this)",
+    mustBarTitle: "Toggle dealbreakers (hard vetoes) live:",
+    mustNone: "No single breed passes all of your selected dealbreakers at once. Click any dealbreaker chip above to relax it and see your closest matches.",
+    tradeoffLbl: "Main trade-off",
+    costLink: "Cost breakdown →",
+    exMin: ["30–45 min/day", "45–75 min/day", "90+ min/day"],
+    qShort: { home: "Home", kids: "Kids", energy: "Exercise", novice: "Experience", size: "Size", cabin: "Cabin", shed: "Shedding", groom: "Grooming" },
     scaleTitle: "Your top 3 matches drawn to scale next to a 175 cm (5′9″) person",
     match: "match",
     profile: "Breed profile →",
@@ -203,6 +221,69 @@
   ];
 
   const SIZE_ORDER = ["toy", "small", "medium", "large", "giant"];
+
+  function estMonthlyCost(b) {
+    const kgVal = b.wAvg, t = b.traits, fx = DE ? 0.92 : 1.0;
+    const food = (16 + 5.6 * Math.pow(kgVal, 0.75)) * fx;
+    const sg = kgVal < 7 ? 0.8 : kgVal < 20 ? 1.0 : kgVal < 40 ? 1.25 : 1.5;
+    const groom = (t.groom === 3 ? 64 * sg : t.groom === 2 ? 26 * sg : 10) * fx;
+    const vet = (30 + 0.55 * Math.min(kgVal, 85)) * fx;
+    const ins = (kgVal < 10 ? 34 : kgVal < 25 ? 44 : kgVal < 45 ? 58 : 78) * fx;
+    const sup = (16 + 0.35 * Math.min(kgVal, 75)) * fx;
+    const mid = food + groom + vet + ins + sup;
+    const r5 = (v) => Math.round(v / 5) * 5;
+    return DE ? `~${r5(mid * 0.85)}–${r5(mid * 1.15)} €/Mon.` : `~$${r5(mid * 0.85)}–$${r5(mid * 1.15)}/mo`;
+  }
+
+  function mainTradeoff(b) {
+    const t = b.traits;
+    if (t.shed === 1 && t.groom === 3) {
+      return DE ? "Haart wenig, braucht aber alle 6–8 Wochen den Hundefriseur." : "Low shedding, but needs professional grooming every 6–8 weeks.";
+    }
+    if ((b.size === "toy" || b.size === "small") && t.energy === 3) {
+      return DE ? "Kompakt, aber sehr energiegeladen – braucht 90+ Min. Bewegung/Tag." : "Small frame, big engine — needs 90+ min/day of exercise despite its size.";
+    }
+    if (b.size === "giant") {
+      return DE ? "Höhere Futter- & Tierarztkosten bei kürzerer Lebenserwartung." : "Higher monthly food & vet costs with a shorter typical lifespan.";
+    }
+    if (t.shed === 3) {
+      return DE ? "Dichtes Fell mit starkem saisonalem Haarwechsel." : "Heavy coat shedding — expect frequent brushing and vacuuming.";
+    }
+    if (t.novice === 1) {
+      return DE ? "Eigenständig oder arbeitsfreudig – braucht konsequente Führung." : "Independent or high-drive — rewards experienced, consistent training.";
+    }
+    if (t.groom === 3) {
+      return DE ? "Aufwendige Fellpflege und regelmäßiges Bürsten nötig." : "High-maintenance coat that needs frequent brushing or clipping.";
+    }
+    if (t.energy === 3) {
+      return DE ? "Hoher täglicher Bewegungs- und Beschäftigungsbedarf." : "Needs 90+ minutes of daily exercise and mental stimulation.";
+    }
+    if (b.size === "toy") {
+      return DE ? "Sehr zierlich – Vorsicht bei Treppen, Sofas und grobem Spiel." : "Very small frame — fragile around rough play, stairs and cold weather.";
+    }
+    return DE ? "Ausgewogener Allrounder – individuelles Training bleibt entscheidend." : "Balanced temperament, though individual training and exercise still matter.";
+  }
+
+  function passesMust(b, ans) {
+    const musts = Array.isArray(ans._must) ? ans._must : [];
+    const t = b.traits;
+    for (const id of musts) {
+      const v = ans[id];
+      if (!v || (Array.isArray(v) && !v.length)) continue;
+      if (id === "size" && v.indexOf(b.size) < 0) return false;
+      if (id === "kids" && t.kids < +v) return false;
+      if (id === "energy" && t.energy !== +v) return false;
+      if (id === "home" && t.apt < +v) return false;
+      if (id === "novice" && t.novice < +v) return false;
+      if (id === "shed" && t.shed > +v) return false;
+      if (id === "groom" && t.groom > +v) return false;
+      if (id === "cabin") {
+        if (v === "yes" && b.cabin !== "yes") return false;
+        if (v === "some" && b.cabin === "no") return false;
+      }
+    }
+    return true;
+  }
 
   function scoreBreed(b, ans) {
     let pts = 0;
@@ -402,6 +483,8 @@
     const cur = answers[q.id];
     const hasAnswer = q.multi ? Array.isArray(cur) && cur.length > 0 : Boolean(cur);
 
+    const isMust = Array.isArray(answers._must) && answers._must.indexOf(q.id) >= 0;
+
     root.innerHTML = `
       <div class="card quiz-card">
         <div class="quiz-top">
@@ -411,6 +494,7 @@
         <div class="quiz-prog" role="progressbar" aria-valuenow="${pctDone}" aria-valuemin="0" aria-valuemax="100"><span style="width:${pctDone}%"></span></div>
         <h2 class="quiz-q">${q.q}</h2>
         <p class="quiz-sub">${q.sub}</p>
+        <label class="quiz-must"><input type="checkbox" id="q-must" ${isMust ? "checked" : ""}><span>${T.mustToggle}</span></label>
         <div class="quiz-opts">
           ${q.opts.map((o) => {
             const on = q.multi ? Array.isArray(cur) && cur.indexOf(o.v) >= 0 : cur === o.v;
@@ -428,6 +512,15 @@
           </div>
         </div>
       </div>`;
+
+    document.getElementById("q-must").addEventListener("change", (e) => {
+      const list = Array.isArray(answers._must) ? answers._must.slice() : [];
+      const idx = list.indexOf(q.id);
+      if (e.target.checked && idx < 0) list.push(q.id);
+      else if (!e.target.checked && idx >= 0) list.splice(idx, 1);
+      if (list.length) answers._must = list;
+      else delete answers._must;
+    });
 
     root.querySelectorAll(".quiz-opt").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -458,6 +551,10 @@
     });
     document.getElementById("q-skip").addEventListener("click", () => {
       delete answers[q.id];
+      if (Array.isArray(answers._must)) {
+        answers._must = answers._must.filter((x) => x !== q.id);
+        if (!answers._must.length) delete answers._must;
+      }
       if (step < QUESTIONS.length - 1) { step++; render(); }
       else { showingResults = true; saveHash(); render(); }
     });
@@ -469,28 +566,48 @@
   }
 
   function renderResults() {
-    const scored = BREEDS.map((b) => scoreBreed(b, answers)).sort((a, b) => b.raw - a.raw);
+    const activeMusts = Array.isArray(answers._must) ? answers._must.filter((id) => {
+      const v = answers[id];
+      return v && (!Array.isArray(v) || v.length > 0);
+    }) : [];
+    const eligible = activeMusts.length ? BREEDS.filter((b) => passesMust(b, answers)) : BREEDS;
+    const scored = eligible.map((b) => scoreBreed(b, answers)).sort((a, b) => b.raw - a.raw);
     const top6 = scored.slice(0, 6);
     const top3 = scored.slice(0, 3);
     const cmpHref = (DE ? "/de/#b=" : "/#b=") + top3.map((x) => `${x.b.id}:m`).join(",");
+    const costBase = DE ? "/de/rechner/hundekosten/" : "/calculators/dog-cost/";
+
+    const answeredIds = QUESTIONS.map((q) => q.id).filter((id) => {
+      const v = answers[id];
+      return v && (!Array.isArray(v) || v.length > 0) && !(id === "cabin" && v === "any");
+    });
+
+    const mustBarHtml = answeredIds.length ? `<div class="quiz-must-bar">
+      <span class="muted small">${T.mustBarTitle}</span>
+      <div class="quiz-must-chips">${answeredIds.map((id) => {
+        const on = activeMusts.indexOf(id) >= 0;
+        return `<button type="button" class="qmust-chip" data-toggle-must="${id}" aria-pressed="${on}">${on ? "✓ " : "+ "}${T.qShort[id]}</button>`;
+      }).join("")}</div>
+    </div>` : "";
 
     root.innerHTML = `
       <div class="card quiz-res-head">
         <div>
           <h2 style="margin:0 0 4px">${T.resTitle}</h2>
-          <p class="muted" style="margin:0">${T.resSub}</p>
+          <p class="muted" style="margin:0">${T.resSub(eligible.length, BREEDS.length, activeMusts.length > 0)}</p>
         </div>
         <div class="quiz-actions">
           <button type="button" class="btn-ghost" id="q-copy">${T.copyLink}</button>
           <button type="button" class="btn-ghost" id="q-retake">${T.retake}</button>
         </div>
       </div>
+      ${mustBarHtml}
 
-      <section class="card" style="margin-top:16px">
+      ${top3.length ? `<section class="card" style="margin-top:16px">
         ${renderScaleSvg(top3)}
         <p class="scene-note">${T.scaleTitle}</p>
         <div class="cta-row"><a class="btn" href="${cmpHref}">${T.compareTop}</a></div>
-      </section>
+      </section>` : `<section class="card" style="margin-top:16px"><p>${T.mustNone}</p></section>`}
 
       <div class="quiz-results">
         ${top6.map((item, idx) => {
@@ -498,6 +615,9 @@
           const { fits, warns } = reasonsFor(b, answers);
           const wStr = `${num(round(b.wAvg, b.wAvg < 10 ? 1 : 0))} kg`;
           const hStr = `${num(Math.round(b.hAvg))} cm`;
+          const exStr = T.exMin[b.traits.energy - 1];
+          const costStr = estMonthlyCost(b);
+          const trade = mainTradeoff(b);
           return `<article class="card quiz-match">
             <div class="quiz-match-top">
               <span class="quiz-rank">#${idx + 1}</span>
@@ -507,19 +627,36 @@
               <img class="quiz-thumb" src="/img/dogs/thumb/${b.id}.webp?v=2" alt="${b.name}" width="96" height="66" loading="lazy">
               <div>
                 <h3 style="margin:0 0 4px"><a href="${b.url}">${b.name}</a></h3>
-                <p class="muted small" style="margin:0 0 8px">${T.sizeLabels[b.size]} · Ø ${hStr} · Ø ${wStr} · ${b.life[0]}–${b.life[1]} ${T.years}</p>
+                <p class="muted small" style="margin:0 0 4px">${T.sizeLabels[b.size]} · Ø ${hStr} · Ø ${wStr} · ${b.life[0]}–${b.life[1]} ${T.years}</p>
+                <p class="muted small" style="margin:0 0 8px">${exStr} · ${costStr}</p>
                 <div class="quiz-tags">
                   ${fits.map((f) => `<span class="qtag qtag-good">${f}</span>`).join("")}
                   ${warns.map((w) => `<span class="qtag qtag-warn">${w}</span>`).join("")}
                 </div>
+                <p class="quiz-tradeoff"><strong>${T.tradeoffLbl}:</strong> ${trade}</p>
               </div>
             </div>
             <div class="quiz-match-foot">
               <a class="btn-link" href="${b.url}">${T.profile}</a>
+              <a class="btn-link" href="${costBase}#breed=${b.id}">${T.costLink}</a>
             </div>
           </article>`;
         }).join("")}
       </div>`;
+
+    root.querySelectorAll("[data-toggle-must]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.toggleMust;
+        const list = Array.isArray(answers._must) ? answers._must.slice() : [];
+        const idx = list.indexOf(id);
+        if (idx >= 0) list.splice(idx, 1);
+        else list.push(id);
+        if (list.length) answers._must = list;
+        else delete answers._must;
+        saveHash();
+        renderResults();
+      });
+    });
 
     document.getElementById("q-retake").addEventListener("click", () => {
       step = 0;

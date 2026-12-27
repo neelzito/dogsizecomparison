@@ -184,11 +184,14 @@ function comparePhotos(A, B) {
   return `<div class="cmp-photos">${fig(A)}${fig(B)}</div>`;
 }
 
-// "At a glance" ratings on breed pages, linking to the finder with similar settings.
+// "At a glance" ratings on breed pages, with concrete exercise, cost and honest trade-offs.
 function traitsCard(b) {
   const t = b.traits;
+  const r = L.breedReality(b, "en");
   const rows = TRAIT_KEYS.map((k) => `<li><span class="tr-k">${TRAIT_INFO[k].label}</span><span class="tr-v"><span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= t[k] ? ' class="on"' : ""}></i>`).join("")}</span>${TRAIT_INFO[k].vals[t[k] - 1]}</span></li>`).join("");
-  return `<div class="card traits"><h2>${esc(b.name)} at a glance</h2><ul class="trait-list">${rows}</ul>
+  const extraRows = `<li><span class="tr-k">Daily exercise</span><span class="tr-v">${r.exercise}</span></li><li><span class="tr-k">Est. monthly cost</span><span class="tr-v"><a href="/calculators/dog-cost/#breed=${b.id}">${r.cost}</a></span></li>`;
+  const tradeHtml = r.tradeoffs.length ? `<ul class="tradeoff-list">${r.tradeoffs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  return `<div class="card traits"><h2>${esc(b.name)} at a glance</h2><ul class="trait-list">${rows}${extraRows}</ul>${tradeHtml}
   <p class="muted small">General tendencies for the breed; individual dogs vary.</p>
   <p><a href="/breed-finder/?size=${b.size.toLowerCase()}&amp;energy=${t.energy}">Find breeds like this in the breed finder →</a></p></div>`;
 }
@@ -308,7 +311,7 @@ function breedPage(b) {
   ${traitsCard(b)}
 ${L.discover(url, false, b.id, cu)}
   ${pairs.length || vsWolf.en(b) || vsCoyote.en(b) ? `<div class="card"><h2>${esc(b.name)} comparisons</h2><ul class="link-list">${vsWolf.en(b) ? `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>` : ""}${vsCoyote.en(b) ? `<li><a href="${vsCoyote.en(b)}">${esc(b.name)} vs coyote</a></li>` : ""}${pairs.map((p) => `<li><a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a></li>`).join("")}</ul></div>` : ""}
-  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/#breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/crate-size/#breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/#breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/#breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
+  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/#breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/dog-cost/#breed=${b.id}">${esc(b.name)} monthly &amp; lifetime cost</a></li><li><a href="/calculators/crate-size/#breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/#breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/#breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
   <div class="card"><h2>More ${esc(b.group === "Designer / Mixed" ? "designer breeds" : `${b.group} breeds`)}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">All ${esc(b.group === "Designer / Mixed" ? "designer & mixed" : b.group)} breeds →</a></p></div>
 </aside>
 </div>
@@ -385,9 +388,12 @@ function comparePage(p) {
     ${row("Airplane cabin", cabinLbl(A), cabinLbl(B))}${spA || spB ? row("Sprint speed", spFmt(spA, A), spFmt(spB, B)) : ""}</tbody></table></div>`;
   const dots = (v) => `<span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= v ? ' class="on"' : ""}></i>`).join("")}</span>`;
   const traitCell = (b, k) => `<span class="tr-cell">${dots(b.traits[k])}<span>${TRAIT_INFO[k].vals[b.traits[k] - 1]}</span></span>`;
+  const rA = L.breedReality(A, "en"), rB = L.breedReality(B, "en");
   const traitsTable = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th>Trait</th><th><a href="${A.url}">${esc(A.name)}</a></th><th><a href="${B.url}">${esc(B.name)}</a></th></tr></thead><tbody>
-    ${TRAIT_KEYS.map((k) => row(TRAIT_INFO[k].label, traitCell(A, k), traitCell(B, k))).join("")}</tbody></table></div>
-    <p class="muted small">General breed tendencies; individual dogs vary. <a href="/breed-finder/">Filter all breeds by traits →</a></p>`;
+    ${TRAIT_KEYS.map((k) => row(TRAIT_INFO[k].label, traitCell(A, k), traitCell(B, k))).join("")}
+    ${row("Daily exercise", rA.exercise, rB.exercise)}
+    ${row("Est. monthly cost", `<a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">${rA.cost}</a>`, `<a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">${rB.cost}</a>`)}</tbody></table></div>
+    <p class="muted small">General breed tendencies; individual dogs vary. <a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">Compare full lifetime costs →</a> · <a href="/breed-finder/">Filter all breeds →</a></p>`;
   const hA = avg(A.m.h), hB = avg(B.m.h);
   const bigger = hA >= hB ? A : B, smaller = bigger === A ? B : A;
   const faq = faqBlock([
@@ -1013,13 +1019,15 @@ const kmh1 = (mph) => SPEED.kmh(mph).toFixed(1);
 // Calculators
 // ======================================================================
 const CALC_DISCLAIMER = {
-  "puppy-weight": "This is a rough estimate based on typical growth curves, not a prediction for your puppy. Growth varies with genetics, diet and health. If you're worried about your puppy's weight or growth, ask your vet.",
+  "puppy-weight": "This is an estimate based on typical growth curves and optional parent weights, not a guarantee for your puppy. Growth varies with genetics, diet and health. If you're worried about your puppy's weight or growth, ask your vet.",
+  "dog-cost": "Ownership costs are rough planning ranges based on metabolic food intake, coat grooming needs, routine veterinary care and size-scaled gear. Local vet fees, regional prices, pet insurance rates and unexpected medical bills can change totals substantially. Purchase or adoption fees are excluded.",
   "crate-size": "Breed-based results are estimates from typical proportions. Measure your dog and check the manufacturer's inside dimensions before buying. For travel crates, airlines set their own (IATA) size rules.",
   "airline-cabin": "Airline rules change often and can differ by route, aircraft, cabin class and destination. This check covers weight only and is not travel advice: always confirm the current pet policy, carrier size and entry requirements with your airline before booking. We accept no liability for travel decisions based on this tool.",
   "dog-years": "Dog-to-human age conversions are approximations for fun and general orientation, not a measure of your dog's health. Your vet can tell you how your dog is ageing.",
 };
 const CALCS = [
-  { slug: "puppy-weight", title: "Puppy Weight Calculator: How Big Will My Puppy Get?", h1: "How big will my puppy get?", nav: "Puppy adult weight", desc: "Estimate your puppy's adult weight from breed, age and current weight, and compare it with the breed standard." },
+  { slug: "puppy-weight", title: "Puppy Weight Calculator: How Big Will My Puppy Get?", h1: "How big will my puppy get?", nav: "Puppy adult weight", desc: "Estimate your puppy's adult weight range from breed, age, current weight and optional parent weights, with growth log and threshold checks." },
+  { slug: "dog-cost", title: "Dog Cost Calculator by Breed & Size: Monthly & Lifetime Cost", h1: "Dog ownership cost by breed & size", nav: "Dog cost by size", desc: "Estimate monthly, first-year and lifetime dog costs by breed, weight, coat grooming needs and lifespan — or compare two breeds side by side." },
   { slug: "crate-size", title: "Dog Crate Size Calculator by Breed or Measurements", h1: "Dog crate size calculator", nav: "Crate size", desc: "Find the right crate size for your dog by breed or by measuring, with standard crate sizes in inches and centimetres." },
   { slug: "airline-cabin", title: "Can My Dog Fly in the Cabin? Airline Weight Check", h1: "Can my dog fly in the cabin?", nav: "Airline cabin check", desc: "Check your dog's weight against the in-cabin pet rules of major airlines, by breed or exact weight." },
   { slug: "dog-years", title: "Dog Years to Human Years Calculator (by Size)", h1: "Dog years to human years", nav: "Dog years", desc: "Convert your dog's age to human years using size-based ageing, plus the newer DNA-based formula." },
@@ -1035,12 +1043,29 @@ function calcBody(c) {
 <div class="fld"><span>Sex</span>${sexSeg}</div>
 <label class="fld"><span>Age</span><span class="inline"><input name="age" type="number" min="1" max="104" step="1" value="16" inputmode="numeric"><select name="ageUnit"><option value="w">weeks</option><option value="m">months</option></select></span></label>
 <label class="fld"><span>Current weight</span><span class="inline"><input name="weight" type="number" min="0.2" max="100" step="0.1" value="8" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+<details class="calc-more"><summary>Optional: parents' weights (narrows mixed-breed range)</summary>
+  <label class="fld"><span>Mother's adult weight</span><span class="inline"><input name="momW" type="number" min="1" max="110" step="0.5" placeholder="optional" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+  <label class="fld"><span>Father's adult weight</span><span class="inline"><input name="dadW" type="number" min="1" max="110" step="0.5" placeholder="optional" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+</details>
 <div class="fld"><span>Units</span>${unitSeg}</div>`,
-    content: `<h2>How the estimate works</h2><p>Puppies grow fast at first and then level off. Small breeds reach adult weight at around 9–12 months; giant breeds keep filling out until 18–24 months. The calculator divides your puppy's current weight by the share of adult weight a typical puppy of that size has reached at that age.</p>
+    content: `<h2>How the estimate works</h2><p>Puppies grow fast at first and then level off. Small breeds reach adult weight at around 9–12 months; giant breeds keep filling out until 18–24 months. The calculator divides your puppy's current weight by the share of adult weight a typical puppy of that size has reached at that age, and blends in parents' weights when you know them — especially helpful for mixed breeds and doodles.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Age</th>${SIZES.map((s) => `<th>${s}</th>`).join("")}</tr></thead><tbody>${[8, 12, 16, 20, 26, 39, 52, 78].map((wk) => `<tr><td>${wk < 26 ? `${wk} weeks` : `${round(wk / 4.345, 0)} months`}</td>${SIZES.map((s) => `<td>${pct(L.growthShare(s, wk))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-<p class="table-note">Typical share of adult weight reached, by adult size. Built from published puppy growth charts; individual puppies vary by 15% or more.</p>
-<h2>Why it is only an estimate</h2><ul><li>Growth comes in spurts, so a single weigh-in can mislead. Weigh weekly and use the average.</li><li>Mixed breeds can follow either parent. Paw size and parents' weights are as useful as any formula.</li><li>Under- or over-feeding changes the curve. Your vet can tell you whether your puppy's body condition is right.</li></ul>`,
-    faq: [["When do puppies stop growing?", "Toy and small breeds reach adult height at about 6–8 months and adult weight by 9–12 months. Medium breeds finish at about 12 months, large breeds at 12–18 months and giant breeds at 18–24 months."], ["Is a puppy half its adult weight at 4 months?", "For medium breeds that's roughly right at about 4–5 months. Small breeds are past half by 4 months; large and giant breeds reach half their adult weight later, around 5–7 months."]],
+<p class="table-note">Typical share of adult weight reached, by adult size. Built from published puppy growth charts; uncertainty is shown wider for young and mixed-breed puppies and narrows as you log weigh-ins or add parent weights.</p>
+<h2>Why we show a range, not one number</h2><ul><li>Growth comes in spurts, so a single weigh-in can mislead. Save weigh-ins every 2–4 weeks to see your puppy's actual curve.</li><li>Mixed breeds can follow either parent's growth curve, which is why entering mother and father weights is the best way to narrow the range.</li><li>When buying a crate or checking lease weight caps, plan for the <strong>upper end</strong> of the range rather than the midpoint.</li></ul>`,
+    faq: [["When do puppies stop growing?", "Toy and small breeds reach adult height at about 6–8 months and adult weight by 9–12 months. Medium breeds finish at about 12 months, large breeds at 12–18 months and giant breeds at 18–24 months."], ["How accurate are mixed-breed puppy weight calculators?", "Without knowing the parents, mixed-breed predictions carry a wide range (±22–28%) because a puppy may inherit either parent's growth curve. Adding mother and father weights and re-weighing around 16 and 24 weeks narrows the estimate substantially."], ["Is a puppy half its adult weight at 4 months?", "For medium breeds that's roughly right at about 4–5 months. Small breeds are past half by 4 months; large and giant breeds reach half their adult weight later, around 5–7 months."]],
+  };
+  if (c.slug === "dog-cost") return {
+    form: `<label class="fld"><span>Breed</span><select name="breed">${breedOptions("Mixed breed / custom weight")}</select></label>
+<label class="fld" data-show="nobreed"><span>Adult weight</span><span class="inline"><input name="weight" type="number" min="1" max="110" step="0.5" value="20" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+<label class="fld"><span>Compare with a 2nd breed (optional)</span><select name="breed2">${breedOptions("None — single breed")}</select></label>
+<div class="fld"><span>Currency</span><div class="seg" role="group" aria-label="Currency" data-field="currency"><button type="button" data-v="USD" aria-pressed="true">$ USD</button><button type="button" data-v="EUR" aria-pressed="false">€ EUR</button></div></div>
+<div class="fld"><span>Care level</span><div class="seg" role="group" aria-label="Care level" data-field="care"><button type="button" data-v="low" aria-pressed="false">Budget</button><button type="button" data-v="mid" aria-pressed="true">Typical</button><button type="button" data-v="high" aria-pressed="false">Premium</button></div></div>
+<div class="fld"><span>Grooming</span><div class="seg" role="group" aria-label="Grooming" data-field="groomMode"><button type="button" data-v="pro" aria-pressed="true">By breed (pro)</button><button type="button" data-v="diy" aria-pressed="false">DIY at home</button></div></div>
+<div class="fld"><span>Units</span>${unitSeg}</div>`,
+    content: `<h2>Why dog size and coat drive real ownership cost</h2><p>Annual dog costs can easily vary by <strong>2× or more</strong> between breeds. Choosing size and coat with your monthly budget in mind is the single biggest lever you control:</p>
+<ul><li><strong>Food scales with metabolic weight:</strong> A 3 kg Chihuahua eats roughly a sixth of what a 30 kg Labrador eats, and a tenth of a 70 kg Mastiff.</li><li><strong>Low shedding usually means higher grooming bills:</strong> Breeds that barely shed (Poodles, Bichons, Maltese, doodles) trade vacuuming for professional clipping every 6–8 weeks — often costing more per month than food.</li><li><strong>Vet meds &amp; insurance rise with size:</strong> Flea, tick and heartworm preventatives, anesthesia, surgical doses and pet insurance premiums all scale up with adult weight brackets.</li><li><strong>Lifespan flips the lifetime math:</strong> Giant breeds cost the most per month, while toy and small breeds live 12–16 years — so routine vet care and grooming compound over a much longer lifetime.</li></ul>
+<h2>What's included (and excluded)</h2><p>Monthly estimates cover food, grooming, routine vet care &amp; preventatives, an insurance or emergency vet reserve, and everyday supplies (toys, bags, treats). First-year setup covers a size-appropriate crate, bed, leash, puppy vaccines and spay/neuter. Breeder purchase prices, adoption fees, boarding and dog walkers are excluded because they vary wildly by city and lifestyle.</p>`,
+    faq: [["How much does a dog cost per month by size?", "As a rough planning range, small low-grooming breeds often run $100–$170/month, medium breeds $150–$240/month, and giant breeds $220–$360+/month — before boarding, dog walkers or major uninsured emergencies."], ["Are small dogs always cheaper than big dogs?", "Per month, usually yes — unless the small breed requires frequent professional grooming (like a Toy Poodle or Maltese). Over a full lifetime, small dogs live 4–6 years longer than giant breeds, narrowing the gap."], ["Does low shedding mean lower grooming cost?", "Usually the opposite. Low-shedding coats grow continuously and mat easily, requiring regular brushing at home plus professional grooming every 6–8 weeks."]],
   };
   if (c.slug === "crate-size") return {
     form: `<div class="fld"><span>Size from</span><div class="seg" role="group" data-field="mode"><button type="button" data-v="breed" aria-pressed="true">Breed</button><button type="button" data-v="measure" aria-pressed="false">My measurements</button></div></div>
@@ -1088,9 +1113,12 @@ function calcPages() {
     const bodyMap = Object.fromEntries(BREEDS.map((b) => { const u = bodyUnits(b); return [b.id, [round(u.len, 3), round(u.top, 3)]]; }));
     const extra = c.slug === "crate-size" ? `<script>window.CRATE_BODY=${JSON.stringify(bodyMap)};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
       : c.slug === "airline-cabin" ? `<script>window.AIRLINES=${JSON.stringify(AIRLINES)};window.CRATE_BODY=${JSON.stringify(bodyMap)};</script>`
-      : c.slug === "puppy-weight" ? `<script>window.GROWTH=${JSON.stringify(L.GROWTH)};</script>`
+      : c.slug === "puppy-weight" ? `<script>window.GROWTH=${JSON.stringify(L.GROWTH)};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
+      : c.slug === "dog-cost" ? ""
       : `<script>window.DOG_YEARS=${JSON.stringify(L.DOG_YEARS)};</script>`;
-    const scripts = c.slug === "crate-size" ? ["/js/breeds.js", "/js/dog-renderer.js", "/js/calc.js"] : ["/js/breeds.js", "/js/calc.js"];
+    const scripts = c.slug === "crate-size" ? ["/js/breeds.js", "/js/dog-renderer.js", "/js/calc.js"]
+      : c.slug === "dog-cost" ? ["/js/breeds.js", "/js/breed-extras.js", "/js/calc.js"]
+      : ["/js/breeds.js", "/js/calc.js"];
     const body = `${cr.html}
 <header class="page-head"><h1>${esc(c.h1)}</h1><p class="lede">${esc(c.desc)}</p></header>
 <section class="card calc" data-calc="${c.slug}"><form class="calc-form" onsubmit="return false">${x.form}</form><div class="calc-out" aria-live="polite"></div></section>
@@ -1244,7 +1272,8 @@ console.log(`sitemap: ${urls.length} URLs (${noindexUrls.size} noindex pages lef
     `- [Hundegrößen-Vergleich Tool (DE)](${L.SITE}/de/): German version of the interactive to-scale comparison tool.`,
     `- [Breed Finder](${L.SITE}/breed-finder/): Filter all ${N} breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.`,
     `- [Breed Match Quiz](${L.SITE}/breed-quiz/): Guided quiz matching lifestyle to dog breeds.`,
-    `- [Puppy Adult Weight Calculator](${L.SITE}/calculators/puppy-weight/): Estimate adult weight from current age and weight.`,
+    `- [Puppy Adult Weight Calculator](${L.SITE}/calculators/puppy-weight/): Estimate adult weight range from current age, weight and optional parent weights, with growth log and threshold checks.`,
+    `- [Dog Ownership Cost Calculator](${L.SITE}/calculators/dog-cost/): Estimate monthly, first-year and lifetime dog costs by breed, size, grooming tier and lifespan, or compare two breeds.`,
     `- [Dog Crate Size Calculator](${L.SITE}/calculators/crate-size/): Match breed measurements to standard crate sizes.`,
     `- [Airline Cabin Check](${L.SITE}/calculators/airline-cabin/): Check breed weight and height against major airline cabin pet rules.`,
     `- [Dog Years to Human Years](${L.SITE}/calculators/dog-years/): Size-adjusted veterinary and DNA methylation age conversion.`,

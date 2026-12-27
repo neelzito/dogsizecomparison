@@ -474,8 +474,22 @@
     if (!breeds.length) { card.hidden = true; tbl.innerHTML = ""; return; }
     card.hidden = false;
     const dots = (v) => `<span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= v ? ' class="on"' : ""}></i>`).join("")}</span>`;
+    const exMin = DE ? ["30–45 Min.", "45–75 Min.", "90+ Min."] : ["30–45 min", "45–75 min", "90+ min"];
+    const estCost = (b, t) => {
+      const kgVal = b.wAvg, fx = DE ? 0.92 : 1.0;
+      const food = (16 + 5.6 * Math.pow(kgVal, 0.75)) * fx;
+      const sg = kgVal < 7 ? 0.8 : kgVal < 20 ? 1.0 : kgVal < 40 ? 1.25 : 1.5;
+      const groom = (t[2] === 3 ? 64 * sg : t[2] === 2 ? 26 * sg : 10) * fx;
+      const vet = (30 + 0.55 * Math.min(kgVal, 85)) * fx;
+      const ins = (kgVal < 10 ? 34 : kgVal < 25 ? 44 : kgVal < 45 ? 58 : 78) * fx;
+      const sup = (16 + 0.35 * Math.min(kgVal, 75)) * fx;
+      const mid = food + groom + vet + ins + sup;
+      const r5 = (v) => Math.round(v / 5) * 5;
+      return DE ? `~${r5(mid * 0.85)}–${r5(mid * 1.15)} €` : `~$${r5(mid * 0.85)}–$${r5(mid * 1.15)}`;
+    };
     const hasSpeed = breeds.some((x) => SPEED[x.b.id]);
-    const head = `<thead><tr><th>#</th><th>${tx("Breed", "Rasse")}</th>${TRAIT_META.map(([lbl]) => `<th>${lbl}</th>`).join("")}${hasSpeed ? `<th>${tx("Sprint speed", "Sprinttempo")}</th>` : ""}</tr></thead>`;
+    const head = `<thead><tr><th>#</th><th>${tx("Breed", "Rasse")}</th>${TRAIT_META.map(([lbl]) => `<th>${lbl}</th>`).join("")}<th>${tx("Daily walk", "Bewegung/Tag")}</th><th>${tx("Est. cost/mo", "Kosten/Mon.")}</th>${hasSpeed ? `<th>${tx("Sprint speed", "Sprinttempo")}</th>` : ""}</tr></thead>`;
+    const costBase = DE ? "/de/rechner/hundekosten/" : "/calculators/dog-cost/";
     const rows = breeds.map(({ b, idx, color }) => {
       const t = TRAITS[b.id];
       const sp = SPEED[b.id];
@@ -485,13 +499,23 @@
         else {
           const mph = sp[0] != null ? sp[0] : sp[1];
           const val = state.units === "metric" ? `${nf(round(mph * 1.609344, 1))} km/h` : `${nf(round(mph, 1))} mph`;
-          const sub = sp[2] ? (DE ? ` (#${sp[2]})` : ` (#${sp[2]})`) : tx(" (1 dog)", " (1 Hund)");
+          const sub = sp[2] ? ` (#${sp[2]})` : tx(" (1 dog)", " (1 Hund)");
           spCell = `<td><a href="${breedUrl(b)}#${DE ? "tempo" : "speed"}">${val}</a><span class="muted small">${sub}</span></td>`;
         }
       }
-      return `<tr><td><span class="dot" style="background:${color};display:inline-block"></span> ${idx + 1}</td><td class="breed"><a href="${breedUrl(b)}">${esc(b.dname)}</a></td>${t.map((v, i) => `<td><span class="tr-cell">${dots(v)}<span>${TRAIT_META[i][1][v - 1]}</span></span></td>`).join("")}${spCell}</tr>`;
+      return `<tr><td><span class="dot" style="background:${color};display:inline-block"></span> ${idx + 1}</td><td class="breed"><a href="${breedUrl(b)}">${esc(b.dname)}</a></td>${t.map((v, i) => `<td><span class="tr-cell">${dots(v)}<span>${TRAIT_META[i][1][v - 1]}</span></span></td>`).join("")}<td>${exMin[t[0] - 1]}</td><td><a href="${costBase}#breed=${b.id}" title="${esc(tx("Open full cost breakdown", "Volle Kostenaufstellung öffnen"))}">${estCost(b, t)}</a></td>${spCell}</tr>`;
     }).join("");
-    tbl.innerHTML = head + `<tbody>${rows}</tbody>`;
+    // Honest myth-busting trade-off notes under the traits table
+    const notes = [];
+    for (const { b } of breeds) {
+      const t = TRAITS[b.id];
+      if (t[1] === 1 && t[2] === 3) {
+        notes.push(DE ? `${esc(b.dname)}: haart wenig, braucht aber regelmäßiges Scheren (Hundefriseur).` : `${esc(b.dname)}: low shedding, but trades vacuuming for regular professional grooming.`);
+      } else if ((b.size === "Toy" || b.size === "Small") && t[0] === 3) {
+        notes.push(DE ? `${esc(b.dname)}: kompakt, aber sehr energiegeladen – kein reiner „Sofahund“.` : `${esc(b.dname)}: compact size, high energy — needs 90+ min/day of activity.`);
+      }
+    }
+    tbl.innerHTML = head + `<tbody>${rows}</tbody>` + (notes.length ? `<caption style="caption-side:bottom;text-align:left;padding-top:8px;color:var(--ink-2);font-size:12.5px"><strong>${tx("Trade-offs to know:", "Wichtige Kompromisse:")}</strong> ${notes.slice(0, 3).join(" · ")}</caption>` : "");
   }
 
   // ---------- insight ----------

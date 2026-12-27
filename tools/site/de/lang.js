@@ -204,6 +204,7 @@ function topbar(current = "") {
 }
 const CALC_NAV = [
   ["/de/rechner/welpengewicht/", "Welpen-Endgewicht"],
+  ["/de/rechner/hundekosten/", "Hundekosten"],
   ["/de/rechner/hundebox-groesse/", "Hundebox-Größe"],
   ["/de/rechner/flugzeugkabine/", "Flugzeugkabine"],
   ["/de/rechner/hundejahre/", "Hundejahre in Menschenjahre"],

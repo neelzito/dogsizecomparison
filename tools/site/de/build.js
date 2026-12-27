@@ -149,8 +149,11 @@ module.exports = function buildDe(ctx) {
   }
   function traitsCard(b) {
     const t = b.traits;
+    const r = L.breedReality(b, "de");
     const rows = TRAIT_KEYS.map((k) => `<li><span class="tr-k">${TRAIT_DE[k].label}</span><span class="tr-v"><span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= t[k] ? ' class="on"' : ""}></i>`).join("")}</span>${TRAIT_DE[k].vals[t[k] - 1]}</span></li>`).join("");
-    return `<div class="card traits"><h2>${esc(n(b))} auf einen Blick</h2><ul class="trait-list">${rows}</ul>
+    const extraRows = `<li><span class="tr-k">Bewegung / Tag</span><span class="tr-v">${r.exercise}</span></li><li><span class="tr-k">Kosten (ca.)</span><span class="tr-v"><a href="/de/rechner/hundekosten/#breed=${b.id}">${r.cost}</a></span></li>`;
+    const tradeHtml = r.tradeoffs.length ? `<ul class="tradeoff-list">${r.tradeoffs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+    return `<div class="card traits"><h2>${esc(n(b))} auf einen Blick</h2><ul class="trait-list">${rows}${extraRows}</ul>${tradeHtml}
   <p class="muted small">Allgemeine Tendenzen der Rasse; einzelne Hunde sind verschieden.</p>
   <p><a href="/de/rassefinder/?size=${b.size.toLowerCase()}&amp;energy=${t.energy}">Ähnliche Rassen im Rassefinder →</a></p></div>`;
   }
@@ -234,7 +237,7 @@ module.exports = function buildDe(ctx) {
     <tr><td>Durchschnittliche Höhe</td><td>${H1(avg(b.m.h))}</td><td>${H1(avg(b.f.h))}</td></tr>
     <tr><td>Gewicht (min.–max.)</td><td>${W(b.m.w)}</td><td>${W(b.f.w)}</td></tr>
     <tr><td>Durchschnittsgewicht</td><td>${W1(avg(b.m.w))}</td><td>${W1(avg(b.f.w))}</td></tr></tbody></table></div>`;
-    const calcLinks = `<li><a href="/de/rechner/welpengewicht/#breed=${b.id}">Wie groß wird mein Welpe?</a></li>`;
+    const calcLinks = `<li><a href="/de/rechner/welpengewicht/#breed=${b.id}">Wie groß wird mein Welpe?</a></li><li><a href="/de/rechner/hundekosten/#breed=${b.id}">Monatliche &amp; Lebenszeit-Kosten</a></li>`;
 
     const body = `${cr.html}
 <header class="page-head">
@@ -348,9 +351,12 @@ ${L.discover(url, true, b.id, cu)}
     ${row("Flugzeugkabine", cabinLbl(A), cabinLbl(B))}${spA || spB ? row("Sprinttempo", spFmt(spA, A), spFmt(spB, B)) : ""}</tbody></table></div>`;
     const dots = (v) => `<span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= v ? ' class="on"' : ""}></i>`).join("")}</span>`;
     const traitCell = (b, k) => `<span class="tr-cell">${dots(b.traits[k])}<span>${TRAIT_DE[k].vals[b.traits[k] - 1]}</span></span>`;
+    const rA = L.breedReality(A, "de"), rB = L.breedReality(B, "de");
     const traitsTable = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th>Eigenschaft</th><th><a href="${breedUrl(A)}">${esc(n(A))}</a></th><th><a href="${breedUrl(B)}">${esc(n(B))}</a></th></tr></thead><tbody>
-    ${TRAIT_KEYS.map((k) => row(TRAIT_DE[k].label, traitCell(A, k), traitCell(B, k))).join("")}</tbody></table></div>
-    <p class="muted small">Allgemeine Tendenzen der Rasse; einzelne Hunde sind verschieden. <a href="/de/rassefinder/">Alle Rassen im Rassefinder filtern →</a></p>`;
+    ${TRAIT_KEYS.map((k) => row(TRAIT_DE[k].label, traitCell(A, k), traitCell(B, k))).join("")}
+    ${row("Bewegung / Tag", rA.exercise, rB.exercise)}
+    ${row("Kosten (ca.)", `<a href="/de/rechner/hundekosten/#breed=${A.id}&amp;breed2=${B.id}">${rA.cost}</a>`, `<a href="/de/rechner/hundekosten/#breed=${A.id}&amp;breed2=${B.id}">${rB.cost}</a>`)}</tbody></table></div>
+    <p class="muted small">Allgemeine Tendenzen der Rasse; einzelne Hunde sind verschieden. <a href="/de/rechner/hundekosten/#breed=${A.id}&amp;breed2=${B.id}">Gesamtkosten vergleichen →</a> · <a href="/de/rassefinder/">Rassefinder →</a></p>`;
     const bigger = avg(A.m.h) >= avg(B.m.h) ? A : B, smaller = bigger === A ? B : A;
     const faq = faqBlock([
       [`Wer ist größer: ${name.der(A)} oder ${name.der(B)}?`, sentences[0]],
@@ -916,13 +922,15 @@ ${faq.html}
   // Calculators
   // ======================================================================
   const CALC_DISCLAIMER = {
-    "puppy-weight": "Das ist eine grobe Schätzung auf Basis typischer Wachstumskurven, keine Vorhersage für deinen Welpen. Das Wachstum hängt von Genetik, Futter und Gesundheit ab. Wenn du dir Sorgen um Gewicht oder Wachstum deines Welpen machst, frag in deiner Tierarztpraxis nach.",
+    "puppy-weight": "Das ist eine Schätzung auf Basis typischer Wachstumskurven und optionaler Elterngewichte, keine Garantie für deinen Welpen. Das Wachstum hängt von Genetik, Futter und Gesundheit ab. Wenn du dir Sorgen um Gewicht oder Wachstum deines Welpen machst, frag in deiner Tierarztpraxis nach.",
+    "dog-cost": "Die Kosten sind grobe Richtwerte auf Basis von Futterbedarf nach Körpergewicht, Fellpflege-Aufwand, regulärer Tierarztvorsorge und größenabhängigem Zubehör. Regionale Preise, GOT-Tierarztgebühren, Versicherungsbeiträge und unerwartete Behandlungen können deutlich abweichen. Anschaffungspreis und Hundesteuer sind nicht enthalten.",
     "crate-size": "Ergebnisse nach Rasse sind Schätzungen aus typischen Körperproportionen. Miss deinen Hund und prüfe vor dem Kauf die Innenmaße des Herstellers. Für Flugboxen gelten die eigenen (IATA-)Maßregeln der Airlines.",
     "airline-cabin": "Airline-Regeln ändern sich oft und unterscheiden sich nach Strecke, Flugzeug, Klasse und Zielland. Dieser Check prüft nur das Gewicht und ist keine Reiseberatung: Prüfe vor der Buchung immer die aktuellen Tier-Bestimmungen, Taschenmaße und Einreiseregeln bei deiner Airline. Für Reiseentscheidungen auf Basis dieses Tools übernehmen wir keine Haftung.",
     "dog-years": "Die Umrechnung von Hunde- in Menschenjahre ist eine Annäherung zur groben Orientierung und kein Maß für die Gesundheit deines Hundes. Wie dein Hund altert, kann dir deine Tierarztpraxis sagen.",
   };
   const CALCS = [
-    { slug: "puppy-weight", de: "welpengewicht", title: "Welpen-Rechner: Wie groß wird mein Welpe?", h1: "Wie groß wird mein Welpe?", desc: "Schätze das Endgewicht deines Welpen anhand von Rasse, Alter und aktuellem Gewicht und vergleiche es mit dem Rassestandard." },
+    { slug: "puppy-weight", de: "welpengewicht", title: "Welpen-Rechner: Wie groß wird mein Welpe?", h1: "Wie groß wird mein Welpe?", desc: "Schätze das Endgewicht deines Welpen aus Rasse, Alter, aktuellem Gewicht und optionalem Elterngewicht – mit Gewichtsverlauf und Grenzwert-Check." },
+    { slug: "dog-cost", de: "hundekosten", title: "Hundekosten-Rechner nach Rasse & Größe: Monat & Lebenszeit", h1: "Was kostet ein Hund nach Rasse & Größe?", desc: "Schätze monatliche Kosten, 1. Jahr und Gesamtkosten fürs Hundeleben nach Rasse, Gewicht, Fellpflege und Lebenserwartung – auch im Rassenvergleich." },
     { slug: "crate-size", de: "hundebox-groesse", title: "Hundebox-Rechner: Die richtige Größe nach Rasse oder Maßen", h1: "Hundebox-Rechner", desc: "Finde die passende Boxgröße für deinen Hund, nach Rasse oder nach eigenen Maßen, mit gängigen Boxgrößen in Zentimetern." },
     { slug: "airline-cabin", de: "flugzeugkabine", title: "Darf mein Hund in die Flugzeugkabine? Gewichts-Check für Airlines", h1: "Darf mein Hund in die Kabine?", desc: "Prüfe das Gewicht deines Hundes gegen die Kabinenregeln großer Airlines, nach Rasse oder genauem Gewicht." },
     { slug: "dog-years", de: "hundejahre", title: "Hundejahre in Menschenjahre umrechnen (nach Größe)", h1: "Hundejahre in Menschenjahre", desc: "Rechne das Alter deines Hundes in Menschenjahre um, mit größenabhängiger Alterung und der neueren DNA-basierten Formel." },
@@ -1001,12 +1009,28 @@ ${faq.html}`;
 <label class="fld" data-show="nobreed"><span>Erwartete Größe</span><select name="size">${sizeOptions()}</select></label>
 <div class="fld"><span>Geschlecht</span>${sexSeg}</div>
 <label class="fld"><span>Alter</span><span class="inline"><input name="age" type="number" min="1" max="104" step="1" value="16" inputmode="numeric"><select name="ageUnit"><option value="w">Wochen</option><option value="m">Monate</option></select></span></label>
-<label class="fld"><span>Aktuelles Gewicht</span><span class="inline"><input name="weight" type="number" min="0.2" max="100" step="0.1" value="8" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>`,
-      content: `<h2>So funktioniert die Schätzung</h2><p>Welpen wachsen anfangs schnell und dann immer langsamer. Kleine Rassen erreichen ihr Endgewicht mit etwa 9–12 Monaten, sehr große Rassen legen noch bis zum Alter von 18–24 Monaten zu. Der Rechner teilt das aktuelle Gewicht deines Welpen durch den Anteil am Endgewicht, den ein typischer Welpe dieser Größe in diesem Alter erreicht hat.</p>
+<label class="fld"><span>Aktuelles Gewicht</span><span class="inline"><input name="weight" type="number" min="0.2" max="100" step="0.1" value="8" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+<details class="calc-more"><summary>Optional: Gewicht der Eltern (grenzt Mischlinge besser ein)</summary>
+  <label class="fld"><span>Gewicht der Mutter</span><span class="inline"><input name="momW" type="number" min="1" max="110" step="0.5" placeholder="optional" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+  <label class="fld"><span>Gewicht des Vaters</span><span class="inline"><input name="dadW" type="number" min="1" max="110" step="0.5" placeholder="optional" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+</details>`,
+      content: `<h2>So funktioniert die Schätzung</h2><p>Welpen wachsen anfangs schnell und dann immer langsamer. Kleine Rassen erreichen ihr Endgewicht mit etwa 9–12 Monaten, sehr große Rassen legen noch bis zum Alter von 18–24 Monaten zu. Der Rechner teilt das aktuelle Gewicht durch den typischen Wachstumsanteil und berücksichtigt auf Wunsch das Gewicht der Elterntiere – besonders hilfreich bei Mischlingen und Doodles.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Alter</th>${SIZES.map((s) => `<th>${SIZE_DE[s].short}</th>`).join("")}</tr></thead><tbody>${[8, 12, 16, 20, 26, 39, 52, 78].map((wk) => `<tr><td>${wk < 26 ? `${wk} Wochen` : `${round(wk / 4.345, 0)} Monate`}</td>${SIZES.map((s) => `<td>${pct(L.growthShare(s, wk))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-<p class="table-note">Typischer Anteil am Endgewicht nach Größe des erwachsenen Hundes. Erstellt aus veröffentlichten Wachstumskurven; einzelne Welpen weichen um 15 % oder mehr ab.</p>
-<h2>Warum es nur eine Schätzung ist</h2><ul><li>Welpen wachsen in Schüben, eine einzelne Messung kann täuschen. Wiege wöchentlich und nimm den Durchschnitt.</li><li>Mischlinge können nach einem der Elternteile kommen. Pfotengröße und das Gewicht der Eltern sind so aussagekräftig wie jede Formel.</li><li>Zu wenig oder zu viel Futter verändert die Kurve. Ob dein Welpe gut im Futter steht, kann dir deine Tierarztpraxis sagen.</li></ul>`,
-      faq: [["Wann ist ein Hund ausgewachsen?", "Zwerghunde und kleine Rassen erreichen ihre Endgröße mit etwa 6–8 Monaten und ihr Endgewicht mit 9–12 Monaten. Mittelgroße Rassen sind mit etwa 12 Monaten fertig, große mit 12–18 Monaten und sehr große mit 18–24 Monaten."], ["Wiegt ein Welpe mit 4 Monaten die Hälfte seines Endgewichts?", "Bei mittelgroßen Rassen stimmt das ungefähr mit 4–5 Monaten. Kleine Rassen haben die Hälfte mit 4 Monaten schon überschritten; große und sehr große Rassen erreichen die Hälfte später, mit etwa 5–7 Monaten."]],
+<p class="table-note">Typischer Anteil am Endgewicht nach Größe des erwachsenen Hundes. Bei jungen Welpen und Mischlingen zeigen wir bewusst einen breiteren Vertrauensbereich, der durch Elterngewichte und Folgemessungen enger wird.</p>
+<h2>Warum wir einen Bereich statt einer Zahl zeigen</h2><ul><li>Welpen wachsen in Schüben, eine einzelne Messung kann täuschen. Speichere alle 2–4 Wochen einen Messwert, um die echte Kurve zu sehen.</li><li>Mischlinge können nach einem der Elternteile kommen. Das Gewicht von Mutter und Vater ist deshalb die beste Ergänzung zur Formel.</li><li>Kaufe Hundeboxen und prüfe Gewichtslimits (Kabine, Mietvertrag) immer anhand der <strong>Obergrenze</strong> des Bereichs.</li></ul>`,
+      faq: [["Wann ist ein Hund ausgewachsen?", "Zwerghunde und kleine Rassen erreichen ihre Endgröße mit etwa 6–8 Monaten und ihr Endgewicht mit 9–12 Monaten. Mittelgroße Rassen sind mit etwa 12 Monaten fertig, große mit 12–18 Monaten und sehr große mit 18–24 Monaten."], ["Wie genau sind Welpen-Rechner bei Mischlingen?", "Ohne Kenntnis der Eltern bleibt die Spanne bei Mischlingen groß (±22–28 %), weil ein Welpe eher nach dem kleineren oder größeren Elternteil kommen kann. Elterngewichte und erneutes Wiegen mit 16 und 24 Wochen machen die Schätzung deutlich enger."], ["Wiegt ein Welpe mit 4 Monaten die Hälfte seines Endgewichts?", "Bei mittelgroßen Rassen stimmt das ungefähr mit 4–5 Monaten. Kleine Rassen haben die Hälfte mit 4 Monaten schon überschritten; große und sehr große Rassen erreichen die Hälfte später, mit etwa 5–7 Monaten."]],
+    };
+    if (c.slug === "dog-cost") return {
+      form: `<label class="fld"><span>Rasse</span><select name="breed">${breedOptions("Mischling / eigenes Gewicht")}</select></label>
+<label class="fld" data-show="nobreed"><span>Gewicht erwachsen</span><span class="inline"><input name="weight" type="number" min="1" max="110" step="0.5" value="20" inputmode="decimal"><span class="unit" data-unit="w">kg</span></span></label>
+<label class="fld"><span>Mit 2. Rasse vergleichen (optional)</span><select name="breed2">${breedOptions("Keine – einzelne Rasse")}</select></label>
+<div class="fld"><span>Währung</span><div class="seg" role="group" aria-label="Währung" data-field="currency"><button type="button" data-v="EUR" aria-pressed="true">€ EUR</button><button type="button" data-v="USD" aria-pressed="false">$ USD</button></div></div>
+<div class="fld"><span>Ausstattung / Niveau</span><div class="seg" role="group" aria-label="Niveau" data-field="care"><button type="button" data-v="low" aria-pressed="false">Sparsam</button><button type="button" data-v="mid" aria-pressed="true">Typisch</button><button type="button" data-v="high" aria-pressed="false">Premium</button></div></div>
+<div class="fld"><span>Fellpflege</span><div class="seg" role="group" aria-label="Fellpflege" data-field="groomMode"><button type="button" data-v="pro" aria-pressed="true">Nach Rasse (Salon)</button><button type="button" data-v="diy" aria-pressed="false">Selbst pflegen</button></div></div>`,
+      content: `<h2>Warum Größe und Fell die Hundekosten bestimmen</h2><p>Die laufenden Kosten eines Hundes unterscheiden sich zwischen Rassen leicht um das <strong>Doppelte oder mehr</strong>. Größe und Felltyp sind die größten Hebel fürs monatliche Budget:</p>
+<ul><li><strong>Futter steigt mit dem Stoffwechselgewicht:</strong> Ein 3 kg schwerer Chihuahua frisst etwa ein Sechstel eines 30 kg schweren Labradors und rund ein Zehntel eines 70 kg schweren Mastiffs.</li><li><strong>Wenig Haaren heißt oft höhere Pflegekosten:</strong> Rassen, die kaum haaren (Pudel, Bichon, Malteser, Doodles), müssen alle 6–8 Wochen geschoren werden – oft teurer als das Futter.</li><li><strong>Tierarzt &amp; Vorsorge skalieren mit dem Gewicht:</strong> Parasitenmittel, Medikamentendosen, Narkosen und Krankenversicherungen steigen mit der Gewichtsklasse.</li><li><strong>Lebenserwartung dreht die Lebenszeit-Rechnung:</strong> Riesenhunde kosten monatlich am meisten, aber kleine Rassen leben oft 12–16 Jahre – laufende Vorsorge und Fellpflege summieren sich über viele Jahre.</li></ul>
+<h2>Was enthalten ist (und was nicht)</h2><p>Die Monatsschätzung umfasst Futter, Fellpflege, reguläre Tierarztvorsorge, Versicherung bzw. OP-Rücklage und laufendes Zubehör. Die Erstausstattung rechnet Box, Bett, Leine, Grundimpfungen und Kastration ein. Kauf- oder Schutzgebühr, Hundesteuer (je nach Gemeinde ca. 50–180 €/Jahr) sowie Hundepension oder Gassiservice sind nicht enthalten.</p>`,
+      faq: [["Was kostet ein Hund im Monat nach Größe?", "Als grobe Orientierung liegen kleine, pflegeleichte Rassen oft bei 90–160 €/Monat, mittelgroße Hunde bei 140–220 €/Monat und sehr große Rassen bei 200–340 €/Monat – ohne Hundesteuer, Betreuung oder größere ungeplante OPs."], ["Sind kleine Hunde immer günstiger als große?", "Monatlich meistens ja – außer bei pflegeintensiven Rassen mit regelmäßigem Hundefriseur (z. B. Toypudel oder Malteser). Über das ganze Leben leben kleine Hunde oft 4–6 Jahre länger als Riesenrassen, was den Unterschied verkleinert."], ["Spart ein wenig haarender Hund Geld?", "Meist im Gegenteil: Wenig haarendes Fell wächst nach und verfilzt leicht, sodass regelmäßige Termine im Hundesalon anfallen."]],
     };
     if (c.slug === "crate-size") return {
       form: `<div class="fld"><span>Größe nach</span><div class="seg" role="group" data-field="mode"><button type="button" data-v="breed" aria-pressed="true">Rasse</button><button type="button" data-v="measure" aria-pressed="false">Eigenen Maßen</button></div></div>
@@ -1054,9 +1078,12 @@ ${faq.html}`;
       const bodyMap = Object.fromEntries(BREEDS.map((b) => { const u = L.bodyUnits(b); return [b.id, [round(u.len, 3), round(u.top, 3)]]; }));
       const extra = c.slug === "crate-size" ? `<script>window.CRATE_BODY=${JSON.stringify(bodyMap)};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
         : c.slug === "airline-cabin" ? `<script>window.AIRLINES=${JSON.stringify(AIRLINES)};window.CRATE_BODY=${JSON.stringify(bodyMap)};</script>`
-        : c.slug === "puppy-weight" ? `<script>window.GROWTH=${JSON.stringify(L.GROWTH)};</script>`
+        : c.slug === "puppy-weight" ? `<script>window.GROWTH=${JSON.stringify(L.GROWTH)};window.CRATES=${JSON.stringify(L.CRATES)};</script>`
+        : c.slug === "dog-cost" ? ""
         : `<script>window.DOG_YEARS=${JSON.stringify(L.DOG_YEARS)};</script>`;
-      const scripts = c.slug === "crate-size" ? ["/js/breeds.js", "/js/dog-renderer.js", "/js/i18n-de.js", "/js/calc.js"] : ["/js/breeds.js", "/js/i18n-de.js", "/js/calc.js"];
+      const scripts = c.slug === "crate-size" ? ["/js/breeds.js", "/js/dog-renderer.js", "/js/i18n-de.js", "/js/calc.js"]
+        : c.slug === "dog-cost" ? ["/js/breeds.js", "/js/breed-extras.js", "/js/i18n-de.js", "/js/calc.js"]
+        : ["/js/breeds.js", "/js/i18n-de.js", "/js/calc.js"];
       const body = `${cr.html}
 <header class="page-head"><h1>${esc(c.h1)}</h1><p class="lede">${esc(c.desc)}</p></header>
 <section class="card calc" data-calc="${c.slug}"><form class="calc-form" onsubmit="return false">${x.form}</form><div class="calc-out" aria-live="polite"></div></section>
