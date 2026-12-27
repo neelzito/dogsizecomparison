@@ -1117,7 +1117,7 @@ compareIndex();
 sizePages();
 groupPages();
 originPages();
-const blocks = contentBlocks();
+const blocks = { ...contentBlocks(), ...require("./site/poodles")({ lang: "en", nameOf: (b) => b.name, urlOf: (b) => b.url }) };
 rankedArticles();
 mdArticles(blocks);
 articlesIndex();

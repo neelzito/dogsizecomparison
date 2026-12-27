@@ -1,16 +1,16 @@
-The Miniature Poodle is the middle size of the Poodle family in the US and UK. Poodles began as water retrievers, and smaller ones were bred down from the Standard Poodle by the 18th century. Miniature Poodles became favourites as companions, and they also worked as performers: their intelligence and trainability made them stars in circuses and as truffle hunters in France. Today the Miniature Poodle is a lively, clever and affectionate family dog, and the Poodle parent of many popular small crossbreeds.
+The Miniature Poodle is the second smallest of the four FCI Poodle sizes, and the middle of the three recognised in the US and UK. Poodles began as water retrievers, and smaller ones were bred down from the Standard Poodle by the 18th century. Miniature Poodles became favourites as companions, and they also worked as performers: their intelligence and trainability made them stars in circuses and as truffle hunters in France. Today the Miniature Poodle is a lively, clever and affectionate family dog, and the Poodle parent of many popular small crossbreeds.
 
 ### What a Miniature Poodle's size means at home
 
-The AKC defines a Miniature Poodle as over 10 in (25.5 cm) and up to 15 in (38 cm) at the shoulder. Most weigh about 4.5–7 kg (10–15 lb), and at about 32 cm a typical one reaches mid-shin on an adult. It suits flats and small cars well, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-poodle).
+The FCI, the international kennel federation, puts a Miniature Poodle at over 28 and up to 35 cm (11–14 in) at the shoulder, between mid-shin and the knee on an adult. Most weigh about 4.5–7 kg (10–15 lb), a typical figure because the standard sets no weight. It suits flats and small cars well, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-poodle).
 
 ### Can a Miniature Poodle fly in the cabin?
 
 Often. Most Miniature Poodles plus a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though bigger dogs may not. Check with the [airline cabin check](/calculators/airline-cabin/#breed=miniature-poodle).
 
-### Three (or four) Poodle sizes
+### Four Poodle sizes (or three)
 
-The [Toy Poodle](/compare/toy-poodle-vs-miniature-poodle/) is the smallest, at 10 in (25.5 cm) or under. The [Standard Poodle](/compare/miniature-poodle-vs-standard-poodle/) is over 15 in (38 cm), and usually much bigger. The FCI adds a fourth size, the Medium Poodle (35–45 cm), and defines the Miniature as 28–35 cm. So a dog sold as a "Miniature" in Europe may be smaller than one in the US.
+The [Toy Poodle](/compare/toy-poodle-vs-miniature-poodle/) is the smallest, at up to 28 cm. Above the Miniature come the [Medium Poodle](/compare/miniature-poodle-vs-medium-poodle/) (35–45 cm) and the [Standard Poodle](/compare/miniature-poodle-vs-standard-poodle/) (45–60 cm). The American Kennel Club has no Medium and calls everything over 10 in and up to 15 in (25.5–38 cm) a Miniature, so a US "Miniature" can be a European Medium. See [poodle sizes explained](/articles/poodle-sizes/).
 
 ### Coat care
 

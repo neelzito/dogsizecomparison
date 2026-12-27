@@ -1081,7 +1081,7 @@ ${extra}`;
   sizePages();
   groupPages();
   originPages();
-  const blocks = contentBlocks();
+  const blocks = { ...contentBlocks(), ...require("../poodles")({ lang: "de", nameOf: n, urlOf: breedUrl }) };
   rankedArticles();
   mdArticles(blocks);
   articlesIndex();

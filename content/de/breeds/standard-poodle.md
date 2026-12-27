@@ -4,14 +4,14 @@ Der Pudel gilt oft als französischer Schoßhund, doch der Großpudel begann als
 
 Pudel gibt es in mehreren Größen, und die Zuchtverbände teilen sie unterschiedlich ein:
 
-- **AKC und The Kennel Club:** drei Größen. In den USA misst ein Standard über 38 cm, ein [Miniature](/breeds/miniature-poodle/) 25–38 cm und ein [Toy](/breeds/toy-poodle/) bis 25 cm.
-- **FCI:** vier Größen. Großpudel 45–60 cm, Kleinpudel 35–45 cm, Zwergpudel 28–35 cm und Toypudel 24–28 cm.
+- **FCI, der Weltverband der Hundezucht:** vier Größen. Großpudel über 45 bis 60 cm (plus 2 cm Toleranz), [Kleinpudel](/breeds/medium-poodle/) 35–45 cm, [Zwergpudel](/breeds/miniature-poodle/) 28–35 cm und [Toypudel](/breeds/toy-poodle/) 24–28 cm.
+- **American Kennel Club:** drei Größen. Ein „Standard“ misst über 38 cm, ein „Miniature“ über 25,5 bis 38 cm und ein „Toy“ höchstens 25,5 cm.
 
-Diese Seite zeigt den Großpudel, typischerweise 50–62 cm Schulterhöhe.
+Diese Seite zeigt den Großpudel nach FCI mit 45–60 cm Schulterhöhe. Amerikanische Standard Poodles sind oft größer. Mehr dazu unter [Pudelgrößen erklärt](/articles/poodle-sizes/).
 
 ### Was die Größe eines Großpudels im Alltag bedeutet
 
-Ein Großpudel reicht einem Erwachsenen mit der Schulter etwa bis zum Knie, und sein langer Hals und die hohe Kopfhaltung lassen ihn größer wirken. Er ist leichter, als er aussieht: Rüden wiegen etwa 27–32 kg, und viele sind schlank. Unter dem Fell steckt ein sportlicher, eleganter Hund, der gern rennt und schwimmt. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=standard-poodle).
+Ein Großpudel reicht einem Erwachsenen mit der Schulter etwa bis zum Knie oder etwas darüber, und sein langer Hals und die hohe Kopfhaltung lassen ihn größer wirken. Er ist leichter, als er aussieht: Rüden wiegen typischerweise etwa 27–32 kg, und viele sind schlank. Unter dem Fell steckt ein sportlicher, eleganter Hund, der gern rennt und schwimmt. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=standard-poodle).
 
 ### Fellpflege
 

@@ -1,4 +1,24 @@
 {
+ "poodle-sizes": {
+  "en": {
+   "file": "poodle-sizes-to-scale",
+   "w": 3200,
+   "h": 2390,
+   "title": "Poodle sizes: Toy, Miniature, Medium, Standard",
+   "desc": "Toy, Miniature, Medium and Standard Poodle at one scale, side and front, with FCI heights and typical weights.",
+   "section": "lookalikes",
+   "n": 4
+  },
+  "de": {
+   "file": "pudelgroessen-massstabsgetreu",
+   "w": 3200,
+   "h": 2398,
+   "title": "Pudelgrößen: Toy, Zwerg, Klein und Groß",
+   "desc": "Toy-, Zwerg-, Klein- und Großpudel im selben Maßstab, von der Seite und von vorn, mit FCI-Höhen und typischen Gewichten.",
+   "section": "lookalikes",
+   "n": 4
+  }
+ },
  "white-breeds": {
   "en": {
    "file": "five-white-breeds-compared",

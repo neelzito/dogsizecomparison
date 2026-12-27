@@ -45,6 +45,9 @@ const PAIRS_CURATED = [
   ["bernese-mountain-dog", "bernedoodle-standard"],
   ["toy-poodle", "miniature-poodle"],
   ["miniature-poodle", "standard-poodle"],
+  ["toy-poodle", "medium-poodle"],
+  ["miniature-poodle", "medium-poodle"],
+  ["medium-poodle", "standard-poodle"],
   ["cockapoo", "cavapoo"],
   ["cavapoo", "maltipoo"],
   ["miniature-schnauzer", "standard-schnauzer"],
@@ -109,6 +112,9 @@ const PAIRS_CURATED = [
 // Automatic pairs (closest same-group neighbour) that a later breed addition displaced.
 // Kept so their /compare/ URLs stay live.
 const PAIRS_KEEP = [
+  ["biewer-terrier", "toy-poodle"],
+  ["boston-terrier", "shiba-inu"],
+  ["shiba-inu", "tibetan-terrier"],
   ["affenpinscher", "japanese-chin"],
   ["alaskan-klee-kai", "kai-ken"],
   ["belgian-malinois", "belgian-sheepdog-groenendael"],

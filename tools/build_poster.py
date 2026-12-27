@@ -96,6 +96,10 @@ def akc_list():
         return [l.strip() for l in f if l.strip() and not l.startswith("#")]
 
 
+# This poster shows AKC figures. The site itself uses the FCI ranges for Poodles, so theirs are kept here.
+AKC_HEIGHTS = {"Toy Poodle": (20.5, 25.5), "Miniature Poodle": (25.5, 38), "Standard Poodle": (53, 62)}
+
+
 def load_breeds():
     js = ("global.window={};require('./js/breeds.js');require('./js/dog-images.js');"
           "console.log(JSON.stringify({rows:window.BREED_ROWS,img:window.DOG_IMAGES}))")
@@ -112,7 +116,7 @@ def load_breeds():
         for r in found:
             bid = slug(r[0])
             aspect, wy, _wx = data["img"][bid]
-            h = (r[4] + r[5]) / 2  # midpoint of the male height range, cm at the withers
+            h = sum(AKC_HEIGHTS.get(r[0], (r[4], r[5]))) / 2  # midpoint of the male height range, cm at the withers
             out.append({"name": DISPLAY.get(r[0], r[0]), "id": bid, "group": r[1], "h": h,
                         "unitW": aspect / wy, "unitH": 1 / wy})  # image size in withers units
     out.sort(key=lambda b: (b["h"], b["name"]))

@@ -1,11 +1,11 @@
-Der Cockapoo ist eine Kreuzung aus Cocker Spaniel und Pudel, meist Klein- oder Toypudel. Er ist eine der ältesten „Designer“-Kreuzungen: In den USA wurden Cockapoos etwa seit den 1950er- und 60er-Jahren gezüchtet. In den 2000er-Jahren wurden sie in Großbritannien sehr beliebt und gehören dort heute zu den häufigsten Mischlingen. Viele lieben ihr freundliches, fröhliches Wesen und ihr lockiges oder welliges Fell, das oft wenig haart. Als Mischling ist der Cockapoo von den großen Zuchtverbänden nicht anerkannt und hat keinen offiziellen Rassestandard.
+Der Cockapoo ist eine Kreuzung aus Cocker Spaniel und Pudel, meist Zwerg- oder Toypudel. Er ist eine der ältesten „Designer“-Kreuzungen: In den USA wurden Cockapoos etwa seit den 1950er- und 60er-Jahren gezüchtet. In den 2000er-Jahren wurden sie in Großbritannien sehr beliebt und gehören dort heute zu den häufigsten Mischlingen. Viele lieben ihr freundliches, fröhliches Wesen und ihr lockiges oder welliges Fell, das oft wenig haart. Als Mischling ist der Cockapoo von den großen Zuchtverbänden nicht anerkannt und hat keinen offiziellen Rassestandard.
 
 ### Wie groß wird ein Cockapoo?
 
 Weil es keinen Standard gibt, hängt die Größe eines Cockapoos vor allem von der Größe des Pudel-Elternteils ab:
 
 - **Toy-Cockapoo** (Toypudel als Elternteil): meist unter etwa 25 cm und unter 5 kg
-- **Miniatur-Cockapoo** (Kleinpudel als Elternteil): meist etwa 28–38 cm und 6–10 kg
+- **Miniatur-Cockapoo** (Zwergpudel als Elternteil): meist etwa 28–38 cm und 6–10 kg
 - **Maxi- oder Standard-Cockapoo** (größerer Pudel als Elternteil): noch größer, bis etwa 15 kg oder mehr
 
 Das sind informelle Bezeichnungen der Züchter, keine offiziellen Größen. Die Werte auf dieser Seite zeigen den typischen Bereich für den verbreiteten Miniatur-Typ: etwa 25–38 cm Schulterhöhe, einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und 5–11 kg. Welpen aus demselben Wurf können am Ende recht unterschiedlich groß sein; frag den Züchter also nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=cockapoo) als grobe Orientierung.

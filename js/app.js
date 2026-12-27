@@ -113,7 +113,7 @@
     { label: tx("Smallest vs largest", "Klein gegen groß"), ids: ["chihuahua", "irish-wolfhound", "mastiff-english", "dachshund-miniature"] },
     { label: tx("Family favourites", "Familienhunde"), ids: ["labrador-retriever", "golden-retriever", "french-bulldog", "beagle", "german-shepherd-dog"] },
     { label: tx("Giants", "Riesen"), ids: ["great-dane", "irish-wolfhound", "mastiff-english", "saint-bernard", "leonberger", "newfoundland"] },
-    { label: tx("Poodles & doodles", "Pudel & Doodles"), ids: ["toy-poodle", "miniature-poodle", "standard-poodle", "cockapoo", "labradoodle-standard", "bernedoodle-standard"] },
+    { label: tx("Poodles & doodles", "Pudel & Doodles"), ids: ["toy-poodle", "miniature-poodle", "medium-poodle", "standard-poodle", "cockapoo", "labradoodle-standard", "bernedoodle-standard"] },
   ];
 
   // ---------- units ----------

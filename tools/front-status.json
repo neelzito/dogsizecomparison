@@ -2048,6 +2048,16 @@
   "pick": 2,
   "state": "approved"
  },
+ "medium-poodle": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "mexican-wolf": {
   "drawings": [
    {
@@ -3225,9 +3235,14 @@
    {
     "n": 1,
     "warnings": []
+   },
+   {
+    "n": 2,
+    "warnings": []
    }
   ],
-  "pick": 1,
+  "pick": 2,
+  "rejected": 1,
   "state": "approved"
  },
  "standard-schnauzer": {

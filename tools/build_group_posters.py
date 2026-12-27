@@ -97,7 +97,7 @@ GROUPS = {
          "Shih Tzu", "Havanese", "Pekingese", "Japanese Chin", "Coton de Tulear", "Bolognese", "Löwchen",
          "Russian Tsvetnaya Bolonka", "Lhasa Apso", "Tibetan Spaniel", "Pug", "Brussels Griffon", "Affenpinscher",
          "Boston Terrier", "French Bulldog", "Cavalier King Charles Spaniel", "English Toy Spaniel", "Bichon Frise",
-         "Miniature Poodle", "Standard Poodle", "Kromfohrländer", "Tibetan Terrier"]),
+         "Miniature Poodle", "Medium Poodle", "Standard Poodle", "Kromfohrländer", "Tibetan Terrier"]),
 }
 
 COMMON = {

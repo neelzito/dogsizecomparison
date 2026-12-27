@@ -8,9 +8,9 @@ Der AKC-Standard verlangt 28–33 cm Schulterhöhe für Rüden und 25,5–30,5 c
 
 Oft schon. Leichtere Schipperkes in einer leichten Tasche bleiben unter der 8-kg-Grenze vieler Airlines, schwerere womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=schipperke).
 
-### Schipperke, Kleinpudel und Volpino
+### Schipperke, Zwergpudel und Volpino
 
-Ein [Kleinpudel](/compare/miniature-poodle-vs-schipperke/) ist etwa gleich groß, in Fell und Charakter aber völlig anders. Der [Volpino Italiano](/compare/schipperke-vs-volpino-italiano/), ein kleiner italienischer Spitz, ist ähnlich groß und meist weiß.
+Ein [Zwergpudel](/compare/miniature-poodle-vs-schipperke/) ist etwa gleich groß, in Fell und Charakter aber völlig anders. Der [Volpino Italiano](/compare/schipperke-vs-volpino-italiano/), ein kleiner italienischer Spitz, ist ähnlich groß und meist weiß.
 
 ### Wesen und Bewegung
 

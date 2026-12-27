@@ -93,7 +93,7 @@ const GROUP_DE = {
   Working: { name: "Arbeitshunde", dat: "den Arbeitshunden", slug: "arbeitshunde", one: "Arbeitshund",
     text: "Gezüchtet, um Haus und Hof zu bewachen, Schlitten und Karren zu ziehen und Menschen zu retten. Hierzu gehören die meisten der größten und schwersten Rassen, vom Siberian Husky bis zum Mastiff." },
   "Designer / Mixed": { name: "Designer- und Mischlingsrassen", dat: "den Designer- und Mischlingsrassen", slug: "designer-mischlinge", one: "Designerhund",
-    text: "Beliebte Kreuzungen, meist zwischen dem Pudel und einer anderen Rasse. Sie haben keinen Rassestandard, die Größen hier sind daher typische Bereiche. Wie groß ein Hund wird, hängt stark davon ab, welcher Pudel (Toy-, Klein- oder Großpudel) eingekreuzt wurde." },
+    text: "Beliebte Kreuzungen, meist zwischen dem Pudel und einer anderen Rasse. Sie haben keinen Rassestandard, die Größen hier sind daher typische Bereiche. Wie groß ein Hund wird, hängt stark davon ab, welcher Pudel (Toy-, Zwerg-, Klein- oder Großpudel) eingekreuzt wurde." },
 };
 for (const g of GROUPS) if (!GROUP_DE[g]) throw new Error(`tools/site/de/lang.js: no German group for ${g}`);
 const groupUrl = (g) => `/de/gruppen/${GROUP_DE[g].slug}/`;

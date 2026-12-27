@@ -1,4 +1,4 @@
-Der Schnoodle ist eine Kreuzung aus Schnauzer und Pudel. In den USA wurde er in den 1980er- und 90er-Jahren beliebt. Der häufigste Typ ist der Zwerg-Schnoodle aus Zwergschnauzer und Klein- oder Toypudel. Beide Elternrassen haben wenig haarendes Fell, deshalb haaren die meisten Schnoodles kaum. Als Mischling hat er keinen offiziellen Standard.
+Der Schnoodle ist eine Kreuzung aus Schnauzer und Pudel. In den USA wurde er in den 1980er- und 90er-Jahren beliebt. Der häufigste Typ ist der Zwerg-Schnoodle aus Zwergschnauzer und Zwerg- oder Toypudel. Beide Elternrassen haben wenig haarendes Fell, deshalb haaren die meisten Schnoodles kaum. Als Mischling hat er keinen offiziellen Standard.
 
 ### Wie groß wird ein Zwerg-Schnoodle?
 

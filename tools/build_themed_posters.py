@@ -262,7 +262,7 @@ def render_compare(spec, db, lang):
     # Footer
     fy = H - foot_h + 24
     d.line([(M, fy), (W - M, fy)], fill=LINE, width=3)
-    note = (
+    note = t.get("note") or (
         "Alle Seiten- und Frontansichten im selben Maßstab (Mittelwert der Widerristhöhe, orange Linie). Brustbreiten sind illustrativ."
         if lang == "de"
         else "Every side and front view is drawn at the same scale (average shoulder height, orange line). Chest widths are illustrative."
@@ -635,6 +635,38 @@ def render_side_story(spec, db, lang):
 # ======================================================================
 POSTERS = {
     # ---------- Look-alikes & side+front ID guides ----------
+    "poodle-sizes": {
+        "layout": "compare",
+        "section": "lookalikes",
+        "en": {
+            "file": "poodle-sizes-to-scale",
+            "title": "Poodle sizes: Toy, Miniature, Medium, Standard",
+            "sub": "The four sizes of the FCI, the international kennel federation, from the side and the front, drawn to scale.",
+            "desc": "Toy, Miniature, Medium and Standard Poodle at one scale, side and front, with FCI heights and typical weights.",
+            "note": "Heights: FCI standard No. 172, each dog drawn at the middle of its range (orange line). The standard sets no weights; those are typical figures.",
+        },
+        "de": {
+            "file": "pudelgroessen-massstabsgetreu",
+            "title": "Pudelgrößen: Toy, Zwerg, Klein und Groß",
+            "sub": "Die vier Größen der FCI, des Weltverbands der Hundezucht, von der Seite und von vorn, maßstabsgetreu.",
+            "desc": "Toy-, Zwerg-, Klein- und Großpudel im selben Maßstab, von der Seite und von vorn, mit FCI-Höhen und typischen Gewichten.",
+            "note": "Höhen: FCI-Standard Nr. 172, gezeichnet in der Mitte des Bereichs (orange Linie). Gewichte nennt der Standard nicht; das sind Richtwerte.",
+        },
+        "items": [
+            {"breed": "Toy Poodle",
+             "cues_en": ["The smallest, ideally 25 cm", "About half the height of a Standard"],
+             "cues_de": ["Der kleinste, ideal sind 25 cm", "Etwa halb so hoch wie ein Großpudel"]},
+            {"breed": "Miniature Poodle",
+             "cues_en": ["The American Miniature reaches higher, to 38 cm", "Lighter ones can fit airline cabin limits"],
+             "cues_de": ["Der „Miniature“ der USA reicht höher, bis 38 cm", "Leichtere passen unter Kabinen-Grenzen"]},
+            {"breed": "Medium Poodle",
+             "cues_en": ["Also called Moyen; not a size in the US or UK", "The reference size of the FCI standard"],
+             "cues_de": ["Auch „Moyen“; in USA und UK keine eigene Größe", "Die Bezugsgröße im FCI-Standard"]},
+            {"breed": "Standard Poodle",
+             "cues_en": ["The largest, an athletic water retriever", "Parent of the large doodles"],
+             "cues_de": ["Der größte, ein sportlicher Wasserapportierhund", "Elternteil der großen Doodles"]},
+        ],
+    },
     "white-breeds": {
         "layout": "compare",
         "section": "lookalikes",
