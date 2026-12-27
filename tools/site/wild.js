@@ -103,6 +103,7 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
   <p>${esc(human)}</p>
   <h2>${esc(w.name)} vs dogs</h2>
   <p>${esc(vsSentence(twin, w))} ${twin === BY_ID["german-shepherd-dog"] ? "" : esc(vsSentence(BY_ID["german-shepherd-dog"], w))}</p>
+  ${L.shareChartCard(og, `${w.name} drawn to scale next to ${L.aName(twin)}`, "en")}
   ${sourceLine(w)}
 </article>
 <aside class="side">
@@ -165,6 +166,7 @@ ${faq.html}`;
   <p>Wolves are built for travelling long distances: compared with most dogs of the same shoulder height they have longer legs, a narrower chest and bigger feet, so they often look larger than the numbers suggest. Wolf sizes also vary a lot by region; northern wolves are the biggest.</p>
   <h2>Side by side</h2>
   ${table}
+  ${L.shareChartCard(og, `${b.name} vs wolf size comparison drawn to scale`, "en")}
   <p class="src-note">Dog sizes follow the breed standard; wolf sizes are typical adult ranges from field studies. See the <a href="${WOLF_A.url}">Eurasian wolf</a> and <a href="${WOLF_B.url}">Northwestern wolf</a> pages for sources.</p>
 </article>
 <aside class="side">
@@ -216,6 +218,7 @@ ${faq.html}`;
   <p>Coyotes are built light and lean for trotting long distances: compared with domestic dogs of the same shoulder height, they usually weigh noticeably less and carry longer, narrower muzzles and bushier tails held low.</p>
   <h2>Side by side</h2>
   ${table}
+  ${L.shareChartCard(og, `${b.name} vs coyote size comparison drawn to scale`, "en")}
   <p class="src-note">Dog sizes follow the breed standard; coyote sizes are typical adult ranges from field studies. See the <a href="${COYOTE.url}">coyote size page</a> for sources.</p>
 </article>
 <aside class="side">
@@ -352,6 +355,7 @@ ${faq.html}`;
   <p>${esc(human)}</p>
   <h2>${esc(n(w))} im Vergleich mit Hunden</h2>
   <p>${esc(vsSentence(twin, w))} ${twin === gsd ? "" : esc(vsSentence(gsd, w))}</p>
+  ${L.shareChartCard(og, `${n(w)} maßstabsgetreu neben ${name.dem(twin)}`, "de")}
   ${sourceLine(w)}
 </article>
 <aside class="side">
@@ -412,6 +416,7 @@ ${faq.html}`;
   <p>Wölfe sind für lange Strecken gebaut: Im Vergleich zu den meisten Hunden mit gleicher Schulterhöhe haben sie längere Beine, eine schmalere Brust und größere Pfoten und wirken deshalb oft größer, als die Zahlen vermuten lassen. Außerdem schwankt die Größe je nach Region stark; Wölfe im hohen Norden sind am größten.</p>
   <h2>Im direkten Vergleich</h2>
   ${table}
+  ${L.shareChartCard(og, `${n(b)} vs. Wolf im Größenvergleich, maßstabsgetreu`, "de")}
   <p class="src-note">Hundegrößen folgen dem Rassestandard; Wolfsgrößen sind typische Bereiche aus Feldstudien. Quellen auf den Seiten zum <a href="${breedUrl(WOLF_A)}">Eurasischen Wolf</a> und zum <a href="${breedUrl(WOLF_B)}">Mackenzie-Wolf</a>.</p>
 </article>
 <aside class="side">
@@ -462,6 +467,7 @@ ${faq.html}`;
   <p>Kojoten sind leicht und schlank für weite Strecken gebaut: Im Vergleich zu Haushunden mit gleicher Schulterhöhe wiegen sie meist deutlich weniger und haben einen längeren, schmaleren Fang sowie eine buschige, tief getragene Rute.</p>
   <h2>Im direkten Vergleich</h2>
   ${table}
+  ${L.shareChartCard(og, `${n(b)} vs. Kojote im Größenvergleich, maßstabsgetreu`, "de")}
   <p class="src-note">Hundegrößen folgen dem Rassestandard; Kojotenwerte sind typische Bereiche aus Feldstudien. Quellen auf der Seite zum <a href="${breedUrl(COYOTE)}">Kojoten</a>.</p>
 </article>
 <aside class="side">

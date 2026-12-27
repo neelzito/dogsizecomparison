@@ -1061,10 +1061,12 @@ RENDERERS = {
 }
 
 
-def item_count(spec):
+def item_ids(spec):
     if "items" in spec:
-        return len(spec["items"])
-    return sum(len(s["items"]) for s in spec["sections"])
+        names = [x["breed"] if isinstance(x, dict) else x for x in spec["items"]]
+    else:
+        names = [x["breed"] if isinstance(x, dict) else x for s in spec["sections"] for x in s["items"]]
+    return [slug(n) for n in names]
 
 
 def main():
@@ -1084,6 +1086,7 @@ def main():
     for k in keys:
         spec = POSTERS[k]
         fn = RENDERERS[spec["layout"]]
+        ids = item_ids(spec)
         for lang in ([a.lang] if a.lang else ["en", "de"]):
             w, h = fn(spec, db, lang)
             t = spec[lang]
@@ -1094,7 +1097,8 @@ def main():
                 "title": t["title"],
                 "desc": t["desc"],
                 "section": spec["section"],
-                "n": item_count(spec),
+                "n": len(ids),
+                "ids": ids,
             }
 
     man = {k: man[k] for k in POSTERS if k in man}

@@ -162,7 +162,7 @@ function photoFigure(b) {
   const p = b.photo;
   if (!p) return "";
   return `<figure class="breed-photo">
-    <img src="${p.src}" width="${p.width}" height="${p.height}" alt="${esc(`A ${b.name}`)}" loading="eager" decoding="async">
+    <img src="${p.src}" width="${p.width}" height="${p.height}" alt="${esc(`${b.name} — ${sizeWord(b)} ${b.group === "Designer / Mixed" ? "designer" : b.group.toLowerCase()} dog breed`)}" loading="eager" decoding="async">
     <figcaption>${photoCredit(p)}</figcaption>
   </figure>`;
 }
@@ -180,7 +180,7 @@ const photoLd = (b) => b.photo && {
 // Both breeds' photos side by side on comparison pages.
 function comparePhotos(A, B) {
   if (!A.photo || !B.photo) return "";
-  const fig = (x) => `<figure><a href="${x.url}"><img src="${x.photo.src}" width="${x.photo.width}" height="${x.photo.height}" alt="${esc(`A ${x.name}`)}" decoding="async"></a><span class="cmp-name"><a href="${x.url}">${esc(x.name)}</a></span><figcaption>${photoCredit(x.photo)}</figcaption></figure>`;
+  const fig = (x) => `<figure><a href="${x.url}"><img src="${x.photo.src}" width="${x.photo.width}" height="${x.photo.height}" alt="${esc(`${x.name} — ${sizeWord(x)} dog breed`)}" decoding="async"></a><span class="cmp-name"><a href="${x.url}">${esc(x.name)}</a></span><figcaption>${photoCredit(x.photo)}</figcaption></figure>`;
   return `<div class="cmp-photos">${fig(A)}${fig(B)}</div>`;
 }
 
@@ -285,22 +285,24 @@ function breedPage(b) {
   <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">Compare the ${esc(b.name)} with other breeds →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
+<nav class="page-toc" aria-label="On this page"><a href="#size">Size</a><a href="#vs-human">vs Human</a>${sp ? `<a href="#speed">Speed</a>` : ""}${b.sameSexes ? "" : `<a href="#male-vs-female">Male vs Female</a>`}<a href="#growth-chart">Growth chart</a>${handWritten ? `<a href="#about">About &amp; care</a>` : ""}<a href="#similar">Similar breeds</a><a href="#faq">FAQ</a></nav>
 <div class="cols">
 <article class="prose">
   ${photoFigure(b)}
-  <h2>How big is ${aName(b)}?</h2>
+  <h2 id="size">How big is ${aName(b)}?</h2>
   <p>${esc(breedIntro(b))}</p>
   ${pairs.length ? `<p class="inline-links">Head to head: ${pairs.slice(0, 4).map((p) => `<a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a>`).join(" · ")}</p>` : ""}
-  <h2>${esc(b.name)} compared to a human</h2>
+  <h2 id="vs-human">${esc(b.name)} compared to a human</h2>
   <p>${esc(humanText(b))}</p>
   <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${b.size === "Large" || b.size === "Giant" ? `\n  <p class="inline-links">See also: <a href="/articles/longest-living-large-dog-breeds/">longest-living large dog breeds</a></p>` : c !== "no" ? `\n  <p class="inline-links">Air travel: <a href="/articles/flying-with-a-dog-in-the-cabin/">flying with a dog in the cabin</a></p>` : ""}${sp ? `\n  ${sp.section}` : ""}
-  ${b.sameSexes ? "" : `<h2>Male vs female ${esc(b.name)}</h2><p>${esc(sexText(b))}</p>${sexTable}`}
-  <h2>${esc(b.name)} growth chart: weight by age</h2>
+  ${b.sameSexes ? "" : `<h2 id="male-vs-female">Male vs female ${esc(b.name)}</h2><p>${esc(sexText(b))}</p>${sexTable}`}
+  <h2 id="growth-chart">${esc(b.name)} growth chart: weight by age</h2>
   <p>How heavy ${aName(b)} puppy typically is as it grows. ${b.size === "Large" || b.size === "Giant" ? `Like most ${b.size.toLowerCase()} breeds, it keeps filling out until about ${b.size === "Giant" ? "two years" : "18 months"}.` : `Like most ${b.size.toLowerCase()} breeds, it is close to adult weight by about ${b.size === "Medium" ? "a year" : "9 to 12 months"}.`}</p>
   ${growthTable(b)}
   <p class="muted small">Estimated from typical growth curves for ${b.size.toLowerCase()} breeds and the breed-standard adult weight; individual puppies vary. Enter your puppy's age and weight in the <a href="/calculators/puppy-weight/#breed=${b.id}">${esc(b.name)} puppy weight calculator</a> for a personal estimate.</p>
   ${srcLine ? `<p class="src-note">${esc(srcLine)}</p>` : ""}
-  ${handWritten ? `<h2>About the ${esc(b.name)}</h2>${handWritten}` : ""}
+  ${handWritten ? `<h2 id="about">About the ${esc(b.name)}</h2>${handWritten}` : ""}
+  ${L.shareChartCard(og, `${b.name} size chart drawn to scale next to ${aName(ref)}`, "en")}
 </article>
 <aside class="side">
   ${traitsCard(b)}
@@ -310,12 +312,12 @@ ${L.discover(url, false, b.id, cu)}
   <div class="card"><h2>More ${esc(b.group === "Designer / Mixed" ? "designer breeds" : `${b.group} breeds`)}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">All ${esc(b.group === "Designer / Mixed" ? "designer & mixed" : b.group)} breeds →</a></p></div>
 </aside>
 </div>
-<section>
+<section id="similar">
   <h2 class="sec-h">Breeds of a similar size</h2>
   ${breedGrid(similar)}
   <p><a href="${toolLink([[b.id, "m"], ...similar.map((x) => [x.id, "m"])])}">See all ${similar.length + 1} side by side in the comparison tool →</a></p>
 </section>
-${fq.html}
+<div id="faq">${fq.html}</div>
 <aside class="disclaimer" role="note">Sizes are breed-standard ranges for adult dogs; individual dogs, working lines and dogs from different countries can be bigger or smaller. Airline notes are a general guide only. Check with your airline and your vet. <a href="/about/#disclaimer">Disclaimer</a>.</aside>`;
   emit(url, page({
     url, current: "/breeds/",
@@ -412,6 +414,7 @@ function comparePage(p) {
   ${table}
   <h2>Traits &amp; lifestyle</h2>
   ${traitsTable}
+  ${L.shareChartCard(og, `${A.name} vs ${B.name} size comparison drawn to scale`, "en")}
 </article>
 <aside class="side">
   <div class="card"><h2>Breed pages</h2>${breedCard(A)}${breedCard(B)}</div>
@@ -1134,7 +1137,10 @@ racePage();
 // German pages (/de/…), built from the same data; returns its pages and the EN → DE URL pairs
 const DE = require("./site/de/build")({ PAIRS, PAIRS_BY_BREED, ogJob, ogDog, refFor, today, REPO, AIRLINES, spread, sizeLifeAvg });
 // wolves and wild canids (/wolves/, /de/woelfe/, "<breed> vs wolf"), EN and DE
-require("./site/wild")({ emit, emitDe: (url, html, priority, enUrl) => { DE.pages.push({ url, html, priority }); if (enUrl) DE.pairs[enUrl] = url; }, ogJob, ogDog });
+const emitDePair = (url, html, priority, enUrl) => { DE.pages.push({ url, html, priority }); if (enUrl) DE.pairs[enUrl] = url; };
+require("./site/wild")({ emit, emitDe: emitDePair, ogJob, ogDog });
+// individual poster landing pages (/posters/<slug>/ and /de/poster/<slug>/)
+require("./site/posters")({ emit, emitDe: emitDePair });
 const allPages = [...pages, ...DE.pages];
 
 // Last-modified dates: tools/site/lastmod.json keeps a hash of every page's HTML (with today's date taken

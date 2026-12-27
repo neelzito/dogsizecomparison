@@ -85,6 +85,47 @@
     });
   }
 
+  // ---------- static scene side/front view toggle ----------
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".scene-toggle button[data-set-view]");
+    if (btn) {
+      const fig = btn.closest(".scene");
+      const view = btn.dataset.setView;
+      if (!fig) return;
+      fig.querySelectorAll(".scene-toggle button[data-set-view]").forEach((b) => {
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
+      fig.querySelectorAll("svg.sc-svg[data-view]").forEach((svg) => {
+        const show = svg.dataset.view === view;
+        svg.hidden = !show;
+        if (show) {
+          svg.querySelectorAll("image[data-href]").forEach((im) => {
+            im.setAttribute("href", im.dataset.href);
+            im.removeAttribute("data-href");
+          });
+        }
+      });
+      return;
+    }
+    const copyBtn = e.target.closest(".copy-embed");
+    if (copyBtn) {
+      const box = copyBtn.closest(".embed-box");
+      const ta = box && box.querySelector(".embed-code");
+      if (!ta) return;
+      const orig = copyBtn.dataset.orig || copyBtn.textContent;
+      copyBtn.dataset.orig = orig;
+      const done = () => {
+        copyBtn.textContent = copyBtn.dataset.copied || "Copied!";
+        setTimeout(() => { copyBtn.textContent = orig; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(ta.value).then(done, () => { ta.select(); document.execCommand("copy"); done(); });
+      } else {
+        ta.select(); document.execCommand("copy"); done();
+      }
+    }
+  });
+
   // ---------- topbar quick-jump breed search ----------
   const input = document.getElementById("nav-search");
   const list = document.getElementById("nav-results");

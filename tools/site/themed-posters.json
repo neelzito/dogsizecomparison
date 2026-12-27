@@ -7,7 +7,13 @@
    "title": "Poodle sizes: Toy, Miniature, Medium, Standard",
    "desc": "Toy, Miniature, Medium and Standard Poodle at one scale, side and front, with FCI heights and typical weights.",
    "section": "lookalikes",
-   "n": 4
+   "n": 4,
+   "ids": [
+    "toy-poodle",
+    "miniature-poodle",
+    "medium-poodle",
+    "standard-poodle"
+   ]
   },
   "de": {
    "file": "pudelgroessen-massstabsgetreu",
@@ -16,7 +22,13 @@
    "title": "Pudelgrößen: Toy, Zwerg, Klein und Groß",
    "desc": "Toy-, Zwerg-, Klein- und Großpudel im selben Maßstab, von der Seite und von vorn, mit FCI-Höhen und typischen Gewichten.",
    "section": "lookalikes",
-   "n": 4
+   "n": 4,
+   "ids": [
+    "toy-poodle",
+    "miniature-poodle",
+    "medium-poodle",
+    "standard-poodle"
+   ]
   }
  },
  "white-breeds": {
@@ -27,7 +39,14 @@
    "title": "Five white breeds: can you tell them apart?",
    "desc": "Five white spitz and shepherd breeds side by side — profile and front view at one shared scale, with quick visual cues to tell them apart.",
    "section": "lookalikes",
-   "n": 5
+   "n": 5,
+   "ids": [
+    "volpino-italiano",
+    "japanese-spitz",
+    "american-eskimo-dog",
+    "samoyed",
+    "white-swiss-shepherd-dog"
+   ]
   },
   "de": {
    "file": "fuenf-weisse-hunderassen-im-vergleich",
@@ -36,7 +55,14 @@
    "title": "Fünf weiße Rassen: Kannst du sie unterscheiden?",
    "desc": "Fünf weiße Spitze und Schäferhunde im direkten Vergleich: Seiten- und Frontansicht maßstabsgetreu nebeneinander, mit den wichtigsten Erkennungsmerkmalen.",
    "section": "lookalikes",
-   "n": 5
+   "n": 5,
+   "ids": [
+    "volpino-italiano",
+    "japanese-spitz",
+    "american-eskimo-dog",
+    "samoyed",
+    "white-swiss-shepherd-dog"
+   ]
   }
  },
  "small-white-dogs": {
@@ -47,7 +73,14 @@
    "title": "Five small white dogs: can you tell them apart?",
    "desc": "Five look-alike small white breeds shown from the side and the front at one shared scale, with key coat, ear and proportion differences.",
    "section": "lookalikes",
-   "n": 5
+   "n": 5,
+   "ids": [
+    "maltese",
+    "bichon-frise",
+    "coton-de-tulear",
+    "bolognese",
+    "west-highland-white-terrier"
+   ]
   },
   "de": {
    "file": "kleine-weisse-hunde-im-vergleich",
@@ -56,7 +89,14 @@
    "title": "Fünf kleine weiße Hunde: Kannst du sie unterscheiden?",
    "desc": "Fünf oft verwechselte kleine weiße Hunderassen in Seiten- und Frontansicht maßstabsgetreu nebeneinander, mit den wichtigsten Unterschieden bei Fell, Ohren und Körperbau.",
    "section": "lookalikes",
-   "n": 5
+   "n": 5,
+   "ids": [
+    "maltese",
+    "bichon-frise",
+    "coton-de-tulear",
+    "bolognese",
+    "west-highland-white-terrier"
+   ]
   }
  },
  "wolf-lookalikes": {
@@ -67,7 +107,16 @@
    "title": "Wolf look-alikes vs. real wolves",
    "desc": "How closely do Huskies, Malamutes and wolfdogs really match wild wolves? Seven canids side by side, in profile and from the front, drawn to scale.",
    "section": "lookalikes",
-   "n": 7
+   "n": 7,
+   "ids": [
+    "siberian-husky",
+    "alaskan-malamute",
+    "czechoslovakian-wolfdog",
+    "saarloos-wolfdog",
+    "eurasian-wolf",
+    "northwestern-wolf",
+    "dire-wolf"
+   ]
   },
   "de": {
    "file": "wolfsaehnliche-hunde-vs-woelfe",
@@ -76,7 +125,16 @@
    "title": "Wolfsähnliche Hunde vs. echte Wölfe",
    "desc": "Wie nah kommen Husky, Malamute und Wolfhunde echten Wölfen? Sieben Hundeartige in Seiten- und Frontansicht maßstabsgetreu nebeneinander.",
    "section": "lookalikes",
-   "n": 7
+   "n": 7,
+   "ids": [
+    "siberian-husky",
+    "alaskan-malamute",
+    "czechoslovakian-wolfdog",
+    "saarloos-wolfdog",
+    "eurasian-wolf",
+    "northwestern-wolf",
+    "dire-wolf"
+   ]
   }
  },
  "ten-dogs-front": {
@@ -87,7 +145,19 @@
    "title": "From the Chihuahua to the Irish Wolfhound, seen from the front",
    "desc": "Ten iconic breeds from the Chihuahua to the Irish Wolfhound lined up head-on at one shared scale — showing chest width, stance and height side by side.",
    "section": "front",
-   "n": 10
+   "n": 10,
+   "ids": [
+    "chihuahua",
+    "yorkshire-terrier",
+    "pembroke-welsh-corgi",
+    "french-bulldog",
+    "beagle",
+    "bulldog-english",
+    "border-collie",
+    "rottweiler",
+    "great-dane",
+    "irish-wolfhound"
+   ]
   },
   "de": {
    "file": "zehn-hunde-von-vorn",
@@ -96,7 +166,19 @@
    "title": "Vom Chihuahua bis zum Irischen Wolfshund, von vorn gesehen",
    "desc": "Zehn bekannte Rassen vom Chihuahua bis zum Irischen Wolfshund maßstabsgetreu von vorn nebeneinander — Brustbreite, Stand und Schulterhöhe auf einen Blick.",
    "section": "front",
-   "n": 10
+   "n": 10,
+   "ids": [
+    "chihuahua",
+    "yorkshire-terrier",
+    "pembroke-welsh-corgi",
+    "french-bulldog",
+    "beagle",
+    "bulldog-english",
+    "border-collie",
+    "rottweiler",
+    "great-dane",
+    "irish-wolfhound"
+   ]
   }
  },
  "mastiffs": {
@@ -107,7 +189,19 @@
    "title": "Working mastiffs, drawn to scale",
    "desc": "Ten mastiff breeds from around the world — from the Spanish and English Mastiff to the Boerboel and Dogue de Bordeaux — seen head-on and drawn to scale.",
    "section": "front",
-   "n": 10
+   "n": 10,
+   "ids": [
+    "mastiff-english",
+    "spanish-mastiff",
+    "pyrenean-mastiff",
+    "neapolitan-mastiff",
+    "tibetan-mastiff",
+    "tosa",
+    "cane-corso",
+    "bullmastiff",
+    "dogue-de-bordeaux",
+    "boerboel"
+   ]
   },
   "de": {
    "file": "mastiffs-der-welt-massstabsgetreu",
@@ -116,7 +210,19 @@
    "title": "Mastiffs der Welt, maßstabsgetreu",
    "desc": "Zehn Mastiff-Rassen aus aller Welt — vom Spanischen und Englischen Mastiff bis zum Boerboel und zur Bordeauxdogge — maßstabsgetreu von vorn gesehen.",
    "section": "front",
-   "n": 10
+   "n": 10,
+   "ids": [
+    "mastiff-english",
+    "spanish-mastiff",
+    "pyrenean-mastiff",
+    "neapolitan-mastiff",
+    "tibetan-mastiff",
+    "tosa",
+    "cane-corso",
+    "bullmastiff",
+    "dogue-de-bordeaux",
+    "boerboel"
+   ]
   }
  },
  "guard-dogs": {
@@ -127,7 +233,23 @@
    "title": "Guard and protection breeds, seen from the front",
    "desc": "Fourteen guard and protection breeds — from the German Pinscher and Boxer to the Rottweiler, Cane Corso and Kangal — shown from the front at one shared scale.",
    "section": "front",
-   "n": 14
+   "n": 14,
+   "ids": [
+    "german-pinscher",
+    "boxer",
+    "belgian-malinois",
+    "german-shepherd-dog",
+    "rottweiler",
+    "akita-inu-japanese",
+    "boerboel",
+    "dogue-de-bordeaux",
+    "dogo-argentino",
+    "bullmastiff",
+    "cane-corso",
+    "doberman-pinscher",
+    "caucasian-shepherd-dog",
+    "kangal-shepherd-dog"
+   ]
   },
   "de": {
    "file": "wach-und-schutzhunde-von-vorn",
@@ -136,7 +258,23 @@
    "title": "Wach- und Schutzhunde, von vorn gesehen",
    "desc": "Vierzehn Wach- und Schutzhunderassen — vom Deutschen Pinscher und Boxer bis zu Rottweiler, Cane Corso und Kangal — maßstabsgetreu von vorn nebeneinander.",
    "section": "front",
-   "n": 14
+   "n": 14,
+   "ids": [
+    "german-pinscher",
+    "boxer",
+    "belgian-malinois",
+    "german-shepherd-dog",
+    "rottweiler",
+    "akita-inu-japanese",
+    "boerboel",
+    "dogue-de-bordeaux",
+    "dogo-argentino",
+    "bullmastiff",
+    "cane-corso",
+    "doberman-pinscher",
+    "caucasian-shepherd-dog",
+    "kangal-shepherd-dog"
+   ]
   }
  },
  "livestock-guardians": {
@@ -147,7 +285,19 @@
    "title": "Livestock guardian dogs, drawn to scale",
    "desc": "Ten traditional livestock guardian breeds — from the Estrela and Great Pyrenees to the Komondor, Kangal and Spanish Mastiff — drawn head-on to scale.",
    "section": "front",
-   "n": 10
+   "n": 10,
+   "ids": [
+    "caucasian-shepherd-dog",
+    "estrela-mountain-dog",
+    "anatolian-shepherd-dog",
+    "central-asian-shepherd-dog",
+    "great-pyrenees",
+    "kuvasz",
+    "komondor",
+    "kangal-shepherd-dog",
+    "pyrenean-mastiff",
+    "spanish-mastiff"
+   ]
   },
   "de": {
    "file": "herdenschutzhunde-massstabsgetreu",
@@ -156,7 +306,19 @@
    "title": "Herdenschutzhunde, maßstabsgetreu",
    "desc": "Zehn klassische Herdenschutzhunderassen — vom Estrela-Berghund und Pyrenäenberghund bis zu Komondor, Kangal und Spanischem Mastiff — maßstabsgetreu von vorn.",
    "section": "front",
-   "n": 10
+   "n": 10,
+   "ids": [
+    "caucasian-shepherd-dog",
+    "estrela-mountain-dog",
+    "anatolian-shepherd-dog",
+    "central-asian-shepherd-dog",
+    "great-pyrenees",
+    "kuvasz",
+    "komondor",
+    "kangal-shepherd-dog",
+    "pyrenean-mastiff",
+    "spanish-mastiff"
+   ]
   }
  },
  "wild-canids": {
@@ -167,7 +329,24 @@
    "title": "Wolves and wild canids, drawn to scale",
    "desc": "All 15 wolves and wild canids in our database, from the African Golden Wolf and Dhole to the Northwestern Wolf, Maned Wolf and extinct Dire Wolf, drawn to scale.",
    "section": "themes",
-   "n": 15
+   "n": 15,
+   "ids": [
+    "arabian-wolf",
+    "indian-wolf",
+    "iberian-wolf",
+    "arctic-wolf",
+    "mexican-wolf",
+    "eurasian-wolf",
+    "dire-wolf",
+    "northwestern-wolf",
+    "african-golden-wolf",
+    "dhole",
+    "dingo",
+    "ethiopian-wolf",
+    "coyote",
+    "red-wolf",
+    "maned-wolf"
+   ]
   },
   "de": {
    "file": "woelfe-und-wildhunde-massstabsgetreu",
@@ -176,7 +355,24 @@
    "title": "Wölfe und Wildhunde, maßstabsgetreu",
    "desc": "Alle 15 Wölfe und Wildhunde unserer Datenbank, vom Afrikanischen Goldwolf und Rothund bis zu Mackenzie-Wolf, Mähnenwolf und dem ausgestorbenen Schreckenswolf.",
    "section": "themes",
-   "n": 15
+   "n": 15,
+   "ids": [
+    "arabian-wolf",
+    "indian-wolf",
+    "iberian-wolf",
+    "arctic-wolf",
+    "mexican-wolf",
+    "eurasian-wolf",
+    "dire-wolf",
+    "northwestern-wolf",
+    "african-golden-wolf",
+    "dhole",
+    "dingo",
+    "ethiopian-wolf",
+    "coyote",
+    "red-wolf",
+    "maned-wolf"
+   ]
   }
  },
  "northern-jobs": {
@@ -187,7 +383,15 @@
    "title": "Six northern dogs, six different jobs",
    "desc": "Six Nordic working breeds drawn to scale alongside their traditional jobs: puffin hunting, bird pointing, reindeer herding, moose tracking, fast sled teams and heavy freight.",
    "section": "themes",
-   "n": 6
+   "n": 6,
+   "ids": [
+    "norwegian-lundehund",
+    "finnish-spitz",
+    "finnish-lapphund",
+    "norwegian-elkhound",
+    "siberian-husky",
+    "alaskan-malamute"
+   ]
   },
   "de": {
    "file": "sechs-nordische-hunde-sechs-aufgaben",
@@ -196,7 +400,15 @@
    "title": "Sechs nordische Hunde, sechs Aufgaben",
    "desc": "Sechs nordische Arbeitsrassen maßstabsgetreu mit ihren ursprünglichen Aufgaben: Papageitaucherjagd, Vogeljagd, Rentierhüten, Elchjagd, schnelle Schlitten und schwere Lasten.",
    "section": "themes",
-   "n": 6
+   "n": 6,
+   "ids": [
+    "norwegian-lundehund",
+    "finnish-spitz",
+    "finnish-lapphund",
+    "norwegian-elkhound",
+    "siberian-husky",
+    "alaskan-malamute"
+   ]
   }
  },
  "japanese-breeds": {
@@ -207,7 +419,16 @@
    "title": "Japanese dog breeds, drawn to scale",
    "desc": "Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.",
    "section": "themes",
-   "n": 7
+   "n": 7,
+   "ids": [
+    "japanese-chin",
+    "japanese-spitz",
+    "shiba-inu",
+    "kai-ken",
+    "shikoku",
+    "akita-inu-japanese",
+    "tosa"
+   ]
   },
   "de": {
    "file": "japanische-hunderassen-massstabsgetreu",
@@ -216,7 +437,16 @@
    "title": "Japanische Hunderassen, maßstabsgetreu",
    "desc": "Sieben japanische Hunderassen maßstabsgetreu von klein nach groß, mit ihren ursprünglichen Aufgaben vom Palasthund bis zum Gebirgsjäger.",
    "section": "themes",
-   "n": 7
+   "n": 7,
+   "ids": [
+    "japanese-chin",
+    "japanese-spitz",
+    "shiba-inu",
+    "kai-ken",
+    "shikoku",
+    "akita-inu-japanese",
+    "tosa"
+   ]
   }
  }
 }

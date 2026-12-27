@@ -78,7 +78,7 @@ module.exports = function buildDe(ctx) {
     return `Foto: <a href="${esc(p.source)}" rel="noopener" target="_blank">${esc(p.artist)}</a>, ${lic}, über Wikimedia Commons`;
   };
   const photoFigure = (b) => !b.photo ? "" : `<figure class="breed-photo">
-    <img src="${b.photo.src}" width="${b.photo.width}" height="${b.photo.height}" alt="${esc(`${n(b)} (Foto)`)}" loading="eager" decoding="async">
+    <img src="${b.photo.src}" width="${b.photo.width}" height="${b.photo.height}" alt="${esc(`${n(b)} — ${sizeAdj(b)} Hunderasse (Foto)`)}" loading="eager" decoding="async">
     <figcaption>${photoCredit(b.photo)}</figcaption>
   </figure>`;
   const photoLd = (b) => b.photo && {
@@ -88,7 +88,7 @@ module.exports = function buildDe(ctx) {
   };
   function comparePhotos(A, B) {
     if (!A.photo || !B.photo) return "";
-    const fig = (x) => `<figure><a href="${breedUrl(x)}"><img src="${x.photo.src}" width="${x.photo.width}" height="${x.photo.height}" alt="${esc(`${n(x)} (Foto)`)}" decoding="async"></a><span class="cmp-name"><a href="${breedUrl(x)}">${esc(n(x))}</a></span><figcaption>${photoCredit(x.photo)}</figcaption></figure>`;
+    const fig = (x) => `<figure><a href="${breedUrl(x)}"><img src="${x.photo.src}" width="${x.photo.width}" height="${x.photo.height}" alt="${esc(`${n(x)} — ${sizeAdj(x)} Hunderasse (Foto)`)}" decoding="async"></a><span class="cmp-name"><a href="${breedUrl(x)}">${esc(n(x))}</a></span><figcaption>${photoCredit(x.photo)}</figcaption></figure>`;
     return `<div class="cmp-photos">${fig(A)}${fig(B)}</div>`;
   }
 
@@ -247,22 +247,24 @@ module.exports = function buildDe(ctx) {
   <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">${esc(n(b))} mit anderen Rassen vergleichen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
+<nav class="page-toc" aria-label="Auf dieser Seite"><a href="#groesse">Größe</a><a href="#mensch">vs. Mensch</a>${sp ? `<a href="#tempo">Tempo</a>` : ""}${b.sameSexes ? "" : `<a href="#ruede-huendin">Rüde vs. Hündin</a>`}<a href="#wachstum">Wachstumstabelle</a>${handWritten ? `<a href="#steckbrief">Steckbrief</a>` : ""}<a href="#aehnlich">Ähnliche Rassen</a><a href="#faq">FAQ</a></nav>
 <div class="cols">
 <article class="prose">
   ${photoFigure(b)}
-  <h2>Wie groß wird ${esc(name.ein(b))}?</h2>
+  <h2 id="groesse">Wie groß wird ${esc(name.ein(b))}?</h2>
   <p>${esc(breedIntro(b))}</p>
   ${bPairs.length ? `<p class="inline-links">Direkter Vergleich: ${bPairs.slice(0, 4).map((p) => `<a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a>`).join(" · ")}</p>` : ""}
-  <h2>${esc(n(b))} im Größenvergleich mit dem Menschen</h2>
+  <h2 id="mensch">${esc(n(b))} im Größenvergleich mit dem Menschen</h2>
   <p>${esc(humanText(b))}</p>
   <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${b.size === "Large" || b.size === "Giant" ? `\n  <p class="inline-links">Siehe auch: <a href="/de/ratgeber/langlebigste-grosse-hunderassen/">Langlebigste große Hunderassen</a></p>` : c !== "no" ? `\n  <p class="inline-links">Flugreisen: <a href="/de/ratgeber/mit-hund-in-der-flugzeugkabine/">Mit Hund in der Flugzeugkabine</a></p>` : ""}${sp ? `\n  ${sp.section}` : ""}
-  ${b.sameSexes ? "" : `<h2>${esc(n(b))}: Rüde und Hündin im Vergleich</h2><p>${esc(sexText(b))}</p>${sexTable}`}
-  <h2>${esc(n(b))}-Welpe: Gewichtstabelle nach Alter</h2>
+  ${b.sameSexes ? "" : `<h2 id="ruede-huendin">${esc(n(b))}: Rüde und Hündin im Vergleich</h2><p>${esc(sexText(b))}</p>${sexTable}`}
+  <h2 id="wachstum">${esc(n(b))}-Welpe: Gewichtstabelle nach Alter</h2>
   <p>So viel wiegt ${name.ein(b)} typischerweise im Wachstum. ${b.size === "Large" || b.size === "Giant" ? `Wie die meisten ${SIZE_DE[b.size].dat} legt ${pron(b)} noch bis etwa ${b.size === "Giant" ? "zwei Jahre" : "18 Monate"} zu.` : `Wie die meisten ${SIZE_DE[b.size].dat} hat ${pron(b)} mit etwa ${b.size === "Medium" ? "einem Jahr" : "9 bis 12 Monaten"} fast das Endgewicht erreicht.`}</p>
   ${growthTable(b)}
   <p class="muted small">Geschätzt aus typischen Wachstumskurven der Größenklasse und dem Gewicht laut Rassestandard; einzelne Welpen weichen ab. Mit dem <a href="/de/rechner/welpengewicht/#breed=${b.id}">Welpengewicht-Rechner</a> bekommst du eine Schätzung für deinen Welpen.</p>
   ${srcLine ? `<p class="src-note">${esc(srcLine)}</p>` : ""}
-  ${handWritten ? `<h2>Über ${esc(name.den(b))}</h2>${handWritten}` : ""}
+  ${handWritten ? `<h2 id="steckbrief">Über ${esc(name.den(b))}</h2>${handWritten}` : ""}
+  ${L.shareChartCard(og, `${n(b)} Größenvergleich maßstabsgetreu neben ${name.dem(ref)}`, "de")}
 </article>
 <aside class="side">
   ${traitsCard(b)}
@@ -272,12 +274,12 @@ ${L.discover(url, true, b.id, cu)}
   <div class="card"><h2>Weitere ${esc(groupName(b.group))}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${breedUrl(x)}">${esc(n(x))}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">Alle ${esc(groupName(b.group))} →</a></p></div>
 </aside>
 </div>
-<section>
+<section id="aehnlich">
   <h2 class="sec-h">Rassen ähnlicher Größe</h2>
   ${breedGrid(similar)}
   <p><a href="${toolLink([[b.id, "m"], ...similar.map((x) => [x.id, "m"])])}">Alle ${similar.length + 1} nebeneinander im Vergleichstool ansehen →</a></p>
 </section>
-${fq.html}
+<div id="faq">${fq.html}</div>
 <aside class="disclaimer" role="note">Die Größen sind Bereiche aus dem Rassestandard für erwachsene Hunde; einzelne Hunde, Arbeitslinien und Hunde aus anderen Ländern können größer oder kleiner sein. Hinweise zu Flügen sind nur eine allgemeine Orientierung. Frag bei deiner Airline und deiner Tierarztpraxis nach. <a href="/de/ueber-die-daten/#haftungsausschluss">Haftungsausschluss</a>.</aside>`;
     emit(url, page({
       url, current: "/de/rassen/",
@@ -374,6 +376,7 @@ ${fq.html}
   ${table}
   <h2>Eigenschaften &amp; Alltag</h2>
   ${traitsTable}
+  ${L.shareChartCard(og, `${n(A)} vs. ${n(B)} im Größenvergleich, maßstabsgetreu`, "de")}
 </article>
 <aside class="side">
   <div class="card"><h2>Rasseporträts</h2>${breedCard(A)}${breedCard(B)}</div>

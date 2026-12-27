@@ -127,7 +127,8 @@ def build(key, lang, width):
     rows = [(None, breeds[i:i + per]) for i in range(0, len(breeds), per)]
     render(rows, T, lang, width, None)
     w, h = Image.open(os.path.join(ROOT, "img", "posters", T["file"] + ".jpg")).size
-    return {"file": T["file"], "w": w, "h": h, "title": T["title"], "n": len(breeds), "sub": T["sub"]}
+    return {"file": T["file"], "w": w, "h": h, "title": T["title"], "n": len(breeds), "sub": T["sub"],
+            "ids": [b["id"] for b in breeds]}
     print("  smallest:", breeds[0]["name"], "| largest:", breeds[-1]["name"])
 
 

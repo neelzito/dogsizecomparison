@@ -14,8 +14,10 @@ global.window = global.window || {};
 require(path.join(ROOT, "js/breeds.js"));
 require(path.join(ROOT, "js/wild.js"));
 require(path.join(ROOT, "js/dog-images.js"));
+require(path.join(ROOT, "js/dog-images-front.js"));
 require(path.join(ROOT, "js/dog-renderer.js"));
 const IMAGES = window.DOG_IMAGES || {};
+const IMAGES_FRONT = window.DOG_IMAGES_FRONT || {};
 const PHOTOS_FILE = path.join(ROOT, "content/photos.json");
 const TRAITS = JSON.parse(fs.readFileSync(path.join(ROOT, "content/traits.json"), "utf8"));
 const TRAIT_KEYS = ["energy", "shed", "groom", "kids", "novice", "apt"];
@@ -152,6 +154,13 @@ const shapeOf = (b) => {
   const h = 1 / wy, w = aspect * h;
   return { img: b.img, minX: 0, maxX: w, maxY: h, withersX: wx * w };
 };
+const shapeFrontOf = (b) => {
+  const im = IMAGES_FRONT[b.id];
+  if (!im) return shapeOf(b);
+  const [aspect, wy, wx] = im;
+  const h = 1 / wy, w = aspect * h;
+  return { img: `/img/dogs/front/web/${b.id}.webp?v=1`, front: true, minX: 0, maxX: w, maxY: h, withersX: wx * w };
+};
 /** Rough body measurements in withers units from the silhouette parameters. */
 function bodyUnits(b) {
   const p = Object.assign({}, { bodyL: 1.15, neckL: 0.32, neckA: 55, headR: 0.17, muzzleL: 0.2 }, DogRenderer.TYPES[b.type] || {}, b.ov || {});
@@ -183,16 +192,17 @@ function niceStep(rangeUnits, target) {
  * Draw dogs (and optionally a person) standing on one ground line, to scale.
  * dogs: [{ b, hCm, label, sub, color, dashed }]
  */
-function scene(dogs, { human = 175, width = 760, height = 380, title = "", lang = "en", nameOf = (b) => b.name } = {}) {
+function renderSceneSvg(dogs, { human = 175, width = 760, height = 380, title = "", lang = "en", nameOf = (b) => b.name, view = "side" } = {}) {
   const de = lang === "de", num = (v) => (de ? String(v).replace(".", ",") : String(v));
+  const isFront = view === "front";
   const objs = [];
   if (human) objs.push({ kind: "human", shape: DogRenderer.human(), hCm: human });
-  for (const d of dogs) objs.push({ kind: "dog", ...d, shape: shapeOf(d.b) });
+  for (const d of dogs) objs.push({ kind: "dog", ...d, shape: isFront ? shapeFrontOf(d.b) : shapeOf(d.b) });
   const maxTop = Math.max(...objs.map((o) => o.shape.maxY * o.hCm), 30);
   const maxH = Math.max(...objs.map((o) => o.hCm));
-  const gap = Math.max(10, maxH * 0.22);
+  const gap = Math.max(isFront ? 14 : 10, maxH * (isFront ? 0.28 : 0.22));
   let wCm = 0;
-  objs.forEach((o, i) => { o.wCm = (o.shape.maxX - o.shape.minX) * o.hCm; o.gap = i ? (o.b && objs[i - 1].b === o.b ? gap * 0.4 : gap) : 0; wCm += o.wCm + o.gap; });
+  objs.forEach((o, i) => { o.wCm = (o.shape.maxX - o.shape.minX) * o.hCm; o.gap = i ? (o.b && objs[i - 1].b === o.b ? gap * 0.45 : gap) : 0; wCm += o.wCm + o.gap; });
   const padL = 44, padR = 44, padT = 26, padB = 50;
   const k = Math.min((width - padL - padR) / wCm, (height - padT - padB) / (maxTop * 1.05));
   const groundY = Math.min(height, Math.ceil(maxTop * 1.05 * k + padT + padB)) - padB;
@@ -223,8 +233,16 @@ function scene(dogs, { human = 175, width = 760, height = 380, title = "", lang 
       slots.push({ x: cx, w: 96, row: 0 });
     } else {
       const iw = o.shape.maxX * s, ih = o.shape.maxY * s;
-      if (o.shape.img) body += `<image href="${o.shape.img}" x="${round(ox, 2)}" y="${round(groundY - ih, 2)}" width="${round(iw, 2)}" height="${round(ih, 2)}" preserveAspectRatio="none"><title>${esc(nameOf(o.b))}</title></image>`;
-      else body += `<g style="color:${o.color}" transform="translate(${round(ox, 2)} ${groundY}) scale(${round(s, 3)} ${round(-s, 3)})">${o.shape.markup}</g>`;
+      if (isFront) {
+        const shY = round(groundY - o.hCm * k, 1);
+        body += `<line x1="${round(ox - 5, 1)}" x2="${round(ox + iw + 5, 1)}" y1="${shY}" y2="${shY}" stroke="${o.color}" stroke-width="2.5" stroke-linecap="round"${o.dashed ? ' stroke-dasharray="5 3"' : ""}/>`;
+      }
+      if (o.shape.img) {
+        const hrefAttr = isFront ? `data-href="${o.shape.img}"` : `href="${o.shape.img}"`;
+        body += `<image ${hrefAttr} x="${round(ox, 2)}" y="${round(groundY - ih, 2)}" width="${round(iw, 2)}" height="${round(ih, 2)}" preserveAspectRatio="none"><title>${esc(nameOf(o.b))}</title></image>`;
+      } else {
+        body += `<g style="color:${o.color}" transform="translate(${round(ox, 2)} ${groundY}) scale(${round(s, 3)} ${round(-s, 3)})">${o.shape.markup}</g>`;
+      }
       body += `<line class="sc-key" x1="${round(ox + iw * 0.12, 1)}" x2="${round(ox + iw * 0.88, 1)}" y1="${groundY + 3}" y2="${groundY + 3}" stroke="${o.color}"${o.dashed ? ' stroke-dasharray="6 4"' : ""}/>`;
       const label = o.label || nameOf(o.b);
       const estW = Math.max(label.length * 7 + 12, 76);
@@ -240,7 +258,22 @@ function scene(dogs, { human = 175, width = 760, height = 380, title = "", lang 
   }
   const rows = Math.max(1, ...slots.map((s) => s.row + 1));
   const total = groundY + 16 + rows * 30;
-  return `<figure class="scene"><svg viewBox="0 0 ${width} ${total}" role="img" aria-label="${esc(title || (de ? "Hunde maßstabsgetreu" : "Dogs drawn to scale"))}">${grid}<line class="sc-ground" x1="${padL - 4}" x2="${width - padR + 4}" y1="${groundY}" y2="${groundY}"/>${body}${labels}</svg></figure>`;
+  return `<svg class="sc-svg" data-view="${view}"${isFront ? " hidden" : ""} viewBox="0 0 ${width} ${total}" role="img" aria-label="${esc(title || (de ? "Hunde maßstabsgetreu" : "Dogs drawn to scale"))}">${grid}<line class="sc-ground" x1="${padL - 4}" x2="${width - padR + 4}" y1="${groundY}" y2="${groundY}"/>${body}${labels}</svg>`;
+}
+function scene(dogs, opts = {}) {
+  const de = opts.lang === "de";
+  const hasFront = opts.toggle !== false && dogs.length > 0 && dogs.every((d) => d.b && IMAGES_FRONT[d.b.id]);
+  const sideSvg = renderSceneSvg(dogs, { ...opts, view: "side" });
+  if (!hasFront) return `<figure class="scene">${sideSvg}</figure>`;
+  const frontSvg = renderSceneSvg(dogs, { ...opts, view: "front" });
+  return `<figure class="scene"><div class="scene-bar"><div class="scene-toggle" role="group" aria-label="${de ? "Ansicht wechseln" : "Switch view"}"><button type="button" data-set-view="side" aria-pressed="true">${de ? "Seitenansicht" : "Side view"}</button><button type="button" data-set-view="front" aria-pressed="false">${de ? "Frontansicht" : "Front view"}</button></div></div>${sideSvg}${frontSvg}</figure>`;
+}
+
+/** Crawlable shareable size-chart card (exposes the pre-rendered OG PNG as a real <img> for Google Image Search). */
+function shareChartCard(og, alt, lang = "en") {
+  if (!og) return "";
+  const de = lang === "de";
+  return `<figure class="card share-chart"><img src="${og}" alt="${esc(alt)}" width="1200" height="630" loading="lazy" decoding="async"><figcaption><span>${esc(alt)}</span><a class="btn-ghost" href="${og}" download>${de ? "Grafik speichern (PNG)" : "Save chart (PNG)"}</a></figcaption></figure>`;
 }
 
 // ---------- Markdown (just enough for our content files) ----------
@@ -425,13 +458,14 @@ function crumbs(items) {
   const ld = { "@type": "BreadcrumbList", itemListElement: items.map(([u, t], i) => ({ "@type": "ListItem", position: i + 1, name: t, item: SITE + u })) };
   return { html, ld };
 }
-function page({ url, title, description, body, ld = [], current = "", ogImage = "/img/og-image.png", ogAlt = "", scripts = [], noindex = false, lang = "en", topbarHtml, footerHtml, defaultOgAlt = "Illustrated dog breeds from Chihuahua to Irish Wolfhound standing side by side to scale", siteName = SITE_NAME }) {
-  const chartLd = ogImage && ogImage !== "/img/og-image.png" && ogImage !== "/img/og-image-de.png"
+function page({ url, title, description, body, ld = [], current = "", ogImage = "/img/og-image.png", ogAlt = "", ogW = 1200, ogH = 630, scripts = [], noindex = false, lang = "en", topbarHtml, footerHtml, defaultOgAlt = "Illustrated dog breeds from Chihuahua to Irish Wolfhound standing side by side to scale", siteName = SITE_NAME }) {
+  const hasOgLd = ld.some((item) => item && item["@type"] === "ImageObject" && item.contentUrl === SITE + ogImage);
+  const chartLd = ogImage && ogImage !== "/img/og-image.png" && ogImage !== "/img/og-image-de.png" && !hasOgLd
     ? {
         "@type": "ImageObject",
         contentUrl: SITE + ogImage,
-        width: 1200,
-        height: 630,
+        width: ogW,
+        height: ogH,
         name: ogAlt || title,
         license: `${SITE}/about/#copyright`,
         acquireLicensePage: `${SITE}/about/#copyright`,
@@ -464,8 +498,8 @@ function page({ url, title, description, body, ld = [], current = "", ogImage = 
   <meta property="og:title" content="${esc(title)}" />
   <meta property="og:description" content="${esc(clipDesc(description))}" />
   <meta property="og:image" content="${SITE}${ogImage}" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image:width" content="${ogW}" />
+  <meta property="og:image:height" content="${ogH}" />
   <meta property="og:image:alt" content="${esc(ogImage === "/img/og-image.png" || !ogAlt ? defaultOgAlt : ogAlt)}" />
   <meta name="twitter:card" content="summary_large_image" />
   ${graph["@graph"].length ? `<script type="application/ld+json">${JSON.stringify(graph).replace(/</g, "\\u003c")}</script>` : ""}
@@ -605,7 +639,7 @@ const GROUP_KEYS = Object.keys(GROUP_POSTERS);
 for (const [k, g] of Object.entries(GROUP_POSTERS)) {
   const card = (lang) => {
     const v = g[lang], de = lang === "de", sub = v.sub.replace(/ (Every dog is drawn at the same scale|Alle Hunde im selben Maßstab)\.$/, ""), plain = v.title.replace(/, (drawn to scale|maßstabsgetreu)$/, "");
-    return { file: v.file, w: v.w, h: v.h, [lang]: {
+    return { file: v.file, w: v.w, h: v.h, ids: v.ids || [], [lang]: {
       title: v.title,
       alt: de ? `Poster: ${v.n} Rassen der Gruppe ${plain}, maßstabsgetreu von klein nach groß` : `Poster of ${v.n} ${plain.toLowerCase()} drawn to scale from smallest to largest`,
       desc: de ? `${v.n} Rassen. ${sub} Unter jedem Hund stehen die Größen für Rüden und Hündinnen.` : `${v.n} breeds. ${sub} Heights for males and females under every dog.` } };
@@ -621,7 +655,7 @@ for (const [k, g] of Object.entries(THEMED_POSTERS)) {
   if (THEMED_SECTIONS[sec]) THEMED_SECTIONS[sec].push(k);
   const card = (lang) => {
     const v = g[lang], de = lang === "de";
-    return { file: v.file, w: v.w, h: v.h, [lang]: {
+    return { file: v.file, w: v.w, h: v.h, ids: v.ids || [], [lang]: {
       title: v.title,
       alt: de ? `Poster: ${v.title}` : `Poster: ${v.title}`,
       desc: v.desc } };
@@ -629,16 +663,17 @@ for (const [k, g] of Object.entries(THEMED_POSTERS)) {
   POSTERS["t_" + k + "En"] = card("en");
   POSTERS["t_" + k + "De"] = card("de");
 }
-/** One card per poster: preview linking to the full-size JPG, title, description and a download button. */
+/** One card per poster: preview & title link to its landing page, with a direct download button. */
 function posterCards(keys, lang = "en") {
   const de = lang === "de";
   return `<div class="poster-grid">${keys.map((k) => {
     const p = POSTERS[k], t = p[lang], src = `/img/posters/${p.file}.jpg`;
+    const href = k === "podencosDe" ? `/de/poster/${p.file}/` : (de ? `/de/poster/${p.file}/` : `/posters/${p.file}/`);
     const mb = fs.statSync(path.join(ROOT, src)).size / 1048576;
     const size = `JPG, ${de ? mb.toFixed(1).replace(".", ",") : mb.toFixed(1)} MB, ${p.w} × ${p.h} px`;
     const pw = 1400, ph = Math.round(pw * p.h / p.w); // previews fit 1400 × 2100
-    return `<figure class="card poster-card"><a href="${src}"><img src="/img/posters/${p.file}-preview.webp" alt="${esc(t.alt)}" width="${pw}" height="${ph}" loading="lazy" decoding="async"></a>
-<figcaption><h2>${esc(t.title)}</h2><p>${esc(t.desc)}</p><p><a class="btn" href="${src}" download>${de ? "Herunterladen" : "Download"}</a> <span class="muted small">${size}</span></p></figcaption></figure>`;
+    return `<figure class="card poster-card"><a href="${href}"><img src="/img/posters/${p.file}-preview.webp" alt="${esc(t.alt)}" width="${pw}" height="${ph}" loading="lazy" decoding="async"></a>
+<figcaption><h2><a href="${href}">${esc(t.title)}</a></h2><p>${esc(t.desc)}</p><p class="poster-actions"><a class="btn" href="${src}" download>${de ? "Herunterladen" : "Download"}</a> <a class="btn-ghost" href="${href}">${de ? "Details &amp; Einbetten" : "Details &amp; embed"}</a> <span class="muted small">${size}</span></p></figcaption></figure>`;
   }).join("\n")}</div>`;
 }
 
@@ -651,8 +686,8 @@ module.exports = {
   SIZES, SIZE_INFO, sizeOf, BREEDS, BY_ID, N, WILD, WILD_BY_ID, WILD_VS, WILD_COYOTE, GROUPS, groupUrl, groupSlug, groupLabel, sizeUrl, sizeWord,
   COUNTRIES, COUNTRY_COUNTS, countryUrl,
   CABIN, CABIN_MAX_DOG, cabin, cabinFor,
-  shapeOf, bodyUnits, share, distance, nearest, bodyLandmark,
-  MALE, FEMALE, COLORS, scene,
+  shapeOf, shapeFrontOf, bodyUnits, share, distance, nearest, bodyLandmark,
+  MALE, FEMALE, COLORS, scene, shareChartCard,
   markdown, frontMatter, inline,
-  discover, topbar, familyFooter, siteFooter, crumbs, page, PHOTO_CREDITS_URL, POSTERS_URL, posterCards, GROUP_KEYS, THEMED_SECTIONS, photoTitle, photoCreditsTable, HREFLANG, LANG_ALT, finalizeHtml, breedCard, breedGrid, toolLink, spanH, spanW, faqBlock,
+  discover, topbar, familyFooter, siteFooter, crumbs, page, PHOTO_CREDITS_URL, POSTERS_URL, POSTERS, posterCards, GROUP_KEYS, THEMED_SECTIONS, photoTitle, photoCreditsTable, HREFLANG, LANG_ALT, finalizeHtml, breedCard, breedGrid, toolLink, spanH, spanW, faqBlock,
 };
