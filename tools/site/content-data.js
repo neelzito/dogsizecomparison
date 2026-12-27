@@ -282,6 +282,26 @@ const SEO_OVERRIDES = {
     title: "Podenco Orito Español: Größe, Gewicht & Steckbrief im Maßstab",
     description: "Rüden messen 40–50 cm (16–22 kg), Hündinnen 38–48 cm (14–20 kg). Der seltene andalusische Podenco maßstabsgetreu neben dem Menschen, mit Herkunft & Fakten.",
   },
+  "/de/vergleich/whippet-vs-italienisches-windspiel/": {
+    title: "Whippet vs. Italienisches Windspiel: Größe, Gewicht & Vergleich",
+    description: "Whippet (48,5–56 cm, 11,5–18 kg) vs. Italienisches Windspiel (33–38 cm, 3,2–6,4 kg): Seiten- & Frontansicht maßstabsgetreu neben dem Menschen.",
+  },
+  "/de/rassen/rottweiler/": {
+    title: "Rottweiler Größe & Gewicht: Rüde vs. Hündin im Maßstab",
+    description: "Rottweiler-Rüden messen 61–69 cm (43–61 kg), Hündinnen 56–64 cm (36,5–45,5 kg). Seiten- & Frontansicht maßstabsgetreu neben dem Menschen + Wachstum.",
+  },
+  "/de/rassen/cockapoo/": {
+    title: "Cockapoo Größe & Gewicht: Wie groß wird ein Cockapoo?",
+    description: "Ausgewachsene Cockapoos messen 25–38 cm und wiegen 5–11 kg – je nach Pudelgröße. Maßstabsgetreu neben dem Menschen, plus Wachstumstabelle & Steckbrief.",
+  },
+  "/de/gruppen/schosshunde/": {
+    title: "Alle 26 Schoßhunde & Zwergrassen nach Größe (Mit Tabelle)",
+    description: "Alle 26 Schoß- und Zwerghunderassen vom Chihuahua bis zum Mops nach Schulterhöhe & Gewicht sortiert, maßstabsgetreu im Vergleich.",
+  },
+  "/de/rassefinder/": {
+    title: "Hunderassen-Finder: Passende Rasse nach Größe & Alltag filtern",
+    description: "Filtere 269 Hunderassen nach Schulterhöhe, Gewicht, Energie, Haaren, Wohnungstauglichkeit, Kindern und Flugzeugkabine – kostenlos & ohne Anmeldung.",
+  },
 };
 
 // Extra FAQ entries for German breed pages, shown first, keyed by breed id.

@@ -1228,4 +1228,50 @@ ${urls.map((p) => `  <url><loc>${L.SITE}${p.url}</loc><lastmod>${lastmod[p.url][
 `);
 const count = (pre) => pages.filter((p) => p.url.startsWith(pre)).length;
 console.log(`sitemap: ${urls.length} URLs (${noindexUrls.size} noindex pages left out)`);
-console.log(`site: ${allPages.length} pages, ${DE.pages.length + 1} of them German (breeds ${count("/breeds/")}, compare ${count("/compare/")}, sizes ${count("/sizes/")}, groups ${count("/groups/")}, origins ${count("/origins/")}, articles ${count("/articles/")}, calculators ${count("/calculators/")}) + sitemap`);
+
+// llms.txt: concise machine-readable site guide for AI search and citation engines
+{
+  const posterLinksEn = Object.entries(L.POSTERS)
+    .filter(([k]) => !k.endsWith("De"))
+    .map(([, p]) => `- [${p.en.title}](${L.SITE}/posters/${p.file}/): ${p.en.desc}`);
+  const llms = [
+    `# ${L.SITE_NAME}`,
+    ``,
+    `> Bilingual (English and German) to-scale visual reference comparing ${N} dog breeds and ${L.WILD.length} wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.`,
+    ``,
+    `## Interactive Tools & Calculators`,
+    `- [Dog Size Comparison Tool (EN)](${L.SITE}/): Compare up to 10 breeds or wild canids side by side in side or front view, next to a configurable human (90–210 cm), with downloadable/copyable PNG charts.`,
+    `- [Hundegrößen-Vergleich Tool (DE)](${L.SITE}/de/): German version of the interactive to-scale comparison tool.`,
+    `- [Breed Finder](${L.SITE}/breed-finder/): Filter all ${N} breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.`,
+    `- [Breed Match Quiz](${L.SITE}/breed-quiz/): Guided quiz matching lifestyle to dog breeds.`,
+    `- [Puppy Adult Weight Calculator](${L.SITE}/calculators/puppy-weight/): Estimate adult weight from current age and weight.`,
+    `- [Dog Crate Size Calculator](${L.SITE}/calculators/crate-size/): Match breed measurements to standard crate sizes.`,
+    `- [Airline Cabin Check](${L.SITE}/calculators/airline-cabin/): Check breed weight and height against major airline cabin pet rules.`,
+    `- [Dog Years to Human Years](${L.SITE}/calculators/dog-years/): Size-adjusted veterinary and DNA methylation age conversion.`,
+    `- [Dog Race (Sprint Speed Comparison)](${L.SITE}/speed/): Race breeds over 100 yards using AKC Fast CAT data.`,
+    ``,
+    `## Core Reference Hubs`,
+    `- [All ${N} Dog Breeds A–Z](${L.SITE}/breeds/) | [German directory](${L.SITE}/de/rassen/)`,
+    `- [Head-to-Head Breed Comparisons](${L.SITE}/compare/) | [German comparisons](${L.SITE}/de/vergleich/)`,
+    `- [Wolves & Wild Canids vs Dogs](${L.SITE}/wolves/) | [German wolf hub](${L.SITE}/de/woelfe/)`,
+    `- [Free Printable To-Scale Posters](${L.SITE}/posters/) | [German posters](${L.SITE}/de/poster/)`,
+    `- [About the Data & Sources](${L.SITE}/about/)`,
+    ``,
+    `## Size Classes & Groups`,
+    ...SIZES.map((s) => `- [${s} Dog Breeds](${L.SITE}${sizeUrl(s)}): ${SIZE_INFO[s].limit}`),
+    ...GROUPS.map((g) => `- [${g} Group](${L.SITE}${groupUrl(g)})`),
+    ``,
+    `## Guides & Articles (English)`,
+    ...ARTICLES.map((a) => `- [${a.title}](${L.SITE}${a.url}): ${a.description}`),
+    ``,
+    `## Printable To-Scale Posters (English, with HTML embed snippets)`,
+    ...posterLinksEn,
+    ``,
+    `## Complete Index`,
+    `- [XML Sitemap (${urls.length} indexed EN & DE URLs)](${L.SITE}/sitemap.xml)`,
+    ``,
+  ].join("\n");
+  fs.writeFileSync(path.join(ROOT, "llms.txt"), llms);
+}
+
+console.log(`site: ${allPages.length} pages, ${DE.pages.length + 1} of them German (breeds ${count("/breeds/")}, compare ${count("/compare/")}, sizes ${count("/sizes/")}, groups ${count("/groups/")}, origins ${count("/origins/")}, articles ${count("/articles/")}, calculators ${count("/calculators/")}) + sitemap + llms.txt`);

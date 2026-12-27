@@ -1,0 +1,80 @@
+# Dog Size Comparison
+
+> Bilingual (English and German) to-scale visual reference comparing 269 dog breeds and 15 wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.
+
+## Interactive Tools & Calculators
+- [Dog Size Comparison Tool (EN)](https://dogsizecomparison.com/): Compare up to 10 breeds or wild canids side by side in side or front view, next to a configurable human (90–210 cm), with downloadable/copyable PNG charts.
+- [Hundegrößen-Vergleich Tool (DE)](https://dogsizecomparison.com/de/): German version of the interactive to-scale comparison tool.
+- [Breed Finder](https://dogsizecomparison.com/breed-finder/): Filter all 269 breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.
+- [Breed Match Quiz](https://dogsizecomparison.com/breed-quiz/): Guided quiz matching lifestyle to dog breeds.
+- [Puppy Adult Weight Calculator](https://dogsizecomparison.com/calculators/puppy-weight/): Estimate adult weight from current age and weight.
+- [Dog Crate Size Calculator](https://dogsizecomparison.com/calculators/crate-size/): Match breed measurements to standard crate sizes.
+- [Airline Cabin Check](https://dogsizecomparison.com/calculators/airline-cabin/): Check breed weight and height against major airline cabin pet rules.
+- [Dog Years to Human Years](https://dogsizecomparison.com/calculators/dog-years/): Size-adjusted veterinary and DNA methylation age conversion.
+- [Dog Race (Sprint Speed Comparison)](https://dogsizecomparison.com/speed/): Race breeds over 100 yards using AKC Fast CAT data.
+
+## Core Reference Hubs
+- [All 269 Dog Breeds A–Z](https://dogsizecomparison.com/breeds/) | [German directory](https://dogsizecomparison.com/de/rassen/)
+- [Head-to-Head Breed Comparisons](https://dogsizecomparison.com/compare/) | [German comparisons](https://dogsizecomparison.com/de/vergleich/)
+- [Wolves & Wild Canids vs Dogs](https://dogsizecomparison.com/wolves/) | [German wolf hub](https://dogsizecomparison.com/de/woelfe/)
+- [Free Printable To-Scale Posters](https://dogsizecomparison.com/posters/) | [German posters](https://dogsizecomparison.com/de/poster/)
+- [About the Data & Sources](https://dogsizecomparison.com/about/)
+
+## Size Classes & Groups
+- [Toy Dog Breeds](https://dogsizecomparison.com/sizes/toy/): under 5 kg (11 lb)
+- [Small Dog Breeds](https://dogsizecomparison.com/sizes/small/): 5–10 kg (11–22 lb)
+- [Medium Dog Breeds](https://dogsizecomparison.com/sizes/medium/): 10–25 kg (22–55 lb)
+- [Large Dog Breeds](https://dogsizecomparison.com/sizes/large/): 25–45 kg (55–99 lb)
+- [Giant Dog Breeds](https://dogsizecomparison.com/sizes/giant/): 45 kg (99 lb) and over
+- [Designer / Mixed Group](https://dogsizecomparison.com/groups/designer-mixed/)
+- [Herding Group](https://dogsizecomparison.com/groups/herding/)
+- [Hound Group](https://dogsizecomparison.com/groups/hound/)
+- [Non-Sporting Group](https://dogsizecomparison.com/groups/non-sporting/)
+- [Sporting Group](https://dogsizecomparison.com/groups/sporting/)
+- [Terrier Group](https://dogsizecomparison.com/groups/terrier/)
+- [Toy Group](https://dogsizecomparison.com/groups/toy/)
+- [Working Group](https://dogsizecomparison.com/groups/working/)
+
+## Guides & Articles (English)
+- [The 15 smallest dog breeds](https://dogsizecomparison.com/articles/smallest-dog-breeds/): The smallest dog breeds ranked by average adult weight, from the Chihuahua up, with heights and weights for males and females.
+- [The 15 tallest dog breeds](https://dogsizecomparison.com/articles/tallest-dog-breeds/): The tallest dog breeds ranked by height at the shoulder, led by the Irish Wolfhound, drawn to scale next to a person.
+- [The 15 heaviest dog breeds](https://dogsizecomparison.com/articles/heaviest-dog-breeds/): The heaviest dog breeds ranked by average adult weight, led by the Boerboel, with male and female weights.
+- [The 20 longest-living dog breeds](https://dogsizecomparison.com/articles/longest-living-dog-breeds/): Dog breeds with the longest typical life expectancy, ranked, and how size affects lifespan across all breeds.
+- [Large dog breeds that live the longest](https://dogsizecomparison.com/articles/longest-living-large-dog-breeds/): Large and giant dog breeds with the longest typical life expectancy, with heights and weights.
+- [Can a dog outrun a bear?](https://dogsizecomparison.com/articles/can-a-dog-outrun-a-bear/): Can a dog outrun a bear? Timed dog sprint speeds against a bear's estimated top speed, which breeds would be faster, and how to keep your dog safe in bear country.
+- [Can you outrun a dog?](https://dogsizecomparison.com/articles/can-you-outrun-a-dog/): Can a person outrun a dog? Timed sprint speeds for 174 breeds against an average adult and Usain Bolt, and what to do instead of running if a dog chases you.
+- [Dog size classes explained](https://dogsizecomparison.com/articles/dog-size-classes-explained/): What counts as a toy, small, medium, large or giant dog, how kennel clubs and vets define size, and how the breed groups differ.
+- [Dog sizes compared to a human](https://dogsizecomparison.com/articles/dog-size-compared-to-human/): See where toy, medium, large and giant dogs reach on a 175 cm (5′9″) adult and a child — shoulder height, head height, and standing on hind legs.
+- [The fastest dog breeds](https://dogsizecomparison.com/articles/fastest-dog-breeds/): The 20 fastest dog breeds ranked by real timed sprints, not guesses: AKC Fast CAT results for 221 breeds in km/h and mph, compared with Usain Bolt.
+- [Flying with a dog in the cabin](https://dogsizecomparison.com/articles/flying-with-a-dog-in-the-cabin/): Airline weight and carrier limits for dogs in the cabin, which breeds fit under the 8 kg rule, and how to prepare for the flight.
+- [Greyhound vs cheetah: which is faster?](https://dogsizecomparison.com/articles/greyhound-vs-cheetah/): Greyhound vs cheetah over 100 m and at top speed, from timed runs and research: why the race is close over a short sprint but the cheetah is far faster at full speed.
+- [How to measure your dog](https://dogsizecomparison.com/articles/how-to-measure-your-dog/): How to measure a dog's height at the withers, body length and weight at home, and which measurement you need for crates, coats and carriers.
+- [Jack Russell vs Parson Russell vs Russell Terrier](https://dogsizecomparison.com/articles/jack-russell-vs-parson-russell-vs-russell-terrier/): Why there are three Russell Terrier names, how their height, leg length and proportions differ (FCI vs AKC), and all three drawn to scale.
+- [Poodle sizes explained](https://dogsizecomparison.com/articles/poodle-sizes/): The four FCI Poodle sizes drawn to scale, with heights and typical weights, how the American sizes differ and why "teacup" is not a size.
+- [Wolf vs dog size: how big are wolves really?](https://dogsizecomparison.com/articles/wolf-vs-dog-size/): Gray wolves, Northwestern wolves and the extinct Dire Wolf drawn to scale next to Huskies, Malamutes, wolfdogs and giant breeds, with heights & weights.
+
+## Printable To-Scale Posters (English, with HTML embed snippets)
+- [Every AKC breed, drawn to scale](https://dogsizecomparison.com/posters/akc-breeds-to-scale/): All the breeds recognised by the American Kennel Club, from the Miniature Dachshund to the Irish Wolfhound, in rows from smallest to largest. Every dog is drawn at the same scale, with a centimetre ruler on each row. Portrait, sized for printing up to A1.
+- [Every podenco, drawn to scale](https://dogsizecomparison.com/posters/podencos-to-scale/): The Spanish podencos, from the Maneto to the Ibizan Hound, including all three sizes of Podenco Andaluz, plus their relatives from Portugal, Italy and Malta. Heights for males and females under every dog. Landscape.
+- [Sighthounds, drawn to scale](https://dogsizecomparison.com/posters/sighthounds-to-scale/): 10 breeds. From the Italian Greyhound to the Irish Wolfhound. Heights for males and females under every dog.
+- [Terriers, drawn to scale](https://dogsizecomparison.com/posters/terriers-to-scale/): 39 breeds. From the Yorkshire Terrier to the Airedale, the King of Terriers. Heights for males and females under every dog.
+- [Spitz and Nordic breeds, drawn to scale](https://dogsizecomparison.com/posters/spitz-nordic-to-scale/): 25 breeds. From the Pomeranian to the American Akita. Heights for males and females under every dog.
+- [Herding dogs, drawn to scale](https://dogsizecomparison.com/posters/herding-dogs-to-scale/): 33 breeds. From the Lancashire Heeler to the Komondor. Heights for males and females under every dog.
+- [Molossers and mountain dogs, drawn to scale](https://dogsizecomparison.com/posters/molossers-mountain-dogs-to-scale/): 32 breeds. From the French Bulldog to the Mastiff. Heights for males and females under every dog.
+- [Gun dogs, drawn to scale](https://dogsizecomparison.com/posters/gun-dogs-to-scale/): 35 breeds. Spaniels, retrievers, pointers and setters, from the Sussex Spaniel to the Irish Setter. Heights for males and females under every dog.
+- [Scent hounds, drawn to scale](https://dogsizecomparison.com/posters/scent-hounds-to-scale/): 19 breeds. From the Basset Hound to the Rhodesian Ridgeback. Heights for males and females under every dog.
+- [Companion and toy dogs, drawn to scale](https://dogsizecomparison.com/posters/companion-toy-dogs-to-scale/): 30 breeds. From the Chihuahua to the Standard Poodle. Heights for males and females under every dog.
+- [Poodle sizes: Toy, Miniature, Medium, Standard](https://dogsizecomparison.com/posters/poodle-sizes-to-scale/): Toy, Miniature, Medium and Standard Poodle at one scale, side and front, with FCI heights and typical weights.
+- [Five white breeds: can you tell them apart?](https://dogsizecomparison.com/posters/five-white-breeds-compared/): Five white spitz and shepherd breeds side by side — profile and front view at one shared scale, with quick visual cues to tell them apart.
+- [Five small white dogs: can you tell them apart?](https://dogsizecomparison.com/posters/small-white-dogs-compared/): Five look-alike small white breeds shown from the side and the front at one shared scale, with key coat, ear and proportion differences.
+- [Wolf look-alikes vs. real wolves](https://dogsizecomparison.com/posters/wolf-lookalikes-vs-wolves/): How closely do Huskies, Malamutes and wolfdogs really match wild wolves? Seven canids side by side, in profile and from the front, drawn to scale.
+- [From the Chihuahua to the Irish Wolfhound, seen from the front](https://dogsizecomparison.com/posters/ten-dogs-from-the-front/): Ten iconic breeds from the Chihuahua to the Irish Wolfhound lined up head-on at one shared scale — showing chest width, stance and height side by side.
+- [Working mastiffs, drawn to scale](https://dogsizecomparison.com/posters/working-mastiffs-to-scale/): Ten mastiff breeds from around the world — from the Spanish and English Mastiff to the Boerboel and Dogue de Bordeaux — seen head-on and drawn to scale.
+- [Guard and protection breeds, seen from the front](https://dogsizecomparison.com/posters/guard-protection-dogs-front/): Fourteen guard and protection breeds — from the German Pinscher and Boxer to the Rottweiler, Cane Corso and Kangal — shown from the front at one shared scale.
+- [Livestock guardian dogs, drawn to scale](https://dogsizecomparison.com/posters/livestock-guardian-dogs-to-scale/): Ten traditional livestock guardian breeds — from the Estrela and Great Pyrenees to the Komondor, Kangal and Spanish Mastiff — drawn head-on to scale.
+- [Wolves and wild canids, drawn to scale](https://dogsizecomparison.com/posters/wolves-and-wild-canids-to-scale/): All 15 wolves and wild canids in our database, from the African Golden Wolf and Dhole to the Northwestern Wolf, Maned Wolf and extinct Dire Wolf, drawn to scale.
+- [Six northern dogs, six different jobs](https://dogsizecomparison.com/posters/six-northern-dogs-six-jobs/): Six Nordic working breeds drawn to scale alongside their traditional jobs: puffin hunting, bird pointing, reindeer herding, moose tracking, fast sled teams and heavy freight.
+- [Japanese dog breeds, drawn to scale](https://dogsizecomparison.com/posters/japanese-dog-breeds-to-scale/): Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.
+
+## Complete Index
+- [XML Sitemap (1130 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)
