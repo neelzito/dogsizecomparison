@@ -504,7 +504,7 @@ function groupPages() {
       h1: g === "Designer / Mixed" ? "Designer & mixed breeds by size" : `${g} group dog breeds by size`,
       lede: `${bs.length} breeds, from the ${esc(sorted[0].name)} down to the ${esc(sorted[sorted.length - 1].name)}.`,
       desc: `All ${bs.length} ${label.toLowerCase()} dog breeds ranked tallest to shortest—from ${sorted[0].name} to ${sorted[sorted.length - 1].name}—with heights, weights & to-scale chart.`,
-      intro: `<p>${GROUP_TEXT[g]}</p><p>By size the group has ${list(counts.map(([s, n]) => `${n} ${s.toLowerCase()}`))} breed${bs.length > 1 ? "s" : ""}.</p>`,
+      intro: `<p>${GROUP_TEXT[g]}</p><p>By size the group has ${list(counts.map(([s, n]) => `${n} ${s.toLowerCase()}`))} breed${bs.length > 1 ? "s" : ""}.</p>${g === "Terrier" ? `<p class="inline-links">See also: <a href="/articles/jack-russell-vs-parson-russell-vs-russell-terrier/">Jack Russell vs Parson Russell vs Russell Terrier</a> · <a href="/posters/terriers-to-scale/">Terriers to-scale poster</a></p>` : ""}`,
       bs,
       related: GROUPS.filter((x) => x !== g).map((x) => `<li><a href="${groupUrl(x)}">${esc(x === "Designer / Mixed" ? "Designer & mixed" : `${x} group`)}</a></li>`).join(""),
     });
@@ -584,7 +584,7 @@ function rankedArticles() {
     intro: `<p>Height is measured at the withers, not the head, so a tall dog standing up with its head raised looks far bigger than these figures. A male ${byH[0].name} at ${H1(byH[0].m.h[1])} can rest its chin on a kitchen counter, and many of these breeds can reach one standing on their hind legs.</p>`,
     ranked: byH,
     itemText: (b) => `Males stand ${H(b.m.h)} at the shoulder, ${bodyLandmark(avg(b.m.h))} on a 175 cm adult, and weigh ${W(b.m.w)}. ${b.group === "Hound" && b.type === "sighthound" ? "A lean sighthound built for speed, so it is lighter than its height suggests." : ""}`.trim(),
-    outro: `<h2>Tall vs heavy</h2><p>Sighthounds like the Irish Wolfhound and Scottish Deerhound are tall but lean; mastiffs are heavier at the same height. For weight, see the <a href="/articles/heaviest-dog-breeds/">heaviest dog breeds</a>.</p>`,
+    outro: `<h2>Tall vs heavy</h2><p>Sighthounds like the Irish Wolfhound and Scottish Deerhound are tall but lean; mastiffs are heavier at the same height. For weight, see the <a href="/articles/heaviest-dog-breeds/">heaviest dog breeds</a>, or see <a href="/articles/dog-size-compared-to-human/">where each size reaches on a human</a>.</p>`,
   });
   const byWd = [...BREEDS].sort((a, b) => b.wAvg - a.wAvg);
   rankedArticle({
@@ -1120,7 +1120,11 @@ compareIndex();
 sizePages();
 groupPages();
 originPages();
-const blocks = { ...contentBlocks(), ...require("./site/poodles")({ lang: "en", nameOf: (b) => b.name, urlOf: (b) => b.url }) };
+const blocks = {
+  ...contentBlocks(),
+  ...require("./site/poodles")({ lang: "en", nameOf: (b) => b.name, urlOf: (b) => b.url }),
+  ...require("./site/article-blocks")({ lang: "en", nameOf: (b) => b.name, urlOf: (b) => b.url }),
+};
 rankedArticles();
 mdArticles(blocks);
 articlesIndex();

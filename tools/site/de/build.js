@@ -1084,7 +1084,11 @@ ${extra}`;
   sizePages();
   groupPages();
   originPages();
-  const blocks = { ...contentBlocks(), ...require("../poodles")({ lang: "de", nameOf: n, urlOf: breedUrl }) };
+  const blocks = {
+    ...contentBlocks(),
+    ...require("../poodles")({ lang: "de", nameOf: n, urlOf: breedUrl }),
+    ...require("../article-blocks")({ lang: "de", nameOf: n, urlOf: breedUrl }),
+  };
   rankedArticles();
   mdArticles(blocks);
   articlesIndex();

@@ -107,7 +107,7 @@ module.exports = function buildWild({ emit, emitDe, ogJob, ogDog }) {
   ${sourceLine(w)}
 </article>
 <aside class="side">
-  <div class="card"><h2>Other wolves and wild canids</h2><ul class="link-list">${others.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a> <span class="muted small">${cm(avg(x.m.h))} cm</span></li>`).join("")}</ul><p><a href="/wolves/">All wolves compared →</a></p></div>
+  <div class="card"><h2>Other wolves and wild canids</h2><ul class="link-list">${others.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a> <span class="muted small">${cm(avg(x.m.h))} cm</span></li>`).join("")}</ul><p><a href="/wolves/">All wolves compared →</a> · <a href="/articles/wolf-vs-dog-size/">Wolf vs dog size guide →</a></p></div>
   <div class="card"><h2>Dog breeds vs wolf</h2><ul class="link-list">${WILD_VS.slice(0, 10).map((b) => `<li><a href="${enUrlVs(b)}">${esc(b.name)} vs wolf</a></li>`).join("")}</ul></div>
   ${w === COYOTE && WILD_COYOTE.length ? `<div class="card"><h2>Dog breeds vs coyote</h2><ul class="link-list">${WILD_COYOTE.map((b) => `<li><a href="${enUrlCoyote(b)}">${esc(b.name)} vs coyote</a></li>`).join("")}</ul></div>` : ""}
 </aside>
@@ -359,7 +359,7 @@ ${faq.html}`;
   ${sourceLine(w)}
 </article>
 <aside class="side">
-  <div class="card"><h2>Weitere Wölfe und Wildhunde</h2><ul class="link-list">${others.map((x) => `<li><a href="${breedUrl(x)}">${esc(n(x))}</a> <span class="muted small">${cm(avg(x.m.h))} cm</span></li>`).join("")}</ul><p><a href="/de/woelfe/">Alle Wölfe im Vergleich →</a></p></div>
+  <div class="card"><h2>Weitere Wölfe und Wildhunde</h2><ul class="link-list">${others.map((x) => `<li><a href="${breedUrl(x)}">${esc(n(x))}</a> <span class="muted small">${cm(avg(x.m.h))} cm</span></li>`).join("")}</ul><p><a href="/de/woelfe/">Alle Wölfe im Vergleich →</a> · <a href="/de/ratgeber/wolf-gegen-hund-groesse/">Ratgeber: Wolf vs. Hund →</a></p></div>
   <div class="card"><h2>Hunderassen vs. Wolf</h2><ul class="link-list">${WILD_VS.slice(0, 10).map((b) => `<li><a href="${deUrlVs(b)}">${esc(n(b))} vs. Wolf</a></li>`).join("")}</ul></div>
   ${w === COYOTE && WILD_COYOTE.length ? `<div class="card"><h2>Hunderassen vs. Kojote</h2><ul class="link-list">${WILD_COYOTE.map((b) => `<li><a href="${deUrlCoyote(b)}">${esc(n(b))} vs. Kojote</a></li>`).join("")}</ul></div>` : ""}
 </aside>

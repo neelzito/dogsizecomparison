@@ -114,6 +114,8 @@
     { label: tx("Family favourites", "Familienhunde"), ids: ["labrador-retriever", "golden-retriever", "french-bulldog", "beagle", "german-shepherd-dog"] },
     { label: tx("Giants", "Riesen"), ids: ["great-dane", "irish-wolfhound", "mastiff-english", "saint-bernard", "leonberger", "newfoundland"] },
     { label: tx("Poodles & doodles", "Pudel & Doodles"), ids: ["toy-poodle", "miniature-poodle", "medium-poodle", "standard-poodle", "cockapoo", "labradoodle-standard", "bernedoodle-standard"] },
+    { label: tx("Wolves & look-alikes", "Wölfe & Doppelgänger"), ids: ["siberian-husky", "alaskan-malamute", "czechoslovakian-wolfdog", "eurasian-wolf", "northwestern-wolf", "dire-wolf"] },
+    { label: tx("White look-alikes", "Weiße Doppelgänger"), ids: ["japanese-spitz", "american-eskimo-dog", "samoyed", "siberian-husky", "white-swiss-shepherd-dog"] },
   ];
 
   // ---------- units ----------
@@ -789,8 +791,8 @@
     await Promise.all([...clone.querySelectorAll("image")].map(async (im) => im.setAttribute("href", await toDataUrl(im.getAttribute("href")))));
     const style = document.createElementNS("http://www.w3.org/2000/svg", "style");
     style.textContent = `.grid-line{stroke:${v("--grid")}}.grid-label{fill:${v("--ink-3")};font:11px ${font}}.ground{stroke:${v("--ink-3")};stroke-width:1.5}
-      .human{color:${v("--ink-3")};opacity:.45}.dog .far,.dog .ear{filter:brightness(.72)}.dog .eye{fill:${v("--surface")};opacity:.9}.dog.female{opacity:.78}.dog-img.female{opacity:1}
-      .dog-key{stroke-width:3;stroke-linecap:round}.dog-key.female{stroke-dasharray:6 4}.label-name{fill:${v("--ink")};font:600 12.5px ${font}}
+      .human{color:${v("--ink-3")};fill:${v("--ink-3")};opacity:.45}.dog .far,.dog .ear{filter:brightness(.72)}.dog .eye{fill:${v("--surface")};opacity:.9}.dog.female{opacity:.78}.dog-img.female{opacity:1}
+      .dog-key{stroke-width:3;stroke-linecap:round}.dog-key.female{stroke-dasharray:6 4}.label-link{text-decoration:none}.label-name{fill:${v("--ink")};font:600 12.5px ${font}}
       .label-sub{fill:${v("--ink-3")};font:11.5px ${font}}.badge-text{fill:#fff;font:700 11px ${font}}.range-bar{stroke:${v("--ink")};stroke-width:2}
       .range-halo{stroke:${v("--surface")};stroke-width:5;opacity:.85}.withers-line{stroke:${v("--ink-2")};stroke-width:1;stroke-dasharray:3 3;opacity:.7}.dim-line{stroke:${v("--accent")};stroke-width:1;stroke-dasharray:2 3;opacity:.75}.dim-label{fill:${v("--accent")};font:600 11px ${font}}`;
     clone.insertBefore(style, clone.firstChild);
@@ -799,19 +801,30 @@
     const img = new Image();
     img.src = url;
     await img.decode();
-    const scale = 2, head = 64, foot = 34;
+    const scale = 2, padX = 16, head = 72, foot = 38;
+    const outW = W + padX * 2, outH = H + head + foot;
     const canvas = document.createElement("canvas");
-    canvas.width = W * scale; canvas.height = (H + head + foot) * scale;
+    canvas.width = outW * scale; canvas.height = outH * scale;
     const ctx = canvas.getContext("2d");
     ctx.scale(scale, scale);
-    ctx.fillStyle = v("--surface"); ctx.fillRect(0, 0, W, H + head + foot);
+    ctx.fillStyle = v("--surface"); ctx.fillRect(0, 0, outW, outH);
     const names = [...new Set(items().map((it) => it.b.dname))];
     let title = names.join(tx(" vs ", " vs. "));
-    if (title.length > 70) title = tx(`${names.length} dog breeds compared`, `${names.length} Hunderassen im Vergleich`);
-    ctx.fillStyle = v("--ink"); ctx.font = `700 22px Fraunces, Georgia, serif`; ctx.fillText(title, 20, 36);
-    ctx.fillStyle = v("--ink-3"); ctx.font = `13px ${font}`; ctx.fillText(`${tx("Drawn to scale by height at the shoulder", "Maßstabsgetreu nach Schulterhöhe")} · ${state.units === "metric" ? "cm / kg" : "in / lb"}${state.view === "front" ? tx(" · widths are illustrative", " · Breiten nur zur Veranschaulichung") : ""}`, 20, 56);
-    ctx.drawImage(img, 0, head, W, H);
-    ctx.fillStyle = v("--accent"); ctx.font = `600 13px ${font}`; ctx.textAlign = "right"; ctx.fillText("dogsizecomparison.com", W - 18, H + head + 22);
+    if (title.length > 68) title = tx(`${names.length} dog breeds compared`, `${names.length} Hunderassen im Vergleich`);
+    ctx.fillStyle = v("--ink"); ctx.font = `700 22px Fraunces, Georgia, serif`; ctx.fillText(title, padX + 8, 36);
+    const humanStr = state.human
+      ? ` · ${tx("Human", "Mensch")} ${state.units === "metric" ? `${state.humanH} cm` : `${Math.floor(cm2in(state.humanH) / 12)}′${Math.round(cm2in(state.humanH) % 12)}″`}`
+      : "";
+    const viewStr = state.view === "front" ? tx(" · Front view (widths illustrative)", " · Frontansicht (Breiten zur Orientierung)") : "";
+    ctx.fillStyle = v("--ink-3"); ctx.font = `13px ${font}`;
+    ctx.fillText(`${tx("Drawn to scale by height at the shoulder", "Maßstabsgetreu nach Schulterhöhe")}${humanStr} · ${state.units === "metric" ? "cm / kg" : "in / lb"}${viewStr}`, padX + 8, 56);
+    ctx.drawImage(img, padX, head, W, H);
+    ctx.strokeStyle = v("--grid"); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(padX + 8, H + head + 6); ctx.lineTo(outW - padX - 8, H + head + 6); ctx.stroke();
+    ctx.fillStyle = v("--ink-3"); ctx.font = `12px ${font}`; ctx.textAlign = "left";
+    ctx.fillText(tx("Free interactive dog size tool", "Kostenloses interaktives Hundegrößen-Tool"), padX + 8, H + head + 25);
+    ctx.fillStyle = v("--accent"); ctx.font = `600 13px ${font}`; ctx.textAlign = "right";
+    ctx.fillText(DE ? "dogsizecomparison.com/de/" : "dogsizecomparison.com", outW - padX - 8, H + head + 25);
     URL.revokeObjectURL(url);
     return new Promise((res) => canvas.toBlob(res, "image/png"));
   }
@@ -824,8 +837,24 @@
         a.href = URL.createObjectURL(blob); a.download = fileName();
         document.body.appendChild(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+        toast(tx("Image downloaded", "Bild heruntergeladen"));
       } catch (err) { console.error(err); toast(tx("Couldn't create the image", "Bild konnte nicht erstellt werden")); }
     });
+    const copyBtn = $("#copy-png");
+    if (copyBtn) {
+      const canCopyImg = typeof ClipboardItem !== "undefined" && navigator.clipboard && typeof navigator.clipboard.write === "function";
+      copyBtn.hidden = !canCopyImg;
+      copyBtn.addEventListener("click", async () => {
+        try {
+          // Pass a Promise<Blob> inside ClipboardItem so Safari preserves user activation during async rendering.
+          await navigator.clipboard.write([new ClipboardItem({ "image/png": renderPng() })]);
+          toast(tx("Image copied — paste anywhere", "Bild kopiert – überall einfügbar"));
+        } catch (err) {
+          console.error(err);
+          toast(tx("Couldn't copy image — try Download instead", "Kopieren nicht möglich – nutze Herunterladen"));
+        }
+      });
+    }
     const share = $("#share-png");
     try { share.hidden = !(navigator.canShare && navigator.canShare({ files: [new File([""], "a.png", { type: "image/png" })] })); } catch { share.hidden = true; }
     share.addEventListener("click", async () => {

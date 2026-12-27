@@ -246,6 +246,42 @@ const SEO_OVERRIDES = {
     title: "Husky vs Wolf Size Comparison: How Much Bigger Is a Gray Wolf?",
     description: "A male Eurasian wolf (70–85 cm, 38–55 kg) stands ~21 cm taller and ~2× heavier than a Siberian Husky (54–60 cm, 21–27 kg). Drawn to scale with a human.",
   },
+  "/groups/terrier/": {
+    title: "All Terrier Dog Breeds by Size: Height, Weight & Scale Chart",
+    description: "Compare every Terrier breed drawn to scale — from the 1.8 kg Yorkshire Terrier and Jack Russell to the 25 kg Airedale, with heights, weights and traits.",
+  },
+  "/compare/jack-russell-terrier-vs-russell-terrier/": {
+    title: "Jack Russell vs Russell Terrier: Size, Height & Name Difference",
+    description: "Jack Russell Terrier (FCI, 25–30 cm) vs Russell Terrier (AKC, 25.5–30.5 cm): nearly the same short-legged dog under two names. Side & front scale chart.",
+  },
+  "/breeds/chow-chow/": {
+    title: "Chow Chow Size, Height & Weight vs Human (To-Scale Chart)",
+    description: "Chow Chows stand 17–20 in (43–51 cm) at the shoulder and weigh 45–70 lb (20.5–32 kg). See side & front views drawn to scale next to a 5′9″ adult.",
+  },
+  "/breeds/greyhound/": {
+    title: "Greyhound Size Comparison vs Human: Height, Weight & Speed",
+    description: "Male Greyhounds stand 28–30 in (71–76 cm) tall and weigh 65–70 lb (29.5–32 kg). See a Greyhound drawn to scale next to a person, plus sprint speed.",
+  },
+  "/breeds/newfoundland/": {
+    title: "Newfoundland Size Compared to a Human: Height, Weight & Chart",
+    description: "Male Newfoundlands stand 28 in (71 cm) at the shoulder and weigh 130–150 lb (59–68 kg). Side & front views drawn to scale next to a 5′9″ adult.",
+  },
+  "/breeds/boerboel/": {
+    title: "Boerboel Size, Height & Weight Compared to a Human (Scale Chart)",
+    description: "Male Boerboels stand 24–27 in (61–68.5 cm) tall and weigh 150–200 lb (68–90.5 kg). Compare side & front views drawn to scale next to a human.",
+  },
+  "/breeds/leonberger/": {
+    title: "Leonberger Size Comparison vs Human: Height, Weight & Chart",
+    description: "Male Leonbergers stand 28–31.5 in (71–80 cm) at the shoulder and weigh 110–170 lb (50–77 kg). See side & front views drawn to scale next to a human.",
+  },
+  "/articles/flying-with-a-dog-in-the-cabin/": {
+    title: "Flying With a Dog in the Cabin: Airline Weight Limits & Breeds",
+    description: "Which dog breeds fit the 8 kg (17.6 lb) cabin limit? Compare Lufthansa, KLM, Delta, United and American Airlines pet rules plus soft-carrier sizes.",
+  },
+  "/de/rassen/podenco-orito-espanol/": {
+    title: "Podenco Orito Español: Größe, Gewicht & Steckbrief im Maßstab",
+    description: "Rüden messen 40–50 cm (16–22 kg), Hündinnen 38–48 cm (14–20 kg). Der seltene andalusische Podenco maßstabsgetreu neben dem Menschen, mit Herkunft & Fakten.",
+  },
 };
 
 // Extra FAQ entries for German breed pages, shown first, keyed by breed id.
