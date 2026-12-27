@@ -1,11 +1,11 @@
 # Dog Size Comparison
 
-> Bilingual (English and German) to-scale visual reference comparing 269 dog breeds and 15 wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.
+> Bilingual (English and German) to-scale visual reference comparing 270 dog breeds and 15 wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.
 
 ## Interactive Tools & Calculators
 - [Dog Size Comparison Tool (EN)](https://dogsizecomparison.com/): Compare up to 10 breeds or wild canids side by side in side or front view, next to a configurable human (90–210 cm), with downloadable/copyable PNG charts.
 - [Hundegrößen-Vergleich Tool (DE)](https://dogsizecomparison.com/de/): German version of the interactive to-scale comparison tool.
-- [Breed Finder](https://dogsizecomparison.com/breed-finder/): Filter all 269 breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.
+- [Breed Finder](https://dogsizecomparison.com/breed-finder/): Filter all 270 breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.
 - [Breed Match Quiz](https://dogsizecomparison.com/breed-quiz/): Guided quiz matching lifestyle to dog breeds.
 - [Puppy Adult Weight Calculator](https://dogsizecomparison.com/calculators/puppy-weight/): Estimate adult weight range from current age, weight and optional parent weights, with growth log and threshold checks.
 - [Dog Ownership Cost Calculator](https://dogsizecomparison.com/calculators/dog-cost/): Estimate monthly, first-year and lifetime dog costs by breed, size, grooming tier and lifespan, or compare two breeds.
@@ -15,7 +15,7 @@
 - [Dog Race (Sprint Speed Comparison)](https://dogsizecomparison.com/speed/): Race breeds over 100 yards using AKC Fast CAT data.
 
 ## Core Reference Hubs
-- [All 269 Dog Breeds A–Z](https://dogsizecomparison.com/breeds/) | [German directory](https://dogsizecomparison.com/de/rassen/)
+- [All 270 Dog Breeds A–Z](https://dogsizecomparison.com/breeds/) | [German directory](https://dogsizecomparison.com/de/rassen/)
 - [Head-to-Head Breed Comparisons](https://dogsizecomparison.com/compare/) | [German comparisons](https://dogsizecomparison.com/de/vergleich/)
 - [Wolves & Wild Canids vs Dogs](https://dogsizecomparison.com/wolves/) | [German wolf hub](https://dogsizecomparison.com/de/woelfe/)
 - [Free Printable To-Scale Posters](https://dogsizecomparison.com/posters/) | [German posters](https://dogsizecomparison.com/de/poster/)
@@ -78,4 +78,4 @@
 - [Japanese dog breeds, drawn to scale](https://dogsizecomparison.com/posters/japanese-dog-breeds-to-scale/): Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.
 
 ## Complete Index
-- [XML Sitemap (1132 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)
+- [XML Sitemap (1138 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)

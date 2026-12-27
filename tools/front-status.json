@@ -3090,6 +3090,22 @@
   "pick": 1,
   "state": "approved"
  },
+ "silken-windsprite": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "approved"
+ },
  "silky-terrier": {
   "drawings": [
    {

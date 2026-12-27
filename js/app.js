@@ -118,6 +118,16 @@
     { label: tx("White look-alikes", "Weiße Doppelgänger"), ids: ["japanese-spitz", "american-eskimo-dog", "samoyed", "siberian-husky", "white-swiss-shepherd-dog"] },
   ];
 
+  // Four dog breeds (no wild canids) that aren't on screen yet, so every click shows something new.
+  function pickRandom() {
+    const shown = new Set(state.entries.map((e) => e.id));
+    const pool = BREEDS.filter((b) => !b.wild && !shown.has(b.id));
+    const picks = [];
+    while (picks.length < 4 && pool.length) picks.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+    state.entries = picks.map((b) => ({ id: b.id, sex: state.defaultSex }));
+    update();
+  }
+
   // ---------- units ----------
   const cm2in = (v) => v / 2.54;
   const kg2lb = (v) => v * 2.20462;
@@ -166,7 +176,7 @@
 
   // ---------- sources ----------
   const SOURCES = window.BREED_SOURCES || {};
-  const SRC_LABEL = { AKC: "AKC", FCI: "FCI", UKC: "UKC", PTCA: "PTCA", RSCE: tx("RSCE (Spain)", "RSCE (Spanien)"), Xunta: tx("Xunta de Galicia (Spain)", "Xunta de Galicia (Spanien)"), Typical: tx("Typical (no standard)", "Typisch (kein Standard)") };
+  const SRC_LABEL = { AKC: "AKC", FCI: "FCI", UKC: "UKC", PTCA: "PTCA", VDH: "VDH", RSCE: tx("RSCE (Spain)", "RSCE (Spanien)"), Xunta: tx("Xunta de Galicia (Spain)", "Xunta de Galicia (Spanien)"), Typical: tx("Typical (no standard)", "Typisch (kein Standard)") };
   const FLAG_DE = { male: "Rüde", female: "Hündin", height: "Größe", weight: "Gewicht", min: "min.", max: "max." };
   function sourceInfo(b, sex) {
     if (b.custom) return { label: tx("Your measurements", "Deine Maße"), warn: false, notes: "" };
@@ -894,11 +904,12 @@
     // filters
     $("#lib-group").innerHTML = `<option value="">${tx("All groups", "Alle Gruppen")}</option>` + [...GROUPS].sort((a, b) => groupName(a).localeCompare(groupName(b), DE ? "de" : "en")).map((g) => `<option value="${esc(g)}">${esc(groupName(g))}</option>`).join("");
     $("#lib-size").innerHTML = [`<button data-v="" aria-pressed="true">${tx("All sizes", "Alle Größen")}</button>`, ...SIZES.map((s) => `<button data-v="${s}" aria-pressed="false">${sizeName(s)}</button>`)].join("");
-    $("#presets").innerHTML = PRESETS.map((p, i) => `<button data-i="${i}">${p.label}</button>`).join("") + `<button data-clear>${tx("Clear", "Leeren")}</button>`;
+    $("#presets").innerHTML = PRESETS.map((p, i) => `<button data-i="${i}">${p.label}</button>`).join("") + `<button data-random>${tx("🎲 Random", "🎲 Zufall")}</button><button data-clear>${tx("Clear", "Leeren")}</button>`;
 
     $("#presets").addEventListener("click", (e) => {
       const btn = e.target.closest("button"); if (!btn) return;
       if (btn.hasAttribute("data-clear")) { state.entries = []; update(); return; }
+      if (btn.hasAttribute("data-random")) { pickRandom(); return; }
       const p = PRESETS[+btn.dataset.i];
       state.entries = p.ids.filter((id) => BY_ID[id]).map((id) => ({ id, sex: state.defaultSex }));
       update();

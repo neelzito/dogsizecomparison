@@ -265,7 +265,7 @@ function breedPage(b) {
     ["Height rank", `${ordinal(byHeight.indexOf(b) + 1)} of ${N}`],
     ...(sp ? [sp.fact] : []),
   ];
-  const SRC_NAME = { AKC: "American Kennel Club (AKC)", FCI: "FCI", UKC: "United Kennel Club (UKC)", PTCA: "PTCA", RSCE: "Real Sociedad Canina de España (RSCE)", Xunta: "official Galician (Xunta de Galicia)" };
+  const SRC_NAME = { AKC: "American Kennel Club (AKC)", FCI: "FCI", UKC: "United Kennel Club (UKC)", PTCA: "PTCA", RSCE: "Real Sociedad Canina de España (RSCE)", Xunta: "official Galician (Xunta de Galicia)", VDH: "German Kennel Club (VDH)" };
   const srcLine = !b.source ? "" : b.source.src === "Typical"
     ? `There is no official breed standard, so these are typical ranges.${b.source.note ? ` ${b.source.note}` : ""}`
     : `Sizes follow the ${SRC_NAME[b.source.src] || b.source.src} breed standard.${b.source.note ? ` ${b.source.note}` : ""}`;

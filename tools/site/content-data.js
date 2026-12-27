@@ -61,6 +61,8 @@ const PAIRS_CURATED = [
   ["pomsky", "siberian-husky"],
   ["greyhound", "whippet"],
   ["whippet", "italian-greyhound"],
+  ["silken-windsprite", "silken-windhound"],
+  ["silken-windsprite", "whippet"],
   ["irish-wolfhound", "scottish-deerhound"],
   ["weimaraner", "vizsla"],
   ["vizsla", "rhodesian-ridgeback"],
@@ -166,6 +168,7 @@ const PAIRS_CURATED = [
 // Automatic pairs (closest same-group neighbour) that a later breed addition displaced.
 // Kept so their /compare/ URLs stay live.
 const PAIRS_KEEP = [
+  ["cirneco-dell-etna", "podengo-galego"],
   ["biewer-terrier", "toy-poodle"],
   ["boston-terrier", "shiba-inu"],
   ["shiba-inu", "tibetan-terrier"],
@@ -300,7 +303,7 @@ const SEO_OVERRIDES = {
   },
   "/de/rassefinder/": {
     title: "Hunderassen-Finder: Passende Rasse nach Größe & Alltag filtern",
-    description: "Filtere 269 Hunderassen nach Schulterhöhe, Gewicht, Energie, Haaren, Wohnungstauglichkeit, Kindern und Flugzeugkabine – kostenlos & ohne Anmeldung.",
+    description: "Filtere 270 Hunderassen nach Schulterhöhe, Gewicht, Energie, Haaren, Wohnungstauglichkeit, Kindern und Flugzeugkabine – kostenlos & ohne Anmeldung.",
   },
 };
 
