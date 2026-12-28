@@ -20,6 +20,7 @@ const { PAIRS_CURATED, PAIRS_KEEP, GROUP_TEXT, COUNTRY_ADJ } = require("./site/c
 const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
 const { vsWolf, vsCoyote } = require("./site/wild");
 const SPEED = require("./site/speed");
+const { lookalikeLink } = require("./site/article-blocks");
 
 const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "de"];
 const REPO = "neelzito/dogsizecomparison";
@@ -293,7 +294,7 @@ function breedPage(b) {
 <article class="prose">
   ${photoFigure(b)}
   <h2 id="size">How big is ${aName(b)}?</h2>
-  <p>${esc(breedIntro(b))}</p>
+  <p>${esc(breedIntro(b))}</p>${lookalikeLink(b.id, "en")}
   ${pairs.length ? `<p class="inline-links">Head to head: ${pairs.slice(0, 4).map((p) => `<a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a>`).join(" · ")}</p>` : ""}
   <h2 id="vs-human">${esc(b.name)} compared to a human</h2>
   <p>${esc(humanText(b))}</p>

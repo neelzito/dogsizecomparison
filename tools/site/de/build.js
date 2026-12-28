@@ -18,6 +18,7 @@ const SC = { lang: "de", nameOf: n };
 const CONTENT = path.join(ROOT, "content/de");
 const { vsWolf, vsCoyote } = require("../wild");
 const SPEED = require("../speed");
+const { lookalikeLink } = require("../article-blocks");
 
 module.exports = function buildDe(ctx) {
   const { PAIRS, PAIRS_BY_BREED, ogJob, ogDog, refFor, today, REPO, AIRLINES, spread, sizeLifeAvg } = ctx;
@@ -255,7 +256,7 @@ module.exports = function buildDe(ctx) {
 <article class="prose">
   ${photoFigure(b)}
   <h2 id="groesse">Wie groß wird ${esc(name.ein(b))}?</h2>
-  <p>${esc(breedIntro(b))}</p>
+  <p>${esc(breedIntro(b))}</p>${lookalikeLink(b.id, "de")}
   ${bPairs.length ? `<p class="inline-links">Direkter Vergleich: ${bPairs.slice(0, 4).map((p) => `<a href="${deCompareUrl(p)}">${esc(n(p.a))} vs. ${esc(n(p.b))}</a>`).join(" · ")}</p>` : ""}
   <h2 id="mensch">${esc(n(b))} im Größenvergleich mit dem Menschen</h2>
   <p>${esc(humanText(b))}</p>

@@ -74,6 +74,30 @@ const LOOKALIKES = {
   ],
 };
 
+// The guide for each LOOKALIKES group: [url, link text].
+const GUIDES = {
+  bully: {
+    en: ["/articles/pit-bull-type-dogs/", "pit bull type dogs"],
+    de: ["/de/ratgeber/pitbull-artige-hunde-unterscheiden/", "Pitbull-artige Hunde"],
+  },
+  shepherd: {
+    en: ["/articles/belgian-shepherd-types/", "Belgian, Dutch and German Shepherds"],
+    de: ["/de/ratgeber/belgische-und-hollaendische-schaeferhunde/", "Belgische, Holländische und Deutsche Schäferhunde"],
+  },
+  sled: {
+    en: ["/articles/husky-vs-malamute/", "Husky vs Malamute"],
+    de: ["/de/ratgeber/husky-oder-malamute/", "Husky oder Malamute"],
+  },
+};
+
+// "How to tell them apart" line for a breed page, empty if no guide covers the breed.
+function lookalikeLink(id, lang) {
+  const key = Object.keys(LOOKALIKES).find((k) => LOOKALIKES[k].some((r) => r[0] === id));
+  if (!key) return "";
+  const [url, text] = GUIDES[key][lang];
+  return `\n  <p class="inline-links">${lang === "de" ? "So unterscheidest du sie" : "How to tell them apart"}: <a href="${url}">${text} →</a></p>`;
+}
+
 module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
   const de = lang === "de";
   const loc = (v) => (de ? String(v).replace(".", ",") : String(v));
@@ -267,3 +291,5 @@ module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
     terrier_poster: terrierPoster,
   };
 };
+
+module.exports.lookalikeLink = lookalikeLink;
