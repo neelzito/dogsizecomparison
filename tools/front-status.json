@@ -92,6 +92,32 @@
   "pick": 1,
   "state": "approved"
  },
+ "american-bulldog": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "tail between the legs?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
+  "state": "approved"
+ },
+ "american-bully": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": []
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "american-cocker-spaniel": {
   "drawings": [
    {

@@ -56,6 +56,8 @@ window.BREED_ROWS = [
   ["Miniature Bull Terrier", "Terrier", "England", "bully", 25.5, 35.5, 25.5, 35.5, 8.2, 12.5, 8.2, 12.5, 11, 13, { ear: "prick", muzzleL: 0.24, tail: "low" }],
   ["Staffordshire Bull Terrier", "Terrier", "England", "bully", 35.5, 40.5, 35.5, 40.5, 12.5, 17, 11, 15.5, 12, 15],
   ["American Staffordshire Terrier", "Terrier", "United States", "bully", 45.5, 48.5, 43, 45.5, 25, 32, 18, 25, 12, 16],
+  ["American Bully", "Non-Sporting", "United States", "bully", 43, 51, 40.5, 48.5, 30, 39, 27, 36, 10, 13],
+  ["American Bulldog", "Working", "United States", "molosser", 56, 68.5, 51, 63.5, 34, 45, 27, 36, 10, 14],
   ["American Pit Bull Terrier", "Terrier", "United States", "bully", 45.5, 53.5, 43, 51, 15.9, 27.2, 13.6, 22.7, 12, 14],
   ["Miniature Schnauzer", "Terrier", "Germany", "schnauzer", 30.5, 35.5, 30.5, 35.5, 5, 9.1, 5, 9.1, 12, 15],
   ["Soft Coated Wheaten Terrier", "Terrier", "Ireland", "schnauzer", 45.5, 48.5, 43, 45.5, 16, 18, 13.5, 16, 12, 14, { fluff: 0.09, tail: "up" }],
@@ -308,6 +310,8 @@ window.BREED_ROWS = [
  * where a typical value is shown instead. "Typical" = no official standard exists.
  */
 window.BREED_SOURCES = {
+  "American Bully": {"src":"UKC","unverified":["male weight min","male weight max","female weight min","female weight max","life min","life max"],"note":"Heights are for the Standard size. The UKC also has a Pocket (males 35.5–43 cm) and an XL (males over 51, up to 58.5 cm). The standard gives no weight; weights and life span are typical published ranges."},
+  "American Bulldog": {"src":"UKC","unverified":["male weight min","male weight max","female weight min","female weight max","life min","life max"],"note":"The standard gives heights only; weights and life span are typical published ranges."},
   "Russian Tsvetnaya Bolonka": {"src":"AKC"},
   "Toy Manchester Terrier": {"src":"AKC","unverified":["male weight min","female weight min"],"note":"AKC: under 12 pounds. The lower figure is typical."},
   "Cesky Terrier": {"src":"AKC"},
@@ -585,6 +589,8 @@ window.BREED_SOURCES = {
  * Other names people search for. Shown on breed pages and matched by every search box.
  */
 window.BREED_ALIASES = {
+  "American Bully": ["Bully", "XL Bully", "Pocket Bully"],
+  "American Bulldog": ["Am Bulldog"],
   "Toy Poodle": ["Caniche Toy"],
   "Miniature Poodle": ["Mini Poodle", "Caniche Nain"],
   "Medium Poodle": ["Moyen Poodle", "Klein Poodle", "Caniche Moyen"],

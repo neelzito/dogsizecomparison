@@ -97,7 +97,7 @@
       });
       fig.querySelectorAll("svg.sc-svg[data-view]").forEach((svg) => {
         const show = svg.dataset.view === view;
-        svg.hidden = !show;
+        svg.toggleAttribute("hidden", !show); // SVG elements have no .hidden property
         if (show) {
           svg.querySelectorAll("image[data-href]").forEach((im) => {
             im.setAttribute("href", im.dataset.href);

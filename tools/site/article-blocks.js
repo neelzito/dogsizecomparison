@@ -50,6 +50,30 @@ const RUSSELL_IDS = [
   "parson-russell-terrier",
 ];
 
+// "How to tell them apart" guides. One entry per guide: the dogs in it and the one thing to look for on each.
+const LOOKALIKES = {
+  bully: [
+    ["american-pit-bull-terrier", "Athletic, wedge-shaped head, legs half its height", "Athletisch, keilförmiger Kopf, Beine so lang wie die halbe Höhe"],
+    ["american-staffordshire-terrier", "Stocky, deep head, very pronounced cheeks", "Stämmig, tiefer Kopf, sehr ausgeprägte Backen"],
+    ["staffordshire-bull-terrier", "Clearly smaller, short muzzle", "Deutlich kleiner, kurzer Fang"],
+    ["american-bully", "Wide and thick-set, square blocky head", "Breit und gedrungen, quadratischer Kopf"],
+    ["american-bulldog", "Big, very deep stop, drop ears, often mostly white", "Groß, sehr tiefer Stopp, Hängeohren, oft überwiegend weiß"],
+    ["bull-terrier", "Egg-shaped head, small triangular eyes", "Eiförmiger Kopf, kleine dreieckige Augen"],
+  ],
+  shepherd: [
+    ["belgian-malinois", "Short coat, fawn, black mask", "Kurzhaar, falbfarben, schwarze Maske"],
+    ["belgian-tervuren", "Long coat, fawn or grey with black tips, black mask", "Langhaar, falb oder grau mit schwarzen Spitzen, schwarze Maske"],
+    ["belgian-sheepdog-groenendael", "Long coat, solid black", "Langhaar, rein schwarz"],
+    ["belgian-laekenois", "Rough, tousled fawn coat", "Raues, zerzaustes falbfarbenes Fell"],
+    ["dutch-shepherd", "Brindle stripes all over", "Gestromt am ganzen Körper"],
+    ["german-shepherd-dog", "Sloping back, heavier, often black saddle", "Abfallende Rückenlinie, schwerer, oft schwarzer Sattel"],
+  ],
+  sled: [
+    ["siberian-husky", "Lighter build, finer muzzle, ears set close", "Leichter gebaut, feinerer Fang, Ohren eng stehend"],
+    ["alaskan-malamute", "Heavy build, broad skull, ears set wide, plumed tail", "Schwer gebaut, breiter Schädel, Ohren weit auseinander, Federrute"],
+  ],
+};
+
 module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
   const de = lang === "de";
   const loc = (v) => (de ? String(v).replace(".", ",") : String(v));
@@ -91,6 +115,23 @@ module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
       { lang, nameOf: labelFor, title }
     );
     return `${sc}<p class="scene-note">${esc(note)}</p><div class="cta-row"><a class="btn" href="${toolHref(ids, extraHash)}">${esc(ctaText)}</a></div>`;
+  }
+
+  const lookalikes = {};
+  for (const [key, rows] of Object.entries(LOOKALIKES)) {
+    const ids = rows.map((r) => r[0]);
+    lookalikes[`${key}_heads`] = `<div class="tell-grid">${rows.map(([id, en, deText]) => {
+      const b = ALL_BY_ID[id];
+      const alt = (view) => esc(de ? `Kopf ${labelFor(b)}, ${view === "side" ? "von der Seite" : "von vorn"}` : `${labelFor(b)} head, ${view === "side" ? "side" : "front"} view`);
+      return `<figure class="card tell-card"><div class="tell-heads">${["side", "front"].map((v) => `<img src="/img/heads/${id}-${v}.webp" alt="${alt(v)}" loading="lazy" decoding="async">`).join("")}</div><figcaption><a href="${hrefFor(b)}">${esc(labelFor(b))}</a><span>${esc(de ? deText : en)}</span></figcaption></figure>`;
+    }).join("")}</div>`;
+    lookalikes[`${key}_scene`] = makeScene(
+      ids,
+      de ? `${ids.map((id) => labelFor(ALL_BY_ID[id])).join(", ")} maßstabsgetreu nebeneinander` : `${ids.map((id) => labelFor(ALL_BY_ID[id])).join(", ")} drawn to scale side by side`,
+      de ? "Durchschnittliche Rüden maßstabsgetreu neben einem 175 cm großen Menschen. Über dem Bild kannst du auf die Frontansicht umschalten."
+        : "Average males to scale next to a 175 cm (5′9″) person. Switch to the front view above the picture to compare chest width.",
+      de ? "Im Vergleichstool öffnen →" : "Open in the comparison tool →"
+    );
   }
 
   // 1. Wolf vs dog blocks
@@ -214,6 +255,7 @@ module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
   const terrierPoster = posterCards(de ? ["terriersDe"] : ["terriersEn"], lang);
 
   return {
+    ...lookalikes,
     wolf_size_scene: wolfScene,
     wolf_size_table: wolfTable,
     wolf_posters: wolfPosters,

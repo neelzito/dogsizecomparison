@@ -5,6 +5,10 @@
 
 // [breedA, breedB]: the order is the one people usually search ("X vs Y").
 const PAIRS_CURATED = [
+  ["american-bully", "american-pit-bull-terrier"],
+  ["american-bully", "american-bulldog"],
+  ["american-bulldog", "american-pit-bull-terrier"],
+  ["american-bully", "american-staffordshire-terrier"],
   ["labrador-retriever", "golden-retriever"],
   ["german-shepherd-dog", "belgian-malinois"],
   ["siberian-husky", "alaskan-malamute"],
@@ -168,6 +172,7 @@ const PAIRS_CURATED = [
 // Automatic pairs (closest same-group neighbour) that a later breed addition displaced.
 // Kept so their /compare/ URLs stay live.
 const PAIRS_KEEP = [
+  ["alaskan-malamute", "hovawart"],
   ["cirneco-dell-etna", "podengo-galego"],
   ["biewer-terrier", "toy-poodle"],
   ["boston-terrier", "shiba-inu"],
@@ -303,7 +308,7 @@ const SEO_OVERRIDES = {
   },
   "/de/rassefinder/": {
     title: "Hunderassen-Finder: Passende Rasse nach Größe & Alltag filtern",
-    description: "Filtere 270 Hunderassen nach Schulterhöhe, Gewicht, Energie, Haaren, Wohnungstauglichkeit, Kindern und Flugzeugkabine – kostenlos & ohne Anmeldung.",
+    description: "Filtere 272 Hunderassen nach Schulterhöhe, Gewicht, Energie, Haaren, Wohnungstauglichkeit, Kindern und Flugzeugkabine – kostenlos & ohne Anmeldung.",
   },
 };
 

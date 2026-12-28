@@ -121,6 +121,8 @@ module.exports = {
   "whippet": ["Whippet", "m"],
   "silken-windhound": ["Silken Windhound", "m"],
   "silken-windsprite": ["Silken Windsprite", "m"],
+  "american-bully": ["American Bully", "m"],
+  "american-bulldog": ["American Bulldog", "m"],
   "afghan-hound": ["Afghanisch~ Windhund", "m"],
   "borzoi": ["Barsoi", "m"],
   "saluki": ["Saluki", "m"],

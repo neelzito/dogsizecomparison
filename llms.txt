@@ -1,11 +1,11 @@
 # Dog Size Comparison
 
-> Bilingual (English and German) to-scale visual reference comparing 270 dog breeds and 15 wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.
+> Bilingual (English and German) to-scale visual reference comparing 272 dog breeds and 15 wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.
 
 ## Interactive Tools & Calculators
 - [Dog Size Comparison Tool (EN)](https://dogsizecomparison.com/): Compare up to 10 breeds or wild canids side by side in side or front view, next to a configurable human (90–210 cm), with downloadable/copyable PNG charts.
 - [Hundegrößen-Vergleich Tool (DE)](https://dogsizecomparison.com/de/): German version of the interactive to-scale comparison tool.
-- [Breed Finder](https://dogsizecomparison.com/breed-finder/): Filter all 270 breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.
+- [Breed Finder](https://dogsizecomparison.com/breed-finder/): Filter all 272 breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.
 - [Breed Match Quiz](https://dogsizecomparison.com/breed-quiz/): Guided quiz matching lifestyle to dog breeds.
 - [Puppy Adult Weight Calculator](https://dogsizecomparison.com/calculators/puppy-weight/): Estimate adult weight range from current age, weight and optional parent weights, with growth log and threshold checks.
 - [Dog Ownership Cost Calculator](https://dogsizecomparison.com/calculators/dog-cost/): Estimate monthly, first-year and lifetime dog costs by breed, size, grooming tier and lifespan, or compare two breeds.
@@ -15,7 +15,7 @@
 - [Dog Race (Sprint Speed Comparison)](https://dogsizecomparison.com/speed/): Race breeds over 100 yards using AKC Fast CAT data.
 
 ## Core Reference Hubs
-- [All 270 Dog Breeds A–Z](https://dogsizecomparison.com/breeds/) | [German directory](https://dogsizecomparison.com/de/rassen/)
+- [All 272 Dog Breeds A–Z](https://dogsizecomparison.com/breeds/) | [German directory](https://dogsizecomparison.com/de/rassen/)
 - [Head-to-Head Breed Comparisons](https://dogsizecomparison.com/compare/) | [German comparisons](https://dogsizecomparison.com/de/vergleich/)
 - [Wolves & Wild Canids vs Dogs](https://dogsizecomparison.com/wolves/) | [German wolf hub](https://dogsizecomparison.com/de/woelfe/)
 - [Free Printable To-Scale Posters](https://dogsizecomparison.com/posters/) | [German posters](https://dogsizecomparison.com/de/poster/)
@@ -42,6 +42,7 @@
 - [The 15 heaviest dog breeds](https://dogsizecomparison.com/articles/heaviest-dog-breeds/): The heaviest dog breeds ranked by average adult weight, led by the Boerboel, with male and female weights.
 - [The 20 longest-living dog breeds](https://dogsizecomparison.com/articles/longest-living-dog-breeds/): Dog breeds with the longest typical life expectancy, ranked, and how size affects lifespan across all breeds.
 - [Large dog breeds that live the longest](https://dogsizecomparison.com/articles/longest-living-large-dog-breeds/): Large and giant dog breeds with the longest typical life expectancy, with heights and weights.
+- [Belgian and Dutch Shepherds: how to tell them apart](https://dogsizecomparison.com/articles/belgian-shepherd-types/): Malinois, Tervuren, Groenendael, Laekenois and Dutch Shepherd, plus the German Shepherd: coat, colour and build compared with drawings to scale.
 - [Can a dog outrun a bear?](https://dogsizecomparison.com/articles/can-a-dog-outrun-a-bear/): Can a dog outrun a bear? Timed dog sprint speeds against a bear's estimated top speed, which breeds would be faster, and how to keep your dog safe in bear country.
 - [Can you outrun a dog?](https://dogsizecomparison.com/articles/can-you-outrun-a-dog/): Can a person outrun a dog? Timed sprint speeds for 174 breeds against an average adult and Usain Bolt, and what to do instead of running if a dog chases you.
 - [Dog size classes explained](https://dogsizecomparison.com/articles/dog-size-classes-explained/): What counts as a toy, small, medium, large or giant dog, how kennel clubs and vets define size, and how the breed groups differ.
@@ -50,7 +51,9 @@
 - [Flying with a dog in the cabin](https://dogsizecomparison.com/articles/flying-with-a-dog-in-the-cabin/): Airline weight and carrier limits for dogs in the cabin, which breeds fit under the 8 kg rule, and how to prepare for the flight.
 - [Greyhound vs cheetah: which is faster?](https://dogsizecomparison.com/articles/greyhound-vs-cheetah/): Greyhound vs cheetah over 100 m and at top speed, from timed runs and research: why the race is close over a short sprint but the cheetah is far faster at full speed.
 - [How to measure your dog](https://dogsizecomparison.com/articles/how-to-measure-your-dog/): How to measure a dog's height at the withers, body length and weight at home, and which measurement you need for crates, coats and carriers.
+- [Husky or Malamute? How to tell them apart](https://dogsizecomparison.com/articles/husky-vs-malamute/): Siberian Husky and Alaskan Malamute compared: size, eyes, ears, tail, head and coat, with drawings to scale.
 - [Jack Russell vs Parson Russell vs Russell Terrier](https://dogsizecomparison.com/articles/jack-russell-vs-parson-russell-vs-russell-terrier/): Why there are three Russell Terrier names, how their height, leg length and proportions differ (FCI vs AKC), and all three drawn to scale.
+- [Pit bull type dogs: how to tell them apart](https://dogsizecomparison.com/articles/pit-bull-type-dogs/): American Pit Bull Terrier, AmStaff, Staffie, American Bully, American Bulldog and Bull Terrier side by side: head, size and build, and why looks can mislead.
 - [Poodle sizes explained](https://dogsizecomparison.com/articles/poodle-sizes/): The four FCI Poodle sizes drawn to scale, with heights and typical weights, how the American sizes differ and why "teacup" is not a size.
 - [Wolf vs dog size: how big are wolves really?](https://dogsizecomparison.com/articles/wolf-vs-dog-size/): Gray wolves, Northwestern wolves and the extinct Dire Wolf drawn to scale next to Huskies, Malamutes, wolfdogs and giant breeds, with heights & weights.
 
@@ -78,4 +81,4 @@
 - [Japanese dog breeds, drawn to scale](https://dogsizecomparison.com/posters/japanese-dog-breeds-to-scale/): Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.
 
 ## Complete Index
-- [XML Sitemap (1138 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)
+- [XML Sitemap (1156 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)
