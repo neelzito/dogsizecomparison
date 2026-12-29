@@ -20,7 +20,7 @@ const { PAIRS_CURATED, PAIRS_KEEP, GROUP_TEXT, COUNTRY_ADJ } = require("./site/c
 const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
 const { vsWolf, vsCoyote } = require("./site/wild");
 const SPEED = require("./site/speed");
-const { lookalikeLink } = require("./site/article-blocks");
+const { lookalikeLink, compareExtra } = require("./site/article-blocks");
 
 const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "de"];
 const REPO = "neelzito/dogsizecomparison";
@@ -411,7 +411,7 @@ function comparePage(p) {
   ${scene(dogs, { title: `${A.name} and ${B.name} drawn to scale` })}
   <p class="scene-note">Average male and female of each breed, drawn to scale next to a 175 cm (5′9″) person. Solid line = male, dashed = female.</p>
   <div class="cta-row"><a class="btn" href="${toolLink([[A.id, "both"], [B.id, "both"]])}">Open in the comparison tool →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
-</section>
+</section>${compareExtra(A, B, { lang: "en", nameOf: (b) => b.name, urlOf: (b) => b.url })}
 <div class="cols">
 <article class="prose">
   ${comparePhotos(A, B)}

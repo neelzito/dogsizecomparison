@@ -11,7 +11,8 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDS = ["american-pit-bull-terrier", "american-staffordshire-terrier", "staffordshire-bull-terrier", "american-bully",
        "american-bulldog", "bull-terrier", "belgian-malinois", "belgian-tervuren", "belgian-sheepdog-groenendael",
-       "belgian-laekenois", "dutch-shepherd", "german-shepherd-dog", "siberian-husky", "alaskan-malamute"]
+       "belgian-laekenois", "dutch-shepherd", "german-shepherd-dog", "siberian-husky", "alaskan-malamute",
+       "giant-schnauzer", "bouvier-des-flandres", "black-russian-terrier"]
 
 
 def side_data():

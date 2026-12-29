@@ -72,6 +72,11 @@ const LOOKALIKES = {
     ["siberian-husky", "Lighter build, finer muzzle, ears set close", "Leichter gebaut, feinerer Fang, Ohren eng stehend"],
     ["alaskan-malamute", "Heavy build, broad skull, ears set wide, plumed tail", "Schwer gebaut, breiter Schädel, Ohren weit auseinander, Federrute"],
   ],
+  beard: [
+    ["giant-schnauzer", "Square build, close-lying wiry coat, sharp beard and eyebrows", "Quadratischer Körperbau, anliegendes Drahthaar, markanter Bart und Brauen"],
+    ["bouvier-des-flandres", "Shaggy, tousled coat, short compact body, often grey or brindle", "Zottiges, zerzaustes Fell, kurzer kompakter Körper, oft grau oder gestromt"],
+    ["black-russian-terrier", "Biggest and heaviest, black, long hair down the legs", "Am größten und schwersten, schwarz, lange Haare an den Beinen"],
+  ],
 };
 
 // The guide for each LOOKALIKES group: [url, link text].
@@ -88,7 +93,66 @@ const GUIDES = {
     en: ["/articles/husky-vs-malamute/", "Husky vs Malamute"],
     de: ["/de/ratgeber/husky-oder-malamute/", "Husky oder Malamute"],
   },
+  beard: {
+    en: ["/compare/giant-schnauzer-vs-bouvier-des-flandres/", "Giant Schnauzer vs Bouvier des Flandres"],
+    de: ["/de/vergleich/riesenschnauzer-vs-bouvier-des-flandres/", "Riesenschnauzer vs. Bouvier des Flandres"],
+  },
 };
+
+// Extra "tell them apart" section on a compare page, keyed by "a|b".
+const COMPARE_EXTRA = {
+  "giant-schnauzer|bouvier-des-flandres": {
+    key: "beard",
+    en: {
+      h2: "How to tell them apart, with the Black Russian Terrier",
+      intro: "Both are large, bearded working dogs that are often black, and in photos they are easy to mix up. The Black Russian Terrier belongs in the same line-up: the Giant Schnauzer is considered its main ancestor.",
+      points: [
+        ["Coat", "The Giant Schnauzer’s coat is wiry and lies close to the body. The Bouvier’s is thick, slightly tousled and about 6 cm long, so it looks shaggier. The Black Russian’s is 5–15 cm, slightly wavy, with long hair all over the legs."],
+        ["Colour", "Giant Schnauzers are black or pepper and salt (the FCI also allows black and silver). Bouviers are usually grey, brindle or shaded with black, so a brindle dog points to the Bouvier. Black Russians are black, sometimes with some grey hairs."],
+        ["Head", "The Giant Schnauzer has a long, rectangular head. The Bouvier’s is massive, with a muzzle clearly shorter than the skull. The Black Russian’s is very large and broad, with a blunt muzzle."],
+        ["Build", "The Giant Schnauzer is square, about as long as it is tall. The Bouvier is short and compact with a level back. The Black Russian is a little longer than tall, with heavy bone."],
+      ],
+      size: (r) => `<strong>Size:</strong> it only helps with the Black Russian. On this site males are ${r}. The first two overlap almost completely.`,
+      caveat: "Don’t rely on ears or tail: cropping and docking are banned in many countries but still done in others. Clipping also changes the outline a lot.",
+      src: "Based on FCI breed standards 181, 191 and 327. Other kennel clubs differ in details.",
+    },
+    de: {
+      h2: "So unterscheidest du sie, auch vom Schwarzen Russischen Terrier",
+      intro: "Beide sind große, bärtige Gebrauchshunde, oft schwarz, und auf Fotos leicht zu verwechseln. Der Schwarze Russische Terrier gehört in dieselbe Reihe: Der Riesenschnauzer gilt als sein wichtigster Vorfahre.",
+      points: [
+        ["Fell", "Beim Riesenschnauzer ist es drahtig und liegt am Körper an. Beim Bouvier ist es dicht, leicht zerzaust und etwa 6 cm lang, er wirkt also zottiger. Beim Schwarzen Russen ist es 5–15 cm lang, leicht gewellt, mit langem Haar an den ganzen Beinen."],
+        ["Farbe", "Riesenschnauzer sind schwarz, pfeffersalzfarben oder schwarz-silber. Bouviers sind meist grau, gestromt oder schwarz gewolkt, ein gestromter Hund spricht also für den Bouvier. Schwarze Russische Terrier sind schwarz, manchmal mit einigen grauen Haaren."],
+        ["Kopf", "Der Riesenschnauzer hat einen langen, rechteckigen Kopf. Der Kopf des Bouviers ist massig, der Fang deutlich kürzer als der Schädel. Beim Schwarzen Russen ist er sehr groß und breit, mit stumpfem Fang."],
+        ["Körperbau", "Der Riesenschnauzer ist quadratisch, etwa so lang wie hoch. Der Bouvier ist kurz und kompakt mit geradem Rücken. Der Schwarze Russe ist etwas länger als hoch und hat schwere Knochen."],
+      ],
+      size: (r) => `<strong>Größe:</strong> Sie hilft nur beim Schwarzen Russen. Auf dieser Website sind Rüden ${r}. Die ersten beiden überschneiden sich fast vollständig.`,
+      caveat: "Verlass dich nicht auf Ohren oder Rute: Kupieren ist in vielen Ländern verboten, in anderen noch üblich. Auch die Schur verändert die Umrisse stark.",
+      src: "Nach den FCI-Rassestandards 181, 191 und 327. Andere Zuchtverbände weichen im Detail ab.",
+    },
+  },
+};
+
+function compareExtra(A, B, { lang, nameOf, urlOf }) {
+  const x = COMPARE_EXTRA[`${A.id}|${B.id}`];
+  if (!x) return "";
+  const t = x[lang];
+  const de = lang === "de";
+  const blocks = module.exports({ lang, nameOf, urlOf });
+  const range = (r) => r.map((v) => (de ? String(v).replace(".", ",") : String(v))).join("–");
+  const sizes = LOOKALIKES[x.key].map(([id]) => {
+    const b = ALL_BY_ID[id];
+    return `${range(b.m.h)} cm ${de ? "und" : "and"} ${range(b.m.w)} kg (${esc(nameOf(b))})`;
+  }).join(", ");
+  return `\n<section class="prose">
+  <h2>${esc(t.h2)}</h2>
+  <p>${esc(t.intro)}</p>
+  ${blocks[`${x.key}_heads`]}
+  <ul>${t.points.map(([k, v]) => `<li><strong>${k}:</strong> ${esc(v)}</li>`).join("")}<li>${t.size(sizes)}</li></ul>
+  <p>${esc(t.caveat)}</p>
+  <p class="muted small">${esc(t.src)}</p>
+</section>
+<section class="card">${blocks[`${x.key}_scene`]}</section>`;
+}
 
 // "How to tell them apart" line for a breed page, empty if no guide covers the breed.
 function lookalikeLink(id, lang) {
@@ -293,3 +357,4 @@ module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
 };
 
 module.exports.lookalikeLink = lookalikeLink;
+module.exports.compareExtra = compareExtra;

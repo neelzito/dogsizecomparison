@@ -18,7 +18,7 @@ const SC = { lang: "de", nameOf: n };
 const CONTENT = path.join(ROOT, "content/de");
 const { vsWolf, vsCoyote } = require("../wild");
 const SPEED = require("../speed");
-const { lookalikeLink } = require("../article-blocks");
+const { lookalikeLink, compareExtra } = require("../article-blocks");
 
 module.exports = function buildDe(ctx) {
   const { PAIRS, PAIRS_BY_BREED, ogJob, ogDog, refFor, today, REPO, AIRLINES, spread, sizeLifeAvg } = ctx;
@@ -373,7 +373,7 @@ ${L.discover(url, true, b.id, cu)}
   ${scene(dogs, { ...SC, title: `${n(A)} und ${n(B)} maßstabsgetreu` })}
   <p class="scene-note">Durchschnittlicher Rüde und durchschnittliche Hündin beider Rassen, maßstabsgetreu neben einem 175 cm großen Menschen. Durchgezogene Linie = Rüde, gestrichelt = Hündin.</p>
   <div class="cta-row"><a class="btn" href="${toolLink([[A.id, "both"], [B.id, "both"]])}">Im Vergleichstool öffnen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
-</section>
+</section>${compareExtra(A, B, { lang: "de", nameOf: n, urlOf: breedUrl })}
 <div class="cols">
 <article class="prose">
   ${comparePhotos(A, B)}

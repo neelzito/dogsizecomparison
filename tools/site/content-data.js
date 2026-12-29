@@ -56,6 +56,7 @@ const PAIRS_CURATED = [
   ["cavapoo", "maltipoo"],
   ["miniature-schnauzer", "standard-schnauzer"],
   ["standard-schnauzer", "giant-schnauzer"],
+  ["giant-schnauzer", "bouvier-des-flandres"],
   ["dachshund-miniature", "dachshund-standard"],
   ["shiba-inu", "akita-inu-japanese"],
   ["akita-inu-japanese", "akita-american"],
