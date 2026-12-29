@@ -358,3 +358,4 @@ module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
 
 module.exports.lookalikeLink = lookalikeLink;
 module.exports.compareExtra = compareExtra;
+module.exports.LOOKALIKES = LOOKALIKES;

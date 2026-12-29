@@ -12,7 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDS = ["american-pit-bull-terrier", "american-staffordshire-terrier", "staffordshire-bull-terrier", "american-bully",
        "american-bulldog", "bull-terrier", "belgian-malinois", "belgian-tervuren", "belgian-sheepdog-groenendael",
        "belgian-laekenois", "dutch-shepherd", "german-shepherd-dog", "siberian-husky", "alaskan-malamute",
-       "giant-schnauzer", "bouvier-des-flandres", "black-russian-terrier"]
+       "giant-schnauzer", "bouvier-des-flandres", "black-russian-terrier",
+       "jack-russell-terrier", "russell-terrier", "parson-russell-terrier",
+       "toy-poodle", "miniature-poodle", "medium-poodle", "standard-poodle"]
 
 
 def side_data():

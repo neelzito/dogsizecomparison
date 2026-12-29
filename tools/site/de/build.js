@@ -407,7 +407,7 @@ ${faq.html}`;
     const byGroup = GROUPS.map((g) => [g, PAIRS.filter((p) => !p.curated && p.a.group === g)]).filter(([, ps]) => ps.length);
     const body = `${cr.html}
 <header class="page-head"><h1>Hunderassen im Größenvergleich</h1>
-<p class="lede">${PAIRS.length} direkte Vergleiche beliebter und ähnlicher Rassen, jeweils maßstabsgetreu gezeichnet. Du suchst ein anderes Paar? <a href="/de/">Stell deinen eigenen Vergleich zusammen</a>, mit bis zu 10 Rassen.</p></header>
+<p class="lede">${PAIRS.length} direkte Vergleiche beliebter und ähnlicher Rassen, jeweils maßstabsgetreu gezeichnet. Du suchst ein anderes Paar? <a href="/de/">Stell deinen eigenen Vergleich zusammen</a>, mit bis zu 10 Rassen.</p><p class="inline-links">Leicht zu verwechseln: <a href="/de/doppelgaenger/">Doppelgänger: ähnliche Rassen unterscheiden →</a></p></header>
 <section class="card"><h2>Beliebte Vergleiche</h2><ul class="link-cols">${PAIRS.filter((p) => p.curated).map(li).join("")}</ul></section>
 <section class="card"><h2>Hunderassen vs. Wolf &amp; Kojote</h2><ul class="link-cols">${L.WILD_VS.map((b) => `<li><a href="${vsWolf.de(b)}">${esc(n(b))} vs. Wolf</a></li>`).join("")}${L.WILD_COYOTE.map((b) => `<li><a href="${vsCoyote.de(b)}">${esc(n(b))} vs. Kojote</a></li>`).join("")}</ul><p><a href="/de/woelfe/">Alle Wölfe und Wildhunde im Vergleich mit Hunden →</a></p></section>
 ${byGroup.map(([g, ps]) => `<section class="card"><h2>${esc(groupName(g))}</h2><ul class="link-cols">${ps.map(li).join("")}</ul></section>`).join("\n")}`;
@@ -687,7 +687,7 @@ ${letters.map((l) => `<section id="${l}" class="az-sec"><h2 class="sec-h">${l}</
     const url = "/de/ratgeber/";
     const cr = crumbs([home, [url, "Ratgeber"]]);
     const body = `${cr.html}
-<header class="page-head"><h1>Ratgeber und Artikel</h1><p class="lede">Ranglisten auf Basis der Rassestandards und praktische Ratgeber zum Messen, zur Hundebox und zum Fliegen mit Hund.</p></header>
+<header class="page-head"><h1>Ratgeber und Artikel</h1><p class="lede">Ranglisten auf Basis der Rassestandards und praktische Ratgeber zum Messen, zur Hundebox und zum Fliegen mit Hund.</p><p class="inline-links">Leicht zu verwechseln: <a href="/de/doppelgaenger/">Doppelgänger: ähnliche Rassen unterscheiden →</a></p></header>
 <div class="art-grid">${ARTICLES.map((a) => `<a class="art-card" href="${a.url}"><h2>${esc(a.title)}</h2><p>${esc(a.description)}</p></a>`).join("")}</div>`;
     emit(url, page({ url, current: url, title: "Ratgeber zu Hundegrößen", description: "Die kleinsten, größten und schwersten Hunderassen, Airline-Regeln für Flüge mit Hund und wie du deinen Hund richtig misst.", body, ld: [cr.ld] }), 0.8, "/articles/");
   }
@@ -759,6 +759,7 @@ ${letters.map((l) => `<section id="${l}" class="az-sec"><h2 class="sec-h">${l}</
 <header class="page-head"><h1>Hundegrößen-Poster</h1><p class="lede">Kostenlose Poster mit Hunderassen und Wildhunden in maßstabsgetreuer Darstellung, mit denselben Seiten- und Frontillustrationen und Rassestandard-Größen wie im <a href="/de/">Vergleichstool</a>.</p></header>
 ${L.posterCards(["podencosDe", "akc"], "de")}
 <h2 class="sec-h">Verwechslungsgefahr: Seiten- &amp; Frontansicht</h2>
+<p class="inline-links"><a href="/de/doppelgaenger/">Alle Doppelgänger-Ratgeber →</a></p>
 ${L.posterCards(L.THEMED_SECTIONS.lookalikes.map((k) => "t_" + k + "De"), "de")}
 <h2 class="sec-h">Von vorn gesehen</h2>
 ${L.posterCards(L.THEMED_SECTIONS.front.map((k) => "t_" + k + "De"), "de")}

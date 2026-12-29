@@ -81,4 +81,4 @@
 - [Japanese dog breeds, drawn to scale](https://dogsizecomparison.com/posters/japanese-dog-breeds-to-scale/): Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.
 
 ## Complete Index
-- [XML Sitemap (1158 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)
+- [XML Sitemap (1160 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)

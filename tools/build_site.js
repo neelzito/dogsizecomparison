@@ -22,7 +22,7 @@ const { vsWolf, vsCoyote } = require("./site/wild");
 const SPEED = require("./site/speed");
 const { lookalikeLink, compareExtra } = require("./site/article-blocks");
 
-const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "de"];
+const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "lookalikes", "de"];
 const REPO = "neelzito/dogsizecomparison";
 const pages = []; // { url, html, priority }
 const emit = (url, html, priority = 0.6) => pages.push({ url, html, priority });
@@ -446,7 +446,7 @@ function compareIndex() {
   const byGroup = GROUPS.map((g) => [g, PAIRS.filter((p) => !p.curated && p.a.group === g)]).filter(([, ps]) => ps.length);
   const body = `${cr.html}
 <header class="page-head"><h1>Dog breed size comparisons</h1>
-<p class="lede">${PAIRS.length} head-to-head comparisons of popular and look-alike breeds, each drawn to scale. Want a different pair? <a href="/">Build your own comparison</a> with up to 10 breeds.</p></header>
+<p class="lede">${PAIRS.length} head-to-head comparisons of popular and look-alike breeds, each drawn to scale. Want a different pair? <a href="/">Build your own comparison</a> with up to 10 breeds.</p><p class="inline-links">Breeds that are easy to mix up: <a href="/lookalikes/">Look-alikes: how to tell them apart →</a></p></header>
 <section class="card"><h2>Popular comparisons</h2><ul class="link-cols">${PAIRS.filter((p) => p.curated).map(li).join("")}</ul></section>
 <section class="card"><h2>Dog breeds vs wolf &amp; coyote</h2><ul class="link-cols">${L.WILD_VS.map((b) => `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>`).join("")}${L.WILD_COYOTE.map((b) => `<li><a href="${vsCoyote.en(b)}">${esc(b.name)} vs coyote</a></li>`).join("")}</ul><p><a href="/wolves/">All wolves and wild canids compared with dogs →</a></p></section>
 ${byGroup.map(([g, ps]) => `<section class="card"><h2>${esc(g === "Designer / Mixed" ? "Designer & mixed breeds" : `${g} group`)}</h2><ul class="link-cols">${ps.map(li).join("")}</ul></section>`).join("\n")}`;
@@ -649,7 +649,7 @@ function articlesIndex() {
   const url = "/articles/";
   const cr = crumbs([["/", "Home"], [url, "Articles"]]);
   const body = `${cr.html}
-<header class="page-head"><h1>Articles and guides</h1><p class="lede">Rankings built from breed-standard data, plus practical guides to measuring, crates and flying with a dog.</p></header>
+<header class="page-head"><h1>Articles and guides</h1><p class="lede">Rankings built from breed-standard data, plus practical guides to measuring, crates and flying with a dog.</p><p class="inline-links">Breeds that are easy to mix up: <a href="/lookalikes/">Look-alikes: how to tell them apart →</a></p></header>
 <div class="art-grid">${ARTICLES.map((a) => `<a class="art-card" href="${a.url}"><h2>${esc(a.title)}</h2><p>${esc(a.description)}</p></a>`).join("")}</div>`;
   emit(url, page({ url, current: url, title: "Dog Size Articles & Guides", description: "Smallest, tallest and heaviest dog breeds, airline rules for flying with a dog, and how to measure your dog.", body, ld: [cr.ld] }), 0.8);
 }
@@ -790,6 +790,7 @@ function postersPage() {
 <header class="page-head"><h1>Dog size posters</h1><p class="lede">Free posters of dog breeds and wild canids drawn to scale, made with the same side and front illustrations and breed-standard sizes as the <a href="/">comparison tool</a>.</p></header>
 ${L.posterCards(["akc", "podencosEn", "podencosDe"], "en")}
 <h2 class="sec-h">Look-alikes: side and front view</h2>
+<p class="inline-links"><a href="/lookalikes/">All look-alike guides →</a></p>
 ${L.posterCards(L.THEMED_SECTIONS.lookalikes.map((k) => "t_" + k + "En"), "en")}
 <h2 class="sec-h">Seen from the front</h2>
 ${L.posterCards(L.THEMED_SECTIONS.front.map((k) => "t_" + k + "En"), "en")}
@@ -1174,6 +1175,8 @@ const emitDePair = (url, html, priority, enUrl) => { DE.pages.push({ url, html, 
 require("./site/wild")({ emit, emitDe: emitDePair, ogJob, ogDog });
 // individual poster landing pages (/posters/<slug>/ and /de/poster/<slug>/)
 require("./site/posters")({ emit, emitDe: emitDePair });
+// the look-alikes hub (/lookalikes/ and /de/doppelgaenger/)
+require("./site/lookalikes-page")({ emit, emitDe: emitDePair });
 const allPages = [...pages, ...DE.pages];
 
 // Last-modified dates: tools/site/lastmod.json keeps a hash of every page's HTML (with today's date taken
