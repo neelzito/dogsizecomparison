@@ -14,7 +14,8 @@ IDS = ["american-pit-bull-terrier", "american-staffordshire-terrier", "staffords
        "belgian-laekenois", "dutch-shepherd", "german-shepherd-dog", "siberian-husky", "alaskan-malamute",
        "giant-schnauzer", "bouvier-des-flandres", "black-russian-terrier",
        "jack-russell-terrier", "russell-terrier", "parson-russell-terrier",
-       "toy-poodle", "miniature-poodle", "medium-poodle", "standard-poodle"]
+       "toy-poodle", "miniature-poodle", "medium-poodle", "standard-poodle",
+       "australian-shepherd", "miniature-american-shepherd", "border-collie"]
 
 
 def side_data():

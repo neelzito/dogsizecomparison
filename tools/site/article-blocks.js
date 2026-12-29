@@ -72,6 +72,11 @@ const LOOKALIKES = {
     ["siberian-husky", "Lighter build, finer muzzle, ears set close", "Leichter gebaut, feinerer Fang, Ohren eng stehend"],
     ["alaskan-malamute", "Heavy build, broad skull, ears set wide, plumed tail", "Schwer gebaut, breiter Schädel, Ohren weit auseinander, Federrute"],
   ],
+  collie: [
+    ["australian-shepherd", "Folded ears, solid build, often a short tail", "Kippohren, kräftig gebaut, oft kurze Rute"],
+    ["miniature-american-shepherd", "Like a clearly smaller Australian Shepherd", "Wie ein deutlich kleinerer Australian Shepherd"],
+    ["border-collie", "Erect or half-erect ears, lighter build, long low tail", "Steh- oder Halbstehohren, leichter gebaut, lange tiefe Rute"],
+  ],
   beard: [
     ["giant-schnauzer", "Square build, close-lying wiry coat, sharp beard and eyebrows", "Quadratischer Körperbau, anliegendes Drahthaar, markanter Bart und Brauen"],
     ["bouvier-des-flandres", "Shaggy, tousled coat, short compact body, often grey or brindle", "Zottiges, zerzaustes Fell, kurzer kompakter Körper, oft grau oder gestromt"],
@@ -93,11 +98,21 @@ const GUIDES = {
     en: ["/articles/husky-vs-malamute/", "Husky vs Malamute"],
     de: ["/de/ratgeber/husky-oder-malamute/", "Husky oder Malamute"],
   },
+  collie: {
+    en: ["/articles/australian-shepherd-vs-border-collie/", "Australian Shepherd vs Border Collie"],
+    de: ["/de/ratgeber/australian-shepherd-oder-border-collie/", "Australian Shepherd oder Border Collie"],
+  },
   beard: {
     en: ["/compare/giant-schnauzer-vs-bouvier-des-flandres/", "Giant Schnauzer vs Bouvier des Flandres"],
     de: ["/de/vergleich/riesenschnauzer-vs-bouvier-des-flandres/", "Riesenschnauzer vs. Bouvier des Flandres"],
   },
 };
+
+// The same coat on two breeds. "v" names a recoloured drawing in img/dogs/variants/.
+const COLLIE_COLOURS = [
+  { en: "Blue merle", de: "Blue Merle", dogs: [["australian-shepherd"], ["border-collie", "border-collie-merle"]] },
+  { en: "Red and white", de: "Rot-weiß", dogs: [["australian-shepherd", "australian-shepherd-red"], ["border-collie", "border-collie-red"]] },
+];
 
 // Extra "tell them apart" section on a compare page, keyed by "a|b".
 const COMPARE_EXTRA = {
@@ -221,6 +236,13 @@ module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
       de ? "Im Vergleichstool öffnen →" : "Open in the comparison tool →"
     );
   }
+
+  lookalikes.collie_colours = COLLIE_COLOURS.map((c) => `<div class="tell-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${c.dogs.map(([id, v]) => {
+    const b = ALL_BY_ID[id];
+    const src = v ? [`/img/dogs/variants/${v}-side.webp`, `/img/dogs/variants/${v}-front.webp`] : [`/img/dogs/web/${id}.webp`, `/img/dogs/front/web/${id}.webp`];
+    const alt = (i) => esc(`${labelFor(b)}, ${c[lang]}, ${de ? ["von der Seite", "von vorn"][i] : ["side view", "front view"][i]}`);
+    return `<figure class="card tell-card"><div class="tell-heads">${src.map((s, i) => `<img src="${s}" alt="${alt(i)}" loading="lazy" decoding="async">`).join("")}</div><figcaption><a href="${hrefFor(b)}">${esc(labelFor(b))}</a><span>${esc(c[lang])}</span></figcaption></figure>`;
+  }).join("")}</div>`).join("");
 
   // 1. Wolf vs dog blocks
   const wolfScene = makeScene(
