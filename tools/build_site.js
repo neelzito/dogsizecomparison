@@ -21,8 +21,9 @@ const AIRLINES = require(path.join(ROOT, "content/airlines.json"));
 const { vsWolf, vsCoyote } = require("./site/wild");
 const SPEED = require("./site/speed");
 const { lookalikeLink, compareExtra } = require("./site/article-blocks");
+const { conservationBanner } = require("./site/conservation");
 
-const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "lookalikes", "de"];
+const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "lookalikes", "guess-the-breed", "toxic-foods-plants", "embed", "widget", "body-language", "lineage", "coat-genetics", "genetics-health", "sports", "conservation", "glossary", "start-here", "de"];
 const REPO = "neelzito/dogsizecomparison";
 const pages = []; // { url, html, priority }
 const emit = (url, html, priority = 0.6) => pages.push({ url, html, priority });
@@ -292,6 +293,7 @@ function breedPage(b) {
 <nav class="page-toc" aria-label="On this page"><a href="#size">Size</a><a href="#vs-human">vs Human</a>${sp ? `<a href="#speed">Speed</a>` : ""}${b.sameSexes ? "" : `<a href="#male-vs-female">Male vs Female</a>`}<a href="#growth-chart">Growth chart</a>${handWritten ? `<a href="#about">About &amp; care</a>` : ""}<a href="#similar">Similar breeds</a><a href="#faq">FAQ</a></nav>
 <div class="cols">
 <article class="prose">
+  ${conservationBanner(b.id, false)}
   ${photoFigure(b)}
   <h2 id="size">How big is ${aName(b)}?</h2>
   <p>${esc(breedIntro(b))}</p>${lookalikeLink(b.id, "en")}
@@ -312,7 +314,7 @@ function breedPage(b) {
   ${traitsCard(b)}
 ${L.discover(url, false, b.id, cu)}
   ${pairs.length || vsWolf.en(b) || vsCoyote.en(b) ? `<div class="card"><h2>${esc(b.name)} comparisons</h2><ul class="link-list">${vsWolf.en(b) ? `<li><a href="${vsWolf.en(b)}">${esc(b.name)} vs wolf</a></li>` : ""}${vsCoyote.en(b) ? `<li><a href="${vsCoyote.en(b)}">${esc(b.name)} vs coyote</a></li>` : ""}${pairs.map((p) => `<li><a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a></li>`).join("")}</ul></div>` : ""}
-  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/#breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/dog-cost/#breed=${b.id}">${esc(b.name)} monthly &amp; lifetime cost</a></li><li><a href="/calculators/crate-size/#breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/#breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/#breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
+  <div class="card"><h2>${esc(b.name)} calculators</h2><ul class="link-list"><li><a href="/calculators/puppy-weight/#breed=${b.id}">How big will my ${esc(b.name)} puppy get?</a></li><li><a href="/calculators/dog-cost/#breed=${b.id}">${esc(b.name)} monthly &amp; lifetime cost</a></li><li><a href="/calculators/vitals-calories/">Vitals, WSAVA BCS &amp; daily calories</a></li><li><a href="/calculators/crate-size/#breed=${b.id}">Crate size for ${aName(b)}</a></li>${b.size === "Toy" || b.size === "Small" ? `<li><a href="/calculators/airline-cabin/#breed=${b.id}">Can ${aName(b)} fly in the cabin?</a></li>` : ""}<li><a href="/calculators/dog-years/#breed=${b.id}">${esc(b.name)} age in human years</a></li>${sp && sp.race ? `<li><a href="${sp.race}">Race the ${esc(b.name)} against other breeds</a></li>` : ""}</ul></div>
   <div class="card"><h2>More ${esc(b.group === "Designer / Mixed" ? "designer breeds" : `${b.group} breeds`)}</h2><ul class="link-list">${sameGroup.map((x) => `<li><a href="${x.url}">${esc(x.name)}</a></li>`).join("")}</ul><p><a href="${groupUrl(b.group)}">All ${esc(b.group === "Designer / Mixed" ? "designer & mixed" : b.group)} breeds →</a></p></div>
 </aside>
 </div>
@@ -1134,7 +1136,7 @@ ${extra}`;
   const url = "/calculators/";
   const cr = crumbs([["/", "Home"], [url, "Calculators"]]);
   const body = `${cr.html}<header class="page-head"><h1>Dog size calculators</h1><p class="lede">Quick tools built on the same breed data as the comparison tool.</p></header>
-<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/calculators/${c.slug}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}${SPEED.DATA ? `<a class="art-card" href="/speed/"><h2>Dog race: which breed is faster?</h2><p>Race up to five breeds over 100 yards at their measured sprint speeds, against Usain Bolt, a cheetah or a grizzly bear.</p></a>` : ""}</div>`;
+<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/calculators/${c.slug}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}<a class="art-card" href="/calculators/vitals-calories/"><h2>Dog Vitals (TPR), WSAVA BCS 1–9 &amp; Calorie Calculator</h2><p>Normal resting temperature, pulse and breathing by size, interactive WSAVA 1–9 Body Condition Score guide, and daily RER/MER calorie &amp; water estimator.</p></a>${SPEED.DATA ? `<a class="art-card" href="/speed/"><h2>Dog race: which breed is faster?</h2><p>Race up to five breeds over 100 yards at their measured sprint speeds, against Usain Bolt, a cheetah or a grizzly bear.</p></a>` : ""}<a class="art-card" href="/coat-genetics/"><h2>Dog Coat Colour Genetics Calculator</h2><p>Compute Mendelian puppy coat probabilities across 6 canine loci (E, K, A, B, D, Merle) with automatic Double-Merle health warnings.</p></a></div>`;
   emit(url, page({ url, current: url, title: "Dog Size Calculators: Puppy Weight, Crate Size, Airline Cabin, Dog Years", description: "Free dog calculators: predict your puppy's adult weight, pick a crate size, check airline cabin limits and convert dog years.", body, ld: [cr.ld] }), 0.8);
 }
 
@@ -1177,6 +1179,32 @@ require("./site/wild")({ emit, emitDe: emitDePair, ogJob, ogDog });
 require("./site/posters")({ emit, emitDe: emitDePair });
 // the look-alikes hub (/lookalikes/ and /de/doppelgaenger/)
 require("./site/lookalikes-page")({ emit, emitDe: emitDePair });
+// Interactive World Dog Breed Atlas (/origins/ & /de/herkunft/)
+require("./site/atlas")({ emit, emitDe: emitDePair });
+// Visual & Silhouette Guess-the-Breed Quiz (/guess-the-breed/ & /de/rasse-raten/)
+require("./site/visual-quiz")({ emit, emitDe: emitDePair });
+// Dog Vitals (TPR), WSAVA BCS 1-9 & Calorie Calculator (/calculators/vitals-calories/ & /de/rechner/vitalwerte-kalorien/)
+require("./site/vitals")({ emit, emitDe: emitDePair });
+// Toxic Foods & Plants Lookup (/toxic-foods-plants/ & /de/giftige-lebensmittel-pflanzen/)
+require("./site/toxic-guide")({ emit, emitDe: emitDePair });
+// Embeddable Size Widget Builder & /widget/ (/embed/ & /de/einbetten/)
+require("./site/embed")({ emit, emitDe: emitDePair });
+// Body Language, Calming Signals & Bite-Safety Lab (/body-language/ & /de/koerpersprache/)
+require("./site/body-language")({ emit, emitDe: emitDePair });
+// Dog Breed Genetic Family Tree (/lineage/ & /de/stammbaum/)
+require("./site/lineage")({ emit, emitDe: emitDePair });
+// Coat Colour Genetics Studio (/coat-genetics/ & /de/fellfarben-genetik/)
+require("./site/coat-genetics")({ emit, emitDe: emitDePair });
+// Genetic Health & DNA Panels (/genetics-health/ & /de/erbkrankheiten/)
+require("./site/genetics-health")({ emit, emitDe: emitDePair });
+// Dog Sports & Activities Matrix (/sports/ & /de/hundesport/)
+require("./site/sports")({ emit, emitDe: emitDePair });
+// Rare & Vulnerable Native Dog Breeds Watchlist (/conservation/ & /de/bedrohte-rassen/)
+require("./site/conservation")({ emit, emitDe: emitDePair });
+// Bilingual Dog & Cynology Glossary A-Z (/glossary/ & /de/hunde-lexikon/)
+require("./site/glossary")({ emit, emitDe: emitDePair });
+// First-Time Dog Owner 8-Step Roadmap (/start-here/ & /de/einstieg/)
+require("./site/start-here")({ emit, emitDe: emitDePair });
 const allPages = [...pages, ...DE.pages];
 
 // Last-modified dates: tools/site/lastmod.json keeps a hash of every page's HTML (with today's date taken
@@ -1238,6 +1266,7 @@ const put = (name, content) => {
 };
 put("topbar", L.topbar("/#"));
 put("footer", L.siteFooter());
+put("showcase", require("./site/start-here").homeShowcase(false));
 put("discover", L.discover("/"));
 put("analytics", L.analyticsTag());
 put("hreflang", L.HREFLANG);
@@ -1281,7 +1310,22 @@ console.log(`sitemap: ${urls.length} URLs (${noindexUrls.size} noindex pages lef
     `- [Dog Crate Size Calculator](${L.SITE}/calculators/crate-size/): Match breed measurements to standard crate sizes.`,
     `- [Airline Cabin Check](${L.SITE}/calculators/airline-cabin/): Check breed weight and height against major airline cabin pet rules.`,
     `- [Dog Years to Human Years](${L.SITE}/calculators/dog-years/): Size-adjusted veterinary and DNA methylation age conversion.`,
+    `- [Dog Vitals (TPR), WSAVA BCS 1–9 & Calorie Calculator](${L.SITE}/calculators/vitals-calories/): Normal resting vitals by dog size, interactive WSAVA 1–9 body condition guide and daily RER/MER calorie & water estimator.`,
     `- [Dog Race (Sprint Speed Comparison)](${L.SITE}/speed/): Race breeds over 100 yards using AKC Fast CAT data.`,
+    `- [Guess the Dog Breed! Visual & Silhouette Quiz](${L.SITE}/guess-the-breed/): Visual, silhouette and front-view breed recognition game across all ${N} drawings.`,
+    `- [Dog Coat Colour Genetics Calculator](${L.SITE}/coat-genetics/): Mendelian puppy coat colour calculator across 6 loci (E, K, A, B, D, Merle) with Double-Merle alerts.`,
+    `- [Embeddable Size Comparison Widget](${L.SITE}/embed/): Responsive iframe builder for blogs, shelters and breeders.`,
+    ``,
+    `## Interactive Atlases, Safety & Reference Labs`,
+    `- [World Dog Breed Atlas](${L.SITE}/origins/) | [German](${L.SITE}/de/herkunft/): Interactive Robinson world map of all ${N} breeds by country of origin.`,
+    `- [Toxic Foods & Plants for Dogs Lookup](${L.SITE}/toxic-foods-plants/) | [German](${L.SITE}/de/giftige-lebensmittel-pflanzen/): Searchable database of 32 toxic foods and plants sorted by severity.`,
+    `- [Dog Body Language, Calming Signals & Bite-Safety Lab](${L.SITE}/body-language/) | [German](${L.SITE}/de/koerpersprache/): 5 face/ear postures, 14 calming signals, pain checklist and bite-safety quiz.`,
+    `- [Dog Breed Genetic Family Tree](${L.SITE}/lineage/) | [German](${L.SITE}/de/stammbaum/): All ${N} breeds mapped from the gray wolf across 9 genetic lineages.`,
+    `- [Genetic Health & DNA Panels Guide](${L.SITE}/genetics-health/) | [German](${L.SITE}/de/erbkrankheiten/): MDR1, DM, PRA, EIC, vWD1, IVDD, DCM and HD/ED linked to affected breeds.`,
+    `- [10 Dog Sports & Activities Matrix](${L.SITE}/sports/) | [German](${L.SITE}/de/hundesport/): Agility, Mantrailing, Fast CAT, Canicross, Dock Diving, Flyball, Herding and Therapy.`,
+    `- [Rare & Vulnerable Native Dog Breeds](${L.SITE}/conservation/) | [German](${L.SITE}/de/bedrohte-rassen/): Watchlist from The Kennel Club & German GEH Red List.`,
+    `- [Bilingual Dog & Cynology Glossary A–Z](${L.SITE}/glossary/) | [German](${L.SITE}/de/hunde-lexikon/): 48 EN ↔ DE dog terms.`,
+    `- [Start Here: First-Time Dog Owner 8-Step Roadmap](${L.SITE}/start-here/) | [German](${L.SITE}/de/einstieg/): Interactive beginner checklist.`,
     ``,
     `## Core Reference Hubs`,
     `- [All ${N} Dog Breeds A–Z](${L.SITE}/breeds/) | [German directory](${L.SITE}/de/rassen/)`,

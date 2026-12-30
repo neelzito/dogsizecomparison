@@ -156,13 +156,69 @@
     return loadPromise;
   }
 
+  const HUB_ITEMS = (DE ? [
+    ["weltatlas", "Weltatlas der Hunderassen (Karte)", ["weltkarte", "herkunft", "laender", "atlas", "world map"], "/de/herkunft/", "Atlas"],
+    ["rasse-raten", "Rasse-Raten-Quiz (Bilder & Schattenriss)", ["quiz", "spiel", "schattenriss", "raten", "erkennen"], "/de/rasse-raten/", "Quiz"],
+    ["rassen-quiz", "Welcher Hund passt zu mir? (Quiz)", ["match", "eignung", "welche rasse", "quiz"], "/de/rassen-quiz/", "Quiz"],
+    ["rassefinder", "Hunderassen-Finder (Filter)", ["finder", "filter", "suche"], "/de/rassefinder/", "Tool"],
+    ["vitalwerte", "Vitalwerte (PAT), BCS 1–9 & Kalorienrechner", ["vitalwerte", "puls", "temperatur", "bcs", "wsava", "kalorien", "futter", "wasser", "rer", "mer"], "/de/rechner/vitalwerte-kalorien/", "Rechner"],
+    ["giftig", "Giftige Lebensmittel & Pflanzen für Hunde", ["giftig", "schokolade", "trauben", "xylit", "zwiebel", "pflanzen", "notfall", "toxic"], "/de/giftige-lebensmittel-pflanzen/", "Ratgeber"],
+    ["koerpersprache", "Körpersprache, Beschwichtigung & Schmerzzeichen", ["verhalten", "koerpersprache", "ohren", "rute", "calming signals", "beissunfall", "quiz", "schmerz"], "/de/koerpersprache/", "Labor"],
+    ["stammbaum", "Stammbaum der Hunderassen (Genetik-Kladen)", ["stammbaum", "abstammung", "kladen", "genetik", "wolf", "verwandtschaft", "lineage"], "/de/stammbaum/", "Atlas"],
+    ["fellfarben", "Fellfarben-Genetik & Merle-Rechner", ["fellfarbe", "merle", "doppel-merle", "brindle", "dilution", "genetik", "rechner", "coat"], "/de/fellfarben-genetik/", "Labor"],
+    ["erbkrankheiten", "Gentests & Erbkrankheiten (MDR1, DM, PRA)", ["gentest", "mdr1", "dm", "pra", "vwd", "ivdd", "dcm", "eic", "dna", "erbkrankheiten"], "/de/erbkrankheiten/", "Ratgeber"],
+    ["hundesport", "Hundesport & Aktivitäten (10 Sportarten)", ["hundesport", "agility", "mantrailing", "canicross", "obedience", "flyball", "dock diving", "coursing"], "/de/hundesport/", "Ratgeber"],
+    ["bedrohte-rassen", "Seltene & bedrohte Hunderassen (Rote Liste)", ["bedroht", "selten", "geh", "rote liste", "vulnerable", "conservation"], "/de/bedrohte-rassen/", "Atlas"],
+    ["hunde-lexikon", "Hunde-Lexikon A–Z (Kynologie-Glossar)", ["lexikon", "glossar", "fachbegriffe", "widerrist", "fci", "glossary"], "/de/hunde-lexikon/", "Ratgeber"],
+    ["einstieg", "Einstieg: 8-Schritte-Plan für Ersthundehalter", ["einstieg", "anfaenger", "ersthund", "roadmap", "checkliste", "start"], "/de/einstieg/", "Ratgeber"],
+    ["einbetten", "Größen-Widget einbetten & Druck-Ansicht", ["widget", "einbetten", "iframe", "embed", "drucken"], "/de/einbetten/", "Tool"],
+    ["welpengewicht", "Welpen-Endgewicht-Rechner", ["welpe", "gewicht", "wachstum", "endgewicht"], "/de/rechner/welpengewicht/", "Rechner"],
+    ["hundekosten", "Hundekosten-Rechner", ["kosten", "budget", "monatlich", "tierarzt"], "/de/rechner/hundekosten/", "Rechner"],
+    ["hundebox", "Hundebox-Größenrechner", ["box", "transportbox", "crate", "kennel"], "/de/rechner/hundebox-groesse/", "Rechner"],
+    ["flugzeug", "Flugzeugkabine-Check für Hunde", ["flugzeug", "fliegen", "kabine", "airline"], "/de/rechner/flugzeugkabine/", "Rechner"],
+    ["hundejahre", "Hundejahre in Menschenjahre", ["alter", "hundejahre", "menschenjahre"], "/de/rechner/hundejahre/", "Rechner"],
+    ["wettrennen", "Hunde-Wettrennen (Sprint-Vergleich)", ["rennen", "geschwindigkeit", "schnellster", "fast cat"], "/de/hunde-wettrennen/", "Tool"],
+    ["doppelgaenger", "Doppelgänger-Hunderassen unterscheiden", ["doppelgaenger", "aehnliche", "unterscheiden", "lookalikes"], "/de/doppelgaenger/", "Ratgeber"],
+    ["woelfe", "Wölfe & Wildhunde im Größenvergleich", ["wolf", "woelfe", "wildhund", "koyote", "dingo"], "/de/woelfe/", "Atlas"],
+    ["poster", "Kostenlose Hunde-Poster zum Ausdrucken", ["poster", "drucken", "plakat"], "/de/poster/", "Tool"],
+  ] : [
+    ["world-atlas", "World Dog Breed Atlas (Interactive Map)", ["world map", "origins", "countries", "map", "atlas"], "/origins/", "Atlas"],
+    ["guess-breed", "Guess the Dog Breed! Visual & Silhouette Quiz", ["quiz", "game", "silhouette", "trivia", "guess"], "/guess-the-breed/", "Quiz"],
+    ["breed-quiz", "Breed Match Quiz (Which dog fits you?)", ["matchmaker", "which breed", "lifestyle quiz"], "/breed-quiz/", "Quiz"],
+    ["breed-finder", "Dog Breed Finder (Filter all breeds)", ["finder", "filter", "search breeds"], "/breed-finder/", "Tool"],
+    ["vitals-calories", "Dog Vitals (TPR), WSAVA BCS 1–9 & Calorie Calculator", ["vitals", "tpr", "temperature", "pulse", "bcs", "wsava", "calories", "rer", "mer", "water", "food"], "/calculators/vitals-calories/", "Tool"],
+    ["toxic-foods", "Toxic Foods & Plants for Dogs Lookup", ["toxic", "poison", "chocolate", "grapes", "xylitol", "onions", "plants", "lily", "emergency"], "/toxic-foods-plants/", "Guide"],
+    ["body-language", "Dog Body Language, Calming Signals & Bite-Safety Quiz", ["behaviour", "behavior", "body language", "whale eye", "calming signals", "ears", "tail", "pain", "bite safety"], "/body-language/", "Lab"],
+    ["lineage", "Dog Breed Genetic Family Tree (Cladogram)", ["lineage", "family tree", "clades", "genetics", "ancestry", "wolf", "cladogram"], "/lineage/", "Atlas"],
+    ["coat-genetics", "Dog Coat Colours & Mendelian Genetics Calculator", ["coat", "color", "colour", "merle", "double merle", "brindle", "dilution", "punnett", "genetics"], "/coat-genetics/", "Lab"],
+    ["genetics-health", "Dog Genetic Health & DNA Panels (MDR1, DM, PRA)", ["dna test", "embark", "wisdom", "mdr1", "dm", "pra", "vwd", "ivdd", "dcm", "eic", "health"], "/genetics-health/", "Guide"],
+    ["sports", "Dog Sports & Activities Matrix (10 Sports)", ["sports", "agility", "mantrailing", "nosework", "canicross", "obedience", "flyball", "dock diving", "herding"], "/sports/", "Guide"],
+    ["conservation", "Rare & Vulnerable Native Dog Breeds", ["rare", "endangered", "vulnerable", "conservation", "kennel club", "watchlist"], "/conservation/", "Atlas"],
+    ["glossary", "Dog & Cynology Glossary A–Z (EN ↔ DE)", ["glossary", "dictionary", "terms", "withers", "brachycephalic", "fci"], "/glossary/", "Guide"],
+    ["start-here", "Start Here: First-Time Dog Owner 8-Step Roadmap", ["start here", "beginner", "first dog", "roadmap", "checklist"], "/start-here/", "Guide"],
+    ["embed", "Embeddable Size Comparison Widget Builder", ["embed", "widget", "iframe", "blog", "print"], "/embed/", "Tool"],
+    ["puppy-weight", "Puppy Adult Weight Calculator", ["puppy", "growth", "adult weight"], "/calculators/puppy-weight/", "Tool"],
+    ["dog-cost", "Dog Ownership Cost Calculator", ["cost", "budget", "monthly", "lifetime"], "/calculators/dog-cost/", "Tool"],
+    ["crate-size", "Dog Crate Size Calculator", ["crate", "kennel", "carrier"], "/calculators/crate-size/", "Tool"],
+    ["airline-cabin", "Airline Cabin Pet Check", ["airline", "fly", "cabin", "plane"], "/calculators/airline-cabin/", "Tool"],
+    ["dog-years", "Dog Years to Human Years Calculator", ["dog years", "age", "human years"], "/calculators/dog-years/", "Tool"],
+    ["speed", "Dog Race (Sprint Speed Comparison)", ["race", "speed", "fastest", "fast cat"], "/speed/", "Tool"],
+    ["lookalikes", "Look-Alike Dog Breeds (How to Tell Apart)", ["lookalikes", "tell apart", "similar breeds"], "/lookalikes/", "Guide"],
+    ["wolves", "Wolves & Wild Canids Size Comparison", ["wolf", "wolves", "coyote", "dingo", "dire wolf"], "/wolves/", "Atlas"],
+    ["posters", "Free Printable To-Scale Dog Posters", ["posters", "print", "chart"], "/posters/", "Tool"],
+  ]).map(([id, dname, aliases, url, kind]) => ({
+    id, dname, aliases,
+    keys: [slug(dname), id, ...aliases.map(slug)],
+    url, kind, isBreed: false,
+  }));
+
   let itemsCache = null;
   function getItems() {
     if (itemsCache) return itemsCache;
     if (!window.BREED_ROWS) return [];
     const I = window.I18N || null;
     const rows = [...window.BREED_ROWS, ...(window.WILD_ROWS || [])];
-    itemsCache = rows.map((r) => {
+    const breeds = rows.map((r) => {
       const name = r[0];
       const id = slug(name);
       const wild = r[1] === "Wild Canids";
@@ -176,8 +232,9 @@
         ...allAliases.map(slug),
       ];
       const url = DE && I ? I.urls[id] : (wild ? `/wolves/${id}/` : `/breeds/${id}/`);
-      return { id, dname, aliases: allAliases, keys, url, wild };
+      return { id, dname, aliases: allAliases, keys, url, kind: wild ? (DE ? "Wildhund" : "Wild") : (DE ? "Rasse" : "Breed"), isBreed: true };
     }).sort((a, b) => a.dname.localeCompare(b.dname, DE ? "de" : "en"));
+    itemsCache = [...breeds, ...HUB_ITEMS];
     return itemsCache;
   }
 
@@ -198,7 +255,7 @@
     }
     list.innerHTML = results.map((b, i) => {
       const alias = b.keys.slice(0, DE ? 2 : 1).some((k) => k.includes(q)) ? "" : (b.aliases.find((a) => slug(a).includes(q)) || "");
-      return `<li id="nav-result-${i}" role="option" data-url="${esc(b.url)}" aria-selected="${i === active}"><span>${esc(b.dname)}${alias ? ` <em class="aka">(${esc(alias)})</em>` : ""}</span><small>${b.wild ? (DE ? "Wildhund" : "Wild") : (DE ? "Profil" : "Breed")}</small></li>`;
+      return `<li id="nav-result-${i}" role="option" data-url="${esc(b.url)}" aria-selected="${i === active}"><span>${esc(b.dname)}${alias ? ` <em class="aka">(${esc(alias)})</em>` : ""}</span><small>${esc(b.kind)}</small></li>`;
     }).join("");
     list.hidden = false;
     input.setAttribute("aria-activedescendant", `nav-result-${active}`);
@@ -211,7 +268,7 @@
     const all = getItems();
     const starts = (b) => (b.keys.some((k) => k.startsWith(q)) ? 0 : 1);
     results = all.filter((b) => b.keys.some((k) => k.includes(q)))
-      .sort((a, b) => starts(a) - starts(b) || a.dname.localeCompare(b.dname, DE ? "de" : "en"))
+      .sort((a, b) => starts(a) - starts(b) || (a.isBreed === b.isBreed ? 0 : a.isBreed ? -1 : 1) || a.dname.localeCompare(b.dname, DE ? "de" : "en"))
       .slice(0, 10);
     active = 0;
     draw();

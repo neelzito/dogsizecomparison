@@ -4,11 +4,23 @@ h1: About the data
 description: Where the breed heights, weights and life spans on Dog Size Comparison come from, and how size classes and cabin labels are calculated.
 lede: Where the numbers come from, how they're processed, and what they can't tell you.
 ---
+## Editorial standards & 3-tier source hierarchy
+
+Every height, weight, life expectancy, genetic note and safety reference on Dog Size Comparison follows a clear three-tier source hierarchy:
+
+- **Tier 1 — Official kennel-club standards & peer-reviewed science:** Published breed standards from the **American Kennel Club (AKC)**, **FCI** (Fédération Cynologique Internationale), **The Kennel Club** (UK), **United Kennel Club (UKC)**, **VDH** and **RSCE**, plus veterinary reference guidelines (**WSAVA Global Nutrition Guidelines**, **ASPCA Animal Poison Control**, **CliniTox Zurich**, **OFA/CHIC**, **UC Davis VGL** and peer-reviewed genetics studies such as Parker et al., 2017, *Cell Reports*).
+- **Tier 2 — National breed clubs & conservation registries:** Official parent breed clubs (especially where an FCI standard omits weight), UK Kennel Club Vulnerable Native Breeds and German GEH Red Lists, plus AKC Fast CAT official sprint records.
+- **Tier 3 — Typical ranges for unstandardised designer crosses:** Crosses such as the Labradoodle or Cavapoo have no single breed standard; their ranges reflect typical adult figures reported by breed associations and breeders, and are always labelled clearly.
+
 ## Sources
 
 Heights and weights for {{breed_count}} breeds come from published breed standards. The **American Kennel Club (AKC)** is the primary source. For breeds the AKC doesn't recognise we use the **FCI** (Fédération Cynologique Internationale), **The Kennel Club** (UK), the **United Kennel Club (UKC)** or the national breed club. Designer crosses such as the Labradoodle have no standard; their ranges are typical values published by breed associations and breeders.
 
 Life expectancy figures are the typical ranges given by kennel clubs and breed clubs. They are averages, not predictions for an individual dog.
+
+## Non-veterinary & safety policy
+
+All calculators, body-condition guides, genetic summaries and toxic food/plant lookups on this site are educational references for prevention and preparation—never veterinary, medical, behavioural or travel advice. In any suspected poisoning, acute illness or bite-risk situation, contact a licensed veterinarian or emergency clinic directly.
 
 ## How the figures are processed
 

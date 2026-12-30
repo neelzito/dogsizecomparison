@@ -19,6 +19,7 @@ const CONTENT = path.join(ROOT, "content/de");
 const { vsWolf, vsCoyote } = require("../wild");
 const SPEED = require("../speed");
 const { lookalikeLink, compareExtra } = require("../article-blocks");
+const { conservationBanner } = require("../conservation");
 
 module.exports = function buildDe(ctx) {
   const { PAIRS, PAIRS_BY_BREED, ogJob, ogDog, refFor, today, REPO, AIRLINES, spread, sizeLifeAvg } = ctx;
@@ -238,7 +239,7 @@ module.exports = function buildDe(ctx) {
     <tr><td>Durchschnittliche Höhe</td><td>${H1(avg(b.m.h))}</td><td>${H1(avg(b.f.h))}</td></tr>
     <tr><td>Gewicht (min.–max.)</td><td>${W(b.m.w)}</td><td>${W(b.f.w)}</td></tr>
     <tr><td>Durchschnittsgewicht</td><td>${W1(avg(b.m.w))}</td><td>${W1(avg(b.f.w))}</td></tr></tbody></table></div>`;
-    const calcLinks = `<li><a href="/de/rechner/welpengewicht/#breed=${b.id}">Wie groß wird mein Welpe?</a></li><li><a href="/de/rechner/hundekosten/#breed=${b.id}">Monatliche &amp; Lebenszeit-Kosten</a></li>`;
+    const calcLinks = `<li><a href="/de/rechner/welpengewicht/#breed=${b.id}">Wie groß wird mein Welpe?</a></li><li><a href="/de/rechner/hundekosten/#breed=${b.id}">Monatliche &amp; Lebenszeit-Kosten</a></li><li><a href="/de/rechner/vitalwerte-kalorien/">Vitalwerte, BCS &amp; Kalorien</a></li>`;
 
     const body = `${cr.html}
 <header class="page-head">
@@ -254,6 +255,7 @@ module.exports = function buildDe(ctx) {
 <nav class="page-toc" aria-label="Auf dieser Seite"><a href="#groesse">Größe</a><a href="#mensch">vs. Mensch</a>${sp ? `<a href="#tempo">Tempo</a>` : ""}${b.sameSexes ? "" : `<a href="#ruede-huendin">Rüde vs. Hündin</a>`}<a href="#wachstum">Wachstumstabelle</a>${handWritten ? `<a href="#steckbrief">Steckbrief</a>` : ""}<a href="#aehnlich">Ähnliche Rassen</a><a href="#faq">FAQ</a></nav>
 <div class="cols">
 <article class="prose">
+  ${conservationBanner(b.id, true)}
   ${photoFigure(b)}
   <h2 id="groesse">Wie groß wird ${esc(name.ein(b))}?</h2>
   <p>${esc(breedIntro(b))}</p>${lookalikeLink(b.id, "de")}
@@ -1099,7 +1101,7 @@ ${extra}`;
     const url = "/de/rechner/";
     const cr = crumbs([home, [url, "Rechner"]]);
     const body = `${cr.html}<header class="page-head"><h1>Rechner rund um die Hundegröße</h1><p class="lede">Schnelle Werkzeuge auf Basis derselben Rassedaten wie das Vergleichstool.</p></header>
-<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/de/rechner/${c.de}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}${SPEED.DATA ? `<a class="art-card" href="/de/hunde-wettrennen/"><h2>Hunde-Wettrennen: Welche Rasse ist schneller?</h2><p>Lass bis zu fünf Rassen mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen, gegen Usain Bolt, einen Geparden oder einen Grizzlybären.</p></a>` : ""}</div>`;
+<div class="art-grid">${CALCS.map((c) => `<a class="art-card" href="/de/rechner/${c.de}/"><h2>${esc(c.h1)}</h2><p>${esc(c.desc)}</p></a>`).join("")}<a class="art-card" href="/de/rechner/vitalwerte-kalorien/"><h2>Vitalwerte (PAT), WSAVA BCS 1–9 &amp; Kalorienrechner</h2><p>Normwerte für Fieber, Puls und Atmung nach Hundegröße, interaktive WSAVA-BCS-Skala (1–9) und täglicher Kalorien- (RER/MER) &amp; Wasserbedarf.</p></a>${SPEED.DATA ? `<a class="art-card" href="/de/hunde-wettrennen/"><h2>Hunde-Wettrennen: Welche Rasse ist schneller?</h2><p>Lass bis zu fünf Rassen mit ihrem gemessenen Sprinttempo über 100 Yards gegeneinander laufen, gegen Usain Bolt, einen Geparden oder einen Grizzlybären.</p></a>` : ""}<a class="art-card" href="/de/fellfarben-genetik/"><h2>Fellfarben-Genetik &amp; Merle-Rechner</h2><p>Berechne Mendelsche Wahrscheinlichkeiten für Welpenfarben (E, K, A, B, D, Merle) inkl. automatischer Doppel-Merle-Warnung.</p></a></div>`;
     emit(url, page({ url, current: url, title: "Hunde-Rechner: Welpengewicht, Hundebox, Flugzeugkabine, Hundejahre", description: "Kostenlose Hunde-Rechner: Endgewicht deines Welpen schätzen, Hundebox-Größe finden, Kabinengrenzen der Airlines prüfen und Hundejahre umrechnen.", body, ld: [cr.ld] }), 0.8, "/calculators/");
   }
 

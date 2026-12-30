@@ -205,10 +205,12 @@ function topbar(current = "") {
 const CALC_NAV = [
   ["/de/rechner/welpengewicht/", "Welpen-Endgewicht"],
   ["/de/rechner/hundekosten/", "Hundekosten"],
+  ["/de/rechner/vitalwerte-kalorien/", "Vitalwerte, BCS & Kalorien"],
   ["/de/rechner/hundebox-groesse/", "Hundebox-Größe"],
   ["/de/rechner/flugzeugkabine/", "Flugzeugkabine"],
   ["/de/rechner/hundejahre/", "Hundejahre in Menschenjahre"],
   ["/de/hunde-wettrennen/", "Hunde-Wettrennen"],
+  ["/de/einbetten/", "Größen-Widget einbetten"],
 ];
 function siteFooter() {
   const col = (title, links) => `<div><h3>${title}</h3><ul>${links.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ul></div>`;
@@ -216,7 +218,7 @@ function siteFooter() {
     ${col("Nach Größe", SIZES.map((s) => [sizeUrl(s), SIZE_DE[s].list]))}
     ${col("Nach Gruppe", GROUPS.map((g) => [groupUrl(g), groupName(g)]))}
     ${col("Rechner", CALC_NAV)}
-    ${col("Ratgeber", [["/de/rassen-quiz/", "Rassen-Quiz"], ["/de/rassefinder/", "Rassefinder"], ["/de/woelfe/", "Wolf und Hund"], ["/de/ratgeber/wolf-gegen-hund-groesse/", "Wolf vs. Hund"], ["/de/ratgeber/hundegroessen-im-vergleich-zum-menschen/", "Hundegröße vs. Mensch"], ["/de/ratgeber/jack-russell-vs-parson-russell-terrier/", "Jack Russell vs. Parson Russell"], ["/de/ratgeber/hund-richtig-messen/", "Hund richtig messen"], ["/de/ratgeber/groessenklassen-bei-hunden/", "Größenklassen bei Hunden"], ["/de/ratgeber/mit-hund-in-der-flugzeugkabine/", "Mit Hund fliegen"], ["/de/ueber-die-daten/", "Über die Daten"], ["/de/poster/", "Poster"], ["/de/bildnachweise/", "Bildnachweise"], ["/de/rasse-vorschlagen/", "Rasse vorschlagen"], ["/de/impressum/", "Impressum"]])}
+    ${col("Ratgeber & Labore", [["/de/einstieg/", "Einstieg: 8-Schritte-Plan"], ["/de/herkunft/", "Weltatlas der Hunderassen"], ["/de/rasse-raten/", "Rasse-Raten-Quiz"], ["/de/rassen-quiz/", "Welche Rasse passt?"], ["/de/rassefinder/", "Rassefinder"], ["/de/giftige-lebensmittel-pflanzen/", "Giftige Lebensmittel & Pflanzen"], ["/de/koerpersprache/", "Körpersprache & Sicherheit"], ["/de/stammbaum/", "Stammbaum der Rassen"], ["/de/fellfarben-genetik/", "Fellfarben-Genetik"], ["/de/erbkrankheiten/", "Gentests & Erbkrankheiten"], ["/de/hundesport/", "Hundesport & Rassen"], ["/de/bedrohte-rassen/", "Seltene & bedrohte Rassen"], ["/de/hunde-lexikon/", "Hunde-Lexikon A–Z"], ["/de/doppelgaenger/", "Doppelgänger-Rassen"], ["/de/woelfe/", "Wolf und Hund"], ["/de/poster/", "Poster"], ["/de/ueber-die-daten/", "Über die Daten & Methodik"], ["/de/bildnachweise/", "Bildnachweise"], ["/de/rasse-vorschlagen/", "Rasse vorschlagen"], ["/de/impressum/", "Impressum"]])}
   </div><div class="wrap foot-note"><p>Größen und Gewichte folgen den Rassestandards der Zuchtverbände (AKC, FCI, The Kennel Club, UKC, RSCE). Einzelne Hunde können außerhalb aller angegebenen Bereiche liegen. <a href="/de/ueber-die-daten/">So stellen wir die Zahlen zusammen</a>.</p>
     <p>Alle Angaben auf dieser Website sind allgemeine Orientierung. Sie sind keine tierärztliche, medizinische oder Reiseberatung, und Airline-Regeln, Rassestandards und andere Details können sich ändern. Sprich vor Entscheidungen immer mit deiner Tierarztpraxis, deiner Airline oder dem Züchter. <a href="/de/ueber-die-daten/#haftungsausschluss">Vollständiger Haftungsausschluss</a>.</p>
     <p class="copyright">© ${new Date().getFullYear()} <a href="https://milivon.com">MILIVON</a>. Alle Rechte vorbehalten. Texte, Datenzusammenstellung und Illustrationen dürfen nicht ohne Erlaubnis vervielfältigt werden. Die Rassefotos stammen von Mitwirkenden auf Wikimedia Commons und stehen weiter unter ihren eigenen Lizenzen (CC BY, CC BY-SA, CC0 oder gemeinfrei); die Vorschaubilder sind zugeschnitten. <a href="/de/bildnachweise/">Bildnachweise</a> · <a href="/de/impressum/">Impressum &amp; Datenschutz</a>.</p></div></footer>`;
