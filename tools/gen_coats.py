@@ -8,7 +8,7 @@ The second form recolours a breed's own drawing (BREEDS below) and writes to the
 Writes img/coats/<id>.png (raw, not in git, kept if it exists) and img/coats/web/<id>.webp.
 Uses Replicate through gen_dog.py, about $0.03 per image. The ids are those in tools/site/coats.js.
 """
-import os, subprocess, sys, tempfile
+import os, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np
@@ -108,7 +108,7 @@ BREEDS = {
             "white": SOLID % "pure white, without a dark mask" + ", light grey shading so the outline stays visible, black nose, dark eyes",
         }},
 }
-# The rest of the AKC top 50 (2025); the Miniature American Shepherd shares the Australian Shepherd's drawings. The key is the breed id, and "ref" is img/dogs/<id>.png.
+# The rest of the AKC top 70 (2025); the Miniature American Shepherd shares the Australian Shepherd's drawings. The key is the breed id, and "ref" is img/dogs/<id>.png.
 SMOOTH, FEATHERED = "short smooth hair", "long feathered coat"
 TAN = "markings exactly where the tan markings are now"
 AUSSIE = ("a plain tricolour Australian Shepherd that is NOT merle: the whole back, sides, rump, ears and top of the head are one "
@@ -382,6 +382,103 @@ for _id, _name, _hair, _coats in [
     ("dalmatian", "Dalmatian", SMOOTH, {
         "spotted": None,
         "spotted-2": "white with liver spots: every black spot becomes chocolate liver brown, no black anywhere, brown nose, all spots stay in place"}),
+    ("wirehaired-pointing-griffon", "Wirehaired Pointing Griffon", "wiry coat, beard and eyebrows", {
+        "grey": None,
+        "brown": SOLID % "chocolate liver brown" + ", brown nose",
+        "roan": "liver roan: solid liver brown head and ears, the body and legs a dense even mix of brown and white hairs that looks reddish brown, one or two solid liver patches, brown nose",
+        "brown-white": "white and brown: mostly clean white body, neck and legs with two or three large clean-edged liver brown patches, liver brown head and ears with a white blaze, brown nose",
+        "red-white": "white and orange: mostly clean white body, neck and legs with two or three large clean-edged light orange-tan patches, orange-tan head and ears with a white blaze, brown nose"}),
+    ("giant-schnauzer", "Giant Schnauzer", "wiry coat, beard and leg furnishings", {
+        "black": None,
+        "pepper-salt": "pepper and salt: an even fine grizzled mix of black and white hairs that looks mid steel grey over the whole body, darker face mask, paler silver eyebrows, beard, chest and legs, no solid black areas",
+        "black-silver": "black and silver: solid black body, neck, ears and tail, with silver-white eyebrows, beard, chest patch, lower legs and belly"}),
+    ("italian-greyhound", "Italian Greyhound", SMOOTH, {
+        "grey": SOLID % "medium slate grey, a neutral grey clearly lighter than black and not navy" + ", grey nose",
+        "black": SOLID % "glossy black" + ", black nose",
+        "isabella": SOLID % "isabella, a pale greyish beige" + ", greyish nose",
+        "red": SOLID % "deep copper red-brown, natural dog hair, not crimson" + ", black nose",
+        "cream": SOLID % "pale cream, also the whole tail to its tip" + ", black nose",
+        "fawn": None,
+        "sable": "sable: a warm fawn coat with many black-tipped hairs forming a soft dark overlay over the back, sides, neck and top of the tail, clear fawn legs, black nose",
+        "red-white": "red and white: large clean-edged copper red patches over the back and on the head, white blaze, neck, chest, belly, legs and tail tip, black nose"}),
+    ("weimaraner", "Weimaraner", SMOOTH, {"grey": None}),
+    ("samoyed", "Samoyed", "long fluffy double coat", {
+        "white": SOLID % "pure snow white" + ", light grey shading so the outline and hair stay visible, black nose, dark eyes",
+        "cream": "white with clear biscuit (light beige-gold) shading on the ears, head, along the back and on the tail, black nose, dark eyes"}),
+    ("chesapeake-bay-retriever", "Chesapeake Bay Retriever", "short wavy coat", {
+        "brown": SOLID % "medium to dark chocolate brown" + ", brown nose",
+        "red": SOLID % "sedge, a clearly reddish copper brown, natural dog hair" + ", brown nose",
+        "wheaten": SOLID % "deadgrass, a pale dull straw-tan like dry reeds" + ", brown nose"}),
+    ("scottish-terrier", "Scottish Terrier", "wiry coat, beard and skirt", {
+        "black": SOLID % "black" + ", soft grey highlights so the wiry hair stays visible, black nose",
+        "brindle": None,
+        "wheaten": SOLID % "wheaten, a pale golden straw colour" + ", black nose"}),
+    ("german-wirehaired-pointer", "German Wirehaired Pointer", "wiry coat, beard and eyebrows", {
+        "roan": None,
+        # From the brown and white dog (draw that one first): the many flecks of the breed drawing show through.
+        "brown": ("one plain uniform dark liver brown all over like a chocolate Labrador; paint over every spot, fleck, patch and "
+                  "mottling on the body and legs completely, no white, brown nose", "img/coats/german-wirehaired-pointer/brown-white.png"),
+        "brown-white": "liver and white: clean pure white body, neck and legs with only a few small brown flecks, solid liver brown head and ears, and the two large solid liver patches on the back, brown nose"}),
+    ("bloodhound", "Bloodhound", SMOOTH, {
+        "black-tan": None,
+        "brown-tan": "liver and tan: every black area becomes dark liver brown, no black anywhere, tan areas stay tan, brown nose",
+        "red": SOLID % "tawny red-tan" + ", no dark saddle, slightly darker ears, black nose"}),
+    ("russell-terrier", "Russell Terrier", SMOOTH, {
+        "red-white": None,
+        "black-white": "white and black: every tan area becomes solid black, no tan or brown anywhere. " + PLACE,
+        "tricolour": "tricolour: white body, a black patch around the eye and on the ear edged with rich tan on the cheek and eyebrow, and a black patch at the base of the tail. " + PLACE}),
+    ("staffordshire-bull-terrier", "Staffordshire Bull Terrier", "short smooth hair, but without the white sticker border around the dog", {
+        "red": SOLID % "deep copper red-brown, natural dog hair, not crimson" + ", black nose",
+        "fawn": SOLID % "light fawn tan, with no stripes" + ", black nose",
+        "black": SOLID % "glossy black" + ", black nose",
+        "blue": SOLID % "medium slate grey, a neutral grey clearly lighter than black and not navy" + ", grey nose",
+        "white": SOLID % "pure white" + ", light grey shading so the outline stays visible, black nose, dark eyes",
+        "brindle": "brindle: brown ground colour with dense clear narrow black stripes following the ribs, neck and legs, natural and irregular, no white, black nose",
+        "black-white": "black and white: solid black over the back, sides, tail, ears and head, with a white blaze, muzzle, neck, chest, belly and lower legs",
+        "red-white": "red and white: copper red-brown over the back, sides, tail, ears and head, with a white blaze, muzzle, neck, chest, belly and lower legs, black nose",
+        "blue-white": "blue and white: medium neutral slate grey over the back, sides, tail, ears and head, with a white blaze, muzzle, neck, chest, belly and lower legs, grey nose",
+        "brindle-white": "brindle and white: brown brindle with clear narrow black stripes over the back, sides, tail, ears and head, with a white blaze, muzzle, neck, chest, belly and lower legs, black nose"}),
+    ("akita-american", "American Akita", "dense double coat", {
+        "red": "even natural ginger red-brown like a red fox, not bright orange, over the back, sides, neck, outer tail and head, with no black overlay on the body, a black mask on the muzzle, white chest, belly and lower legs, black nose",
+        "fawn": None,
+        "white": SOLID % "pure white" + ", light grey shading so the outline stays visible, no mask, black nose, dark eyes",
+        "brown": "even chocolate brown over the back, sides, neck, outer tail and head, white chest and paws, brown nose, no black",
+        "brindle": "brindle: dark brown ground colour with dense irregular black stripes over the back, sides, neck, legs, outer tail and head, black mask, white chest and paws, black nose",
+        "black": "solid black over the back, sides, neck, legs, outer tail and head, white chest patch and paws, no red or brown, black nose",
+        "black-white": "pinto: pure white body, neck and legs with large clean-edged solid black patches on the back and the base of the tail, a black head with a white blaze, black nose"}),
+    ("akita-inu-japanese", "Japanese Akita", "dense double coat", {
+        "red": None,
+        "sable": "sesame: an orange-red coat clearly and evenly peppered with black hair tips over the back, sides, neck and outer tail, no solid black patches, no black mask. " + PLACE,
+        "brindle": "brindle: every red area becomes greyish brown with dense irregular soft black stripes, no black mask. " + PLACE,
+        "white": SOLID % "pure white" + ", light grey shading so the outline stays visible, black nose, dark eyes"}),
+    ("saint-bernard", "Saint Bernard", "dense medium-length coat", {
+        "red-white": "white and red: every red-brown area becomes a lighter reddish tan, the natural hair colour of a red Golden Retriever, not bright orange, dark face mask and ears stay. " + PLACE,
+        "brown-white": None,
+        "brindle-white": "white and brindle: every red-brown area becomes brown brindle with irregular dark stripes, dark face mask and ears stay. " + PLACE}),
+    ("boykin-spaniel", "Boykin Spaniel", FEATHERED, {"brown": None}),
+    ("cardigan-welsh-corgi", "Cardigan Welsh Corgi", "dense medium-length coat", {
+        "blue-merle": "blue merle: every black area becomes silvery grey marbled with irregular torn-edged black patches, tan points stay tan. " + PLACE,
+        "brindle-white": "brindle and white: every black and tan area becomes brown brindle with dense irregular black stripes. " + PLACE,
+        "red-white": "red and white: every black and tan area becomes one even golden red, no black in the coat, black nose. " + PLACE,
+        "sable-white": "sable and white: every black and tan area becomes golden red clearly overlaid with black-tipped hairs along the back, neck, sides and tail, no solid black patches, black nose. " + PLACE,
+        "tricolour": None}),
+    ("great-pyrenees", "Great Pyrenees", "long thick coat", {
+        "white": "white with a few soft pale badger markings: light grey-tan shading on the ears, the side of the head and a small patch at the base of the tail, the rest pure white with light grey shading so the outline stays visible, black nose, dark eyes"}),
+    ("miniature-pinscher", "Miniature Pinscher", SMOOTH, {
+        "red": None,
+        "black-tan": "black and rust: solid glossy black with clearly defined rust-tan spots above the eyes, rust muzzle sides, cheeks, throat, chest spots, lower legs and under the tail, no white, black nose",
+        "brown-tan": "chocolate and rust: solid dark chocolate brown with clearly defined warm rust-tan spots above the eyes, rust muzzle sides, cheeks, throat, chest spots, lower legs and under the tail, no white, brown nose"}),
+    ("cairn-terrier", "Cairn Terrier", "shaggy rough coat", {
+        "cream": SOLID % "pale cream" + ", black nose",
+        "wheaten": SOLID % "wheaten, a warm golden straw colour, with no stripes" + ", slightly darker ears and muzzle, black nose",
+        "red": SOLID % "warm copper red-brown, natural dog hair" + ", dark ears and muzzle, black nose",
+        "grey": SOLID % "medium silver-grey, a neutral grey" + ", darker ears and muzzle, black nose",
+        "brindle": None,
+        "black": SOLID % "black" + ", soft grey highlights so the shaggy hair stays visible, black nose"}),
+    ("nova-scotia-duck-tolling-retriever", "Nova Scotia Duck Tolling Retriever", FEATHERED, {"red": None}),
+    ("airedale-terrier", "Airedale Terrier", "dense wiry coat", {
+        "black-tan": "black saddle and tan: the whole saddle, top of the neck and outer tail become plain deep solid black, sharply set against the warm tan head, ears, chest and legs",
+        "wolf-grey": None}),
 ]:
     BREEDS[_id] = {"name": _name, "ref": f"img/dogs/{_id}.png", "hair": _hair, "coats": _coats}
 
@@ -391,17 +488,26 @@ for _id, _clean, _colours in [
     ("english-cocker-spaniel", "gold", ["black", "brown", "red", "black-tan", "brown-tan"]),
     ("american-cocker-spaniel", "cream", ["black", "brown", "black-tan", "brown-tan"]),
     ("whippet", "fawn", ["black", "blue", "red"]),
+    ("staffordshire-bull-terrier", "fawn", ["red", "black", "blue", "white", "brindle", "black-white", "red-white", "blue-white", "brindle-white"]),
+    ("akita-american", "red", ["white", "brown", "brindle", "black", "black-white"]),
+    ("cairn-terrier", "wheaten", ["cream", "red", "grey", "black"]),
+    ("scottish-terrier", "wheaten", ["black"]),
 ]:
     for _c in _colours:
         BREEDS[_id]["coats"][_c] = (BREEDS[_id]["coats"][_c], f"img/coats/{_id}/{_clean}.png")
+# The brindle stripes took two passes to go: the first one is kept as first-pass.png.
+BREEDS["cairn-terrier"]["coats"]["wheaten"] = (SOLID % "wheaten, one even warm golden straw colour like a Norwich Terrier"
+                                               + "; remove every stripe, streak and dark patch on the body, black nose",
+                                               "img/coats/cairn-terrier/first-pass.png")
 
-BREED_GENTLE = {"bichon-frise/cream", "spotted", "spotted-2", "white", "harlequin", "black-white", "brown-white", "tricolour", "brindle-white", "red-white"}
+BREED_GENTLE = {"akita-inu-japanese/sable", "bichon-frise/cream", "samoyed/cream", "spotted", "spotted-2", "white", "harlequin", "black-white", "brown-white", "tricolour", "brindle-white", "red-white"}
 
 
 # Curled tails with background showing through: box (x0, y0, x1, y1) in the raw drawing, where any enclosed
 # near-white area is cut out as well.
 TAIL_GAPS = {"havanese": (0, 0, 420, 480), "havanese/white": (285, 255, 365, 355),
-             "papillon": (330, 290, 430, 390), "shiba-inu": (340, 225, 420, 300), "pug": (315, 235, 395, 305), "basset-hound/red-white": (270, 640, 360, 800)}
+             "papillon": (330, 290, 430, 390), "shiba-inu": (340, 225, 420, 300), "pug": (315, 235, 395, 305), "akita-american": (310, 230, 400, 310), "akita-inu-japanese": (335, 230, 425, 310),
+             "basset-hound/red-white": (270, 640, 360, 800)}
 
 
 def clean(im, src, i):
@@ -412,7 +518,7 @@ def clean(im, src, i):
         x0, y0, x1, y1 = box
         light = np.asarray(src.convert("RGB"))[y0:y1, x0:x1].min(axis=2) >= 250
         lab, n = ndimage.label(light)
-        big = np.isin(lab, [k for k in range(1, n + 1) if (lab == k).sum() >= 60])
+        big = np.isin(lab, [k for k in range(1, n + 1) if (lab == k).sum() >= 25])
         a[y0:y1, x0:x1, 3][ndimage.binary_dilation(big, iterations=1)] = 0
     lab, n = ndimage.label(a[..., 3] > 24)
     dog = lab == 1 + int(np.argmax(ndimage.sum(lab > 0, lab, range(1, n + 1))))
@@ -440,9 +546,13 @@ def run(i):
         with tempfile.NamedTemporaryFile("w", suffix=".txt") as f:
             f.write(PROMPT % (text, hair))
             f.flush()
-            r = subprocess.run([sys.executable, os.path.join(ROOT, "tools/gen_dog.py"), name, "--out",
-                                os.path.relpath(os.path.dirname(raw), ROOT), "--slug", os.path.basename(raw)[:-4],
-                                "--prompt-file", f.name, "--ref", ref], cwd=ROOT, capture_output=True, text=True)
+            for _ in range(40):
+                r = subprocess.run([sys.executable, os.path.join(ROOT, "tools/gen_dog.py"), name, "--out",
+                                    os.path.relpath(os.path.dirname(raw), ROOT), "--slug", os.path.basename(raw)[:-4],
+                                    "--prompt-file", f.name, "--ref", ref], cwd=ROOT, capture_output=True, text=True)
+                if '"status":429' not in r.stderr.replace(" ", ""):
+                    break
+                time.sleep(11)   # under $5 of credit Replicate allows only 6 images a minute
         if r.returncode:
             return i + ": " + r.stderr.strip()[-200:]
     src = Image.open(raw)
@@ -460,6 +570,6 @@ if __name__ == "__main__":
     for d in ["", *BREEDS]:
         os.makedirs(os.path.join(OUT, d), exist_ok=True)
         os.makedirs(os.path.join(OUT, "web", d), exist_ok=True)
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(int(os.environ.get("JOBS", 6))) as ex:
         for m in ex.map(run, ids):
             print(m, flush=True)
