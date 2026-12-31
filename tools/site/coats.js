@@ -95,13 +95,20 @@ function sourceText(c, de) {
 }
 
 // Breeds drawn in their own colours (BREEDS in tools/gen_coats.py): breed id -> folder in img/coats/web.
-const OWN = {
+// The folder is the breed id itself, unless several breeds share one set of drawings.
+const SHARED = {
   "toy-poodle": "poodle", "miniature-poodle": "poodle", "medium-poodle": "poodle", "standard-poodle": "poodle",
   "dachshund-standard": "dachshund", "dachshund-miniature": "dachshund",
-  "french-bulldog": "french-bulldog",
 };
-for (const [id, dir] of Object.entries(OWN)) for (const x of PARSED[id]) {
-  if (!fs.existsSync(path.join(__dirname, "../../img/coats/web", dir, `${x.id}.webp`))) throw new Error(`No ${dir} drawing for the colour ${x.id}: run tools/gen_coats.py ${dir}/${x.id}`);
+const WEB = path.join(__dirname, "../../img/coats/web");
+const OWN = {};
+for (const b of BREEDS) {
+  const dir = SHARED[b.id] || b.id;
+  if (!fs.existsSync(path.join(WEB, dir))) continue;
+  OWN[b.id] = dir;
+  for (const x of PARSED[b.id]) {
+    if (!fs.existsSync(path.join(WEB, dir, `${x.id}.webp`))) throw new Error(`No ${dir} drawing for the colour ${x.id}: run tools/gen_coats.py ${dir}/${x.id}`);
+  }
 }
 
 // name: how the page's own language writes the breed.

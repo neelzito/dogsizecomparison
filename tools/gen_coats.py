@@ -2,7 +2,7 @@
 """Recolour one reference dog (the Labrador drawing) into each coat colour, for the coat colour cards.
 
   .venv/bin/python tools/gen_coats.py [colour-id ...]
-  .venv/bin/python tools/gen_coats.py poodle|dachshund|french-bulldog[/colour-id] ...
+  .venv/bin/python tools/gen_coats.py <breed>[/colour-id] ...   e.g. poodle, beagle/blue-white
 
 The second form recolours a breed's own drawing (BREEDS below) and writes to the subfolder of that name.
 Writes img/coats/<id>.png (raw, not in git, kept if it exists) and img/coats/web/<id>.webp.
@@ -106,6 +106,105 @@ BREEDS = {
             "white": SOLID % "pure white, without a dark mask" + ", light grey shading so the outline stays visible, black nose, dark eyes",
         }},
 }
+# The rest of the AKC top 20 (2025). The key is the breed id, and "ref" is img/dogs/<id>.png.
+SMOOTH, FEATHERED = "short smooth hair", "long feathered coat"
+TAN = "markings exactly where the tan markings are now"
+AUSSIE = ("a plain tricolour Australian Shepherd that is NOT merle: the whole back, sides, rump, ears and top of the head are one "
+          "plain even %s, like the coat of a Bernese Mountain Dog, painted over so that no dark blotches, spots or mottling "
+          "remain. The tan markings, white collar of fur, white chest and white paws stay as they are")
+PLACE = "Keep all white areas exactly where they are now"
+for _id, _name, _hair, _coats in [
+    ("labrador-retriever", "Labrador Retriever", SMOOTH, {
+        "black": SOLID % "glossy black" + ", black nose",
+        "gold": None,
+        "brown": SOLID % "chocolate brown" + ", brown nose"}),
+    ("golden-retriever", "Golden Retriever", FEATHERED, {
+        "gold": None,
+        "cream": SOLID % "pale cream, clearly shaded so the outline stays visible" + ", black nose"}),
+    ("german-shepherd-dog", "German Shepherd Dog", "dense medium-length coat", {
+        "black-tan": None,
+        "sable": "sable (wolf grey): grey-tan with black-tipped hairs grizzled over the whole back, sides, neck and tail, no solid black saddle, tan legs, dark muzzle, black nose",
+        "black": SOLID % "black" + ", black nose",
+        "black-silver": "black and silver: the same black saddle, black mask and black tail as now, but every tan area becomes pale silver-grey, no tan or brown anywhere",
+        "blue": "blue: the same pattern as now, but every black area (saddle, mask, tail) becomes a medium slate grey, clearly lighter than black, and the tan areas become pale muted tan, slate grey nose",
+        "brown": "liver: the same pattern as now, but every black area (saddle, mask, tail) becomes chocolate brown, no black anywhere, tan areas stay light tan, brown nose"}),
+    ("beagle", "Beagle", SMOOTH, {
+        "tricolour": None,
+        "red-white": "red and white: the black saddle and every other black or tan area becomes one even golden tan-brown like a ginger biscuit, natural dog hair, not pink, no black in the coat. " + PLACE,
+        "brown-white": "brown and white: every black and tan area becomes chocolate brown, no black, brown nose. " + PLACE,
+        "black-white": "black and white: every black and every tan area becomes solid black, no tan or brown anywhere, black head and ears. " + PLACE,
+        "blue-white": "blue, tan and white: the black saddle becomes a diluted medium slate grey, clearly lighter than black, tan areas stay tan. " + PLACE,
+        "white": SOLID % "pure white" + ", light grey shading so the outline stays visible, black nose, dark eyes"}),
+    ("rottweiler", "Rottweiler", SMOOTH, {"black-tan": None}),
+    ("german-shorthaired-pointer", "German Shorthaired Pointer", SMOOTH, {
+        "brown": SOLID % "liver brown" + ", brown nose",
+        "roan": "liver roan: solid liver brown head and ears, the whole body, neck, legs and tail a dense even mix of brown and white hairs that looks greyish brown all over, with one or two solid liver patches on the back, no clear white areas, brown nose",
+        "brown-white": None,
+        "black": "one plain uniform glossy neutral black all over like a black Labrador, no blue tint; remove every spot, patch and fleck completely, soft grey highlights on the muscles, no white, black nose",
+        "black-white": "black and white: every brown area and every brown spot becomes solid black, black head, black nose. " + PLACE}),
+    ("bulldog-english", "English Bulldog", SMOOTH, {
+        "red": "solid rich red-brown all over including the chest, legs and paws, with no white, a slightly darker muzzle, black nose",
+        "fawn": "solid light fawn tan all over including the chest, legs and paws, with no white, a slightly darker muzzle, black nose",
+        "white": SOLID % "pure white" + ", light grey shading so the outline and wrinkles stay visible, black nose, dark eyes",
+        "brindle": "brindle: brown ground colour with dense soft narrow blackish stripes over the body, head and legs, natural and subtle, no white, black nose",
+        "red-white": None,
+        "brindle-white": "brindle and white: every red-brown area becomes dark brindle, brown with dense soft narrow blackish stripes. " + PLACE}),
+    ("cane-corso", "Cane Corso", SMOOTH, {
+        "black": SOLID % "glossy black" + ", no stripes, black nose",
+        "grey": SOLID % "medium slate grey" + ", no stripes, grey nose",
+        "fawn": "solid light fawn tan all over with a black mask on the muzzle not reaching above the eyes, no stripes, black nose",
+        "red": "solid deep red-brown fawn like a fox-red stag all over with a black mask on the muzzle not reaching above the eyes, no stripes, black nose",
+        "brindle": None}),
+    ("yorkshire-terrier", "Yorkshire Terrier", "long silky coat", {
+        "blue-tan": None,
+        "black-tan": "black and tan: the steel blue hair on the back, sides and tail becomes glossy black, the head, chest and legs stay rich golden tan"}),
+    ("cavalier-king-charles-spaniel", "Cavalier King Charles Spaniel", FEATHERED, {
+        "red-white": None,
+        "tricolour": "tricolour: every chestnut patch becomes solid black, with small tan spots above the eyes, tan on the cheeks and inside the ears. " + PLACE,
+        "red": "ruby: solid rich chestnut red all over including the face, chest, legs and tail, with no white anywhere, black nose",
+        "black-tan": "black and tan: solid black all over with rich tan spots above the eyes, on the cheeks, muzzle sides, chest, lower legs and under the tail, with no white anywhere, black nose"}),
+    ("australian-shepherd", "Australian Shepherd", FEATHERED, {
+        "blue-merle": None,
+        "red-merle": "red merle: the grey becomes pale beige-cream and every black patch becomes liver red-brown, no black or grey anywhere, brown nose. Keep the tan and white markings exactly where they are now",
+        # From a first pass (the drawing above in black, kept as a raw file), as the merle spots show through in one step.
+        # "red" in turn starts from the finished black dog.
+        "black": (AUSSIE % "deep black", "img/coats/australian-shepherd/first-pass.png"),
+        "red": (AUSSIE % "liver red-brown" + ", with no black or grey anywhere and a brown nose", "img/coats/australian-shepherd/black.png")}),
+    ("doberman-pinscher", "Doberman Pinscher", SMOOTH, {
+        "black-tan": None,
+        "brown-tan": "replace all black with rich dark chocolate brown, warm rusty orange-tan " + TAN + ", like on the reference, brown nose, no white",
+        "blue-tan": "replace all black with an even mid slate grey like a Weimaraner but cooler, clearly a grey dog and not a black one, rust " + TAN + ", grey nose, no white",
+        "isabella": "replace all black with a pale greyish beige-brown (fawn), light rust " + TAN + ", pinkish brown nose, no white"}),
+    ("pembroke-welsh-corgi", "Pembroke Welsh Corgi", "dense medium-length coat", {
+        "red-white": None,
+        "sable-white": "sable with white: red-gold with many black-tipped hairs forming a dark overlay along the back, neck, sides and tail, and a dark widow's peak on the forehead. " + PLACE,
+        "fawn": "fawn with white: every red area becomes a pale sandy fawn, clearly lighter and less orange than now. " + PLACE,
+        "black-tan": "black and tan with white: solid black over the back, sides, neck, top of the head and tail, rich tan on the cheeks, eyebrows, ears and upper legs between the black and the white. " + PLACE}),
+    ("miniature-schnauzer", "Miniature Schnauzer", "wiry coat, beard and leg furnishings", {
+        "pepper-salt": None,
+        "black-silver": "black and silver: solid black body, neck, ears and tail, with silver-white eyebrows, beard, chest patch, lower legs and belly",
+        "black": SOLID % "black, including beard, eyebrows and legs" + ", black nose",
+        "white": SOLID % "pure white" + ", light grey shading so the outline and hair stay visible, black nose, dark eyes"}),
+    ("boxer", "Boxer", SMOOTH, {
+        "fawn": None,
+        "brindle": "brindle: the fawn ground colour with clear narrow soft-edged black stripes running down the ribs, neck and legs, natural and not like a tiger. Keep the black mask and the white markings exactly where they are now"}),
+    ("pomeranian", "Pomeranian", "long fluffy double coat", {
+        "gold": None,
+        "red": SOLID % "deep copper red-brown like a chestnut horse, darker and browner than now, natural dog hair, not crimson" + ", black nose",
+        "cream": SOLID % "pale cream" + ", black nose",
+        "sable": "orange sable: a golden orange coat with many black-tipped hairs forming a dark overlay over the back, ruff and tail, dark muzzle, clear lighter legs, black nose",
+        "black": SOLID % "black" + ", black nose",
+        "brown": SOLID % "chocolate brown" + ", brown nose",
+        "white": SOLID % "pure white" + ", light grey shading so the outline and hair stay visible, black nose, dark eyes",
+        "blue": SOLID % "medium slate grey, clearly lighter than black, not navy" + ", grey nose",
+        "wolf-grey": "wolf sable: an even silver-grey coat, finely and softly grizzled with black hair tips over the whole back, sides and ruff, no bands and no hard-edged patches, paler silver legs and tail, dark muzzle and ears, no orange, black nose",
+        "black-tan": "black and tan: solid black with clearly defined rich tan spots above the eyes, on the muzzle sides, cheeks, chest, lower legs and under the tail, no white",
+        "tricolour": "parti-colour: mostly white coat with large solid black patches over the back and the head, tan spots above the eyes and tan cheeks, white blaze, ruff, chest, belly and legs",
+        "blue-merle": "blue merle with tan: silvery grey marbled with irregular torn-edged black patches over the body and head, tan spots above the eyes, on the cheeks and lower legs, no orange body, black nose"}),
+    ("bernese-mountain-dog", "Bernese Mountain Dog", FEATHERED, {"tricolour": None}),
+]:
+    BREEDS[_id] = {"name": _name, "ref": f"img/dogs/{_id}.png", "hair": _hair, "coats": _coats}
+
 BREED_GENTLE = {"white", "black-white", "brown-white", "tricolour", "brindle-white", "red-white"}
 
 
