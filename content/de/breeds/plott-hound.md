@@ -1,19 +1,23 @@
-Der Plott Hound ist nach Johannes Plott benannt, einem deutschen Auswanderer, der um 1750 Jagdhunde nach North Carolina mitbrachte. Die Familie Plott züchtete diese Hunde über Generationen für die Jagd auf Bären und Wildschweine in den Great Smoky Mountains. Anders als die meisten amerikanischen Coonhounds, die von englischen Foxhounds abstammen, hat der Plott deutsche Wurzeln. Er ist der Staatshund von North Carolina und für sein gestromtes Fell und sein kühnes, entschlossenes Wesen bekannt.
+Als offizieller Staatshund North Carolinas geht der gestromte Plott Hound auf deutsche Schweiß- und Jagdhunde zurück, die Johannes Plott um 1750 mitbrachte – über Generationen gezüchtet, um Bären und Wildschweine in den Great Smoky Mountains zu stellen. Anders als englisch geprägte Coonhounds verbindet er herzliche Familiennähe mit dem **unerschrockenen, ausdauernden Kampfeswillen eines Großwild-Fährtenhundes**.
 
-### Was die Größe eines Plotts im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 51–63,5 cm Schulterhöhe und 22,5–27 kg für Rüden sowie 51–58,5 cm und 18–25 kg für Hündinnen. Einem Erwachsenen reicht ein Plott etwa bis zum Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=plott-hound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Mutig, leistungsstark und seiner Familie treu ergeben, wirkt der Plott kompakter und kerniger als ein [Pharaonenhund](/de/vergleich/pharaonenhund-vs-plott-hound/) und menschenoffener als ein [Thai Ridgeback](/de/vergleich/plott-hound-vs-thai-ridgeback/). Auf langen Bergtouren, beim Joggen und besonders beim [Mantrailing](/de/hundesport/#mantrailing) läuft er zur Höchstform auf – richtig ausgelastet schmust er im Haus entspannt und pflegeleicht.
 
-### Plott, Pharaonenhund und Thai Ridgeback
+### Typische Herausforderungen
 
-Der [Pharaonenhund](/compare/pharaoh-hound-vs-plott-hound/) ist größer und etwas leichter. Der [Thai Ridgeback](/compare/plott-hound-vs-thai-ridgeback/) ist etwa gleich groß.
+- **Unbändiger Spur- und Jagdtrieb:** Auf stundenlanges Halten kalter Fährten selektiert – Freilauf im Wildgebiet ist meist unmöglich, Katzen und Kleintiere sind gefährdet.
+- **Weit tragender Spurlaut:** Seine durchdringende, klangvolle Laufhundstimme meldet Wild, Besuch und Langeweile – für hellhörige Wohnanlagen ungeeignet.
+- **Riesige Ausdauer:** Kurze Runden wärmen einen 20–27 kg schweren Arbeitshund kaum auf; Unterforderung führt zu Unruhe, Bellen und Zerstörungslust.
+- **Willensstark & selbstbewusst:** Lässt sich von aufdringlichen Artgenossen nichts gefallen – verlangt frühe Sozialisierung und ruhige, glasklare Führung.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Plotts sind treu, mutig und intelligent und mit ihrer Familie anhänglich. Sie brauchen sehr viel Bewegung, und ihre Nase und ihr Jagdtrieb sind stark. Sie haben einen lauten, klingenden Jagdlaut.
+- **Passt hervorragend zu:** Sehr aktiven, naturverbundenen Laufhund-Fans, Trailrunnern oder Mantrailing-Teams mit sicher eingezäuntem Grundstück und toleranter Nachbarschaft.
+- **Passt eher nicht zu:** Stadtwohnungen, ruhigen Haushalten, Haushalten mit Katzen oder Ersthaltern, die leisen Freilauf-Gehorsam suchen.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, glänzende Fell braucht nur wöchentliches Bürsten. Bekannte Gesundheitsprobleme sind Magendrehung und Hüftdysplasie. Plotts werden oft 12–14 Jahre alt.
+Insgesamt robust bei 12–14 Jahren Lebenserwartung. Achte auf **Hüft-Auswertungen (HD)** der Eltern, regelmäßige Kontrolle der langen Hängeohren und beuge der **Magendrehung (GDV)** bei tiefer Brust durch geteilte Mahlzeiten und Ruhe nach dem Fressen vor ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; National Plott Hound Association.*
+*Quellen: AKC Rassestandard und Rassegeschichte; National Plott Hound Association.*

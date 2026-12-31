@@ -1,23 +1,23 @@
-Der Australian Cattle Dog wurde im 19. Jahrhundert von australischen Rinderzüchtern entwickelt, die einen zähen Hund brauchten, um halbwilde Rinder bei Hitze und in rauem Gelände über riesige Strecken zu treiben. Die Züchter kreuzten arbeitende Collies mit dem Dingo, dem Wildhund Australiens, und später etwas Dalmatiner und Black and Tan Kelpie. Das Ergebnis ist eine der härtesten Hüterassen der Welt. Cattle Dogs heißen auch Blue Heeler oder Red Heeler, nach ihrer Fellfarbe und ihrer Gewohnheit, Rinder in die Fersen zu zwicken. Ein Cattle Dog namens Bluey hält den Guinness-Rekord als ältester Hund: Er wurde 29 Jahre und 5 Monate alt.
+Im Australien des 19. Jahrhunderts aus Arbeits-Collies und heimischen Dingos gezüchtet, um halbwildes Rindvieh bei sengender Outback-Hitze über riesige Distanzen zu treiben, ist der Australian Cattle Dog („Blue Heeler“ oder „Red Heeler“) **einer der zähesten, schärfsten und unermüdlichsten Arbeitshunde der Welt** – und hält mit Bluey (29 Jahre) sogar den Guinness-Altersrekord.
 
-### Was die Größe eines Cattle Dogs im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Cattle-Dog-Rüde misst etwa 46–51 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, Hündinnen etwa 43–48 cm. Beide wiegen etwa 16–22,5 kg. Er ist kompakt, muskulös und sehr wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=australian-cattle-dog). Für die Flugzeugkabine ist er zu schwer.
+Cattle Dogs sind kompromisslos loyale Schatten ihrer Menschen – oft extrem eng an eine Hauptbezugsperson gebunden –, bleiben **Fremden gegenüber jedoch misstrauisch und wachsam**. Mit aktiver Führung sind sie wache, geistreiche Problemlöser, die beim Hüten, [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Canicross und harten Bergtouren glänzen. Verglichen mit dem schlankeren [Australian Kelpie](/de/vergleich/australian-cattle-dog-vs-australian-kelpie/) und dem weicheren, per Blick hütenden [Border Collie](/de/vergleich/australian-cattle-dog-vs-border-collie/) ist der Cattle Dog kompakter, kerniger und treibt körperbetont durch Fersenzwicken.
 
-### Cattle Dog, Kelpie und Border Collie
+### Typische Herausforderungen
 
-Der [Australian Kelpie](/compare/australian-cattle-dog-vs-australian-kelpie/), ein weiterer australischer Hütehund, ist sehr ähnlich groß, wirkt meist aber schlanker und leichter in den Knochen. Der [Border Collie](/compare/australian-cattle-dog-vs-border-collie/) ist etwa gleich schwer, aber etwas größer, mit längerem Fell und einem sanfteren Hütestil, der stark mit dem Blick arbeitet. Der Cattle Dog arbeitet mit Zwicken in die Fersen.
+- **Fest verdrahtetes Fersenzwicken & Bewegungsjagd:** Darauf gezüchtet, 600-kg-Rinder durch Bisse in die Ferse zu lenken – rennende Kinder, Radfahrer, Jogger und Skateboarder lösen ohne klare Umlenkung sofortigen Treibinstinkt aus.
+- **Unermüdlicher Arbeitsdrang:** Braucht täglich 2+ Stunden echte körperliche und geistige Arbeit; ein gelangweilter Heeler zerlegt Möbel, bellt anhaltend oder entwickelt stereotype Verhaltensmuster.
+- **Fremden-Skepsis & Dominanz bei Artgenossen:** Stark territorial und fremden Hunden gegenüber oft forsch bis unverträglich – ruhige, strukturierte Sozialisierung von Anfang an zählt.
+- **Hart im Nehmen & eigenwillig:** Anders als weiche Collies hält ein Heeler Druck stand und setzt dagegen – ruhige, faire, absolut verlässliche Führung schlägt Lautstärke um Längen.
 
-### Vor allem ein Arbeitshund
+### Passt gut vs. passt eher nicht
 
-Cattle Dogs sind intelligent, aufmerksam und unermüdlich. Sie brauchen täglich viel Bewegung und eine echte Aufgabe für den Kopf: Hüten, Agility, Obedience, Canicross oder lange, abwechslungsreiche Wanderungen. Ein gelangweilter Cattle Dog kann zerstörerisch, laut oder zwanghaft werden und Kinder, Katzen oder Radfahrer durch Zwicken in die Fersen „hüten“. Sie sind sehr treu und binden sich oft eng an eine Person. Fremden gegenüber können sie misstrauisch sein und sind gute Wachhunde.
+- **Passt hervorragend zu:** Höfen, ländlichen Grundstücken, sehr sportlichen Läufern, Wanderern und ambitionierten Hundesportlern auf der Suche nach einem unverwüstlichen, pflegeleichten Arbeitspartner.
+- **Passt eher nicht zu:** Bequemen Ersthaltern, Stadtwohnungen mit Vollzeitjob, Familien mit kleinen Kindern auf der Suche nach einem simplen Familienhund oder ruhigen Sofaroutinen.
 
-### Fell und Pflege
+### Wichtige DNA- & Hörtest-Vorsorge
 
-Das kurze, wetterfeste Doppelfell haart ein- bis zweimal im Jahr stark, braucht sonst aber wenig Pflege. Welpen kommen weiß zur Welt und bekommen ihr blau oder rot gesprenkeltes Fell erst beim Heranwachsen, ein Erbe des Dalmatiners.
+Da Welpen weiß geboren werden, bevor die blaue oder rote Tüpfelung durchkommt, ist angeborene Taubheit ein zentrales Rasserisiko – **Welpen unbedingt nur mit BAER-Hörtest kaufen**. Prüfe zudem Eltern-DNA-Tests auf **PRA-prcd** und **PLL (Primäre Linsenluxation)** sowie **Hüften (HD)** und **Ellbogen (ED)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Cattle Dogs sind im Allgemeinen robust und langlebig, oft 12–16 Jahre. Bekannte Gesundheitsprobleme sind Taubheit (frag nach BAER-Hörtests), progressive Retinaatrophie (PRA), für die es einen DNA-Test gibt, und Hüftdysplasie.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 287 (Australian Cattle Dog); Guinness World Records (Bluey).*
+*Quellen: FCI-Standard Nr. 287; AKC Rassestandard; Guinness World Records (Bluey).*

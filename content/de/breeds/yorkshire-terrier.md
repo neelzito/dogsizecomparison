@@ -1,19 +1,23 @@
-Der Yorkshire Terrier entstand im 19. Jahrhundert in Yorkshire und Lancashire im Norden Englands. Arbeiter in den Textilfabriken und Kohlebergwerken hielten kleine Terrier, um Ratten zu fangen. Mit der Zeit wurden die Hunde kleiner und ihr Fell länger und seidiger, und der Yorkie wurde vom arbeitenden Rattenfänger zum modischen Schoßhund im viktorianischen England. Unter dem seidigen Fell steckt aber noch immer ein Terrier: mutig, neugierig und manchmal herrisch.
+Bevor der Yorkshire Terrier zum seidigen viktorianischen Begleithund wurde, züchteten schottische Weber ihn in nordenglischen Textilfabriken als furchtlosen Ratten- und Mäusejäger. Genau dieses kernige, mutige Terrier-Herz schlägt bis heute unter dem stahlblau-goldenen Seidenhaar.
 
-### Was die Größe eines Yorkies im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Yorkshire Terrier misst etwa 18–20 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knöchel, und wiegt etwa 2–3 kg. Der AKC-Standard setzt eine Obergrenze von 3,2 kg. Er gehört zu den kleinsten Rassen und passt problemlos in eine Wohnung, auf einen Autositz oder auf den Schoß. Er braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=yorkshire-terrier). Seine winzige Größe bedeutet auch, dass er sich bei einem Sturz vom Sofa oder Arm oder wenn man auf ihn tritt verletzen kann; beaufsichtige ihn also bei kleinen Kindern und größeren Hunden.
+Yorkies sind anhängliche, flinke, erstaunlich mutige kleine Hunde, die sich zehnmal so groß fühlen. Drinnen kuscheln sie gern eng bei ihren Menschen, draußen bleiben sie neugierig, wachsam und blitzschnell – bereit, Eichhörnchen hinterherzustarten oder fremde Hunde anzusagen. Da ihr Haar ohne Unterwolle kontinuierlich nachwächst, haaren sie kaum auf Sofa und Kleidung.
 
-### Fliegen mit einem Yorkie
+### Typische Herausforderungen
 
-Ein Yorkie gehört zu den Rassen, die sich am leichtesten im Flugzeug mitnehmen lassen. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze, die viele Airlines für Hunde in der Kabine setzen, und kann daher meist zu deinen Füßen reisen. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=yorkshire-terrier) für deine Airline und gewöhne deinen Yorkie vor der Reise an seine Tasche.
+- **Wachsamer Kläffer:** Meldet Klingeln, Schritte und fremde Hunde gern lautstark, wenn nicht früh ruhige Alternativen geübt werden.
+- **Laufender Pflegeaufwand:** Wenig Haaren bedeutet **tägliches Kämmen** (bei langem Fell) oder **alle 6–8 Wochen zum Hundefriseur** – siehe [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=yorkshire-terrier).
+- **Terrier-Mut & Jagdtrieb:** Legt sich ohne Respekt auch mit viel größeren Hunden an; bei Kleintieren und großen fremden Hunden gut absichern.
+- **Eigener Kopf:** Klug und lernfähig, braucht bei Stubenreinheit und Rückruf aber geduldige Konsequenz.
 
-### Fellpflege
+### Passt gut vs. passt eher nicht
 
-Das Fell des Yorkies ist fein und seidig, eher wie Menschenhaar als wie Fell, und haart sehr wenig. Ein Ausstellungsfell wird bis zum Boden wachsen gelassen, die meisten Halter halten es aber in einem kurzen „Welpenschnitt“, der viel pflegeleichter ist. So oder so braucht es regelmäßiges Bürsten und Schneiden, und das Haar auf dem Kopf wird oft hochgebunden, damit es nicht in die Augen fällt.
+- **Passt gut zu:** Stadt- und Wohnungshaltern, die einen lebendigen, kaum haarenden, [kabinentauglichen](/de/rechner/flugzeugkabine/#breed=yorkshire-terrier) Begleiter mit echtem Charakter suchen.
+- **Schwierig für:** Familien mit kleinen Kindern (zerbrechlicher 2–3-kg-Körper), sehr lärmempfindliche Nachbarn oder Menschen, die regelmäßige Pflegekosten meiden.
 
 ### Gesundheit
 
-Kleine Rassen haben oft Zahnprobleme, weil die Zähne in einem kleinen Kiefer eng stehen. Putz deinem Yorkie regelmäßig die Zähne und lass sie bei Tierarztbesuchen kontrollieren. Auch Patellaluxation und eine schwache Luftröhre (Trachealkollaps) kommen in der Rasse vor, deshalb nutzen viele Halter ein Geschirr statt eines Halsbands. Vorsicht bei „Teacup“-Yorkies: Sehr kleine Hunde, die unter der Standardgröße gezüchtet werden, haben meist mehr Gesundheitsprobleme. Yorkies werden oft 11–15 Jahre alt.
+Achte auf Zahnpflege, Patellaluxation, Trachealkollaps (Geschirr statt Halsband!), Unterzuckerung bei sehr zarten Welpen, Lebershunt und **Bauchspeicheldrüsenentzündung** durch fettreiche Essensreste ([Giftige Lebensmittel & Pflanzen](/de/giftige-lebensmittel-pflanzen/)). Vergleiche mit dem [Chihuahua](/de/vergleich/chihuahua-vs-yorkshire-terrier/).
 
-*Quellen: AKC-Rassestandard; Rassestandard des Kennel Club; Yorkshire Terrier Club of America.*
+*Quellen: FCI-Standard 86; VDH, The Kennel Club & AKC.*

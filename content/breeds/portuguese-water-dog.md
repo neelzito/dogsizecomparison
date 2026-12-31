@@ -1,19 +1,23 @@
-The Portuguese Water Dog (*Cão de Água Português*) worked for centuries alongside fishermen on the coast of Portugal, especially in the Algarve. It herded fish into nets, retrieved lost tackle and broken nets from the water, and carried messages between boats and the shore. As fishing modernised in the 20th century, the breed nearly died out. A Portuguese shipping magnate, Vasco Bensaude, helped save it from the 1930s onwards. It became world-famous when the Obama family brought two Portuguese Water Dogs, Bo and Sunny, to the White House.
+Working for centuries along Portugal's Algarve coast to herd fish into nets, retrieve broken tackle and swim messages between boats—and later gaining global fame in the Obama White House—the Portuguese Water Dog ("Portie" / *Cão de Água Português*) is **no relaxed designer-doodle couch dog**: it is a muscular, nonstop, webbed-footed water athlete with a razor-sharp working brain.
 
-### What a PWD's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 20–23 in (51–58.5 cm) at the shoulder and 42–60 lb (19–27 kg) for males, and 17–21 in (43–53.5 cm) and 35–50 lb (16–22.5 kg) for females. A PWD reaches roughly an adult's knee. It's a sturdy, muscular, athletic dog. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=portuguese-water-dog). It's too heavy for an airline cabin.
+PWDs are upbeat, affectionate, comical, intensely people-oriented working dogs that love active families, welcome friendly guests and excel at swimming, water trials, [Agility](/sports/#agility), [Obedience](/sports/#obedience) and scentwork. Their single curly or wavy coat sheds very little—trimmed in either the classic **lion clip** or an even **retriever clip**—making them popular with hair-averse households (though no breed is truly allergen-free).
 
-### Lion clip or retriever clip
+### Common challenges to watch for
 
-The PWD has a single coat, curly or wavy, that sheds very little, so it's popular with people who dislike dog hair. In the traditional **lion clip**, the hindquarters and muzzle are shaved and the rest left long, a style from the breed's working days. The **retriever clip** is an even, short trim all over. Either way, the coat needs brushing several times a week and a clip every 6–8 weeks. No dog is truly hypoallergenic.
+- **High working energy & mouthiness:** Needs 90+ minutes of real daily exercise, swimming or brain work; under-exercised Porties quickly turn mouthy (grabbing sleeves/hands), counter-surf, bark and shred household items.
+- **Serious grooming budget:** Low-shedding curls mat fast without **brushing 3× a week plus professional clipping every 6–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=portuguese-water-dog)).
+- **Velcro attachment:** Deeply family-bonded and miserable left isolated for full 8+ hour workdays.
+- **Smart, strong-willed streak:** Eager to work alongside you, yet clever enough to outsmart inconsistent rules—consistent positive training from puppyhood pays huge dividends.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-PWDs are intelligent, energetic and affectionate, and they love water. They need plenty of daily exercise and mental work, and they excel at swimming, water work, agility and obedience. They're eager to please and usually easy to train, but bored PWDs can be mouthy, noisy or destructive. They're very people-oriented and don't like being left alone.
+- **Thrives with:** Active, outdoorsy, water-loving families, hikers and dog-sport fans wanting an energetic, low-shedding, devoted working partner.
+- **Tough match for:** Sedentary homes, full-time commuters away all day, people avoiding salon bills or families expecting a calm low-energy family pet.
 
-### Health
+### Critical DNA & health watch-outs
 
-Known health problems include hip dysplasia, eye diseases such as progressive retinal atrophy (PRA), Addison's disease, and GM1 storage disease, a fatal inherited nerve disease for which a DNA test exists. Responsible breeders test for these. PWDs often live 11–13 years.
+Reputable PWD breeders must provide parent DNA clearances for **GM1 Gangliosidosis** (fatal nerve disease), **JDCM (Juvenile Dilated Cardiomyopathy)**, **PRA-prcd** and **Improper Coat**, alongside **hips (HD)**, **eye exams** and open family history for **Addison's disease** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 37 (Cão de Água Português); Portuguese Water Dog Club of America.*
+*Sources: FCI standard 37 (Cão de Água Português); AKC & The Kennel Club breed standards; PWDCA.*

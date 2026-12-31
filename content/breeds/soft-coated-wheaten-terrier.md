@@ -1,23 +1,23 @@
-The Soft Coated Wheaten Terrier is an Irish farm dog with a history going back centuries. Poor farmers kept it as an all-rounder: it hunted rats and badgers, guarded the farm and even helped herd livestock. It was recognised by the Irish Kennel Club in 1937. Its most distinctive feature is its soft, silky, wheat-coloured coat, unusual among terriers, which usually have a harsh coat. Today the Wheaten is a cheerful, affectionate family dog.
+Developed for centuries on small Irish farms as an all-purpose ratter, watchdog and occasional livestock herder, the Soft Coated Wheaten Terrier stands apart from harsh-coated terriers in both silky golden curls and temperament—famous for being **one of the friendliest, bounciest, most people-obsessed terriers alive**.
 
-### What a Wheaten's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder and 35–40 lb (16–18 kg) for males, and 17–18 in (43–45.5 cm) and 30–35 lb (13.5–16 kg) for females. A Wheaten reaches roughly an adult's knee. It's square, medium-sized and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=soft-coated-wheaten-terrier). It's too heavy for an airline cabin.
+Wheatens are exuberant, affectionate, joyful clowns that **adore children, welcome strangers enthusiastically and usually get along far better with other dogs than fierier terrier breeds**. Their trademark is the legendary **"Wheaten greetin'"**—a joyful vertical spring-loaded leap to welcome every arrival at the door. Compared with its blue-grey Irish cousin, the sharper [Kerry Blue Terrier](/compare/kerry-blue-terrier-vs-soft-coated-wheaten-terrier/), the Wheaten is noticeably softer, goofier and easier in family homes.
 
-### Wheaten vs Kerry Blue
+### Common challenges to watch for
 
-The [Kerry Blue Terrier](/compare/kerry-blue-terrier-vs-soft-coated-wheaten-terrier/), another Irish terrier, is about the same size, but its soft, wavy coat is blue-grey. Both are thought to share ancestry with the Irish Terrier.
+- **Exuberant jumping & slow maturity:** That joyful "Wheaten greetin'" at 15–18 kg can bowl over small kids or grandparents without consistent four-on-the-floor greeting training from puppyhood.
+- **High grooming commitment:** Silky, low-shedding curls (born dark mahogany and lightening to wheaten over 2 years!) mat down to the skin fast without **thorough combing 3× a week plus clipping every 6–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=soft-coated-wheaten-terrier)).
+- **Terrier prey drive & cheerful stubbornness:** Still an Irish farm hunter around squirrels, rabbits and outdoor cats, and needs upbeat, consistent positive training.
+- **Strong family need:** Thrives right in the middle of household life and dislikes long daily isolation.
 
-### The coat and the colour change
+### Best fit vs. poor fit
 
-Wheaten puppies are born dark, reddish-brown or mahogany, and their coat gradually lightens to wheaten over the first two years or so. The adult coat is soft and gently waving, and it sheds very little. But it mats easily, so it needs brushing down to the skin several times a week and a trim every 6–8 weeks.
+- **Thrives with:** Active families, allergy-conscious households willing to brush/clip regularly, and upbeat owners wanting a joyful, medium-sized, people-loving terrier.
+- **Tough match for:** People skipping grooming routines/salon budgets, very fragile toddlers easily knocked over, or sedentary homes away all day.
 
-### Temperament
+### Critical breed-specific health watch-outs
 
-Wheatens are friendly, playful and full of energy, and they're known for their exuberant greeting, the "Wheaten greetin'", which often involves jumping up. They're usually good with children and other dogs, but they have a terrier's urge to chase small animals. They're clever but can be stubborn, so training should be consistent and fun. They need daily exercise and like to be involved in family life.
+Always verify breeders screen parents for **PLN (Protein-Losing Nephropathy)** via DNA—and discuss family history for **PLE (Protein-Losing Enteropathy)**, **Addison's disease**, **renal dysplasia** and **hips (HD)**—as protein-losing kidney and gut disorders are the Wheaten's primary health concerns ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-The breed is prone to two protein-losing diseases, protein-losing nephropathy (PLN), affecting the kidneys, and protein-losing enteropathy (PLE), affecting the gut. A DNA test can identify dogs at risk of PLN, and regular screening is recommended. Addison's disease, kidney dysplasia and hip dysplasia also occur. Wheatens often live 12–14 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Soft Coated Wheaten Terrier Club of America health information.*
+*Sources: FCI standard 40; AKC & The Kennel Club breed standards; SCWTCA health information.*

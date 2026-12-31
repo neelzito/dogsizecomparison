@@ -1,23 +1,23 @@
-The Airedale Terrier is the largest of the terriers, often called "the King of Terriers". It was developed in the 19th century in the valley of the River Aire in Yorkshire, England, where working men crossed local terriers with the Otterhound to create a dog that could hunt otters and rats along the riverbanks. Its size, courage and intelligence later made it a messenger, guard and Red Cross dog in the First World War, and one of the first breeds used by police in Britain and Germany.
+Developed in Yorkshire's River Aire valley by crossing Otterhounds with local working terriers—and later proving its courage as a World War I messenger, Red Cross dog and pioneering police breed—the Airedale Terrier truly earns its title **"King of Terriers"**: big, athletic, fearless, wickedly clever and packed with mischief.
 
-### What an Airedale's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 23 in (58.5 cm) at the shoulder for males, with females slightly smaller. An Airedale reaches roughly an adult's mid-thigh and weighs about 22.5–32 kg (50–70 lb). It's square, muscular and athletic. It needs a big boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=airedale-terrier).
+Airedales are bold, playful, deeply loyal all-rounders that love active families and thrive when given a real job—excelling in [Mantrailing](/sports/#mantrailing), [Obedience](/sports/#obedience), tracking, swimming and long trail hikes. They stay naturally watchful and protective of home and family without being needlessly noisy. Compared with the stockier, more clownishly explosive [Bull Terrier](/compare/airedale-terrier-vs-bull-terrier/), the Airedale is leggier, more versatile as a working dog and wears a low-shedding black-and-tan wire coat.
 
-### Airedale vs Bull Terrier
+### Common challenges to watch for
 
-Next to a [Bull Terrier](/compare/airedale-terrier-vs-bull-terrier/), the Airedale is a little taller and similar in weight, with a long, flat head and a wiry black-and-tan coat instead of the Bull Terrier's smooth coat and egg-shaped head. It looks like a giant version of the Welsh or Lakeland Terrier.
+- **Terrier independence at 25–30 kg:** Clever enough to outsmart sloppy rules and stubborn enough to test boundaries—demands upbeat, consistent, creative leadership from puppyhood.
+- **High energy & boredom mischief:** Under-exercised Airedales happily remodel gardens, chew sofas and invent their own entertainment; plan 90 minutes of daily physical and mental outlets.
+- **Prey drive & same-sex dog pushiness:** Strong hunter around cats, squirrels and small livestock, and can be assertive with unfamiliar dogs without calm early socialisation.
+- **Hand-stripping/clipping & messy beard:** Low-shedding coat requires regular brushing plus stripping or clipping every 6–8 weeks—and expect a dripping beard after every water bowl.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Airedales are clever, confident, playful and full of energy, with a real terrier's independence and sense of humour. They're loyal to their family and good watchdogs. They need plenty of daily exercise and mental challenges, and they enjoy running, swimming, tracking and dog sports. They can be stubborn, so training should be consistent and fun. Many have a strong prey drive towards cats and small animals.
+- **Thrives with:** Confident, active, outdoorsy households and dog-sport fans who want a hardy, low-shedding, fearless large terrier with a great sense of humour.
+- **Tough match for:** Passive first-time owners, sedentary routines, neat homes hating wet beards or households with small free-roaming prey pets.
 
-### Coat care
+### Health watch-outs
 
-The wiry double coat sheds very little. To keep its harsh texture and rich colour, show dogs are hand-stripped (dead hair is plucked out). Most pet Airedales are clipped every 6–8 weeks instead, which softens the coat. The beard needs regular cleaning after meals and drinks.
+Generally robust and long-lived for their size (11–14 years), Airedales should still come from parents tested for **hips (HD)**, **elbows (ED)**, **juvenile renal disease (JRD)**, **thyroid**, **skin allergies** and **heart/eye checks**, with vigilance for deep-chested **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Airedales are generally hardy. Known problems include hip dysplasia, hypothyroidism, skin allergies and some eye conditions. They often live 11–14 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 7 (Airedale Terrier); The Kennel Club breed standard.*
+*Sources: FCI standard 7; AKC & The Kennel Club breed standards.*

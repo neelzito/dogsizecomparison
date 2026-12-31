@@ -1,23 +1,23 @@
-Der Airedale Terrier ist der größte Terrier und wird oft „König der Terrier“ genannt. Er entstand im 19. Jahrhundert im Tal des Flusses Aire in Yorkshire, England, wo Arbeiter einheimische Terrier mit dem Otterhund kreuzten, um einen Hund zu bekommen, der an den Flussufern Otter und Ratten jagen konnte. Größe, Mut und Intelligenz machten ihn später im Ersten Weltkrieg zum Melde-, Wach- und Sanitätshund und zu einer der ersten Rassen, die die Polizei in Großbritannien und Deutschland einsetzte.
+Im Yorkshire des 19. Jahrhunderts am Fluss Aire aus Otterhounds und robusten Arbeitsterriern gezüchtet – und später als Melde-, Sanitäts- und Pionier-Polizeihund berühmt geworden –, trägt der Airedale Terrier völlig zu Recht den Titel **„König der Terrier“**: groß, athletisch, furchtlos, blitzgescheit und voller Schalk.
 
-### Was die Größe eines Airedales im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt für Rüden etwa 58,5 cm Schulterhöhe, Hündinnen sind etwas kleiner. Einem Erwachsenen reicht ein Airedale etwa bis zur Mitte des Oberschenkels, und er wiegt etwa 22,5–32 kg. Er ist quadratisch, muskulös und sportlich gebaut. Er braucht einen großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=airedale-terrier).
+Airedales sind mutige, verspielte und tief loyale Allrounder, die aktive Familien lieben und mit echten Aufgaben aufblühen – ob beim [Mantrailing](/de/hundesport/#mantrailing), [Obedience](/de/hundesport/#obedience), Fährten, Schwimmen oder auf langen Bergtouren. Haus und Familie bewachen sie aufmerksam und souverän ohne unnötiges Kläffen. Verglichen mit dem kompakteren, clownhaft-explosiveren [Bullterrier](/de/vergleich/airedale-terrier-vs-bullterrier/) ist der Airedale hochbeiniger, vielseitiger im Gebrauchshundesport und trägt ein kaum haarendes schwarz-braunes Drahtfell.
 
-### Airedale und Bullterrier
+### Typische Herausforderungen
 
-Neben einem [Bullterrier](/compare/airedale-terrier-vs-bull-terrier/) ist der Airedale etwas größer und ähnlich schwer, mit langem, flachem Kopf und drahtigem schwarz-lohfarbenem Fell statt des glatten Fells und des eiförmigen Kopfes des Bullterriers. Er sieht aus wie eine Riesenausgabe des Welsh oder Lakeland Terriers.
+- **Terrier-Eigenständigkeit bei 25–30 kg:** Klug genug, jede Inkonsequenz sofort auszunutzen – braucht humorvolle, glasklare und abwechslungsreiche Führung ab dem Welpenalter.
+- **Hoher Bewegungs- und Kopfdurst:** Unterforderte Airedales gestalten Gärten um, zerkauen Kissen und erfinden eigene Abenteuer; plane rund 90 Minuten tägliche körperliche und geistige Auslastung ein.
+- **Jagdtrieb & Durchsetzungsstärke bei Artgenossen:** Starker Jäger bei Katzen, Eichhörnchen und Wild; gegenüber fremden Hunden oft selbstbewusst bis dominant ohne frühe ruhige Sozialisierung.
+- **Trimmen & nasser Bart:** Das kaum haarende Fell muss regelmäßig gebürstet und alle 6–8 Wochen getrimmt oder geschoren werden – und nach jedem Wassernapf tropft der Bart.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Airedales sind klug, selbstbewusst, verspielt und voller Energie, mit echter Terrier-Eigenständigkeit und Humor. Sie sind ihrer Familie treu und gute Wachhunde. Sie brauchen täglich viel Bewegung und geistige Aufgaben und lieben Laufen, Schwimmen, Fährtenarbeit und Hundesport. Sie können stur sein, daher sollte das Training konsequent und abwechslungsreich sein. Viele haben einen starken Jagdtrieb gegenüber Katzen und Kleintieren.
+- **Passt hervorragend zu:** Souveränen, aktiven Outdoor-Haushalten und Hundesportfans, die einen wetterfesten, kaum haarenden, mutigen Großterrier mit Humor suchen.
+- **Passt eher nicht zu:** Zögerlichen Ersthaltern, bequemen Alltagsroutinen, pingeligen Haushalten ohne Toleranz für nasse Bärte oder Haushalten mit freilaufenden Kleintieren.
 
-### Fellpflege
+### Gesundheit & Vorsorge
 
-Das drahtige Doppelfell haart sehr wenig. Damit es seine harte Struktur und satte Farbe behält, werden Ausstellungshunde getrimmt (abgestorbenes Haar wird ausgezupft). Die meisten Familienhunde werden stattdessen alle 6–8 Wochen geschoren, wodurch das Fell weicher wird. Der Bart muss nach dem Fressen und Trinken regelmäßig gesäubert werden.
+Für seine Größe insgesamt robust und langlebig (11–14 Jahre); achte dennoch auf Eltern-Befunde für **Hüften (HD)**, **Ellbogen (ED)**, **juvenile Nierenerkrankung (JRD)**, **Schilddrüse**, **Hautallergien** sowie **Herz-/Augenchecks** und achte auf Anzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Airedales sind im Allgemeinen robust. Bekannte Probleme sind Hüftdysplasie, Schilddrüsenunterfunktion, Hautallergien und einige Augenerkrankungen. Sie werden oft 11–14 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 7 (Airedale Terrier); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 7; AKC & The Kennel Club Rassestandards.*

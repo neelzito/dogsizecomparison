@@ -1,19 +1,23 @@
-The Podenco Orito Español is a medium-sized Spanish hunting dog used to hunt rabbits, mainly in central and southern Spain. It's recognised by the Spanish kennel club (RSCE) as an ethnic group, but it has no definitive published standard yet, and it is not recognised by the FCI. It shares the classic Podenco build: lean, agile, with large upright ears and sharp senses.
+Recognised by Spain's RSCE as a distinct regional ethnic group (not yet FCI-recognised, with a final formal standard still evolving), the medium-sized Podenco Orito Español takes its name from the rich golden-tan (*orito*) points on its dark coat. Bred to hunt rabbits across rugged scrub in central and southern Spain, it pairs **calm, devoted indoor gentleness** with relentless pack-hunting drive.
 
-### What an Orito's size means at home
+### Personality & everyday behaviour
 
-Because there is no final standard, published sizes vary. The figures on this page, about 40–50 cm at the shoulder and 14–22 kg (30–48 lb), are commonly cited ranges rather than official ones. An Orito reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=podenco-orito-espanol) suggests a 36″ (91 cm) crate for an average dog.
+Matching the [medium Portuguese Podengo](/compare/podenco-orito-espanol-vs-portuguese-podengo-medium/) in compact, 14–22 kg athleticism—and noticeably leggier and swifter than a low-slung scent hound like the [Grand Basset Griffon Vendéen](/compare/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/)—the Orito hunts with nose, ears and eyes working together. Pack-raised by nature, it usually thrives beside other dogs, excels in [Mantrailing](/sports/#mantrailing) and nose games, and unwinds quietly on the sofa after exercise.
 
-### Orito vs Portuguese Podengo and GBGV
+### Common challenges to watch for
 
-The [Portuguese Podengo (Medium)](/compare/podenco-orito-espanol-vs-portuguese-podengo-medium/) is about the same size. The [Grand Basset Griffon Vendéen](/compare/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/) is a similar weight but longer and lower.
+- **Sharp, independent hunting instinct:** Switches instantly into silent pursuit when rabbits, cats or birds appear—long lines and enclosed running areas are everyday realities.
+- **Agile jumper & escape specialist:** Scales fences and slips ordinary collars with ease; tall perimeter fencing and a snug three-point safety harness are essential.
+- **Variable size & rescue sensitivity:** Because the breed has no final published standard and most dogs abroad come from Spanish rescues, expect size variation and initial shyness with strangers.
+- **Sensitive to cold & harshness:** Short, sleek coat chills quickly in winter rain, and loud corrections make this gentle hound shut down rather than comply.
 
-### Living with an Orito
+### Best fit vs. poor fit
 
-Oritos are affectionate and gentle with their family and usually good with other dogs. Their hunting instinct is strong, so recall can be unreliable, and they need a secure garden. Like other Podencos, many end up in Spanish shelters and are adopted abroad.
+- **Thrives with:** Active, patient adopters or multi-dog households with secure fencing who enjoy scent work, brisk hikes and warm, sensitive companionship.
+- **Tough match for:** Homes with cats or small pets, off-lead forest hikers or owners expecting crisp obedience-ring reflexes.
 
-### Care and health
+### Health watch-outs
 
-The short coat is easy to care for. Little breed-specific health data exists. Oritos are generally hardy and often live 12–14 years.
+Formal breed-specific genetic data remain scarce, though Oritos are naturally hardy and typically live 12–14 years. For Spanish rescues, **always run Mediterranean vector-borne disease panels** (**Leishmaniasis**, **Ehrlichiosis**, **Anaplasmosis**, **heartworm**) and note potential **sighthound-like anaesthetic sensitivity** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: Real Sociedad Canina de España (RSCE); Spanish Podenco breed associations.*

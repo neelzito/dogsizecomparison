@@ -1,19 +1,23 @@
-The Canaan Dog is the national dog of Israel. Its ancestors were semi-wild pariah dogs that lived in the deserts of the Middle East for thousands of years. In the 1930s, Dr Rudolphina Menzel, a dog expert working with the Haganah defence force, captured and bred some of these dogs to create a hardy, intelligent working dog. Canaan Dogs served as guard, messenger and mine-detection dogs. Today Bedouin people still keep similar dogs to guard their camps and herds.
+Israel's national dog descends directly from semi-wild Middle Eastern pariah dogs that survived deserts for millennia before Dr Rudolphina Menzel domesticated and trained them in the 1930s as sentries, messengers and mine-detectors for the Haganah. While roughly matching a [Bearded Collie](/compare/bearded-collie-vs-canaan-dog/) in height, the Canaan Dog could not be more different in mindset: it is a sharp, primitive, self-preserving watchdog built to assess every novelty with deep suspicion.
 
-### What a Canaan Dog's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 20–24 in (51–61 cm) at the shoulder and 45–55 lb (20.5–25 kg) for males, and 19–23 in (48.5–58.5 cm) and 35–45 lb (16–20.5 kg) for females. A Canaan Dog reaches roughly an adult's knee. It's lean, square and agile. The [crate size calculator](/calculators/crate-size/#breed=canaan-dog) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
+Devoted, quietly affectionate and intensely tuned in to its own household, the Canaan Dog keeps a natural buffer with the outside world. Its survival heritage makes it agile, fast-thinking and vigilant—quick to scan horizons and alert you to anything out of place. With patient partnership it can enjoy [Agility](/sports/#agility), tracking and [Mantrailing](/sports/#mantrailing), though it works for mutual respect rather than blind obedience.
 
-### Canaan Dog vs Bearded Collie
+### Common challenges to watch for
 
-The [Bearded Collie](/compare/bearded-collie-vs-canaan-dog/) is about the same size but has a long, shaggy coat. The Canaan Dog has a short-to-medium double coat, pricked ears and a bushy tail that curls over its back when it's alert.
+- **Hair-trigger alarm barking:** Bred to warn Bedouin camps and desert outposts—expect rapid, loud vocal alerts at passing delivery vans, wildlife or unfamiliar noises.
+- **Natural stranger wariness:** Aloofness is hardwired, not a training failure; thorough, positive early socialisation prevents healthy caution from tipping into fear-reactivity.
+- **Independent problem-solver:** Easily bored by repetitive drills, prone to digging escape pits or sun-shelters, and reluctant to obey commands that feel pointless.
+- **Same-sex dog tension & heavy seasonal blow:** Can be sharp or territorial with unfamiliar dogs, and sheds its dense desert double coat in dramatic twice-yearly clumps.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Canaan Dogs are alert, loyal and devoted to their family, but naturally wary of strangers and quick to bark at anything unusual. They're intelligent and independent, a legacy of surviving on their own, so they need patient, consistent training and early socialisation. They need daily exercise and mental stimulation, and some dig.
+- **Thrives with:** Calm, experienced, patient owners with securely fenced yards who appreciate primitive-breed intelligence and natural watchdog alertness.
+- **Tough match for:** First-time buyers, bustling off-leash city dog parks, thin-walled flats or anyone expecting Labrador-style friendliness.
 
-### Care and health
+### Health watch-outs
 
-The double coat sheds heavily once or twice a year but otherwise needs little care. Canaan Dogs are generally hardy and healthy. Known problems include hip dysplasia, hypothyroidism and epilepsy. They often live 12–15 years.
+Among the most naturally rugged, long-lived medium breeds (12–15 yr). Still confirm parent **hips (HD)**, **eyes (PRA)**, **thyroid function** and family history for **idiopathic epilepsy** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 273 (Canaan Dog); Canaan Dog Club of America.*
+*Sources: FCI standard No. 273 (Canaan Dog); AKC breed standard and breed history; Canaan Dog Club of America.*

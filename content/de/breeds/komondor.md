@@ -1,23 +1,23 @@
-Der Komondor ist ein großer ungarischer Herdenschutzhund, den vermutlich vor Jahrhunderten die Kumanen, ein Nomadenvolk aus dem Osten, nach Ungarn brachten. Ungarische Hirten schützten mit ihm ihre Herden vor Wölfen, Bären und Dieben, und sein langes, weißes Schnurfell ließ ihn zwischen den Schafen verschwinden und schützte ihn vor Bissen und Wetter. Er wird oft „König der ungarischen Hirtenhunde“ genannt und gilt in Ungarn als Nationalschatz. Sein Fell macht ihn zu einem der bekanntesten Hunde der Welt.
+Vor Jahrhunderten nach Ungarn gebracht, um Schafherden eigenständig vor Wölfen, Bären und Dieben zu schützen, zählt der Komondor – der „König der ungarischen Hirtenhunde“ – zu den ernsthaftesten Herdenschutzhunden überhaupt. Mit 45+ kg auf Augenhöhe mit dem [Pyrenäenberghund](/de/vergleich/pyrenaeenberghund-vs-komondor/) und noch deutlich eigenständiger als ein [Schwarzer Russischer Terrier](/de/vergleich/schwarzer-russischer-terrier-vs-komondor/), verteidigt er sein Revier ohne menschliches Kommando.
 
-### Was die Größe eines Komondors im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard nennt Mindestgrößen: 70 cm für Rüden und 65 cm für Hündinnen. Rüden wiegen mindestens 45,5 kg und oft mehr, Hündinnen mindestens 36,5 kg. Einem Erwachsenen reicht ein Komondor etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=komondor)) und ein großes, sicher eingezäuntes Grundstück.
+Ruhig, würdevoll und seiner Familie tief ergeben, beobachtet der Komondor tagsüber gelassen sein Grundstück und schaltet bei Einbruch der Dunkelheit in den nächtlichen Wachmodus. Sein ikonisches weißes Zottelfell – einst Schutzpanzer gegen Wolfsbisse und Tarnung inmitten der Herde – täuscht leicht über die enorme Antrittsschnelligkeit im Ernstfall hinweg.
 
-### Komondor, Pyrenäenberghund und Schwarzer Russischer Terrier
+### Typische Herausforderungen
 
-Der [Pyrenäenberghund](/compare/great-pyrenees-vs-komondor/) ist etwa gleich groß, mit langem, glattem weißem Fell. Der [Schwarze Russische Terrier](/compare/black-russian-terrier-vs-komondor/) ist etwas kleiner und leichter. Der Komondor ist ein riesiger Verwandter des viel kleineren Puli, der ebenfalls Schnurfell hat.
+- **Extremer Territorial- & Schutztrieb:** Fremden gegenüber stark misstrauisch; spontaner Besuch oder Handwerker auf dem Grundstück erfordern strikte, absolut verlässliche Sicherungsroutinen.
+- **Extrem aufwendiges Schnürenfell:** Die Zotten bilden sich ab etwa 9 Monaten, dürfen niemals gebürstet werden, müssen regelmäßig von Hand geteilt werden und trocknen nach dem Bad 24+ Stunden (kalkuliere mit dem [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=komondor)).
+- **Kompromisslose Eigenständigkeit:** Für selbstständige Entscheidungen gezüchtet – klassischer Kadavergehorsam liegt ihm fern; er verlangt souveräne, herdenschutzerfahrene Führung.
+- **Platz- & Zaunbedarf:** Braucht ein großes, ruhig gelegenes, ausbruchsicher eingezäuntes Grundstück; Stadtwohnungen und Hundewiesen sind völlig ungeeignet.
 
-### Die Schnüre
+### Passt gut vs. passt eher nicht
 
-Komondor-Welpen haben weiches, flauschiges Fell. Ab etwa 9 Monaten beginnt das Fell, Schnüre zu bilden, die über die Jahre länger werden und bis zum Boden reichen können. Die Schnüre müssen regelmäßig von Hand getrennt werden, damit sie nicht zu einer festen Filzplatte verwachsen. Baden dauert lange, und das Trocknen eines vollen Haarkleids kann einen Tag oder länger dauern. Das Fell darf nie gebürstet werden. Viele Halter halten es kürzer.
+- **Passt hervorragend zu:** Sehr erfahrenen Herdenschutzhund-Haltern mit großem Grundstück, ruhigem Umfeld und echter Bewachungsaufgabe für einen treuen Wächter (10–12 Jahre).
+- **Passt eher nicht zu:** Ersthaltern, belebten Wohngebieten, Familien mit ständigem Kinderbesuch oder Käufern, die nur die außergewöhnliche Optik fasziniert.
 
-### Ein Wächter, kein Spielgefährte
+### Gesundheit & Vorsorge
 
-Komondore sind ruhig, würdevoll und ihrer Familie ergeben, aber sehr beschützend und Fremden gegenüber misstrauisch. Sie sind eigenständig, gezüchtet, um ohne Anweisung zu wachen. Sie brauchen frühe Sozialisierung, erfahrene Halter und ein sicheres Grundstück. Für lebhafte Haushalte oder Häuser mit häufigem Besuch sind sie nicht geeignet.
+Achte auf Eltern-Befunde für **Hüftdysplasie (HD)**, kenne die Notfall-Anzeichen einer **Magendrehung** und kontrolliere die Haut unter den dichten Schnüren regelmäßig auf **Entzündungen oder Parasiten** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Hüftdysplasie, Magendrehung und Hautprobleme unter dem Fell. Komondore werden oft 10–12 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 53 (Komondor); Komondor Club of America.*
+*Quellen: FCI-Standard Nr. 53; AKC-Rassestandard; Komondor Club of America.*

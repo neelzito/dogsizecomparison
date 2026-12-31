@@ -1,19 +1,23 @@
-The Field Spaniel was developed in England in the 19th century from the same stock as the Cocker and the Sussex Spaniel. Breeders sorted spaniels by weight, and dogs over 25 lb became Field Spaniels. Show breeders then exaggerated its long, low body, and the breed nearly died out. In the 20th century, breeders restored a more balanced, practical gundog. It's still rare: The Kennel Club lists it as a vulnerable native breed.
+Developed in 19th-century England as a heavier, methodical flushing spaniel before nearly vanishing due to extreme show-ring fads, the restored Field Spaniel is today one of Britain's rarest native gundogs. Calmer and more deliberate than a frenetic Cocker—and slightly more reserved than a [Welsh Springer Spaniel](/compare/field-spaniel-vs-welsh-springer-spaniel/)—it pairs a tender, people-oriented soul with genuine stamina in heavy cover.
 
-### What a Field Spaniel's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 17 in (43 cm) for females. Field Spaniels weigh about 16–22.5 kg (35–50 lb). A Field reaches roughly an adult's knee. It's a little longer than tall, solid and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=field-spaniel). It's too heavy for an airline cabin.
+Affectionate, humorous and deeply bonded to its family, the Field Spaniel wants to be involved in daily life without bouncing off the walls indoors. Outside, its nose takes charge: it thrives on woodland rambles, swimming, retrieving and scent work such as [Mantrailing](/sports/#mantrailing). Unlike overly exuberant spaniels that greet every passer-by as a long-lost friend, Fields can be politely cautious with strangers at first before warming up warmly.
 
-### Field vs Welsh Springer and Cocker
+### Common challenges to watch for
 
-The [Welsh Springer Spaniel](/compare/field-spaniel-vs-welsh-springer-spaniel/) is about the same height and a little heavier, always red and white. The English Cocker is smaller. Field Spaniels are usually solid black, liver or roan.
+- **Soft temperament & sensitivity:** Harsh corrections or loud household tension quickly make a Field shut down; it responds only to patient, reward-based training.
+- **Separation distress:** Strongly velcro by nature and unhappy left alone for full working days, often expressing loneliness through whining or chewing.
+- **Selective recall in scent-rich woods:** Bred to push through brambles after game, it can drift out of sight if nose-work recall is not rehearsed early.
+- **Ear & coat maintenance:** Long, heavy pendulous ears trap moisture after swims and need routine drying, alongside twice-weekly brushing of silky feathering.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Field Spaniels are gentle, affectionate and sensitive, calmer than many spaniels. They need daily exercise and love retrieving and swimming. They respond best to gentle, reward-based training.
+- **Thrives with:** Gentle, outdoorsy families or active individuals who enjoy country walks, water retrieving or scent sports and are home most of the day.
+- **Tough match for:** Long-hours commuters, impatient or heavy-handed trainers, or buyers expecting a bold, instant extrovert.
 
-### Coat and health
+### Health watch-outs
 
-The silky, flat coat with feathering needs brushing a couple of times a week, and the ears need regular checks. Known health problems include hip dysplasia, hypothyroidism and ear infections. Field Spaniels often live 12–13 years.
+A small gene pool makes responsible breeder selection vital. Verify parent screening for **hip dysplasia**, **autoimmune thyroiditis (hypothyroidism)**, **eye exams (PRA/cataracts)** and chronic **ear infections** ([Genetic Health Guide](/genetics-health/)). Lifespan averages 12–13 years.
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard and vulnerable native breeds list.*
+*Sources: FCI standard No. 123 (Field Spaniel); The Kennel Club breed standard & vulnerable native breeds list; AKC breed standard.*

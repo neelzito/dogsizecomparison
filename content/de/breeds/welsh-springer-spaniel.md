@@ -1,19 +1,23 @@
-Der Welsh Springer Spaniel ist ein Jagdhund aus Wales, der seit Jahrhunderten eingesetzt wird, um Federwild zu finden und für die Jäger aufzuscheuchen. Rot-weiße Spaniels wie er tauchen in alten walisischen Aufzeichnungen auf, und Anfang des 20. Jahrhunderts wurde er als eigene Rasse anerkannt. Er ist immer rot-weiß und kleiner und leichter als der English Springer Spaniel. Heute ist er ein treuer, fröhlicher Familienhund, der noch immer jagdlich geführt wird.
+Jahrhundertelang in den walisischen Hügeln gezüchtet, um dichtes Brombeergestrüpp zu durchstöbern und Federwild für den Jäger aufzuscheuchen („springing“), ist der unverwechselbar rot-weiße Welsh Springer Spaniel ein leidenschaftlicher Stöberhund im freundlichen Familienformat. Im Vergleich zum etwas ruhigeren [Field Spaniel](/de/vergleich/field-spaniel-vs-welsh-springer-spaniel/) zeigt sich der „Welshie“ spritziger, extrem menschenbezogen und gegenüber Fremden spürbar zurückhaltender als sein extrovertierter Vetter, der English Springer Spaniel.
 
-### Was die Größe eines Welsh Springers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe für Rüden und 43–45,5 cm für Hündinnen. Welsh Springer wiegen etwa 18–25 kg (Rüden) und 16–22,5 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zum Knie. Er ist kompakt, sportlich und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=welsh-springer-spaniel). Für die Flugzeugkabine ist er zu schwer.
+In der eigenen Familie ist der Welsh Springer Spaniel sanft, fröhlich und anhänglich – nicht umsonst gilt er als echter „Klettenhund“, der seinen Menschen am liebsten durch jeden Raum folgt. Feinfühlig und arbeitsfreudig blüht er bei freundlicher, positiver Ausbildung auf und glänzt beim Apportieren, Schwimmen, [Agility](/de/hundesport/#agility) und [Mantrailing](/de/hundesport/#mantrailing).
 
-### Welsh Springer, English Springer und Field Spaniel
+### Typische Herausforderungen
 
-Der [English Springer Spaniel](/breeds/english-springer-spaniel/) ist etwas größer und schwerer und kommt in Leber oder Schwarz mit Weiß vor. Der [Field Spaniel](/compare/field-spaniel-vs-welsh-springer-spaniel/) ist etwa gleich groß und etwas leichter, meist einfarbig schwarz oder leberbraun.
+- **Ausgeprägte Trennungsangst:** Auf enge Zusammenarbeit mit dem Menschen selektiert; regelmäßiges achtstündiges Alleinsein führt schnell zu Jaulen, Unruhe oder Zerstörung.
+- **Leidenschaftlicher Stöber- und Jagdtrieb:** Steigt Federwild- oder Hasenduft in die Nase, arbeitet er selbstständig im Unterholz – sicherer Pfeifenrückruf muss ab dem Welpenalter sitzen.
+- **Zurückhaltung bei Fremden:** Freundlich-höflich statt distanzlos überschwänglich; frühe, druckfreie Sozialisierung verhindert, dass Vorsicht in Scheu kippt.
+- **Hoher Bewegungsbedarf & Schlappohren:** Braucht täglich 90+ Minuten echte Bewegung samt Kopfarbeit; die behaarten Hängeohren müssen nach Wasser und Regen regelmäßig kontrolliert werden.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Welsh Springer sind freundlich, treu und anhänglich, sehr an ihre Familie gebunden und Fremden gegenüber manchmal zurückhaltender als English Springer. Sie brauchen täglich viel Bewegung, etwa Laufen, Apportieren, Schwimmen oder lange Spaziergänge, dazu Kopfarbeit. Sie jagen leidenschaftlich gern, der Rückruf braucht also Training. Sie sind sensibel und sprechen am besten auf sanfte, belohnungsbasierte Erziehung an. Lange allein bleiben sie oft ungern.
+- **Passt hervorragend zu:** Aktiven, naturverbundenen Menschen oder Homeoffice-Familien mit Freude an Dummyarbeit, langen Touren und einem sensiblen, eng gebundenen Begleiter.
+- **Passt eher nicht zu:** Langen Vollzeit-Arbeitstagen ohne Betreuung, ruppigen Erziehungsmethoden oder gemütlichen Kurzspaziergängern.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das seidige, glatte Fell mit Befederung sollte zweimal pro Woche gebürstet werden, und die Ohren müssen regelmäßig kontrolliert werden, um Entzündungen vorzubeugen. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenerkrankungen (grüner und grauer Star), Schilddrüsenunterfunktion und Epilepsie. Welsh Springer werden oft 12–15 Jahre alt.
+Mit 12–15 Jahren langlebig; achte unbedingt auf Eltern-Befunde zu **Hüften (HD)**, **Augen (Glaukom/Gonioskopie und Katarakt)**, **Schilddrüse** sowie offene Züchter-Auskunft zu **Epilepsie** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 126 (Welsh Springer Spaniel); Welsh Springer Spaniel Club of America.*
+*Quellen: FCI-Standard Nr. 126 (Welsh Springer Spaniel); AKC-Rassestandard; Welsh Springer Spaniel Club of America.*

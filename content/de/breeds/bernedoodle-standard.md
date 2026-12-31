@@ -1,25 +1,23 @@
-Der Bernedoodle ist eine Kreuzung aus Berner Sennenhund und Pudel. Die ersten gezielten Bernedoodles werden meist einer Züchterin in Ontario, Kanada, im Jahr 2003 zugeschrieben. Ziel war es, das sanfte, anhängliche Wesen und die auffällige dreifarbige Zeichnung des Berners mit der Intelligenz und dem weniger haarenden Fell des Pudels zu verbinden. Die Kreuzung wurde schnell in Nordamerika und Europa beliebt. Als Mischling ist sie von den großen Zuchtverbänden nicht anerkannt und hat keinen offiziellen Standard.
+Erstmals 2003 gezielt in Ontario aus Berner Sennenhund und Großpudel gekreuzt, soll der Bernedoodle die sanfte Familientreue und dreifarbige Zeichnung des Berners mit der wachen Intelligenz, geringeren Haarung und höheren Lebenserwartung des Pudels verbinden. In seiner verspielten Großhund-Energie ähnelt er dem [Sheepadoodle](/de/vergleich/bernedoodle-vs-sheepadoodle/) und wirkt oft sportlicher und spritziger als ein reinrassiger [Berner Sennenhund](/de/vergleich/berner-sennenhund-vs-bernedoodle/) – als nicht FCI-anerkannte Kreuzung streuen Wesen und Fell jedoch deutlich.
 
-### Wie groß wird ein Bernedoodle?
+### Wesen & Verhalten im Alltag
 
-Die Größe hängt vor allem vom Pudel-Elternteil ab:
+Herzlich, albern und gern mitten im Familienleben baut ein gut sozialisierter Bernedoodle eine enge Bindung zu Erwachsenen und Kindern auf. Viele kombinieren den schnellen Kopf des Pudels für [Obedience](/de/hundesport/#obedience) und Suchspiele mit der anschmiegsamen Ruhe des Berners – wunderbare Begleiter für kühle Wanderungen, Schwimmen und gemütliche Abende.
 
-- **Standard-Bernedoodle** (Großpudel als Elternteil): etwa 58–74 cm Schulterhöhe und 32–41 kg bei Rüden
-- **Mini-Bernedoodle:** etwa 45–56 cm
-- **Tiny- oder Toy-Bernedoodle:** etwa 30–43 cm
+### Typische Herausforderungen
 
-Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Bernedoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Neben einem [Berner Sennenhund](/compare/bernese-mountain-dog-vs-bernedoodle-standard/) ist ein Standard-Bernedoodle etwa gleich groß, aber meist leichter. Der [Sheepadoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) ist etwas kleiner. Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=bernedoodle-standard) als grobe Orientierung.
+- **Unberechenbares Fell & hohe Pflegekosten:** Kein garantierter Allergikerhund – das Fell reicht von stark haarendem Glatthaar bis zu dichten Locken, die ohne mehrfaches wöchentliches Bürsten und Friseurtermine alle 6–8 Wochen verfilzen (Budget im [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=bernedoodle-standard) prüfen).
+- **Stürmische 32–41-kg-Pubertät:** Reift langsam, bleibt lang verspielt und zeigt gern Berner-Dickkopf – saubere Leinenführigkeit vor dem Endgewicht ist Pflicht.
+- **Ausgeprägte Trennungssensibilität:** Beide Elternrassen kleben eng an ihren Menschen; lange Alleinbleibzeiten fördern rasch Stress, Bellen oder Zerkauen.
+- **Extreme Züchter-Unterschiede:** Ohne offiziellen Rassestandard werben viele Vermehrer teuer ohne echte Gesundheitsvorsorge – genaues Prüfen ist entscheidend.
 
-### Was die Größe eines Bernedoodles im Alltag bedeutet
+### Passt gut vs. passt eher nicht
 
-Ein Standard-Bernedoodle ist ein großer, quirliger Hund, der ein großes Auto und viel Platz braucht. Der [Hundebox-Rechner](/calculators/crate-size/#breed=bernedoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 137 cm Länge (54 Zoll). Er braucht täglich Bewegung und ist für die Flugzeugkabine viel zu schwer.
+- **Passt hervorragend zu:** Aktiven Familien mit Platz, Zeit im Alltag und Pflegebudget, die einen fröhlichen, anhänglichen großen Begleiter suchen und beide Elterntiere streng auf Gesundheit prüfen.
+- **Passt eher nicht zu:** Allergikern mit Erwartung auf garantierte Haarfreiheit, Pflege-Muffeln oder Vollzeit-Abwesenden.
 
-### Fell und Pflege
+### Gesundheit & Vorsorge
 
-Das Fell von Bernedoodles reicht von lockig über wellig bis glatt. Lockiges und welliges Fell haart weniger, verfilzt aber leicht und muss daher mehrmals pro Woche gebürstet und alle 6–8 Wochen professionell gepflegt werden. Glattes Fell haart mehr, ähnlich wie beim Berner. Kein Hund ist wirklich hypoallergen. Die klassische Dreifarbigkeit in Schwarz, Weiß und Rost ist beliebt, die Farben variieren aber.
+Mischlingszucht schützt **nicht** automatisch vor Erbkrankheiten: Verlange für beide Elterntiere Nachweise zu **Hüft- und Ellenbogendysplasie (HD/ED)**, **vWD (Blutgerinnung)**, **DM**, **Augen (PRA)**, **Herz** sowie familiärer **Krebsbelastung** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung meist 10–14 Jahre.
 
-### Wesen und Gesundheit
-
-Bernedoodles sind meist freundlich, anhänglich und verspielt und gut mit Kindern. Manche sind stur, besonders als Welpen. Sie können Probleme beider Elternrassen erben, darunter Hüft- und Ellbogendysplasie, Augenkrankheiten und das hohe Krebsrisiko des Berners. Eine Kreuzung garantiert keine bessere Gesundheit. Wähle einen Züchter, der beide Elterntiere untersuchen lässt. Standard-Bernedoodles werden oft 12–15 Jahre alt, im Schnitt älter als reinrassige Berner.
-
-*Quellen: AKC-Rassestandards für Berner Sennenhund und Pudel; Vereinigungen von Bernedoodle-Züchtern.*
+*Quellen: FCI-/AKC-Rassestandards (Berner Sennenhund & Pudel); Gesundheitsempfehlungen für Bernedoodle-Zuchten.*

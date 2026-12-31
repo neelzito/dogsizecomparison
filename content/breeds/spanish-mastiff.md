@@ -1,19 +1,23 @@
-The Spanish Mastiff (*Mastín Español*) is one of the largest dog breeds in the world. For centuries, it protected the huge flocks of Merino sheep that walked hundreds of kilometres between summer and winter pastures across Spain, from wolves and bears. One Mastín guarded around a hundred sheep, and each dog traditionally wore a spiked collar. Today it's Spain's national dog and is still used as a livestock guardian, as well as a calm family guardian.
+Spain's national dog (*Mastín Español*) spent centuries escorting vast transhumance flocks of Merino sheep across hundreds of kilometres—wearing spiked iron *carlanca* collars to fight off Iberian wolves and bears without human instruction. Today it remains a colossal, dignified livestock guardian whose calm demeanor conceals serious protective power.
 
-### What a Spanish Mastiff's size means at home
+### Personality & everyday behaviour
 
-The FCI standard sets minimum heights of 77 cm for males and 72 cm for females, and many dogs are taller. Spanish Mastiffs typically weigh about 63.5–90.5 kg (140–200 lb), and some males weigh more. A Spanish Mastiff reaches roughly an adult's hip. It's massive, with a broad head, loose skin and heavy bone. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=spanish-mastiff)) and a large, secure property.
+Majestic, steady and deeply gentle with its own family and livestock, the Spanish Mastiff moves with unhurried economy, conserving energy until something threatens its territory. Unlike the flatter-faced, heavier-built [English Mastiff](/compare/mastiff-english-vs-spanish-mastiff/), it retains a hardier, more rustic mountain-guardian mindset and a stronger instinct to patrol independently rather than seek constant approval.
 
-### Spanish Mastiff vs English Mastiff
+### Common challenges to watch for
 
-The [English Mastiff](/compare/mastiff-english-vs-spanish-mastiff/) is about the same height and usually a little heavier, with a shorter coat and a flatter face. The Pyrenean Mastiff is a close relative from northern Spain, usually white with patches.
+- **Autonomous guarding & stranger wariness:** Bred to evaluate threats alone—visitors must always be introduced calmly by the owner, and secure, tall perimeter fencing is non-negotiable.
+- **Nocturnal watchdog barking:** Comes alive at dusk and frequently booms out deep warning barks at distant wildlife or passing cars—a real issue near close neighbours.
+- **Independent, slow-maturing temperament:** Takes 2–3 years to mature fully and ignores repetitive obedience drills; requires quiet, respectful leadership rather than strict command compliance.
+- **Giant-scale logistics & expenses:** Feeding, vet dosing, transport and joint care for a 65–90+ kg dog add up rapidly (estimate outlays with the [dog cost calculator](/calculators/dog-cost/#breed=spanish-mastiff)).
 
-### Temperament
+### Best fit vs. poor fit
 
-Spanish Mastiffs are calm, noble and devoted to their family, but naturally protective and wary of strangers. They're independent, bred to guard without commands, so training takes patience. They need early socialisation, an experienced owner and plenty of space. They often bark at night.
+- **Thrives with:** Experienced giant-breed or livestock-guardian owners on spacious, fenced rural properties who value a calm, self-reliant sentinel.
+- **Tough match for:** Suburban subdivisions, urban apartments, first-time owners or anyone expecting off-lead recall and cheerful greetings for every guest.
 
-### Care and health
+### Health watch-outs
 
-The medium-length double coat sheds seasonally. Puppies grow very fast, so feed a giant-breed puppy food and protect their joints. Known health problems include hip and elbow dysplasia, bloat and eyelid problems. Spanish Mastiffs often live 10–12 years.
+Slow, controlled puppy growth on giant-breed nutrition is vital to protect developing joints. Verify parent **hip and elbow dysplasia (HD/ED)** scores and **eyelid health** (entropion/ectropion), and learn emergency signs of **bloat (GDV)** across its 10–12-year lifespan ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 91 (Mastín Español); Real Sociedad Canina de España (RSCE); AKC breed information.*
+*Sources: FCI standard No. 91 (Mastín Español); Real Sociedad Canina de España (RSCE); AKC.*

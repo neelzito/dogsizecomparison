@@ -1,19 +1,23 @@
-The Bloodhound is the classic scent hound. It descends from the St Hubert hound, bred by monks at the Abbey of Saint-Hubert in the Ardennes (in today's Belgium) from the Middle Ages. In Britain the breed was refined for tracking deer and, later, people. Its nose is so reliable that in the US, evidence from a trailing Bloodhound has been accepted in court. Bloodhounds are still used by police and search-and-rescue teams to follow trails that are days old. The name comes from "blooded" hounds, meaning pure-bred, not from any taste for blood.
+Descended from medieval St Hubert hounds of the Belgian Ardennes and refined to follow human and deer trails days old—with trail evidence still used by search-and-rescue and police units worldwide—the Bloodhound is the undisputed supreme nose of dogdom wrapped in a sweet, gentle, gloriously messy giant.
 
-### What a Bloodhound's size means at home
+### Personality & everyday behaviour
 
-A male Bloodhound stands about 64–69 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 41–50 kg (90–110 lb). Females are about 59–64 cm and 36–45 kg (80–100 lb). It's a big, heavy-boned dog with loose skin, long ears and deep wrinkles. It needs a large vehicle and, because of its height and long head, the [crate size calculator](/calculators/crate-size/#breed=bloodhound) suggests a 54″ (137 cm) crate for an average male. Expect a lot of drool.
+Despite its formidable 40–50 kg frame and solemn wrinkled face, the Bloodhound is **mild-mannered, affectionate, sensitive and remarkably gentle with children, guests and other dogs**. It carries virtually zero guarding sharpness and lives for one overwhelming joy: putting its nose to the earth on long exploratory walks or structured [Mantrailing](/sports/#mantrailing). Compared with the lighter [Black and Tan Coonhound](/compare/black-and-tan-coonhound-vs-bloodhound/) and shaggy [Otterhound](/compare/bloodhound-vs-otterhound/), the Bloodhound is heavier, looser-skinned and even more single-mindedly scent-obsessed.
 
-### Bloodhound vs Coonhound and Otterhound
+### Common challenges to watch for
 
-The [Black and Tan Coonhound](/compare/black-and-tan-coonhound-vs-bloodhound/) is similar in height and colour but lighter, with less loose skin. The [Otterhound](/compare/bloodhound-vs-otterhound/), a rare British scent hound, is similar in size but has a shaggy, waterproof coat.
+- **Unstoppable scent tunnel-vision:** Once locked onto a trail, a 45 kg Bloodhound can drag an unprepared handler straight through hedges and forgets recall completely—safe trailing on a harness and long line is a must.
+- **Epic drool, wrinkles & ear upkeep:** Slobber flies everywhere when they shake their heads; deep facial folds, droopy lower eyelids and sweeping ears require frequent wiping to prevent painful infections.
+- **Stubborn sensitivity & deep baying:** Responds poorly to harsh corrections (shuts down or plants its feet) and announces excitement with a booming bay audible down the street.
+- **Slow maturity & food thievery:** Clumsy giant teenagers that reach every kitchen counter effortlessly.
 
-### Living with a Bloodhound
+### Best fit vs. poor fit
 
-Bloodhounds are gentle, affectionate and good-natured with people, including children. But they're powerful, stubborn and driven by their nose. Once on a scent, they ignore almost everything else, so they need a long line or a secure area, and a strong person on the lead. They need daily walks long enough to sniff and explore, and they love scent games and mantrailing. They bay loudly and can be messy.
+- **Thrives with:** Dedicated [Mantrailing](/sports/#mantrailing) / search-and-rescue enthusiasts, rural or suburban homes with strong yards and easygoing, physically capable owners who laugh at drool.
+- **Tough match for:** Clean-freak households, city apartments, impatient obedience perfectionists or owners expecting reliable off-leash hiking.
 
-### Care and health
+### Critical bloat & health watch-outs
 
-The short coat sheds moderately. The wrinkles, ears and droopy eyelids need regular cleaning to prevent infection. Bloodhounds are at very high risk of bloat (gastric dilatation-volvulus), a life-threatening emergency, so feed smaller meals and avoid exercise right after eating. Hip and elbow dysplasia and eyelid problems are also common. Bloodhounds often live 10–12 years.
+Bloodhounds have one of the **highest lifetime risks of GDV (gastric dilatation-volvulus / bloat)** of any breed—feed two smaller meals daily, avoid exercise right after meals and discuss preventive gastropexy with your vet. Also verify parent **hips (HD)**, **elbows (ED)**, **eyelid entropion/ectropion** and **heart checks** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 84 (Chien de Saint-Hubert); The Kennel Club breed standard.*
+*Sources: FCI standard 84 (Chien de Saint-Hubert); AKC & The Kennel Club breed standards.*

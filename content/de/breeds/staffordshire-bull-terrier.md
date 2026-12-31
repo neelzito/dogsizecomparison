@@ -1,27 +1,23 @@
-Der Staffordshire Bullterrier stammt aus dem „Black Country“ rund um Staffordshire in den englischen Midlands. Im 19. Jahrhundert wurden Bulldoggen mit Terriern gekreuzt, um einen schnellen, kräftigen und zähen Hund für die grausamen Tierkämpfe jener Zeit zu bekommen, darunter Hundekämpfe, die nach dem Verbot der Bullenhatz 1835 illegal weitergingen. Liebhaber machten ihn später zum Ausstellungs- und Begleithund, und 1935 erkannte der Kennel Club ihn an. Heute gilt der „Staffie“ in Großbritannien als einer der anhänglichsten Familienhunde: menschenfreundlich, verspielt und sehr treu.
+Aus dem englischen Black Country stammend und über das letzte Jahrhundert zu einem der beliebtesten Familienhunde Großbritanniens geworden, verbindet der Staffordshire Bullterrier („Staffie“) ein kompaktes, hochmuskulöses Kraftpaket mit einer außergewöhnlichen Menschenliebe – sein britischer Rassestandard nennt ihn ausdrücklich **„absolut zuverlässig“ im Umgang mit Menschen**.
 
-### Was die Größe eines Staffies im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Staffie misst etwa 36–41 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, ist für seine Größe aber sehr muskulös: Rüden wiegen etwa 13–17 kg, Hündinnen etwa 11–15,5 kg. Er passt in die meisten Haushalte, auch in Wohnungen, solange er täglich Bewegung und Gesellschaft bekommt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=staffordshire-bull-terrier). Staffies ziehen kräftig, Leinentraining und ein gut sitzendes Geschirr helfen also.
+Gut aufgezogene Staffies sind überschäumend herzliche, verschmuste Gute-Laune-Hunde, die **Kinder lieben, Besucher mit Ganzkörper-Wedeln empfangen und am liebsten direkt auf dem Schoß sitzen**. Sie sind klug, athletisch, für positive Belohnungen hoch motivierbar und praktisch pflegefrei im Fell. Sie bleiben deutlich kleiner und leichter als der [American Pit Bull Terrier](/de/vergleich/american-pit-bull-terrier-vs-staffordshire-bullterrier/) und der American Staffordshire Terrier ([Pitbull-artige Hunde im Vergleich](/de/ratgeber/pitbull-artige-hunde-unterscheiden/)).
 
-### Staffie und American Pit Bull Terrier
+### Typische Herausforderungen
 
-Die beiden werden oft verwechselt, doch der [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-staffordshire-bull-terrier/) ist deutlich größer und schwerer. Auch der American Staffordshire Terrier ist größer als der Staffie.
+- **Unverträglichkeit mit Artgenossen & Jagdtrieb:** Große Menschenfreundlichkeit heißt **nicht** automatisch Hundewiesen-Kompatibilität – viele erwachsene Staffies sind bei fremden oder gleichgeschlechtlichen Hunden selektiv bis unverträglich und jagen Kleintiere; ruhige Kontakte und Management sind Pflicht.
+- **Kaukraft & Zugstärke:** Beeindruckende Kraft für 13–17 kg – extrem stabiles Kauspielzeug, ein gutes Y-Geschirr und saubere Leinenführigkeit ab Welpenalter lohnen sich.
+- **Anhänglichkeit & Kälteempfindlichkeit:** Stark auf seine Familie fixiert (mag kein ganztägiges Alleinsein) und friert im Winter rasch ohne Mantel.
+- **Strenge Rasselisten im DACH-Raum:** Während der Staffie in Großbritannien völlig frei gehalten wird, steht er in **vielen deutschen Bundesländern sowie Teilen Österreichs und der Schweiz auf der Rasseliste** (Wesenstest, Sachkunde, erhöhte Steuer, Einfuhrverbot nach Deutschland) – unbedingt vorab prüfen!
 
-### Gesetze
+### Passt gut vs. passt eher nicht
 
-In Großbritannien ist der Staffordshire Bullterrier eine legale, anerkannte Rasse und fällt nicht unter den Dangerous Dogs Act. In Deutschland dagegen ist seine Einfuhr bundesweit verboten, und viele Bundesländer führen ihn als Listenhund mit Auflagen bis hin zum Haltungsverbot. Auch andere Länder und Regionen haben eigene Regeln; prüfe also die Gesetze vor Ort, wenn du einen Staffie aufnehmen, mit ihm reisen oder umziehen willst.
+- **Passt hervorragend zu:** Aktiven Familien und herzlichen, verantwortungsbewussten Haltern (gerne auch aus dem Tierschutz!), die einen treuen, pflegeleichten, extrem menschenbezogenen Begleiter suchen.
+- **Passt eher nicht zu:** Unbeaufsichtigten Hundewiesen-Runden, Haushalten mit freilaufenden Kleintieren oder Regionen/Mietverträgen mit strikten Listenhund-Verboten.
 
-### Wesen
+### Gesundheit & Vorsorge
 
-Ein gut aufgezogener Staffie ist berühmt gut mit Menschen, auch mit Kindern, und der britische Rassestandard beschreibt ihn als „absolut zuverlässig“ gegenüber Menschen. Mit anderen Hunden kann er weniger verträglich sein, besonders mit gleichgeschlechtlichen, deshalb sind frühe Sozialisierung und Aufsicht wichtig. Staffies sind klug, energiegeladen und manchmal stur. Belohnungsbasiertes Training funktioniert am besten.
+Staffies sind meist robust und langlebig (12–15 Jahre). **Unbedingt auf Eltern-DNA-Tests für L-2-HGA** (Stoffwechselerkrankung des Gehirns) und **HC (erblicher Katarakt)** achten, plus **Hüften (HD)**, **Patella**, **PHPV-Augencheck** und **Hautallergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Staffies aus dem Tierschutz
-
-Staffies gehören in britischen Tierheimen zu den häufigsten Rassen, oft ohne eigenes Verschulden. Auch in deutschen Tierheimen warten viele Staffies und Staffie-Mischlinge, deren Vermittlung wegen der Listenhund-Regeln schwer ist. Viele Tierheim-Staffies wurden bereits mit Kindern, Katzen und anderen Hunden getestet.
-
-### Pflege und Gesundheit
-
-Das kurze, glatte Fell braucht kaum Pflege. Staffies frieren leicht, im Winter hilft ein Mantel. Gesundheitlich kommen Hüftdysplasie, Hautallergien und einige erbliche Augen- und Stoffwechselkrankheiten vor. Für L-2-HGA, eine Stoffwechselerkrankung, und erblichen grauen Star gibt es DNA-Tests, frag Züchter also nach den Ergebnissen der Elterntiere. Staffies werden oft 12–15 Jahre alt.
-
-*Quellen: Rassestandard und Rasseinformationen des Kennel Club; AKC-Rassestandard; Staffordshire Bull Terrier Breed Council of Great Britain; deutsches Hundeverbringungs- und -einfuhrbeschränkungsgesetz.*
+*Quellen: FCI-Standard Nr. 76; The Kennel Club & AKC Rassestandards; SBT Breed Council of Great Britain.*

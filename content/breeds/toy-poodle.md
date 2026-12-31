@@ -1,23 +1,23 @@
-The Toy Poodle is the smallest of the Poodle sizes, bred down from the larger Poodles as a companion. Toy Poodles were popular in 18th-century France and England, and became fashionable lapdogs in the 20th century, especially in the US. Despite their size, they have the same intelligence and lively character as their bigger relatives. Today the Toy Poodle is one of the most popular small breeds worldwide, and the parent of crosses such as the Maltipoo.
+Bred down from larger water-retrieving Poodles to serve as refined companions in 18th-century France and England, the Toy Poodle may weigh only 2–3 kg—yet carries the exact same sharp, sporty, eager-to-learn Poodle brain as its larger [Miniature Poodle](/compare/toy-poodle-vs-miniature-poodle/) and Standard relatives.
 
-### What a Toy Poodle's size means at home
+### Personality & everyday behaviour
 
-The FCI, the international kennel federation, puts a Toy Poodle at over 24 and up to 28 cm (9.5–11 in) at the shoulder, with 25 cm as the ideal. That is around mid-shin on an adult. Most weigh only 2–3 kg (4–6 lb), a typical figure because the standard sets no weight. It fits easily into the smallest flat and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=toy-poodle). Its fine bones mean it can be hurt by falls, being stepped on, or rough play with children or bigger dogs.
+Toy Poodles are bright, affectionate, playful little companions that **learn cues in minutes, love interactive games and adapt smoothly to tiny city flats**. They often form an especially close bond with one primary person while staying polite and cheerful with guests and gentle dogs. Be wary of breeders marketing unrecognised "teacup" or "micro" puppies under 23 cm, which carry sharply higher fragility and health risks ([Poodle Sizes Explained](/articles/poodle-sizes/)).
 
-### Flying with a Toy Poodle
+### Common challenges to watch for
 
-A Toy Poodle is an ideal size for cabin travel. Even with a carrier, it is far under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/#breed=toy-poodle).
+- **Physical fragility:** Fine 2–3 kg bones break easily from jumping off sofas, being stepped on or rough play with toddlers and large dogs—teach gentle handling and use furniture ramps.
+- **High grooming & dental upkeep:** Low-shedding curls mat fast without frequent brushing and **salon clips every 4–6 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=toy-poodle)), while crowded tiny jaws demand **daily tooth brushing** to prevent early tooth loss.
+- **Alert barking & separation sensitivity:** Quick to announce hallway footsteps and strongly attached to their person—teach calm alone-time and quiet cues early.
+- **Tiny-bladder housetraining:** Requires patient, frequent outdoor breaks during puppyhood.
 
-### Toy vs Miniature Poodle
+### Best fit vs. poor fit
 
-The [Miniature Poodle](/compare/toy-poodle-vs-miniature-poodle/) is over 28 and up to 35 cm (11–14 in), and usually about twice as heavy. The American Kennel Club (AKC) draws the lines differently: there a Toy is 10 in (25.5 cm) or under. Very small dogs sold as "teacup" or "micro" Poodles aren't a recognised size, and the FCI disqualifies a Toy under 23 cm. See [poodle sizes explained](/articles/poodle-sizes/). The [Russian Toy](/compare/russian-toy-vs-toy-poodle/) is about the same size but a very different, fine-boned breed.
+- **Thrives with:** Apartment dwellers, seniors, calm couples, frequent flyers (effortlessly meets [airline cabin weight limits](/calculators/airline-cabin/#breed=toy-poodle)) and attentive first-time owners who love training tricks.
+- **Tough match for:** Boisterous homes with toddlers or giant clumsy dogs, owners skipping grooming/dental care, or long unattended workdays.
 
-### Coat care
+### Health watch-outs
 
-The Toy Poodle's curly, low-shedding coat keeps growing and mats easily, especially behind the ears and under the legs. Brush down to the skin several times a week and book a clip every 4–6 weeks. Tear staining around the eyes is common, and gentle daily cleaning helps.
+Often living 14–18 years, Toy Poodles should come from parents tested for **PRA-prcd** DNA, annual **eye exams**, **patellar luxation**, **Legg-Calvé-Perthes** hip disease, **tracheal collapse** awareness and **hypoglycaemia** vigilance in tiny puppies ([Genetic Health Guide](/genetics-health/)).
 
-### Temperament and health
-
-Toy Poodles are bright, affectionate and playful, and often very attached to one person. They learn quickly but can become barky or anxious without training and company. Dental disease is very common because the teeth are crowded in the small jaw, so brush them daily. Loose kneecaps, eye diseases and Legg-Calvé-Perthes disease (a hip condition) are also known. Toy Poodles are long-lived, often 14–18 years.
-
-*Sources: AKC breed standard; FCI standard No. 172 (Poodle); The Kennel Club breed standard.*
+*Sources: FCI standard 172; AKC & The Kennel Club breed standards.*

@@ -29,6 +29,16 @@ const TRAIT_INFO = {
   novice: { label: "First-time owners", vals: ["Experienced owners", "OK", "Great"] },
   apt: { label: "Apartment living", vals: ["Needs space", "Possible", "Good"] },
 };
+const BEHAV = JSON.parse(fs.readFileSync(path.join(ROOT, "content/behaviour.json"), "utf8"));
+const BEHAV_KEYS = ["bark", "prey", "guard", "dogs", "train", "alone"];
+const BEHAV_INFO = {
+  bark:  { label: "Barking / vocalness", vals: ["Quiet", "Moderate", "Vocal"] },
+  prey:  { label: "Prey & chase drive",  vals: ["Low", "Moderate", "High"] },
+  guard: { label: "Guarding & strangers", vals: ["Welcoming", "Alert / reserved", "Protective"] },
+  dogs:  { label: "With other dogs",     vals: ["Selective", "Moderate", "Social"] },
+  train: { label: "Trainability",        vals: ["Independent", "Balanced", "Eager to please"] },
+  alone: { label: "Alone-time tolerance", vals: ["Low (velcro)", "Moderate", "Independent"] },
+};
 const PHOTOS = fs.existsSync(PHOTOS_FILE) ? JSON.parse(fs.readFileSync(PHOTOS_FILE, "utf8")) : {};
 const DogRenderer = window.DogRenderer;
 
@@ -98,6 +108,9 @@ const BREEDS = window.BREED_ROWS.map((r) => {
   const t = TRAITS[b.id];
   if (!t) throw new Error(`content/traits.json: no entry for ${b.id}`);
   b.traits = Object.fromEntries(TRAIT_KEYS.map((k, i) => [k, t[i]]));
+  const bh = BEHAV[b.id];
+  if (!bh) throw new Error(`content/behaviour.json: no entry for ${b.id}`);
+  b.behav = Object.fromEntries(BEHAV_KEYS.map((k, i) => [k, bh[i]]));
   b.photo = PHOTOS[b.id] ? { ...PHOTOS[b.id], licenseUrl: PHOTOS[b.id].licenseUrl || (PHOTOS[b.id].license === "Public domain" ? PD_MARK : undefined), src: `/img/photos/${b.id}.webp`, thumb: `/img/photos/thumb/${b.id}.webp` } : null;
   return b;
 }).sort((a, b) => a.name.localeCompare(b.name));
@@ -697,18 +710,55 @@ function breedReality(b, lang = "en") {
   const exercise = de
     ? ["30–45 Min./Tag", "45–75 Min./Tag", "90+ Min./Tag"][t.energy - 1]
     : ["30–45 min/day", "45–75 min/day", "90+ min/day"][t.energy - 1];
+  const bh = b.behav;
   const tradeoffs = [];
-  if (t.shed === 1 && t.groom === 3) {
+  if (bh.guard === 3 && bh.bark === 3) {
+    tradeoffs.push(de
+      ? "Wachsam und bellfreudig – meldet Besuch deutlich und schützt Haus oder Grundstück."
+      : "Vocal and protective — alerts readily to visitors and guards home or yard.");
+  } else if (bh.guard === 3) {
+    tradeoffs.push(de
+      ? "Ausgeprägter Schutz- und Wachtrieb – braucht frühe, ruhige Sozialisierung mit Fremden."
+      : "Strong protective instinct — needs early, calm socialisation around strangers.");
+  } else if (bh.bark === 3) {
+    tradeoffs.push(de
+      ? "Mitteilungsbedürftig – neigt bei Langeweile oder Reizen zu häufigem Bellen."
+      : "Vocal breed — quick to bark or howl when bored, excited or alerted.");
+  }
+  if (bh.prey === 3 && bh.train === 1) {
+    tradeoffs.push(de
+      ? "Starker Jagd- und Hetztrieb bei hoher Eigenständigkeit – Freilauf oft nur im eingezäunten Gelände."
+      : "High prey drive and independent streak — off-leash recall is unreliable around wildlife or cats.");
+  } else if (bh.prey === 3) {
+    tradeoffs.push(de
+      ? "Ausgeprägter Jagd- bzw. Hütetrieb – reagiert stark auf schnelle Bewegungen (Wild, Fahrräder, Jogger)."
+      : "Strong chase or herding drive — reacts quickly to wildlife, bikes, joggers or running kids.");
+  }
+  if (bh.alone === 1 && t.energy === 3) {
+    tradeoffs.push(de
+      ? "Sehr menschenbezogen mit hohem Bewegungsdrang – tut sich schwer mit langen Zeiten allein."
+      : "Close-bonding, high-drive dog — struggles with long stretches home alone without mental work.");
+  } else if (bh.alone === 1 && tradeoffs.length < 3) {
+    tradeoffs.push(de
+      ? "Starke Bindung („Klettenhund“) – Alleinbleiben muss schrittweise und behutsam geübt werden."
+      : "Velcro companion — prone to separation distress if left alone for long hours.");
+  }
+  if (bh.dogs === 1 && tradeoffs.length < 3) {
+    tradeoffs.push(de
+      ? "Gegenüber fremden Hunden oft wählerisch oder distanziert – kein typischer Hundewiesen-Hund."
+      : "Often selective or aloof with unfamiliar dogs — not a natural dog-park socialite.");
+  }
+  if (t.shed === 1 && t.groom === 3 && tradeoffs.length < 3) {
     tradeoffs.push(de
       ? "Wenig Haaren heißt meist: alle 6–8 Wochen zum Hundefriseur."
       : "Low shedding usually means regular professional grooming every 6–8 weeks.");
   }
-  if ((b.size === "Toy" || b.size === "Small") && t.energy === 3) {
+  if ((b.size === "Toy" || b.size === "Small") && t.energy === 3 && tradeoffs.length < 3) {
     tradeoffs.push(de
       ? "Klein, aber voller Energie – braucht trotz kompakter Größe viel Bewegung und Beschäftigung."
       : "Small frame, big engine — needs real daily exercise despite its compact size.");
   }
-  if (b.size === "Giant") {
+  if (b.size === "Giant" && tradeoffs.length < 3) {
     tradeoffs.push(de
       ? "Höhere laufende Kosten für Futter & Tierarzt bei kürzerer Lebenserwartung."
       : "Higher monthly food, medication & gear costs with a shorter typical lifespan.");
@@ -718,11 +768,11 @@ function breedReality(b, lang = "en") {
       ? "Eigenständig oder arbeitsfreudig – am besten für erfahrene Halter."
       : "Independent or high-drive — rewards consistent training and experienced handlers.");
   }
-  return { exercise, cost, lo, hi, tradeoffs: tradeoffs.slice(0, 2) };
+  return { exercise, cost, lo, hi, tradeoffs: tradeoffs.slice(0, 3) };
 }
 
 module.exports = {
-  analyticsTag, TRAIT_KEYS, TRAIT_INFO, breedReality,
+  analyticsTag, TRAIT_KEYS, TRAIT_INFO, BEHAV_KEYS, BEHAV_INFO, breedReality,
   GROWTH, growthShare, GROWTH_AGES, growthRows, DOG_YEARS, dogYears, CRATES,
   ROOT, SITE, SITE_NAME, fs, path,
   slug, esc, avg, round, list, pct, article, aName, place, clipDesc,

@@ -1,19 +1,23 @@
-The Labrador Retriever is the classic family dog: friendly, eager to please and built to work all day. Its ancestor is the St. John's water dog, a working dog that Newfoundland fishermen used to haul nets and fetch lines from icy water. In the 1800s, British estate owners such as the Earls of Malmesbury imported these dogs and bred them into gundogs that retrieve shot game from land and water. The thick, water-shedding coat, webbed feet and strong "otter" tail all come from that job. In the United States the Labrador was the most registered breed for 31 years in a row, until the French Bulldog overtook it.
+Developed from Newfoundland fishermen's water dogs and refined on British sporting estates to retrieve game from icy lakes all day, the Labrador Retriever became the world's classic family dog for good reason: stable temperament, open friendliness and an almost bottomless eagerness to work alongside people.
 
-### What a Labrador's size means at home
+### Personality & everyday behaviour
 
-A Labrador is a solidly built large dog. At about 60 cm at the shoulder, its back is roughly level with an adult's mid-thigh, and its head easily reaches a kitchen counter, so food left at the edge isn't safe. Most Labradors need an estate car or SUV boot, or a 42″ (107 cm) crate. Use the [crate size calculator](/calculators/crate-size/#breed=labrador-retriever) to check against your own dog. It's far too heavy for an airline cabin, so it flies in the hold.
+A well-bred Labrador greets almost every person and dog as a friend—making it a **poor watchdog** but an easy companion for busy households, parks and travel. Labs are exuberant, mouthy retrievers that love carrying toys, shoes or cushions in their mouth and adore water. **Show-bred ("English") lines** tend to be stockier, calmer and slightly lower-octane; **working/field ("American") lines** are leaner, lighter and substantially higher-energy, much closer to a sporting athlete than a relaxed family pet.
 
-### Show lines and working lines
+### Common challenges to watch for
 
-Labradors come in two fairly different types. **Show-bred** Labradors (often called "English" Labs) are stockier, with a broader head, a thicker otter tail and a heavier bone structure. **Working or field-bred** Labradors (often called "American" Labs) are leaner, longer in the leg and lighter, and often have more energy. Both are the same breed and are registered together, but two Labradors of the same height can differ by several kilos depending on their lines. The ranges on this page follow the breed standard. A lean working dog may sit at the lower end of the weight range and a show dog at the top.
+- **Boisterous adolescence:** Between 6 and 24 months, a 30 kg Lab still acts like a bouncy puppy—pulling on the leash, jumping up on guests and counter-surfing if impulse control isn't practised early.
+- **Relentless food drive:** Many Labradors carry a `POMC` gene deletion that blunts fullness signals, making scavenging and rapid weight gain a lifelong management task.
+- **Velcro attachment:** Bred to stay beside a hunter all day; young Labs can chew destructively or vocalise if left alone too long without training.
+- **Heavy shedding:** That dense, water-repellent otter coat sheds year-round and blows heavily twice a year.
 
-### How fast a Labrador puppy grows
+### Best fit vs. poor fit
 
-Labradors grow fast in their first six months and usually reach their adult height at about 12 months. They then fill out in chest and muscle until about 18 months to 2 years. The [puppy weight calculator](/calculators/puppy-weight/#breed=labrador-retriever) gives an estimate from your puppy's current weight.
+- **Thrives with:** Active families, first-time owners willing to invest in early leash and impulse training, hikers, swimmers and anyone wanting a friendly, trainable all-rounder.
+- **Tough match for:** Very tidy homes that hate shedding, owners wanting a quiet low-energy apartment dog, or anyone who wants a protective guard dog.
 
-### Weight and health
+### Weight, health & screening watch-outs
 
-Labradors love food, and many carry a common gene variant (in POMC) that makes them hungrier than other dogs, so overweight Labradors are very common. Extra weight matters more than in most breeds because hip and elbow dysplasia are known problems in the breed. A healthy adult Labrador should have a visible waist and ribs you can feel easily. Keeping your dog lean is one of the best things you can do for its joints and life span.
+Keeping a Labrador strictly lean (**WSAVA BCS 4–5**—check our [Vitals & Calorie Calculator](/calculators/vitals-calories/)) is the single biggest favour you can do for its joints and lifespan. Ask breeders for parent hip & elbow X-ray scores (**HD/ED**), eye clearances (**PRA-prcd**) and **EIC** (Exercise-Induced Collapse) DNA results ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Raffan et al., Cell Metabolism (2016) on the POMC gene variant.*
+*Sources: AKC & FCI standard 122; The Kennel Club; Raffan et al., Cell Metabolism (2016) on POMC.*

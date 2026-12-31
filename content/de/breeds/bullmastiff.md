@@ -1,19 +1,23 @@
-Der Bullmastiff entstand im 19. Jahrhundert in England als „Nachthund des Wildhüters“. Wildhüter auf großen Gütern brauchten einen kraftvollen, lautlosen Hund, der Wilderer aufspüren und festhalten konnte, ohne sie zu zerfleischen. Sie kreuzten Mastiffs mit Bulldoggen, etwa zu 60 % Mastiff und 40 % Bulldogge, um einen Hund zu bekommen, der schneller als ein Mastiff und größer als eine Bulldogge war. Der Kennel Club erkannte den Bullmastiff 1924 an. Heute ist er ein ruhiger, treuer und anhänglicher Familienwächter.
+Im England des 19. Jahrhunderts aus Mastiff und Bulldog als stiller, kraftvoller **„Nachthund des Wildhüters“** gezüchtet – um Wilderer lautlos aufzuspüren und ohne Verletzung festzuhalten –, ist der Bullmastiff bis heute ein ruhiger, tief loyaler und erstaunlich leiser Familienwächter, der entspanntes Dösen auf dem Teppich unnötigem Drama vorzieht.
 
-### Was die Größe eines Bullmastiffs im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 63,5–68,5 cm und 50–59 kg für Rüden sowie 61–66 cm und 45,5–54,5 kg für Hündinnen. Einem Erwachsenen reicht ein Bullmastiff etwa bis zur Mitte des Oberschenkels. Mit seinem Gewicht gehört er auf dieser Website zur Klasse der sehr großen Rassen. Er ist breit, muskulös und sehr kräftig. Er braucht ein großes Auto, eine Rampe, damit du ihn nicht heben musst, und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bullmastiff).
+Im eigenen, vertrauten Familienkreis zeigt sich der gut erzogene Bullmastiff verschmust, gelassen, sanft zu bekannten Kindern und im Haus bemerkenswert ruhig. Er bellt selten ohne triftigen Grund und verlässt sich bei fremden Besuchern auf stille, eindrucksvolle Präsenz. Unter verwandten Molossern ist er etwas höher und trockener im Gesicht als die [Bordeauxdogge](/de/vergleich/bullmastiff-vs-bordeauxdogge/), ruhiger und weniger triebig als der athletische [Cane Corso](/de/vergleich/cane-corso-vs-bullmastiff/) und deutlich wachsamer als der fröhliche [Große Schweizer Sennenhund](/de/vergleich/bullmastiff-vs-grosser-schweizer-sennenhund/).
 
-### Bullmastiff, Bordeauxdogge und Mastiff
+### Typische Herausforderungen
 
-Die [Bordeauxdogge](/compare/bullmastiff-vs-dogue-de-bordeaux/) ist im Schnitt etwas kleiner und etwas schwerer, mit riesigem Kopf und rotem Fell. Der [Große Schweizer Sennenhund](/compare/bullmastiff-vs-greater-swiss-mountain-dog/) ist etwas größer und ähnlich schwer. Der Mastiff ist viel größer und schwerer als beide.
+- **Eigensinnige Urkraft bei 50–60 kg:** Eigenständig und ausgewachsen körperlich kaum zu bremsen – ruhige, konsequente Sozialisierung und tadellose Leinenführigkeit müssen sitzen, bevor er die 25 kg überschreitet.
+- **Schutztrieb, Artgenossen-Selektivität & Rasselisten:** Fremden auf dem Grundstück gegenüber wachsam und bei aufdringlichen Hunden oft wenig tolerant; zudem in einzelnen deutschen Bundesländern/Regionen auf der **Rasseliste** (Auflagen vorab prüfen!).
+- **Hitzeempfindlichkeit, Sabber & Schnarchen:** Kurzer Fang und schwere Masse überhitzen im Sommer schnell; lautes Schnarchen und tropfende Lefzen nach dem Wassernapf gehören zum Alltag.
+- **Riesenrasse-Kosten & kurze Lebenszeit:** Plane hohe Futter- und Tierarztkosten ein ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=bullmastiff)) sowie eine leider eher kurze Lebenserwartung von **7–9 Jahren**.
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-Bullmastiffs sind ruhig, sanft und ihrer Familie ergeben und meist gut mit Kindern, die sie kennen. Sie sind von Natur aus beschützend und Fremden gegenüber misstrauisch und schrecken Eindringlinge eher durch ihre Präsenz als durch Bellen ab. Wegen ihrer Größe und Kraft sind frühe Sozialisierung und konsequente Erziehung unverzichtbar. Sie brauchen nur mäßig Bewegung und dösen oft gern zu Hause. Rechne mit Sabber und Schnarchen.
+- **Passt hervorragend zu:** Souveränen, ruhigen Haltern in geräumigen ebenerdigen Häusern, die einen leisen, pflegeleichten, moderat aktiven Familienwächter suchen.
+- **Passt eher nicht zu:** Unsicheren Ersthaltern, Hundewiesen-Fans, heißen Regionen ohne Kühlung oder Ausdauerjoggern.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell braucht wenig Pflege. Wegen ihrer kurzen Schnauze und ihrer Masse sind Bullmastiffs hitzeempfindlich. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Magendrehung, Lidprobleme (Entropium), Schilddrüsenunterfunktion und Krebs, vor allem Lymphome. Wie viele sehr große Rassen leben Bullmastiffs nicht lange, meist 7–9 Jahre.
+Wähle Züchter mit Eltern-Befunden für **Hüften (HD)**, **Ellbogen (ED)**, **Herzultraschall (SAS/DCM)**, **Augenlid-Entropium**, **PRA** (DNA) und **Schilddrüse** – und frage offen nach familiärer **Lymphom**-Vorgeschichte sowie **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 157 (Bullmastiff); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 157; The Kennel Club & AKC Rassestandards.*

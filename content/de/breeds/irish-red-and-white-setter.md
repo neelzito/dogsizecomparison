@@ -1,19 +1,23 @@
-Der Irish Red and White Setter ist der ältere der beiden irischen Setter. Im 18. Jahrhundert waren irische Setter meist rot-weiß. Im 19. Jahrhundert wurde der einfarbig rote Irish Setter modern, und der Rot-Weiße verschwand fast. In den 1920er-Jahren belebten ihn einige Züchter neu, und in den 1980er-Jahren erkannte der Kennel Club ihn wieder an. Er ist ein Jagdhund mit perlweißem Fell und roten Platten.
+Jahrzehnte älter als der einfarbig mahagonirote Irish Setter – und fast verschwunden, als die Show-Mode Rot bevorzugte –, ist der Irish Red and White Setter Irlands ursprünglicher Arbeits-Vorstehhund, bewusst auf Praxistauglichkeit statt Glamour restauriert. Leichtfüßiger und weiträumiger als ein Wasserspezialist wie der [Barbet](/de/vergleich/barbet-vs-irish-red-and-white-setter/) und etwas weicher im Wesen als ein kerniger [Griffon Korthals](/de/vergleich/irish-red-and-white-setter-vs-griffon-korthals/), verbindet er herzliche Familiennähe mit echtem Jagdhund-Motor.
 
-### Was die Größe eines Irish Red and White Setters im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 62–66 cm Schulterhöhe für Rüden und 57–61 cm für Hündinnen. Die Werte auf dieser Seite zeigen etwa 19–27 kg für Rüden und 16–22,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank und sportlich, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Er braucht meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=irish-red-and-white-setter).
+Liebevoll, klug und kooperativ, wirkt der Rot-Weiße im Alltag oft eine Spur ruhiger und leichter führbar als sein stürmischer roter Vetter – bringt im Gelände aber enorme Ausdauer mit. Richtig ausgelastet zeigt er sich im Haus sanft, freundlich zu Kindern und sehr sozial mit Artgenossen. Draußen blüht er auf weiten Feldern, beim Canicross, Dummytraining oder [Mantrailing](/de/hundesport/#mantrailing) erst richtig auf.
 
-### Rot-Weißer und Irish Red Setter
+### Typische Herausforderungen
 
-Der [Irish Red Setter](/breeds/irish-setter/) ist größer und deutlich schwerer, mit einfarbig mahagonirotem Fell. Der [Griffon Korthals](/compare/irish-red-and-white-setter-vs-wirehaired-pointing-griffon/) ist kleiner und schwerer, mit drahtigem Fell.
+- **Hoher Bewegungsbedarf:** Braucht täglich 90–120 Minuten aktive Auslastung samt Nasenarbeit – sonst entlädt sich aufgestaute Energie in Unruhe oder Unsinn.
+- **Starker Vogel- & Feld-Jagdtrieb:** Seine weite Suche verlangt früh trainierten Pfeifen-Rückruf und konsequentes Antijagdtraining bei Federwild.
+- **Späte geistige Reife:** Bleibt bis ins dritte Lebensjahr hinein verspielt-stürmisch; arbeitet begeistert über positive Verstärkung und verträgt keine grobe Härte.
+- **Starke Bindung:** Möchte nah bei seiner Familie sein und tut sich mit langen Arbeitstagen ohne menschliche Gesellschaft schwer.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Irish Red and White Setter sind freundlich, anhänglich und energiegeladen, meist etwas ruhiger und führiger als der Irish Red Setter. Sie brauchen mindestens ein bis zwei Stunden Bewegung am Tag, am besten mit freiem Laufen. Wegen ihres Vogelinstinkts braucht der Rückruf Training.
+- **Passt hervorragend zu:** Aktiven Familien auf dem Land, Läufern, Jägern oder Dummy- und Hundesportlern, die einen arbeitsfreudigen, sanften Setter suchen.
+- **Passt eher nicht zu:** Gemütlichen Haushalten, kleinen Stadtwohnungen ohne Auslaufmöglichkeiten oder Vollzeit-Pendlern ohne Betreuung.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das seidige, befederte Fell sollte zweimal pro Woche gebürstet werden. Bekannte Gesundheitsprobleme sind Hüftdysplasie, die canine Leukozyten-Adhäsionsdefizienz (CLAD) und die Von-Willebrand-Krankheit, für die es jeweils DNA-Tests gibt. Irish Red and White Setter werden oft 11–15 Jahre alt.
+Da die Rasse aus einer sehr kleinen Basis wiederaufgebaut wurde, sind Gentests Pflicht. Achte auf Eltern-Befunde für **CLAD**, **von-Willebrand-Krankheit (vWD)**, **rcd1/rcd4-PRA**, **HD-Röntgen** und **Augenuntersuchungen (Katarakt)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung: etwa 11–15 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 330 (Irish Red and White Setter); Irish Red and White Setter Association.*
+*Quellen: FCI-Standard Nr. 330 (Irish Red and White Setter); AKC-Rassestandard; Irish Red and White Setter Association.*

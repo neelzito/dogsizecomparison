@@ -1,19 +1,23 @@
-The Black Russian Terrier was created by the Soviet army in the 1940s and 50s at the Red Star Kennel near Moscow. After the Second World War, the Soviet Union needed a large, tough, trainable guard dog that could cope with the Russian climate. Breeders crossed the Giant Schnauzer, Airedale Terrier, Rottweiler, Newfoundland and other breeds. Despite its name, it's not really a terrier, but a large working and guard dog. The FCI recognised it in 1984 and the AKC in 2004.
+Engineered in the late 1940s and 1950s at the Soviet army's Red Star Kennel near Moscow from Giant Schnauzer, Airedale Terrier, Rottweiler and Newfoundland bloodlines, the Black Russian Terrier is not a true terrier at all—it is a massive 36–59 kg military working guardian built to patrol freezing borders. Far more trainable and handler-focused than independent livestock guardians like the [Komondor](/compare/black-russian-terrier-vs-komondor/) or [Kuvasz](/compare/black-russian-terrier-vs-kuvasz/), it pairs cool-headed bravery with intense family devotion.
 
-### What a Black Russian's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 27–30 in (68.5–76 cm) at the shoulder for males and 26–29 in (66–73.5 cm) for females. Black Russians weigh about 36.5–59 kg (80–130 lb), heavy enough to put them in the giant size class on this site. A Black Russian reaches roughly an adult's mid-thigh, and its thick black coat makes it look even bigger. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=black-russian-terrier) suggests a 54″ (137 cm) crate for an average male.
+Calm, dignified and deeply bonded to its household, a well-raised Black Russian Terrier wants to stay right beside its people—gentle with its own children and remarkably quiet indoors. Its sharp working brain enjoys structured [Obedience](/sports/#obedience), tracking and protection sports, while its gaze constantly evaluates strangers with composed, watchful authority.
 
-### Black Russian vs Komondor and Kuvasz
+### Common challenges to watch for
 
-The Hungarian [Komondor](/compare/black-russian-terrier-vs-komondor/) is a little taller and heavier on average, with its unique white cords. The [Kuvasz](/compare/black-russian-terrier-vs-kuvasz/), another white Hungarian guardian, is about the same size. Compared with the Giant Schnauzer, one of its ancestors, the Black Russian is taller and more heavily built.
+- **Serious protective instincts & giant power:** Naturally suspicious of unfamiliar visitors; calm, early socialisation and iron-clad impulse control are mandatory before a 50+ kg guardian hits maturity.
+- **High-maintenance coat & soggy beard:** Low-shedding double coat requires brushing twice weekly plus clipping every 6–8 weeks—and the thick beard drips water and food across floors daily (budget via the [Dog Cost Calculator](/calculators/dog-cost/#breed=black-russian-terrier)).
+- **Slow maturity & quiet stubbornness:** Reaches full mental adulthood around 2–3 years; respects calm, confident leadership and firm consistency, never harsh intimidation or lax rules.
+- **Not a backyard-only guard:** Craves close indoor family integration—banishing one alone to a yard breeds boredom, frustration and territorial overreaction.
 
-### Temperament and training
+### Best fit vs. poor fit
 
-Black Russian Terriers are calm, confident and very loyal, often gentle with their own family and children, but naturally protective and wary of strangers. They're intelligent but can be strong-willed, so they need early socialisation and consistent, confident training. They need daily exercise and mental work, and they want to be close to their people. Left alone in a garden, they can become bored and destructive.
+- **Thrives with:** Confident, experienced large-breed owners with space, training commitment and grooming time who want a calm, trainable, deeply loyal family guardian.
+- **Tough match for:** First-time dog owners, busy dog-park lifestyles, neat-freaks hating wet beards, or anyone wanting an outgoing greeter for every stranger.
 
-### Coat and health
+### Critical health watch-outs
 
-The thick, wavy, weather-resistant coat sheds little but needs brushing at least twice a week and a trim every couple of months. The beard collects food and water and needs regular cleaning. Known health problems include hip and elbow dysplasia, eye conditions, and juvenile laryngeal paralysis with polyneuropathy, for which a DNA test exists. Black Russians often live 10–12 years.
+Always demand DNA clearance for **JLPP (Juvenile Laryngeal Paralysis & Polyneuropathy)** and **HU (Hyperuricosuria)**—JLPP is fatal in puppies. Also verify **hip and elbow dysplasia (HD/ED)**, **heart**, **eyes** and manage **bloat (GDV)** risk ([Genetic Health Guide](/genetics-health/)). Lifespan averages 10–12 years.
 
-*Sources: AKC breed standard and breed history; FCI standard No. 327 (Russian Black Terrier); Black Russian Terrier Club of America.*
+*Sources: FCI standard No. 327 (Russian Black Terrier); AKC breed standard; Black Russian Terrier Club of America.*

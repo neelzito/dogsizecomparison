@@ -1,19 +1,23 @@
-The Irish Water Spaniel is the tallest of the spaniels and one of the oldest. It was developed in Ireland in the 19th century, largely by Justin McCarthy of Dublin, whose dog Boatswain is considered the breed's foundation. It was bred to retrieve ducks and geese from cold Irish rivers and marshes. With its tight, liver-coloured curls, a topknot of curls on its head and a smooth "rat tail", it's one of the most unusual-looking gundogs.
+Bred in 19th-century Ireland by Justin McCarthy to retrieve ducks and geese from icy rivers and marshes, the Irish Water Spaniel is the tallest of the spaniels—and the unmistakable clown of the gundog group. Behind its tight liver curls, topknot and smooth "rat tail" sits a serious sporting athlete rivaling the [Vizsla](/compare/irish-water-spaniel-vs-vizsla/) and [German Shorthaired Pointer](/compare/german-shorthaired-pointer-vs-irish-water-spaniel/).
 
-### What an Irish Water Spaniel's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 22–24 in (56–61 cm) at the shoulder and 55–68 lb (25–31 kg) for males, and 21–23 in (53.5–58.5 cm) and 45–58 lb (20.5–26.5 kg) for females. An IWS reaches roughly an adult's mid-thigh. It's strong, athletic and well-boned. The [crate size calculator](/calculators/crate-size/#breed=irish-water-spaniel) suggests a 42″ (107 cm) crate for an average male.
+With its own family, the IWS is exuberant, goofy and intensely affectionate, greeting everyday routines with contagious enthusiasm. Toward strangers it is typically polite yet **naturally reserved**—a sharper contrast than the universally outgoing Golden or Labrador. Born for water and retrieving, it thrives on swimming, dummy work and [Obedience](/sports/#obedience) where its sharp mind stays engaged.
 
-### IWS vs Vizsla and GSP
+### Common challenges to watch for
 
-The [Vizsla](/compare/irish-water-spaniel-vs-vizsla/) is about the same height and a little lighter. The [German Shorthaired Pointer](/compare/german-shorthaired-pointer-vs-irish-water-spaniel/) is a little taller and about the same weight. The IWS is often mistaken for a Poodle or a Curly-Coated Retriever, but it has its own topknot and bare, rat-like tail.
+- **Stubborn, independent streak:** Clever enough to evaluate whether your cue makes sense; boring repetition quickly turns it off, so keep training playful and purposeful.
+- **High daily exercise demand:** A 20–31 kg water retriever needs vigorous daily running, swimming or scent-and-retrieve work to stay settled indoors.
+- **High-maintenance curly coat:** Sheds little, yet the dense oiled curls mat quickly without weekly brushing and regular trimming every few weeks—plus diligent ear care after swimming.
+- **Slow emotional maturity:** Keeps bouncy, puppy-like mischief well into its third year, requiring patient impulse-control work.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Irish Water Spaniels are clever, playful and clownish with their family, often reserved with strangers. They need plenty of daily exercise, especially swimming and retrieving, and mental work. They can be stubborn, so training should be consistent and fun.
+- **Thrives with:** Outdoorsy, water-loving owners or sporting-dog enthusiasts who enjoy goofy humour, consistent training and regular grooming routines.
+- **Tough match for:** Sedentary households, pristine mud-free homes or owners expecting an automatically biddable, stranger-loving Labrador temperament.
 
-### Coat and health
+### Health watch-outs
 
-The curly coat sheds little but needs brushing and trimming every few weeks to prevent mats. Known health problems include hip dysplasia, hypothyroidism and sensitivity to some medicines. IWS often live 12–13 years.
+Screen parents for **hip dysplasia (HD)**, **hypothyroidism** and **eye disorders**, and discuss known breed **sensitivity to certain medications** and **ear infections** with your vet. Lifespan averages 12–13 years ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 124 (Irish Water Spaniel); Irish Water Spaniel Club of America.*
+*Sources: FCI standard No. 124; AKC breed standard; Irish Water Spaniel Club of America.*

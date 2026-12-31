@@ -1,19 +1,23 @@
-The Black and Tan Coonhound is an American scent hound developed in the Appalachian and Blue Ridge mountains to hunt raccoons at night. It follows the trail with its nose and then "trees" the raccoon, baying at the foot of the tree until the hunter arrives. Its ancestors include the Bloodhound and the black-and-tan foxhounds of colonial America. In 1945 it became the first coonhound breed recognised by the AKC.
+Forged in America's Appalachian and Blue Ridge Mountains from colonial foxhounds and Bloodhound lines to track raccoons through pitch-black woods and "tree" them with a booming, resonant bay, the Black and Tan Coonhound is a classic big-hearted American scenthound. Leaner and less wrinkled than a [Bloodhound](/compare/black-and-tan-coonhound-vs-bloodhound/)—and far more pack-friendly and easy-going than a protective [Rhodesian Ridgeback](/compare/black-and-tan-coonhound-vs-rhodesian-ridgeback/)—it pairs sofa-loving gentleness indoors with relentless nose-first stamina outside.
 
-### What a Coonhound's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 25–27 in (63.5–68.5 cm) at the shoulder for males and 23–25 in (58.5–63.5 cm) for females. Weights range widely, from about 29.5 to 50 kg (65–110 lb). A Black and Tan reaches roughly an adult's mid-thigh. It's tall, powerful and long-eared. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=black-and-tan-coonhound).
+Mellow, warm-natured and deeply sociable, the Black and Tan Coonhound typically welcomes visitors, handles respectful kids with patience and adores living alongside other dogs. Give it daily brisk miles and structured scent outlets like [Mantrailing](/sports/#mantrailing), and it happily collapses onto the nearest couch with long velvet ears draped over its nose.
 
-### Black and Tan vs Bloodhound and Ridgeback
+### Common challenges to watch for
 
-The [Bloodhound](/compare/black-and-tan-coonhound-vs-bloodhound/) is about the same height but heavier, with much looser skin and deeper wrinkles. The [Rhodesian Ridgeback](/compare/black-and-tan-coonhound-vs-rhodesian-ridgeback/) is about the same height and weight, but a very different dog in coat and temperament.
+- **Earth-shaking baying voice:** Bred to be heard across mountain ridges a mile away; boredom, squirrels or passing dogs can unleash loud, musical howling that tests neighbour relations.
+- **Nose completely overrides recall:** Once a fresh trail hits the nostrils, obedience disappears—always walk on a sturdy leash or long line outside tall, dig-proof fencing.
+- **Independent hound stubbornness:** Friendly and food-driven, yet works as a partner rather than a blind pleaser; harsh corrections make it dig its heels in.
+- **Counter-surfing & ear maintenance:** Tall, hungry and persistent around kitchen counters, while long low-hanging ears trap moisture and need weekly cleaning.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Black and Tans are easy-going, friendly and gentle at home, and usually good with children and other dogs. Outdoors, their nose takes over. They need long daily walks, and many can't be trusted off the lead near scents. They have a loud, deep bay, which neighbours may notice.
+- **Thrives with:** Outdoorsy, rural or suburban households (especially multi-dog homes) with fenced yards who enjoy long walks, scent tracking and an affectionate, low-drama giant hound.
+- **Tough match for:** Noise-sensitive apartments, off-lead trail hikers, owners expecting instant obedience or anyone annoyed by slobber and hound odour.
 
-### Care and health
+### Health watch-outs
 
-The short, dense coat needs weekly brushing. The long, low-hanging ears need regular cleaning to prevent infections. Known health problems include hip dysplasia, ear infections and eye problems. Black and Tans often live 10–12 years.
+A sturdy working hound averaging 10–12 years, though deep-chested build carries **bloat (GDV)** risk. Verify parent clearances for **hip and elbow dysplasia (HD/ED)**, **eye exams (cataracts/PRA)**, **thyroid** function and chronic **ear infections** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; United Kennel Club breed standard; American Black and Tan Coonhound Club.*
+*Sources: AKC & UKC breed standards; FCI standard No. 300 (Black and Tan Coonhound); American Black and Tan Coonhound Club.*

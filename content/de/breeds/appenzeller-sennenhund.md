@@ -1,19 +1,23 @@
-Der Appenzeller Sennenhund stammt aus dem Appenzellerland im Nordosten der Schweiz. Er ist eine der vier Schweizer Sennenhunderassen, neben Entlebucher, Berner und Großem Schweizer Sennenhund. Bauern setzten ihn ein, um Vieh zu treiben, den Hof zu bewachen und Karren zu ziehen. Er ist der temperamentvollste der vier und an seiner eng geringelten, über dem Rücken getragenen Rute zu erkennen.
+Ursprünglich im Schweizer Appenzellerland als unerschrockener Rindertreiber, Zughund und wachsamer Hofwächter gezüchtet – unverkennbar an seiner fest gerollten „Posthornrute“ –, ist der **Appenzeller Sennenhund** (FCI-Nr. 46) der mit Abstand temperamentvollste, reaktionsschnellste und schärfste der vier Schweizer Sennenhunde. Wer einen kompakten, gemütlichen Berner erwartet, liegt völlig falsch: Mit 22–32 kg liegen Trieb und Wachsamkeit deutlich näher am [Holländischen Schäferhund](/de/vergleich/appenzeller-sennenhund-vs-hollaendischer-schaeferhund/).
 
-### Was die Größe eines Appenzellers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 52–56 cm Schulterhöhe für Rüden und 50–54 cm für Hündinnen, und Appenzeller wiegen etwa 22–32 kg. Einem Erwachsenen reicht ein Appenzeller etwa bis zum Knie. Er ist quadratisch, muskulös und wendig. Mit seinem Gewicht liegt er am unteren Ende der Klasse der großen Rassen auf dieser Website. Der [Hundebox-Rechner](/calculators/crate-size/#breed=appenzeller-sennenhund) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
+Selbstsicher, blitzschnell und seiner Familie tief ergeben, liebt der Appenzeller klare Aufgaben – er brilliert bei Bergtouren, [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience) und [Mantrailing](/de/hundesport/#mantrailing). Im eigenen Haushalt zeigt er sich verschmust und arbeitsfreudig; Fremden gegenüber bleibt er **rassetypisch misstrauisch, territorial und hochwachsam**.
 
-### Appenzeller und die anderen Sennenhunde
+### Typische Herausforderungen
 
-Der Appenzeller ist etwas größer als der [Entlebucher](/breeds/entlebucher-mountain-dog/) und viel kleiner als der [Berner](/breeds/bernese-mountain-dog/) und der [Große Schweizer Sennenhund](/breeds/greater-swiss-mountain-dog/). Neben einem [Holländischen Schäferhund](/compare/appenzeller-sennenhund-vs-dutch-shepherd/) ist er kleiner und etwa gleich schwer.
+- **Lautstarke Bellfreudigkeit:** Als Treib- und Wachhund gezüchtet, kommentiert er ohne frühe Ruhe-Signale jeden Passanten, Paketboten und Schatten am Zaun.
+- **Ausgeprägter Treib- und Hüteinstinkt:** Jogger, Radfahrer und rennende Kinder lösen ohne saubere Impulskontrolle rasch Einkreisen oder Zwicken in die Fersen aus.
+- **Natürliche Skepsis gegenüber Fremden:** Misstrauen steht im Rassestandard – ruhige, wohlüberlegte Sozialisierung und feste Besucherregeln ab Welpenalter sind unverzichtbar.
+- **Hohes Arbeitspensum:** Braucht täglich 90+ Minuten echte Bewegung und Kopfarbeit; unterfordert übernimmt er eigenmächtig lautstarke Hofkontrolle.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Appenzeller sind lebhaft, selbstbewusst und treu, sehr an ihre Familie gebunden und Fremden gegenüber misstrauisch. Sie sind bellfreudige Wachhunde und echte Treibhunde mit viel Energie. Sie brauchen täglich viel Bewegung und Kopfarbeit, dazu konsequente Erziehung und frühe Sozialisierung.
+- **Passt hervorragend zu:** Souveränen, sportlichen, hundeerfahrenen Haltern (besonders Wanderern und Hundesportlern) mit eingezäuntem Grundstück.
+- **Passt eher nicht zu:** Ersthaltern mit Berner-Sennenhund-Erwartung, hellhörigen Stadtwohnungen oder inkonsequenter Laissez-faire-Erziehung.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, dichte Doppelfell haart saisonal und sollte wöchentlich gebürstet werden. Appenzeller sind im Allgemeinen gesund. Bekannte Probleme sind Hüft- und Ellbogendysplasie. Sie werden oft 13–15 Jahre alt.
+Zählt zu den **gesündesten und langlebigsten** mittelgroßen bis großen Gebrauchshunden (13–15 Jahre). Achte dennoch auf Eltern-Befunde für **HD/ED**, **Patellaluxation**, **Augen** sowie Untersuchung auf **ektopische Ureteren** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 46 (Appenzeller Sennenhund); Rasseinformationen des AKC; Appenzeller Sennenhunde-Club (Schweiz).*
+*Quellen: FCI-Standard Nr. 46; Schweizerischer Club für Appenzeller Sennenhunde (SCAS); SSV.*

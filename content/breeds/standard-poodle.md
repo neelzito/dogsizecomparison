@@ -1,24 +1,23 @@
-The Poodle is often thought of as a French lapdog, but the Standard Poodle started out as a working water retriever. The name comes from the German *Pudel*, linked to splashing in water, and the breed was used across Europe to fetch ducks. The famous show clip began as a practical cut: the hair was shaved from the legs and body so the dog could swim more easily, while tufts were left over the joints and chest to keep them warm. The FCI lists France as the breed's home country, and the Poodle became so associated with France that it is often called the national dog there.
+Forget the fussy show-ring haircut: the Standard Poodle began in Germany and France as a rugged, athletic water retriever ("Pudelhund" — splash dog). Underneath the curly low-shedding coat lives one of the sharpest, most versatile, family-friendly sporting dogs you can own.
 
-### Four sizes, one breed
+### Personality & everyday behaviour
 
-Poodles come in several sizes, and kennel clubs divide them differently:
+Standard Poodles consistently rank right behind the Border Collie for trainability—yet with a **far easier off-switch and friendlier everyday temperament**. They are playful, perceptive, eager to please and generally **sociable with children and other dogs**, while staying alert enough to bark once or twice when someone knocks. They love swimming, hiking, agility, obedience and scentwork, then happily lounge beside you in the evening.
 
-- **FCI, the international kennel federation:** four sizes. Standard over 45 up to 60 cm (plus 2 cm tolerance), [Medium](/breeds/medium-poodle/) 35–45 cm, [Miniature](/breeds/miniature-poodle/) 28–35 cm and [Toy](/breeds/toy-poodle/) 24–28 cm.
-- **American Kennel Club:** three sizes. A Standard is over 15 in (38 cm), a Miniature over 10 and up to 15 in (25.5–38 cm) and a Toy 10 in (25.5 cm) or under.
+### Common challenges to watch for
 
-This page shows the FCI Standard Poodle, 45–60 cm at the shoulder. American Standards are often taller. See [poodle sizes explained](/articles/poodle-sizes/).
+- **Serious grooming commitment & cost:** Poodles barely shed onto furniture, but their continuously growing curls mat down to the skin if not brushed thoroughly and clipped **every 6–8 weeks**—factor salon bills into your budget with our [Dog Cost Calculator](/calculators/dog-cost/#breed=standard-poodle).
+- **Needs real mental engagement:** Bored Standard Poodles invent clever mischief (opening doors, counter-surfing, demanding attention).
+- **Close human bond:** Sensitive and people-oriented; do poorly ignored in a yard or left alone for long daily stretches.
+- **Bloat (GDV) awareness:** Deep, narrow chest puts Standard Poodles among breeds at elevated risk of stomach torsion.
 
-### What a Standard Poodle's size means at home
+### Best fit vs. poor fit
 
-A Standard Poodle reaches roughly an adult's knee height or a little above at the shoulder, and its long neck and head carriage make it look taller than that. It is lighter than it looks: males typically weigh about 27–32 kg (60–70 lb), and many are lean. Under the coat it is an athletic, elegant dog that likes to run and swim. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=standard-poodle).
+- **Thrives with:** Active families, allergy-conscious homes (less dander spread, though no dog is 100% hypoallergenic), dog-sport fans and first-time owners ready for regular training and grooming.
+- **Tough match for:** Tight grooming budgets, hands-off owners who dislike coat care, or households wanting a low-energy couch dog.
 
-### Coat care
+### Health & screening watch-outs
 
-Poodles don't shed in the usual way, which is why they are popular with people who dislike dog hair and why they are the "oodle" in so many crossbreeds. The flip side is that the curly coat keeps growing. It needs brushing several times a week down to the skin, and a clip every 4–8 weeks, otherwise it mats. Many pet owners choose a short, easy "puppy" or "lamb" clip rather than a show trim.
+Ask breeders for parent hip X-rays (**HD**), eye exams (**PRA-prcd**), **vWD1**, **DM**, Neonatal Encephalopathy (**NEwS**) and **Sebaceous Adenitis (SA)** screening ([Genetic Health Guide](/genetics-health/)). Want the same bright temperament in a smaller package? See our [Poodle sizes guide](/articles/poodle-sizes/).
 
-### Poodles and doodles
-
-The Standard Poodle is the parent of the large doodles, such as the [Labradoodle](/breeds/labradoodle-standard/), [Goldendoodle](/breeds/goldendoodle-standard/) and [Bernedoodle](/breeds/bernedoodle-standard/). Their size and coat depend heavily on which Poodle size was used. If you want a predictable size and coat, a purebred Poodle is the more reliable choice.
-
-*Sources: AKC breed standard; FCI standard No. 172 (Poodle); The Kennel Club breed standard.*
+*Sources: FCI standard 172; AKC & The Kennel Club breed standards.*

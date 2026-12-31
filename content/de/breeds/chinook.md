@@ -1,19 +1,23 @@
-Der Chinook wurde in den 1910er-Jahren in New Hampshire von Arthur Walden gezüchtet, der einen großen Hofhund vom Mastiff-Typ mit Grönland-Schlittenhunden kreuzte, um einen kräftigen, freundlichen Schlittenhund zu bekommen. Waldens Leithund Chinook gab der Rasse ihren Namen. Chinooks nahmen 1928 an Admiral Byrds Antarktis-Expedition teil. Später wurde die Rasse sehr selten, doch engagierte Züchter retteten sie. Sie ist der Staatshund von New Hampshire, und der AKC erkannte sie 2013 an.
+In den 1910er-Jahren in New Hampshire vom Polarforscher Arthur Walden aus einem kräftigen Mastiff-ähnlichen Hofhund und Grönland-Schlittenhunden gezüchtet – und 1928 sogar auf Admiral Byrds Antarktis-Expedition im Einsatz –, ist der Chinook der seltene Staatshund New Hampshires. Deutlich sanfter und artgenossenfreundlicher als ein [Akita Inu](/de/vergleich/akita-inu-vs-chinook/) und im Haus ruhiger als ein temperamentvoller [Boxer](/de/vergleich/boxer-vs-chinook/), gilt dieser falbfarbene Kraftsportler als der familienfreundlichste Schlittenhund überhaupt.
 
-### Was die Größe eines Chinooks im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen, bei etwa 25–41 kg für Rüden und 22,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Chinook etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chinook).
+Gutmütig, feinfühlig und eng an seine Menschen gebunden, verzichtet der Chinook auf typische nordische Distanz und zeigt sich meist wunderbar geduldig mit Kindern und anderen Hunden. Da er auf enge Teamarbeit im Gespann selektiert wurde, arbeitet er deutlich führiger mit als viele Huskies – ideal für Wandern, Zughundesport, [Obedience](/de/hundesport/#obedience) und [Agility](/de/hundesport/#agility).
 
-### Chinook, Akita und Boxer
+### Typische Herausforderungen
 
-Der [Akita Inu](/compare/akita-inu-japanese-vs-chinook/) und der [Boxer](/compare/boxer-vs-chinook/) sind etwa gleich groß. Der Chinook ist immer gelbbraun, von Honig bis Rotgold, mit dunklen Ohren und dunklem Fang.
+- **Echte Zugkraft & Ausdauer:** Für kilometerlange Schwerlast-Touren gebaut – braucht täglich 60–90+ Minuten aktive Bewegung und frühes Leinenführigkeitstraining für 30–40 kg Muskeln.
+- **Sensible, teils schüchterne Ader:** Reagiert auf harte Erziehung verschreckt und braucht liebevolle, breite Welpen-Sozialisierung, um Fremden sicher zu begegnen.
+- **Extreme Seltenheit:** Weltweit existieren nur sehr wenige Zuchtlinien – seriöse Züchter-Wartelisten dauern oft 1–2 Jahre oder länger.
+- **Starker saisonaler Fellwechsel:** Zweimal jährlich wirft das dichte falbfarbene Doppelfell riesige Unterwoll-Büschel ab.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Chinooks sind sanft, freundlich und ruhig, sehr gut mit Kindern und anderen Hunden. Sie brauchen viel Bewegung und haben Freude an Zugsport und Wanderungen. Sie sind intelligent und arbeitswillig, aber sensibel.
+- **Passt hervorragend zu:** Aktiven, naturverbundenen Familien, Wanderern und Zughundesport-Fans, die einen sanften, verträglichen Großhund für Outdoor-Abenteuer suchen.
+- **Passt eher nicht zu:** Ungeduldigen Sofort-Käufern, reinen Stadtwohnungen ohne Bewegung oder Haltern, die einen scharfen Wachhund erwarten.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Doppelfell haart saisonal. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Krampfanfälle und Allergien. Chinooks werden oft 12–15 Jahre alt.
+Für einen großen Arbeitshund erfreulich langlebig (12–15 Jahre), doch der schmale Genpool erfordert sorgfältige Zuchtprüfung: Achte auf **Hüften (HD)**, **Augenuntersuchungen**, **Allergien**, **Kryptorchismus** und familiäre Freiheit von **Epilepsie (Chinook Seizures)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Chinook Club of America.*
+*Quellen: AKC-Rassestandard; Chinook Club of America.*

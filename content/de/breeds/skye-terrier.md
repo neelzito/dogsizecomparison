@@ -1,19 +1,23 @@
-Der Skye Terrier stammt von der Isle of Skye auf den schottischen Hebriden, wo er zwischen den Felsen Füchse, Otter und Dachse jagte. Sein langer, niedriger Körper und sein langes, fließendes Fell machen ihn zu einem der unverwechselbarsten Terrier. In viktorianischer Zeit war er sehr modern, auch Königin Victoria hielt Skyes. Greyfriars Bobby, der berühmte Hund aus Edinburgh, der 14 Jahre lang das Grab seines Herrn bewacht haben soll, wird oft als Skye Terrier beschrieben. Heute ist die Rasse selten, und der Kennel Club führt sie als gefährdet.
+Auf der rauen Hebrideninsel Skye gezüchtet, um Füchse, Otter und Dachse aus felsigen Bauen zu treiben, verkörpert der Skye Terrier stille Würde: ein langgestreckter, kräftiger Erdhund unter wallendem Haarkleid, berühmt durch die Treuelegende von Greyfriars Bobby – deutlich ruhiger und wählerischer als die meisten anderen Terrier.
 
-### Was die Größe eines Skyes im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe für Rüden und 24 cm für Hündinnen, und der Hund soll doppelt so lang wie hoch sein. Für ihre Größe sind Skyes schwer: Die Werte auf dieser Seite zeigen etwa 16–20,5 kg für Rüden und 11–14 kg für Hündinnen, was sie auf dieser Website in die mittlere Größenklasse stellt. Einem Erwachsenen reicht ein Skye etwa bis zur Mitte des Schienbeins. Wegen seiner Länge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=skye-terrier) eine Box von etwa 76 cm Länge (30 Zoll).
+Heute beim britischen Kennel Club als gefährdete heimische Rasse gelistet, bindet sich der Skye außergewöhnlich tief an seine Bezugsperson, während er Fremden höflich, aber merklich distanziert begegnet. Im Haus ruht er gelassen in deiner Nähe; draußen zeigt er unerwartete Kraft und Ausdauer. Im Vergleich zum [Dandie Dinmont Terrier](/de/vergleich/dandie-dinmont-terrier-vs-skye-terrier/) wirkt er schwerer gebaut, langhaariger und ernster im Wesen.
 
-### Skye, Dandie Dinmont und Scottish Terrier
+### Typische Herausforderungen
 
-Der [Dandie Dinmont](/compare/dandie-dinmont-terrier-vs-skye-terrier/) ist etwa gleich groß, aber viel leichter, mit Haarschopf und kürzerem Fell. Der Scottish Terrier ist etwa gleich groß und viel leichter.
+- **Ausgeprägter Eigenwille:** Für eigenständige Entscheidungen unter Tage gezüchtet – Druck erzeugt sofortigen Widerstand; faire, motivierende Führung funktioniert weit besser.
+- **Zurückhaltend & artgenossen-wählerisch:** Kein Hund für überfüllte Hundewiesen; frühe, ruhige Sozialisierung beugt Misstrauen und Konflikten mit gleichgeschlechtlichen Hunden vor.
+- **Empfindliche Wachstumsfugen im Junghundalter:** Häufiges Treppensteigen, Springen oder Überbelastung in den ersten 12–15 Monaten kann die Vorderläufe dauerhaft schädigen.
+- **Langes, bodennahes Fell:** Sammelt Laub und Schmutz und braucht mehrmals wöchentlich gründliches Bürsten bis in die Unterwolle.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Skyes sind treu, mutig und oft einer Person ergeben und Fremden gegenüber zurückhaltend. Sie brauchen tägliche Spaziergänge und Spiel. Wie alle langrückigen Hunde sollten sie schlank gehalten und vom Springen abgehalten werden.
+- **Passt hervorragend zu:** Ruhigen, geduldigen Menschen, die einen treuen, charakterstarken Begleiter ohne hektische Terrier-Überdrehtheit suchen.
+- **Passt eher nicht zu:** Lebhaften Kleinkind-Haushalten, häufigen Hundewiesen-Besuchen oder Haltern, die sofortige Fremdenfreundlichkeit erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange, glatte Fell muss mehrmals pro Woche gebürstet werden. Bekannte Gesundheitsprobleme sind Rückenprobleme und bei Welpen Schäden an den Wachstumsfugen der Vorderbeine durch zu viel Bewegung oder Springen. Skyes werden oft 12–14 Jahre alt.
+Wichtig sind Züchter mit Fokus auf gesunde **Vorderlauf-Wachstumsfugen**, schlankes Gewicht zum Schutz der langen **Wirbelsäule (Bandscheiben)** sowie Transparenz zu **Autoimmun- und Tumorerkrankungen** bei 12–14 Jahren Lebenserwartung ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club und Liste gefährdeter einheimischer Rassen.*
+*Quellen: FCI-Standard Nr. 75; The Kennel Club (Vulnerable Native Breeds); AKC.*

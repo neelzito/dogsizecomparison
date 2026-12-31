@@ -1,19 +1,23 @@
-The Neapolitan Mastiff (*Mastino Napoletano*) descends from the massive molosser dogs of ancient Rome, used in war, in arenas and as guardians. For centuries, its ancestors guarded farms and estates around Naples in southern Italy. The breed was little known until the 1940s, when the Italian journalist Piero Scanziani saw them at a show in Naples and began a breeding programme. Its huge size and loose, wrinkled skin made it a natural choice to play Fang, Hagrid's dog, in the *Harry Potter* films.
+Descended from ancient Roman war and estate molossers around Naples—and famous worldwide as Hagrid's gentle dog Fang in *Harry Potter*—the heavily wrinkled Neapolitan Mastiff (*Mastino Napoletano*) is one of the most imposing home guardians alive: **calm, silent and deeply loving with its own household, yet deeply suspicious of uninvited strangers**.
 
-### What a Neo's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 26–31 in (66–78.5 cm) at the shoulder and about 150 lb (68 kg) for males, and 24–29 in (61–73.5 cm) and about 110 lb (50 kg) for females. Many are heavier. A Neo reaches roughly an adult's mid-thigh. With its massive head, heavy bone and folds of loose skin, it looks even bigger than it is. It needs a large vehicle, a ramp, and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=neapolitan-mastiff). Expect a lot of drool.
+Inside its family circle, a well-raised Neo is slow-moving, affectionate, quiet and content with moderate daily walks—preferring to lounge watchfully near its people rather than run endurance trails. Unlike the far more athletic, working-drive [Cane Corso](/compare/cane-corso-vs-neapolitan-mastiff/) or universally friendly [Newfoundland](/compare/neapolitan-mastiff-vs-newfoundland/), the Neapolitan Mastiff is a heavy, deliberate, low-energy territorial sentry that deters intruders by sheer prehistoric presence.
 
-### Neo vs Newfoundland and other giants
+### Common challenges to watch for
 
-A Neapolitan Mastiff is [about the same height as a Newfoundland](/compare/neapolitan-mastiff-vs-newfoundland/) and similar in weight, but short-coated and much more wrinkled. The [Caucasian Shepherd](/compare/caucasian-shepherd-dog-vs-neapolitan-mastiff/) and the [Central Asian Shepherd](/compare/central-asian-shepherd-dog-vs-neapolitan-mastiff/) are similar in size, but they're thick-coated livestock guardians.
+- **Formidable guarding at 55–75+ kg:** Naturally wary of unfamiliar guests and often assertive with strange dogs—extensive calm puppy socialisation and confident, experienced leadership are mandatory (plus verify regional breed rules).
+- **Industrial-grade drool & wrinkle hygiene:** Heavy hanging flews sling thick slobber across walls and ceilings, and deep facial/neck folds trap moisture and bacteria unless wiped dry regularly.
+- **Severe heat sensitivity & giant costs:** Heavy bulk and short muzzle overheat rapidly in warm weather; needs ground-floor living, a large van with ramp and substantial vet/food reserves ([Dog Cost Calculator](/calculators/dog-cost/#breed=neapolitan-mastiff)).
+- **Short lifespan & puppy joint protection:** Averages just **7–9 years**; strictly protect developing joints from stairs and jumping during rapid growth.
 
-### Temperament
+### Best fit vs. poor fit
 
-Neos are calm, devoted and gentle with their own family, and deeply protective. They tend to be suspicious of strangers. They're strong-willed and very powerful, so early socialisation and calm, consistent training from puppyhood are essential. They need moderate exercise rather than long runs, and they struggle in heat. A Neo isn't a breed for first-time owners or small homes.
+- **Thrives with:** Experienced giant-breed owners in spacious, cool ground-floor homes wanting a calm, low-exercise, deeply loyal silent guardian.
+- **Tough match for:** First-time owners, tidy slobber-haters, busy visitor-heavy households, hot climates or walk-up apartments.
 
-### Skin, eyes and health
+### Critical eye, skin & health watch-outs
 
-The heavy folds of skin need regular cleaning to prevent infections, and many Neos have eyelid problems such as cherry eye, entropion or ectropion. Other known health problems include hip and elbow dysplasia, bloat, heart disease and demodectic mange. Like many giant breeds, Neos have a short life, often only 7–9 years.
+Prioritise breeders selecting for **healthier moderate wrinkling** and screening parents for **hips (HD)**, **elbows (ED)**, **cardiac echo (DCM)**, **eyelid entropion / ectropion / cherry eye**, **demodectic mange** resistance and **multifocal retinopathy (CMR1)** DNA, while staying alert for **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 197 (Mastino Napoletano); United States Neapolitan Mastiff Club.*
+*Sources: FCI standard 197 (Mastino Napoletano); AKC breed standard; US Neapolitan Mastiff Club.*

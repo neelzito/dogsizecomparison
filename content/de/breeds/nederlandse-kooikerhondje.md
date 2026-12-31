@@ -1,19 +1,23 @@
-Das Kooikerhondje (gesprochen etwa „Koikerhondje“) ist ein kleiner niederländischer Spaniel, gezüchtet zur Arbeit an Entenkojen (*Eendenkooien*). Der Hund trabte am Rand eines Teichs entlang und wedelte mit seiner weiß befransten Rute, und neugierige Enten folgten ihm in eine trichterförmige Falle. Kooikerhondjes erscheinen auf niederländischen Gemälden des 17. Jahrhunderts. Bis zum Zweiten Weltkrieg war die Rasse fast ausgestorben, doch Baronin van Hardenbroek van Ammerstol belebte sie aus wenigen Hunden neu, beginnend mit einer Hündin namens Tommy.
+Schon auf niederländischen Gemälden des 17. Jahrhunderts verewigt und nach dem Zweiten Weltkrieg von Baronin van Hardenbroek van Ammerstol ausgehend von wenigen Hunden um die Hündin „Tommy“ gerettet, lockte das Kooikerhondje einst Enten mit seiner weiß bespitzten Rute in Fanganlagen (*Eendenkooien*). Größentechnisch ähnelt es dem [American Cocker Spaniel](/de/vergleich/american-cocker-spaniel-vs-kooikerhondje/), ist charakterlich jedoch weit sensibler, wacher und eigenständiger als ein distanzloser Familienspaniel.
 
-### Was die Größe eines Kooikerhondjes im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 40,5 cm Schulterhöhe für Rüden und 38 cm für Hündinnen. Kooiker wiegen etwa 9–13,5 kg. Einem Erwachsenen reicht ein Kooiker bis knapp unter das Knie. Er ist kompakt, sportlich und elegant. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=nederlandse-kooikerhondje). Für die meisten Flugzeugkabinen ist er zu schwer.
+Hellwach, wendig und eng an seine eigene Familie gebunden ist das Kooikerhondje ein feiner Arbeitspartner für [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Tricktraining und [Mantrailing](/de/hundesport/#mantrailing). Im Haus zeigt es sich reinlich, beobachtend und sehr anhänglich gegenüber Vertrauten – solange seine klaren Wohlfühlgrenzen respektiert werden.
 
-### Kooikerhondje, Cocker Spaniel und Toller
+### Typische Herausforderungen
 
-Der Kooiker ist etwa [so groß wie ein American Cocker Spaniel](/compare/american-cocker-spaniel-vs-nederlandse-kooikerhondje/), aber hochbeiniger, mit rot-weißem Fell und schwarz befransten Ohrspitzen („Ohrringen“). Manchmal wird er mit dem Nova Scotia Duck Tolling Retriever verwechselt, der ebenfalls Enten lockt, doch der Toller ist größer und rot mit weißen Abzeichen.
+- **Reserviert & sensibel bei Fremden:** Mag kein ungefragtes Streicheln, keine chaotischen Hundewiesen und keinen groben Umgang – wer seine Signale ignoriert, riskiert deutliches Abschnappen.
+- **Extrem feinfühlig in der Erziehung:** Laute Strenge oder Härte zerstören sofort das Vertrauen; sanftes, präzises Training mit positiver Bestärkung erzielt Glanzleistungen.
+- **Wachsam & jagdlich interessiert:** Arbeitete auf Höfen auch als Rattenfänger und Melder – meldet Besuch deutlich und reagiert flott auf Vögel oder Nager.
+- **Nichts für stürmischen Trubel:** Unberechenbares Kleinkinder-Toben stresst die Rasse rasch; ruhige, hundeerfahrene ältere Kinder passen deutlich besser.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Kooiker sind lebhaft, aufmerksam und anhänglich, ihrer Familie ergeben, Fremden gegenüber aber oft scheu oder zurückhaltend, deshalb ist frühe Sozialisierung wichtig. Sie sind intelligent, lernen schnell und glänzen im Agility, in der Unterordnung und beim Tricktraining. Sie brauchen täglich Bewegung und geistige Beschäftigung. Sie sind sensibel, daher funktioniert sanfte, belohnungsbasierte Erziehung am besten.
+- **Passt hervorragend zu:** Feinfühligen, aktiven Menschen und Hundesport-Fans, die Hundesprache lesen können und tägliche Kopfarbeit schätzen.
+- **Passt eher nicht zu:** Sehr lebhaften Kleinkinder-Haushalten, hektischem Großstadt-Café-Alltag oder strengen Druck-Erziehern.
 
-### Fell und Gesundheit
+### Wichtige Gesundheits-Vorsorge
 
-Das mittellange, leicht gewellte Fell haart mäßig und sollte ein- bis zweimal pro Woche gebürstet werden. Bekannte Gesundheitsprobleme sind die hereditäre nekrotisierende Myelopathie (eine Nervenerkrankung), die Von-Willebrand-Krankheit (eine Blutgerinnungsstörung) und Epilepsie. Für die ersten beiden gibt es DNA-Tests. Kooiker werden oft 12–15 Jahre alt.
+Durch den extrem engen Nachkriegs-Genpool sind Vereins-Gesundheitstests Pflicht: **ENM (Erbliche Nekrotisierende Myelopathie)** per DNA, **von-Willebrand-Krankheit (vWD)** per DNA, **Polymyositis**-Vorsorge, **Patellaluxation**, **Augen** und **Epilepsie**-Linienprüfung (Lebenserwartung 12–15 Jahre; [Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 314 (Kooikerhondje); Vereniging Het Nederlandse Kooikerhondje.*
+*Quellen: FCI-Standard Nr. 314 (Kooikerhondje); Vereniging Het Nederlandse Kooikerhondje; AKC.*

@@ -1,24 +1,23 @@
-The Manchester Terrier was developed in the 19th century around Manchester, in north-west England, by crossing black-and-tan terriers with Whippets. John Hulme is credited with starting the breed. It was used to kill rats, both in homes and in the rat-baiting contests that were popular at the time. It's a sleek, elegant, black-and-tan terrier, and it's now rare: The Kennel Club lists it as a vulnerable native breed.
+Developed in 19th-century Manchester by crossing black-and-tan terriers with Whippets for ruthless ratting and rabbit coursing, the Manchester Terrier is a sleek, lightning-fast athlete—now listed as a Kennel Club Vulnerable Native Breed. Despite resembling a miniature Doberman, it shares its razor-sharp vermin-hunting drive with the [Smooth Fox Terrier](/compare/manchester-terrier-vs-smooth-fox-terrier/), paired with genuine Whippet-grade [speed](/speed/).
 
-### Standard and Toy
+### Personality & everyday behaviour
 
-In the US, the AKC recognises two varieties:
+Clean as a cat, deeply devoted to its own people and startlingly quick to learn, the Manchester Terrier combines sleek indoor calm with explosive outdoor drive. In the US, the AKC splits Standard (5.5–10 kg) and Toy (up to 5.5 kg; in the UK the English Toy Terrier is separate), and smaller Toys may pass the [airline cabin check](/calculators/airline-cabin/#breed=manchester-terrier). It excels in [Agility](/sports/#agility), lure coursing and [Obedience](/sports/#obedience), yet remains politely aloof with strangers.
 
-- **Standard Manchester Terrier:** over 12 lb up to 22 lb (5.5–10 kg)
-- **Toy Manchester Terrier:** 12 lb (5.5 kg) or less
+### Common challenges to watch for
 
-The UK's English Toy Terrier is a separate breed. A typical Standard Manchester stands about 38–40.5 cm at the shoulder, just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=manchester-terrier) suggests a 30″ (76 cm) crate for an average Standard. Toys may fit the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=manchester-terrier).
+- **Hair-trigger prey drive:** Cats, squirrels, rabbits and small rodents ignite instant pursuit; never trust recall near unfenced roads or wildlife.
+- **Sensitive to harsh handling:** Despite its terrier grit, heavy-handed scolding causes it to shut down or grow defensive—calm, upbeat reward-based training gets far better results.
+- **Alert & suspicious of strangers:** Naturally watchful and sometimes prickly with unfamiliar dogs or visitors, demanding thoughtful early socialisation.
+- **Hates cold & boredom:** Its single glossy coat needs a warm coat in winter, and under-exercised Manchesters rapidly turn into persistent barkers or sofa diggers.
 
-### Manchester vs Smooth Fox Terrier
+### Best fit vs. poor fit
 
-The [Smooth Fox Terrier](/compare/manchester-terrier-vs-smooth-fox-terrier/) is about the same size, but mostly white. The Manchester looks like a miniature Doberman, but the two aren't closely related.
+- **Thrives with:** Active, terrier-savvy owners who want a wash-and-wear, deeply loyal, ultra-long-lived (15–17 yr) canine athlete without bulky size.
+- **Tough match for:** Multi-pet homes with rodents or outdoor cats, rough-and-tumble toddlers or owners wanting an instant everyone's-best-friend dog.
 
-### Temperament and exercise
+### Health watch-outs
 
-Manchesters are clever, lively and affectionate, devoted to their family. They need daily exercise and love to chase. They're quick learners.
+Exceptionally long-lived, but insist on parent screening for **von Willebrand's disease (vWD)** DNA, **eye exams (glaucoma, PLL)**, **Legg-Calvé-Perthes** and **juvenile cardiomyopathy** ([Genetic Health Guide](/genetics-health/)).
 
-### Care and health
-
-The short, glossy coat needs almost no grooming. Known health problems include von Willebrand's disease, eye conditions and Legg-Calvé-Perthes disease. Manchesters are long-lived, often 15–17 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard and vulnerable native breeds list.*
+*Sources: FCI standard No. 71; AKC breed standard; The Kennel Club Vulnerable Native Breeds list.*

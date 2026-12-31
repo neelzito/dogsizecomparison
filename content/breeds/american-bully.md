@@ -1,15 +1,23 @@
-The American Bully is a young companion breed from the United States. It grew out of the [American Pit Bull Terrier](/breeds/american-pit-bull-terrier/) in the 1990s, with influence from the [American Bulldog](/breeds/american-bulldog/), the [Bulldog](/breeds/bulldog-english/) and the Olde English Bulldogge. The United Kennel Club (UKC) recognised it in 2013. The American Kennel Club and the FCI do not.
+Created in the United States during the 1990s by crossing the [American Pit Bull Terrier](/compare/american-bully-vs-american-pit-bull-terrier/) with Bulldog and Olde English Bulldogge bloodlines—and recognised by the UKC in 2013 (not the AKC or FCI)—the **American Bully** was bred across Pocket, Standard, Classic and XL sizes to pair heavy muscle with a calmer companion temperament. Broader and heavier than an [American Staffordshire Terrier](/compare/american-bully-vs-american-staffordshire-terrier/) and less driven than an [American Bulldog](/compare/american-bully-vs-american-bulldog/), its reality depends heavily on responsible breeding.
 
-### What an American Bully's size means at home
+### Personality & everyday behaviour
 
-Bullies come in several sizes. A Standard male stands 17–20 in (43–51 cm) at the withers and a female 16–19 in (40.5–48 cm). The Pocket is shorter and the XL taller, over 20 and up to 23 in (51–58.5 cm) for males. The standard sets no weight. A Standard Bully is much heavier than its height suggests, often around 30–39 kg (65–85 lb) for males.
+Well-bred American Bullies are outgoing, clownish, people-focused companions that love lounging beside their owners after moderate walks and play. They are **less high-octane than working terriers**, yet still pack enormous leverage into a low centre of gravity. Check ongoing vet, food and insurance outlays with the [Dog Cost Calculator](/calculators/dog-cost/#breed=american-bully).
 
-### Temperament and exercise
+### Common challenges to watch for
 
-The breed standard describes a companion dog that is gentle, friendly and confident. It is strong, so early training, calm handling and good leash manners matter. Daily walks and play suit most. Heavily built dogs overheat quickly, so avoid hard exercise in warm weather.
+- **Strict breed laws & travel bans:** The XL Bully is legally restricted in the UK and Ireland, and Bully types face bans, muzzling or housing hurdles across numerous countries—verify every local statute first.
+- **Immense pulling strength:** Even a friendly 30–40 kg+ Standard or XL can bowl over an unprepared handler; calm, early lead training is non-negotiable.
+- **Heat intolerance & limited stamina:** Broad, heavy-boned and shorter-muzzled dogs overheat rapidly in warm weather and cannot safely run long distances.
+- **Variable breeding & dog selectivity:** Unregulated backyard breeding produces wide swings in temperament, including adult reactivity toward unfamiliar dogs.
 
-### Coat and health
+### Best fit vs. poor fit
 
-The short, smooth coat needs only a weekly brush. Ask breeders about hips, elbows, heart and breathing, and avoid dogs bred for extreme width or very short muzzles. In the UK the XL Bully type is restricted by law, and several other countries have their own rules, so check before you buy or travel.
+- **Thrives with:** Committed, legally informed owners who prioritise functional health over extreme bulk and provide steady, positive leadership.
+- **Tough match for:** Buyers chasing oversized "exotic" clout, endurance joggers, renters without written permission or anyone in restricted jurisdictions.
 
-*Sources: UKC American Bully breed standard; UK government guidance on banned dogs.*
+### Critical health & breeding watch-outs
+
+Avoid ultra-wide, bowed-leg or flat-faced "exotic" lines at all costs: they suffer severe **BOAS breathing obstruction**, **elbow/hip dysplasia**, **spinal defects** and **skin allergies**. Demand functional proportions plus **HD/ED**, **heart** and **DNA** health screening ([Genetic Health Guide](/genetics-health/)).
+
+*Sources: UKC American Bully breed standard; UK government XL Bully legislation guidance.*

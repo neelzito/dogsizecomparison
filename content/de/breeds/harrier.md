@@ -1,19 +1,23 @@
-Der Harrier ist ein englischer Meutehund, gezüchtet, um Hasen zu jagen, gefolgt von Jägern zu Fuß oder zu Pferd. Harrier-Meuten sind in England mindestens seit dem 13. Jahrhundert belegt. In Größe und Typ liegt er zwischen Beagle und English Foxhound und wird manchmal als „Beagle auf Steroiden“ beschrieben. Als Familienhund ist er selten, selbst in Großbritannien und den USA.
+Schon seit dem 13. Jahrhundert in englischen Hasenjagd-Meuten dokumentiert, ist der Harrier ein echter Ausdauer-Laufhund – oft schmunzelnd als „[Beagle](/de/vergleich/beagle-vs-harrier/) auf Steroiden“ bezeichnet, weil er das doppelte Gewicht und ein Vielfaches an Kondition mitbringt. Deutlich meuteorientierter und offener als ein eigenständiger Jagdspitz wie der [Norwegische Elchhund](/de/vergleich/harrier-vs-norwegischer-elchhund/), verbindet er sonnige Familienfreundlichkeit mit scheinbar endloser Laufenergie.
 
-### Was die Größe eines Harriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 48,5–53,5 cm Schulterhöhe, und Harrier wiegen etwa 20,5–27 kg. Einem Erwachsenen reicht ein Harrier etwa bis zum Knie. Er ist robust, muskulös und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/#breed=harrier) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Fröhlich, aufgeschlossen und ausgesprochen sanft mit Kindern wie Artgenossen, wurde der Harrier niemals auf Schärfe oder Wachtrieb gezüchtet – in großen Meuten war absolute Sozialverträglichkeit Pflicht. Nach ordentlicher Auslastung kuschelt er sich gern dicht an Familie oder Zweithund; draußen klebt seine Nase sofort am Boden, weshalb er bei langen Laufrunden, Bikejöring und [Mantrailing](/de/hundesport/#mantrailing) voll aufblüht.
 
-### Harrier, Beagle und Elchhund
+### Typische Herausforderungen
 
-Ein [Beagle](/compare/beagle-vs-harrier/) ist viel kleiner und etwa halb so schwer, sieht aber sehr ähnlich aus. Der [Norwegische Elchhund](/compare/harrier-vs-norwegian-elkhound/) ist etwa gleich groß, aber ein dichtfelliger Spitz.
+- **Enorme Laufhund-Ausdauer:** Gemütliche Viertelstunden-Runden kratzen nicht einmal an seiner Energie – ein unterforderter 20–27-kg-Harrier wird ruhelos und kreativ.
+- **Unsicherer Freilauf:** Auf meilenweites Spurverfolgen selektiert, schaltet er auf Durchzug; ausbruchsichere Zäune und Schleppleine sind Pflicht.
+- **Lauter Spurlaut & Alleinbleib-Frust:** Als Meutehund verkraftet er lange Tage allein schlecht und meldet Einsamkeit mit weittragendem Heulen oder Bellen.
+- **Extrem futterorientiert:** Räumt mit beeindruckender Zielstrebigkeit Arbeitsplatten und Mülleimer ab; Training klappt dafür wunderbar über Futterbelohnung.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Harrier sind fröhlich, freundlich und aufgeschlossen, prima mit anderen Hunden und Kindern. Sie brauchen sehr viel Bewegung und folgen ihrer Nase, daher ist der Rückruf oft unzuverlässig. Sie geben laut Laut und bleiben ungern allein.
+- **Passt hervorragend zu:** Sportlichen, naturverbundenen Familien – besonders Läufern, Wanderern oder Mehrhundehaushalten mit sicher eingezäuntem Garten –, die einen pflegeleichten, fröhlichen Laufhund suchen.
+- **Passt eher nicht zu:** Mietwohnungen, langen Arbeitstagen ohne Betreuung, gemütlichen Spaziergängern oder Menschen, die entspannten Waldfreilauf erwarten.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell braucht nur wöchentliches Bürsten. Harrier sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie und Epilepsie. Sie werden oft 12–15 Jahre alt.
+Dank seiner funktionalen Zuchtgeschichte gilt der Harrier als sehr robust und langlebig (12–15 Jahre). Achte dennoch auf **HD-Befunde**, **Augenuntersuchungen**, **Schilddrüse** und **Epilepsie-Freiheit** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Harrier Club of America.*
+*Quellen: FCI-Standard Nr. 295 (Harrier); AKC-Rassestandard; Harrier Club of America.*

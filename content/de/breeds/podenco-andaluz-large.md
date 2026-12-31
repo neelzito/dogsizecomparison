@@ -1,19 +1,23 @@
-Der große Podenco Andaluz (*Podenco Andaluz grande*) ist die größte der drei Größen des Andalusischen Podenco. In Südspanien wurde er traditionell auf größeres Wild wie Wildschwein und Hirsch sowie auf Kaninchen eingesetzt, oft in der Meute. Wie alle Podencos jagt er mit Nase, Augen und Ohren zugleich und hat die typischen großen Stehohren und den schlanken Körperbau der mediterranen Kaninchenjäger. Geschichte, Größen und Haararten der Rasse findest du beim [Podenco Andaluz (mittel)](/breeds/podenco-andaluz-medium/).
+Der **Podenco Andaluz (groß)** (*Podenco Andaluz grande*, RSCE-Standard Nr. 401, nicht FCI-anerkannt) ist der kräftigste der drei andalusischen Größen und jagte in Südspanien im Rudel Wildschwein, Rotwild und Kaninchen mit Auge, Nase und Gehör zugleich. In diesem 21–33 kg schweren Athleten stecken zwei Welten: **sanfter, leiser Sofahund im Haus – hochpassioniertes Jagdtalent draußen**.
 
-### Was die Größe eines großen Podencos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der RSCE-Standard (Nr. 401) verlangt 54–64 cm Schulterhöhe für Rüden und 53–61 cm für Hündinnen bei etwa 27 kg ± 6 kg. Einem Erwachsenen reicht ein großer Podenco etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und ein hervorragender Springer, Gartenzäune müssen also hoch sein, am besten 1,8 m oder mehr. Der [Hundebox-Rechner](/calculators/crate-size/#breed=podenco-andaluz-large) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Substanzvoller als ein [Podenco Ibicenco](/de/vergleich/podenco-andaluz-gross-vs-podenco-ibicenco/) oder [Podenco Valenciano](/de/vergleich/podenco-valenciano-vs-podenco-andaluz-gross/) und merklich kraftvoller als der [Podenco Andaluz (mittel)](/de/vergleich/podenco-andaluz-mittel-vs-podenco-andaluz-gross/), tritt er in Glatt-, Rau- oder Langhaar auf. Als Meutehund ist er mit Artgenossen meist exzellent sozialisiert, liebt [Mantrailing](/de/hundesport/#mantrailing) oder lange Touren auf Ausdauerniveau eines [Treeing Walker Coonhound](/de/vergleich/podenco-andaluz-gross-vs-treeing-walker-coonhound/) und ruht daheim tiefenentspannt.
 
-### Großer Podenco, Podenco Ibicenco und Podenco Valenciano
+### Typische Herausforderungen
 
-Der [Podenco Ibicenco](/compare/podenco-andaluz-large-vs-ibizan-hound/) ist größer und leichter. Der [Podenco Valenciano](/compare/podenco-valenciano-vs-podenco-andaluz-large/) ist etwa gleich groß und leichter. Ein [Treeing Walker Coonhound](/compare/podenco-andaluz-large-vs-treeing-walker-coonhound/) ist etwas größer und etwa gleich schwer.
+- **Dreifach-Jagdtrieb (Sicht, Spur, Gehör):** Bei Wild, Kaninchen oder Katzen ist der Rückruf kaum verlässlich – Schleppleine und eingezäunte Ausläufe sind Alltag.
+- **Sprung- und Ausbruchstalent:** Überwindet 1,80-m-Zäune spielend und öffnet oft Türklinken; ein lückenlos gesicherter Garten ist Pflicht.
+- **Tierschutz-Vorgeschichte & Sensibilität:** Viele große Podencos kommen aus spanischen Tierheimen und bringen anfangs Scheu mit – nur ruhige, positive Führung baut Vertrauen auf.
+- **Kraftvoller Zug bei Wildsichtung:** Ein 25–33-kg-Sprint an der Leine erfordert ein ausbruchsicheres Sicherheitsgeschirr statt eines lockeren Halsbands.
 
-### Leben mit einem großen Podenco
+### Passt gut vs. passt eher nicht
 
-Große Podencos sind zu Hause anhänglich und sanft und meist gut mit anderen Hunden. Ihr Jagdtrieb ist stark, daher ist der Rückruf oft unzuverlässig, und Katzen sind womöglich nicht sicher. Sie brauchen täglich Bewegung und ein sicheres Gelände zum Rennen. Viele große Podencos kommen über spanische Tierschutzorganisationen, die sie in ganz Europa vermitteln, auch nach Deutschland.
+- **Passt hervorragend zu:** Geduldigen, aktiven Haltern mit hoch eingezäuntem Garten, Sinn für eigenständige Jagdhunde und Herz für sensible spanische Tierschutzhunde.
+- **Passt eher nicht zu:** Haushalten mit Katzen oder Kleintieren, strengen Kommandohaltern oder Fans von unangeleinten Waldspaziergängen.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Fell kann glatt, drahtig oder lang sein und ist pflegeleicht. Podencos sind im Allgemeinen robust und werden oft 12–14 Jahre alt.
+Grundsätzlich robust bei 12–14 Jahren Lebenserwartung. Bei Hunden aus Spanien sind **Mittelmeerkrankheiten-Tests** (**Leishmaniose**, **Ehrlichiose**, **Anaplasmose**, **Herzwürmer**) unverzichtbar; informiere Tierärzte zudem über mögliche **windhundtypische Narkose-Empfindlichkeit** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: RSCE-Rassestandard Nr. 401 (Podenco Andaluz).*

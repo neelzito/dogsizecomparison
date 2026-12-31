@@ -1,25 +1,23 @@
-The Cockapoo is a cross between a Cocker Spaniel and a Poodle, usually a Miniature or Toy Poodle. It is one of the oldest "designer" crosses: Cockapoos were bred in the US from around the 1950s and 60s. They became hugely popular in the UK in the 2000s and are now one of the most common crossbreeds there. People love their friendly, cheerful nature and their curly or wavy coat, which often sheds little. As a crossbreed, the Cockapoo isn't recognised by the major kennel clubs and has no official breed standard.
+One of the original "designer" crosses—first bred in the 1950s and now among Britain's most popular family dogs—the Cockapoo blends the merry [English](/breeds/english-cocker-spaniel/) or [American Cocker Spaniel](/breeds/american-cocker-spaniel/) with a Miniature or Toy Poodle, producing an **upbeat, bouncy, clever companion** that usually packs more sporting zip than the gentler [Cavapoo](/compare/cockapoo-vs-cavapoo/).
 
-### How big does a Cockapoo get?
+### Personality & everyday behaviour
 
-Because there is no standard, a Cockapoo's size depends mainly on the size of its Poodle parent:
+Cockapoos are cheerful, affectionate, people-obsessed extroverts that **love children, welcome guests warmly and get along well with other dogs**. Because both parent breeds are active sporting water/flushing dogs, Cockapoos love long walks, fetch, agility and scent games—far livelier than buyers expecting a sleepy lapdog sometimes realise, especially UK crosses using working-line English Cockers.
 
-- **Toy Cockapoo** (Toy Poodle parent): usually under about 25 cm and under 5 kg
-- **Miniature Cockapoo** (Miniature Poodle parent): usually about 28–38 cm and 6–10 kg
-- **Maxi or Standard Cockapoo** (larger Poodle parent): bigger still, up to around 15 kg or more
+### Common challenges to watch for
 
-These are informal terms used by breeders, not official sizes. The figures on this page show the typical range for the common Miniature type: about 25–38 cm at the shoulder, around mid-shin on an adult, and 5–11 kg. Puppies from the same litter can end up quite different in size, so ask the breeder about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=cockapoo) as a rough guide.
+- **More sporting drive than expected:** Working-cocker Cockapoos can have serious bird/squirrel chasing instincts and need 60–90 minutes of daily exercise plus mental games to stay calm indoors.
+- **High separation-anxiety risk:** Strongly velcro-attached to their household—long 8+ hour solo workdays rapidly spark whining or barking unless solo confidence is built early.
+- **Coat unpredictability & salon bills:** Low-shedding waves or curls mat rapidly behind feathered ears and collars without **brushing 3× a week plus clipping every 6–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=cockapoo)), and no cross is truly allergen-free.
+- **Floppy-ear infections:** Check and dry feathered ears weekly after rain or swimming.
 
-### English or American Cocker?
+### Best fit vs. poor fit
 
-Both Cocker Spaniel breeds are used. UK Cockapoos are usually bred from the [English Cocker Spaniel](/breeds/english-cocker-spaniel/), which is a little taller and more athletic. American Cockapoos often come from the smaller [American Cocker Spaniel](/breeds/american-cocker-spaniel/). That's another reason Cockapoos vary.
+- **Thrives with:** Active families, first-time owners who love walking and training, and homes with regular company (only smaller Toy-Poodle-sired Cockapoos fit [airline cabin weight rules](/calculators/airline-cabin/#breed=cockapoo)).
+- **Tough match for:** Full-time commuters away all day, people skipping salon grooming budgets, or sedentary buyers accidentally choosing a working-line Cocker cross.
 
-### What a Cockapoo's size means at home
+### Health watch-outs
 
-A typical Cockapoo suits flats as well as houses and fits easily in a small car, usually in a 24″ (61 cm) crate. See the [crate size calculator](/calculators/crate-size/#breed=cockapoo). Smaller Cockapoos may fit an airline cabin carrier, but most are over the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Cockapoos are lively, sociable dogs that need daily walks and play, and they don't like being left alone for long.
+Crossbreeding does not erase parent conditions—insist on parent DNA clearances for **PRA-prcd**, **FN (Familial Nephropathy)** and **vWD1**, plus **patellar luxation**, **hips (HD)** and annual **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat care
-
-The Cockapoo coat can be tightly curled like a Poodle's, loosely wavy, or straighter like a spaniel's. "Low-shedding" isn't the same as "hypoallergenic": no dog is completely allergen-free. Curly and wavy coats mat easily, so they need brushing several times a week and a trim every 6–8 weeks. Check and clean the floppy ears regularly to prevent infections. Cockapoos often live 13–16 years or more.
-
-*Sources: The Cockapoo Club of Great Britain; AKC breed standards for the Poodle and the Cocker Spaniels.*
+*Sources: Cockapoo Club of Great Britain; AKC Cocker Spaniel & Poodle health benchmarks.*

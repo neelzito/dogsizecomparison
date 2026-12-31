@@ -1,19 +1,23 @@
-Der Tibet-Terrier ist eigentlich kein Terrier. Er ist ein uralter Hüte- und Begleithund aus den Klöstern und Dörfern Tibets, wo er als Glücksbringer, Wachhund und Hütehund gehalten wurde. Tibet-Terrier wurden nie verkauft, sondern verschenkt. In den 1920er-Jahren bekam die britische Ärztin Agnes Greig, die in Indien arbeitete, einen als Dank für die Behandlung einer Patientin und brachte die Rasse nach Großbritannien. Der Name „Terrier“ kam von seiner Größe und seinem zotteligen Aussehen.
+Gar kein echter Terrier – den Namen bekam er erst in den 1920er-Jahren in Großbritannien wegen seiner zotteligen, mittelkleinen Statur –, ist der Tibet-Terrier ein jahrhundertealter Klosterwächter, Glücksbringer und schneeschuhpfotiger Gebirgshütehund aus Tibet, der für seine verblüffend menschennahe Empathie liebevoll **„die kleinen Leute“** genannt wird.
 
-### Was die Größe eines Tibet-Terriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 38–40,5 cm Schulterhöhe, bei etwa 8–13,5 kg. Die Werte auf dieser Seite umfassen etwa 35,5–43 cm. Einem Erwachsenen reicht ein Tibet-Terrier bis knapp unter das Knie. Er ist quadratisch und robust, mit großen, flachen, runden Pfoten, die wie Schneeschuhe wirken. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=tibetan-terrier). Für die meisten Flugzeugkabinen ist er zu schwer.
+Tibet-Terrier sind warmherzige, lebhafte, kluge und treue Familienhunde, die Kinder lieben und sich eng an ihren Haushalt binden, während sie **Fremden zunächst höflich reserviert begegnen**. Unter dem langen Fell steckt ein überraschend wendiger Athlet, der auf seinen großen, flachen „Schneeschuh“-Pfoten federnd springt und Spaß an [Agility](/de/hundesport/#agility), Rally Obedience und langen Spaziergängen hat. Ähnlich groß wie ein [Shiba Inu](/de/vergleich/shiba-inu-vs-tibet-terrier/) oder [Kleinpudel](/de/vergleich/kleinpudel-vs-tibet-terrier/), kombiniert der „TT“ Hütehund-Feingefühl mit charmantem Schalk.
 
-### Tibet-Terrier, Lhasa Apso und Shiba
+### Typische Herausforderungen
 
-Der Lhasa Apso, eine weitere tibetische Rasse, ist kleiner, niedriger und länger. Der Tibet-Terrier ist größer und quadratischer, mit längeren Beinen. Er ist etwa [so groß wie ein Shiba Inu](/compare/shiba-inu-vs-tibetan-terrier/), in Fell und Charakter aber ein ganz anderer Hund.
+- **Hoher Fellpflege-Aufwand (oder regelmäßige Schur):** Das lange, feine, kaum haarende Doppelfell verfilzt besonders im Junghundalter rasend schnell ohne **gründliches Bürsten 3× pro Woche** – viele aktive Familien entscheiden sich alle 6–8 Wochen für einen sportlichen Kurzhaarschnitt ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=tibetan-terrier)).
+- **Feinfühlige Anhänglichkeit:** Stark familienbezogen und unglücklich bei ganztägigem Alleinsein.
+- **Eigenständiger Denker & wachsamer Melder:** Sensibel gegenüber harter Kritik, hinterfragt langweilige Wiederholungen charmant und kündigt Besuch an der Tür verlässlich an.
+- **Kletterfreude:** Liebt erhöhte Aussichtsplätze auf Sofalehnen, Tischen oder Gartenmauern.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Tibet-Terrier sind anhänglich, lebhaft und treu, ihrer Familie ergeben und Fremden gegenüber oft zurückhaltend. Sie sind klug und sensibel, daher funktioniert sanfte, konsequente Erziehung am besten. Sie brauchen tägliche Spaziergänge und Spiel, und viele haben Freude am Agility. Sie sind anpassungsfähig und kommen in Wohnungen wie Häusern zurecht, bleiben aber ungern lange allein.
+- **Passt hervorragend zu:** Familien, aktiven Wohnungen oder Häusern, pflegebereiten Ersthaltern und Menschen, die einen langlebigen, fröhlichen, nicht terrier-scharfen Begleiter suchen.
+- **Passt eher nicht zu:** Vollzeitpendlern mit 8+ Stunden Abwesenheit, Menschen ohne Bürst- oder Salonbudget oder groben Erziehungsstilen.
 
-### Fell und Gesundheit
+### Wichtige DNA-Vorsorge
 
-Das lange Doppelfell ist fein und üppig. Es haart wenig, verfilzt aber leicht und braucht daher mehrmals pro Woche gründliches Bürsten bis auf die Haut oder eine kürzere Schur. Bekannte Gesundheitsprobleme sind Augenkrankheiten (primäre Linsenluxation, progressive Retinaatrophie), Hüftdysplasie und die neuronale Ceroid-Lipofuszinose (eine Nervenerkrankung); für mehrere davon gibt es DNA-Tests. Tibet-Terrier werden alt, oft 15–16 Jahre.
+Tibet-Terrier erreichen oft stolze **15–16 Jahre**, und seriöse Züchter schließen mehrere schwere Erbkrankheiten per DNA-Test aus: **PLL (Primäre Linsenluxation)**, **NCL (Neuronale Ceroid-Lipofuszinose)**, **PRA-rcd4 / PRA3** sowie **Hüften (HD)** und jährliche **Augenuntersuchungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 209 (Tibet-Terrier); Tibetan Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 209; AKC & The Kennel Club Rassestandards; Tibetan Terrier Club of America.*

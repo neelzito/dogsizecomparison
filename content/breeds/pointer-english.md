@@ -1,19 +1,23 @@
-The Pointer, often called the English Pointer, was developed in Britain in the 17th and 18th centuries from Spanish pointing dogs, crossed with foxhounds, greyhounds and setters to add speed and stamina. Its job is to find game birds and then freeze in a classic "point": nose forward, body rigid, often with one front paw raised, showing the hunter where the birds are. The Pointer is one of the founding breeds of many modern gundogs and is still prized by field-trial and hunting enthusiasts.
+Forged in 17th- and 18th-century Britain from Spanish pointing dogs infused with Foxhound, Greyhound and Setter blood, the English Pointer is the Formula One athlete of upland bird hunting. Built to cover huge tracts of ground at blistering [speed](/speed/) and freeze motionless on scent, it is far more of a pure running specialist than an all-round retriever like the [Large Munsterlander](/compare/large-munsterlander-vs-pointer-english/).
 
-### What a Pointer's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 25–28 in (63.5–71 cm) at the shoulder and 55–75 lb (25–34 kg) for males, and 23–26 in (58.5–66 cm) and 45–65 lb (20.5–29.5 kg) for females. A Pointer reaches roughly an adult's mid-thigh. It's tall, lean and athletic, with long legs. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=pointer-english) suggests a 54″ (137 cm) crate for an average male.
+Indoors, a properly spent Pointer melts into a sweet, gentle, goofy sofa magnet that rarely shows aggression toward people or other dogs. Outdoors, the engine ignites: nose high, stride effortless, scanning fields hundreds of metres ahead. Sensitive and eager to please, it excels at field work, canicross, bikejöring and scent games like [Mantrailing](/sports/#mantrailing) when given a clear outlet.
 
-### Pointer vs German Shorthaired Pointer
+### Common challenges to watch for
 
-The Pointer is a little taller and similar in weight to the German Shorthaired Pointer. It's a more specialised bird dog, built for speed and range, while the GSP is an all-round hunter that also retrieves and tracks. Pointers are usually white with liver, black, orange or lemon markings. The [Large Munsterlander](/compare/large-munsterlander-vs-pointer-english/) is another versatile gundog with a long coat.
+- **Relentless aerobic engine:** Needs 90–120+ minutes of real running and sniffing every day—casual pavement strolls leave a 25–34 kg athlete wired and destructive.
+- **Wide-ranging bird drive:** Bred to quarter huge fields independently; recall around birds, squirrels or open meadows demands early, rock-solid training and often long-line management.
+- **Cold sensitivity:** The ultra-short, single-layer coat offers almost no insulation in wet or freezing weather—a well-fitted winter jacket is essential, not cosmetic.
+- **Sensitive temperament:** Harsh corrections shut Pointers down; they respond best to upbeat, consistent reward-based handling.
 
-### Exercise: a lot of it
+### Best fit vs. poor fit
 
-Pointers are bred to run and hunt for hours. They need at least one to two hours of hard exercise every day, ideally including free running in a large, safe area. Without it, they can become restless and destructive. Their urge to range and hunt birds is strong, so recall needs a lot of training. At home, a well-exercised Pointer is calm, gentle and affectionate.
+- **Thrives with:** Trail runners, hunters, active rural families and endurance-sport enthusiasts who want a gentle, dog-friendly companion with serious outdoor stamina.
+- **Tough match for:** Sedentary owners, small flats without daily off-lead running areas, or anyone wanting a slow-paced neighbourhood stroller.
 
-### Coat and health
+### Health watch-outs
 
-The short, smooth coat needs very little grooming, but it offers little protection from cold, so a coat helps in winter. Pointers are generally healthy. Known problems include hip dysplasia, eye conditions, deafness and skin allergies. They often live 12–15 years.
+Generally sturdy with a **12–15 year** lifespan. Prioritise parent screening for **hip dysplasia (HD)**, **eye exams**, **congenital deafness** (especially in heavily white-patterned lines—see [Coat Genetics](/coat-genetics/)) and **skin allergies**, and know bloat (**GDV**) signs ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 1 (English Pointer); American Pointer Club.*
+*Sources: FCI standard 1 (English Pointer); AKC breed standard; American Pointer Club.*

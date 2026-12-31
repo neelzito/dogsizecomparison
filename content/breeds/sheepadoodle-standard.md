@@ -1,25 +1,23 @@
-The Sheepadoodle is a cross between an Old English Sheepdog and a Poodle. Crosses like this have existed for decades, but the Sheepadoodle became popular in the 2010s, especially in North America, as part of the wider "doodle" trend. People are drawn to its fluffy black-and-white look, friendly temperament and often low-shedding coat. As a crossbreed, it has no official standard, so size and coat vary.
+Pairing the goofy, strong-willed Old English Sheepdog with the athletic, razor-smart Standard Poodle, the Standard Sheepadoodle (27–36 kg) is a **bouncy, people-loving family clown** that feels livelier and quirkier than a heavier [Bernedoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) while rivaling the playful social energy of a [Goldendoodle](/compare/goldendoodle-standard-vs-sheepadoodle-standard/).
 
-### How big does a Sheepadoodle get?
+### Personality & everyday behaviour
 
-Size depends mainly on the Poodle parent:
+Affectionate, bright and intensely sociable, a well-bred Sheepadoodle thrives right in the middle of family life. It picks up cues rapidly, excels at hiking, swimming and fetch, and usually brings a joyful, goofy sense of humour to everything—though its puppy-like exuberance lasts well past two years.
 
-- **Standard Sheepadoodle** (Standard Poodle parent): about 53–69 cm at the shoulder and 27–36 kg (60–80 lb) for males
-- **Mini Sheepadoodle:** about 38–50 cm
-- **Toy or Micro Sheepadoodle:** smaller still
+### Common challenges to watch for
 
-These are informal terms used by breeders. This page shows the Standard Sheepadoodle, which reaches roughly mid-thigh on an adult. It's a little smaller and lighter than a [Bernedoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) on average, and a little taller and heavier than a [Goldendoodle](/compare/goldendoodle-standard-vs-sheepadoodle-standard/). Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=sheepadoodle-standard) as a rough guide.
+- **Relentless grooming & fading coat:** Low-shedding waves hide dense undercoat that felts to the skin without thorough line-brushing 3–4 times weekly plus professional grooming every 6–8 weeks—and black-and-white puppies often [grey out with age](/coat-genetics/). No doodle is truly hypoallergenic.
+- **Herding nipping & boisterous adolescence:** Old English Sheepdog genetics often surface as heel-nudging running children or mouthy play until redirected calmly and early.
+- **Unpredictable crossbreed genetics & upkeep:** With no official standard, size, coat and drive vary widely, and giant-scale food plus professional grooming push recurring costs up—check the [dog cost calculator](/calculators/dog-cost/#breed=sheepadoodle-standard).
+- **Strong dislike of isolation:** Bred from two intensely people-focused breeds, long lonely days quickly trigger barking, pacing and chewed furniture.
 
-### What a Sheepadoodle's size means at home
+### Best fit vs. poor fit
 
-A Standard Sheepadoodle is a big, fluffy dog that needs a large boot and space indoors. The [crate size calculator](/calculators/crate-size/#breed=sheepadoodle-standard) suggests a 48″ (122 cm) crate for an average adult. It needs daily exercise and is too heavy for an airline cabin.
+- **Thrives with:** Active, home-present families with space, time for 60–90 minutes of daily exercise and the budget and discipline for serious coat care.
+- **Tough match for:** Buyers wanting effortless low-maintenance grooming, guaranteed allergy safety, or a calm dog left alone all workday.
 
-### Coat care
+### Health watch-outs
 
-Sheepadoodle coats are usually wavy or curly and shed little, but they mat easily, especially behind the ears, under the legs and on the chest. Plan on brushing down to the skin several times a week and a professional groom every 6–8 weeks. Puppies that are born black and white often fade to grey and white as adults. No dog is truly hypoallergenic.
-
-### Temperament and health
-
-Sheepadoodles are usually friendly, playful and clever, and good with children, though the herding instinct of the Old English Sheepdog may show up as gentle nudging. They need daily walks and play, and they don't like being left alone for long. They can inherit problems from both parents, including hip dysplasia, eye diseases and the MDR1 drug sensitivity found in herding breeds, so choose a breeder who health-tests both parents. Sheepadoodles often live 12–15 years.
+Living 12–15 years, Sheepadoodles require health-tested parents for **hip dysplasia (HD)**, **MDR1 drug sensitivity** (from the herding side), **eye diseases (PRA/cataracts)**, **Addison's disease** and **bloat (GDV)** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: AKC breed standards for the Old English Sheepdog and the Poodle.*

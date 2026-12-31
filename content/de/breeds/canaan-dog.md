@@ -1,19 +1,23 @@
-Der Kanaan-Hund ist der Nationalhund Israels. Seine Vorfahren waren halbwilde Pariahunde, die seit Jahrtausenden in den Wüsten des Nahen Ostens lebten. In den 1930er-Jahren fing und züchtete Dr. Rudolphina Menzel, eine Hundeexpertin, die mit der Verteidigungsorganisation Haganah zusammenarbeitete, einige dieser Hunde, um einen robusten, intelligenten Arbeitshund zu schaffen. Kanaan-Hunde dienten als Wach-, Melde- und Minensuchhunde. Bis heute halten Beduinen ähnliche Hunde, um ihre Lager und Herden zu bewachen.
+Der Nationalhund Israels stammt direkt von halbwilden Pariahunden des Nahen Ostens ab, die über Jahrtausende in der Wüste überlebten, bevor Dr. Rudolphina Menzel sie in den 1930er-Jahren als Wach-, Melde- und Minensuchhunde zähmte. Zwar ähnelt er in der Größe dem [Bearded Collie](/de/vergleich/bearded-collie-vs-kanaan-hund/), im Wesen trennen sie jedoch Welten: Der Kanaan-Hund ist ein scharfsinniger, urtümlicher Wachhund mit wachem Überlebensinstinkt.
 
-### Was die Größe eines Kanaan-Hunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 51–61 cm Schulterhöhe und 20,5–25 kg für Rüden sowie 48,5–58,5 cm und 16–20,5 kg für Hündinnen. Einem Erwachsenen reicht ein Kanaan-Hund etwa bis zum Knie. Er ist schlank, quadratisch und wendig. Der [Hundebox-Rechner](/calculators/crate-size/#breed=canaan-dog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Seiner eigenen Familie gegenüber zeigt sich der Kanaan-Hund loyal, feinfühlig und eng verbunden, hält zur Außenwelt aber eine gesunde Distanz. Durch sein Urhund-Erbe wirkt er blitzschnell, aufmerksam und selbstständig – er prüft jede Veränderung seiner Umgebung genau. Auf Vertrauensbasis macht er gern bei [Agility](/de/hundesport/#agility) oder [Mantrailing](/de/hundesport/#mantrailing) mit, arbeitet aber aus Partnerschaft statt blindem Kadavergehorsam.
 
-### Kanaan-Hund und Bearded Collie
+### Typische Herausforderungen
 
-Der [Bearded Collie](/compare/bearded-collie-vs-canaan-dog/) ist etwa gleich groß, hat aber langes, zotteliges Fell. Der Kanaan-Hund hat ein kurzes bis mittellanges Doppelfell, Stehohren und eine buschige Rute, die er aufmerksam über dem Rücken einrollt.
+- **Sehr schneller Wachlaut:** Als traditioneller Lagerwächter der Beduinen meldet er jedes fremde Geräusch, Besucher oder Wild lautstark und zuverlässig.
+- **Angeborene Fremden-Skepsis:** Distanz ist Rassemerkmal – umfassende, ruhige Welpen-Sozialisierung ist nötig, damit gesunde Vorsicht nicht in Angstaggression umschlägt.
+- **Eigenständiger Charakterkopf:** Monotones Drill-Training langweilt ihn rasch; zudem buddelt er leidenschaftlich und hinterfragt sinnlose Kommandos.
+- **Artgenossen-Selektivität & Fellwechsel:** Kann bei fremden, gleichgeschlechtlichen Hunden territorial reagieren und haart zweimal jährlich extrem stark ab.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Kanaan-Hunde sind wachsam, treu und ihrer Familie ergeben, Fremden gegenüber aber von Natur aus misstrauisch und schnell dabei, alles Ungewöhnliche zu melden. Sie sind intelligent und eigenständig, ein Erbe ihres Überlebens auf sich allein gestellt, und brauchen daher geduldige, konsequente Erziehung und frühe Sozialisierung. Sie brauchen täglich Bewegung und geistige Beschäftigung, und manche graben.
+- **Passt hervorragend zu:** Ruhigen, erfahrenen Haltern mit sicher eingezäuntem Grundstück, die das eigenständige, wache Wesen von Urhunden gezielt schätzen.
+- **Passt eher nicht zu:** Ersthaltern, hektischen Innenstadt-Wohnungen, offenen Hundewiesen oder Menschen, die einen allseits aufgeschlossenen Begleithund suchen.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Doppelfell haart ein- bis zweimal im Jahr stark, braucht sonst aber wenig Pflege. Kanaan-Hunde sind im Allgemeinen robust und gesund. Bekannte Probleme sind Hüftdysplasie, Schilddrüsenunterfunktion und Epilepsie. Sie werden oft 12–15 Jahre alt.
+Dank natürlicher Selektion eine außergewöhnlich gesunde, langlebige Rasse (12–15 Jahre). Prüfe dennoch **Hüften (HD)**, **Augen (PRA)**, **Schilddrüse** und familiäre **Epilepsie-Freiheit** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 273 (Kanaan-Hund); Canaan Dog Club of America.*
+*Quellen: FCI-Standard Nr. 273 (Kanaan-Hund); AKC; Canaan Dog Club of America.*

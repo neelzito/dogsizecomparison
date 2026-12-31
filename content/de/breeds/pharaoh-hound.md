@@ -1,19 +1,23 @@
-Der Pharaonenhund ist der Nationalhund Maltas, wo er *Kelb tal-Fenek* heißt, „Kaninchenhund“. Maltesische Jäger setzen ihn seit Jahrhunderten ein, oft nachts, um Kaninchen mit seinen scharfen Augen, seinem feinen Gehör und seiner Nase aufzuspüren. Trotz seines Namens und seiner Ähnlichkeit mit Hunden in altägyptischer Kunst zeigen genetische Studien keine direkte Verbindung zu ägyptischen Hunden. Berühmt ist die Rasse für ihr „Erröten“: Ist der Hund aufgeregt oder glücklich, färben sich Nase und Ohren rosig.
+Als Nationalhund Maltas – dort *Kelb tal-Fenek* („Kaninchenhund“) genannt und berühmt dafür, bei Freude an Nase und Ohren zartrosa zu „erröten“ – jagte der Pharaonenhund jahrhundertelang nachts mit Auge, Ohr und Nase zugleich. Genetisch zählt er trotz antiker Silhouette zu den mediterranen Jagdhunden, nicht ins alte Ägypten: Dich erwartet ein **sensibler, verspielter Hochleistungs-Sprinter**.
 
-### Was die Größe eines Pharaonenhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 58,5–63,5 cm Schulterhöhe für Rüden und 53,5–61 cm für Hündinnen. Pharaonenhunde wiegen etwa 20,5–25 kg. Einem Erwachsenen reicht ein Pharaonenhund etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und elegant, für seine Größe leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Stehohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=pharaoh-hound) für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+In seiner Familie anhänglich, ausdrucksstark und herrlich albern – oft mit typischem „Grinsen“ zur Begrüßung –, bleibt der Pharaonenhund Fremden gegenüber meist höflich distanziert. Dem [Podenco Canario](/de/vergleich/podenco-canario-vs-pharaonenhund/) im Typ sehr ähnlich, aber deutlich windhundartiger als ein [Plott Hound](/de/vergleich/pharaonenhund-vs-plott-hound/), liebt er freie Sprints und Coursing und rollt sich danach am liebsten unter Decken ein.
 
-### Pharaonenhund, Podenco Ibicenco und Podenco Canario
+### Typische Herausforderungen
 
-Der [Podenco Canario](/compare/podenco-canario-vs-pharaoh-hound/) ist in Größe und Form sehr ähnlich. Der Podenco Ibicenco ist etwas größer, mit rotem, weißem oder rot-weißem Fell. Der Pharaonenhund ist immer lohfarben bis kastanienrot, manchmal mit weißer Rutenspitze.
+- **Ungebrochener Jagdtrieb:** Bewegung, Geräusch und Spur lösen blitzschnelle Hetzjagden aus – Freilauf ohne Zaun ist riskant, Kleintiere und fremde Katzen sind nicht sicher.
+- **Enorme Sprungkraft:** Überwindet Standardzäune mühelos aus dem Stand; ein sicherer Garten braucht mindestens 1,80 m Höhe.
+- **Mitteilsamer als klassische Windhunde:** Meldet zuverlässig und kommentiert Aufregung mit Bellen oder Heulen – deutlich stimmfreudiger als viele erwarten.
+- **Kälteempfindlich & feinfühlig:** Braucht im Winter einen Mantel, weiche Liegeplätze und faire, sanfte Erziehung – grobe Strenge zerstört sein Vertrauen sofort.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Pharaonenhunde sind mit ihrer Familie freundlich, verspielt und anhänglich und Fremden gegenüber oft zurückhaltend. Sie brauchen täglich Bewegung, auch die Gelegenheit, auf einem großen, sicher eingezäunten Gelände mit vollem Tempo zu rennen. Ihr Jagdtrieb ist stark, daher ist der Rückruf oft unzuverlässig, und Kleintiere sind womöglich nicht sicher. Sie springen hoch und sollten einen hohen Zaun haben. Sie sind intelligent, aber eigenständig, deshalb funktioniert sanfte, positive Erziehung am besten. Manche sind lautfreudig.
+- **Passt hervorragend zu:** Aktiven, einfühlsamen Haltern mit hoch eingezäuntem Auslauf oder Coursing-Zugang, die windhundtypische Eigenständigkeit und enge Nähe im Haus lieben.
+- **Passt eher nicht zu:** Offenen Grundstücken, Haushalten mit Kleintieren, strengen Kommandohaltern oder Fans von zuverlässigem Freilauf.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, glänzende Fell braucht kaum Pflege. Pharaonenhunde frieren leicht und brauchen im Winter einen Mantel und ein weiches Bett. Wie andere Windhunde können sie empfindlich auf manche Narkosemittel und Medikamente reagieren. Die Rasse ist im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie, Patellaprobleme und Allergien. Pharaonenhunde werden oft 12–14 Jahre alt.
+Insgesamt robust (12–14 Jahre). Prüfe bei Eltern **Hüften (HD)**, **Patellaluxation** und **Allergien** und weise Tierärzte vor Eingriffen stets auf die **windhundtypische Empfindlichkeit gegenüber bestimmten Narkosemitteln** hin ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 248 (Pharaonenhund); Pharaoh Hound Club of America.*
+*Quellen: FCI-Standard Nr. 248; AKC Rassestandard; Pharaoh Hound Club of America.*

@@ -1,19 +1,23 @@
-Der Black and Tan Coonhound ist ein amerikanischer Laufhund, der in den Appalachen und den Blue Ridge Mountains entstand, um nachts Waschbären zu jagen. Er folgt der Fährte mit der Nase und stellt den Waschbären dann auf einem Baum, an dessen Fuß er laut bellt, bis der Jäger kommt. Zu seinen Vorfahren zählen der Bloodhound und die schwarz-lohfarbenen Foxhounds des kolonialen Amerika. 1945 wurde er als erste Coonhound-Rasse vom AKC anerkannt.
+In den amerikanischen Appalachen und Blue Ridge Mountains aus kolonialen Foxhounds und Bloodhounds gezüchtet, um nachts Waschbären durch dichte Wälder zu verfolgen und lautstark am Baum zu stellen, ist der Black and Tan Coonhound ein urtypischer amerikanischer Schweiß- und Laufhund. Schlanker und weniger faltig als ein [Bloodhound](/de/vergleich/black-and-tan-coonhound-vs-bloodhound/) – und deutlich meutefreundlicher als ein schutztriebiger [Rhodesian Ridgeback](/de/vergleich/black-and-tan-coonhound-vs-rhodesian-ridgeback/) –, verbindet er sanfte Sofaliebe mit unermüdlicher Nasenausdauer.
 
-### Was die Größe eines Coonhounds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 63,5–68,5 cm Schulterhöhe für Rüden und 58,5–63,5 cm für Hündinnen. Das Gewicht schwankt stark, von etwa 29,5 bis 50 kg. Einem Erwachsenen reicht ein Black and Tan etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und langohrig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=black-and-tan-coonhound).
+Gutmütig, entspannt und ausgesprochen gesellig empfängt der Black and Tan Coonhound Besuch meist freundlich, bleibt bei rücksichtsvollen Kindern geduldig und blüht im Mehrhundehaushalt richtig auf. Nach ausgiebigen Märschen und gezielter Nasenarbeit wie [Mantrailing](/de/hundesport/#mantrailing) verwandelt er sich drinnen in einen herrlich ruhigen, verschmusten Genießer.
 
-### Black and Tan, Bloodhound und Rhodesian Ridgeback
+### Typische Herausforderungen
 
-Der [Bloodhound](/compare/black-and-tan-coonhound-vs-bloodhound/) ist etwa gleich groß, aber schwerer, mit viel loserer Haut und tieferen Falten. Der [Rhodesian Ridgeback](/compare/black-and-tan-coonhound-vs-rhodesian-ridgeback/) ist etwa gleich groß und schwer, in Fell und Wesen aber ein ganz anderer Hund.
+- **Weit tragendes Geläut:** Darauf selektiert, meilenweit durch Bergwälder gehört zu werden – Langeweile, Wild oder fremde Hunde lösen ein gewaltiges Heulen und Bellen aus.
+- **Nase schaltet Ohren ab:** Sobald eine frische Spur in die Nase steigt, ist jeder Rückruf vergessen – Freilauf klappt fast nur auf sicher eingezäuntem Gelände.
+- **Typischer Laufhund-Eigenkopf:** Verfressen und charmant, aber nicht auf Kadavergehorsam programmiert; Druck blockiert ihn sofort.
+- **Küchendieb & Ohrenpflege:** Groß, einfallsreich bei Essbarem und ausgestattet mit langen Schlappohren, die wöchentliche Reinigung gegen Entzündungen brauchen.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Black and Tans sind zu Hause gelassen, freundlich und sanft und meist gut mit Kindern und anderen Hunden. Draußen übernimmt die Nase. Sie brauchen täglich lange Spaziergänge, und vielen kann man in der Nähe von Fährten ohne Leine nicht trauen. Ihr Jagdlaut ist laut und tief, was Nachbarn bemerken werden.
+- **Passt hervorragend zu:** Naturverbundenen Haushalten auf dem Land oder am Stadtrand (gern mit Zweithund) und sicherem Garten, die lange Touren, Nasensport und einen friedlichen großen Laufhund lieben.
+- **Passt eher nicht zu:** Hellhörigen Stadtwohnungen, Freilauf-Wanderern, Obedience-Perfektionisten oder empfindlichen Nasen gegenüber Hundegeruch und Sabber.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, dichte Fell braucht wöchentliches Bürsten. Die langen, tief hängenden Ohren müssen regelmäßig gereinigt werden, um Entzündungen vorzubeugen. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Ohrenentzündungen und Augenprobleme. Black and Tans werden oft 10–12 Jahre alt.
+Als kräftiger, tiefbrüstiger Jagdhund (10–12 Jahre) besteht ein Risiko für **Magendrehung (GDV)**. Prüfe Eltern-Befunde für **Hüft- und Ellenbogendysplasie (HD/ED)**, **Augen (Katarakt/PRA)**, **Schilddrüse** und chronische **Ohrenentzündungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des United Kennel Club; American Black and Tan Coonhound Club.*
+*Quellen: FCI-Standard Nr. 300 (Black and Tan Coonhound); AKC- & UKC-Rassestandards; American Black and Tan Coonhound Club.*

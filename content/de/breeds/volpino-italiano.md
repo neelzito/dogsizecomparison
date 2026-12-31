@@ -1,19 +1,23 @@
-Der Volpino Italiano ist ein kleiner italienischer Spitz, der jahrhundertelang als Wachhund in Palästen und auf Bauernhöfen gehalten wurde, besonders in der Toskana. Sein Name bedeutet „kleiner Fuchs“. In den 1960er-Jahren war er so selten, dass Züchter fürchteten, er sei ausgestorben, doch der italienische Zuchtverband belebte ihn in den 1980er-Jahren neu. Er ist lebhaft, wachsam und sehr bellfreudig, meist weiß mit flauschigem, abstehendem Fell.
+Jahrhundertelang wachte der Volpino Italiano („kleiner italienischer Fuchs“) ebenso auf toskanischen Bauernkarren wie an den Toren italienischer Paläste – handlich genug für den Kutschbock, lautstark genug, um beim kleinsten fremden Schritt den ganzen Hof zu wecken. In den 1960er-Jahren fast ausgestorben und in Italien gerettet, bringt er deutlich mehr Spitz-Temperament mit als der ruhigere [Tibet-Spaniel](/de/vergleich/tibet-spaniel-vs-volpino-italiano/) und steht der quirligen Wachsamkeit eines [Schipperke](/de/vergleich/schipperke-vs-volpino-italiano/) in nichts nach.
 
-### Was die Größe eines Volpinos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 27–30 cm Schulterhöhe für Rüden und 25–28 cm für Hündinnen. Volpini wiegen etwa 4,5–7,5 kg. Einem Erwachsenen reicht ein Volpino etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=volpino-italiano). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=volpino-italiano).
+Fröhlich, verschmust und voller Ausdruckskraft bindet sich der Volpino Italiano eng an seine Menschen und möchte mitten im Geschehen sein. Clever und wendig begeistert er sich für Tricks, [Agility](/de/hundesport/#agility) und flotte Spaziergänge. Bei 4,5–7,5 kg Gewicht reisen leichtere Hunde problemlos in der Kabine ([Flugzeugkabinen-Rechner](/de/rechner/flugzeugkabine/#breed=volpino-italiano)).
 
-### Volpino, Schipperke und Tibet-Spaniel
+### Typische Herausforderungen
 
-Der [Schipperke](/compare/schipperke-vs-volpino-italiano/) ist etwas größer, etwa gleich schwer und immer schwarz. Der [Tibet-Spaniel](/compare/tibetan-spaniel-vs-volpino-italiano/) ist etwas kleiner und leichter. Der Volpino ist eng mit dem Deutschen Spitz verwandt.
+- **Wachsame Mitteilungsfreude:** Züchterisch eine lebendige Alarmanlage – Türklingel, Treppenhaus und Jogger werden hell und ausdauernd kommentiert, wenn kein ruhiges Abbruchsignal sitzt.
+- **Mut eines Großhundes:** Trotz 5 kg Körpergewicht selbstbewusst und territorial; neigt ohne gute Sozialisierung dazu, deutlich größere Hunde anzupöbeln.
+- **Wenig Freude am Alleinsein:** Sucht engen Familienanschluss und reagiert auf lange, einsame Arbeitstage rasch mit Unruhe und Kläffen.
+- **Saisonaler Fellwechsel:** Das abstehende, meist schneeweiße (selten rote) Doppelfell haart im Fellwechsel kräftig und braucht 2–3 Mal pro Woche eine gründliche Bürste.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Volpini sind fröhlich, anhänglich und wachsam, hervorragende Wachhunde, die alles Ungewöhnliche melden. Sie brauchen tägliche Spaziergänge und Spiel.
+- **Passt hervorragend zu:** Engagierten Haltern, aktiven Senioren oder Familien mit rücksichtsvollen Kindern, die das lebhafte Spitz-Wesen und gemeinsame Beschäftigung schätzen.
+- **Passt eher nicht zu:** Hellhörigen Mietwohnungen mit strengen Nachbarn, Vollzeit-Berufstätigen ohne Betreuung oder Fans extrem ruhiger Schoßhunde.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Doppelfell haart saisonal und sollte zweimal pro Woche gebürstet werden. In der Rasse kommt die primäre Linsenluxation vor, und es gibt einen DNA-Test dafür. Volpini werden oft 12–15 Jahre alt.
+Eine vitale, langlebige Rasse (12–15 Jahre); wegen des historisch kleinen Genpools sind Zuchttests Pflicht: **PLL (Primäre Linsenluxation)** per DNA, **Patellaluxation** und regelmäßige **Augenuntersuchungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 195 (Volpino Italiano); ENCI (italienischer Zuchtverband).*
+*Quellen: FCI-Standard Nr. 195 (Volpino Italiano); ENCI (Italienischer Zuchtverband).*

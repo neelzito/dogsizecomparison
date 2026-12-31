@@ -1,19 +1,23 @@
-Der Irish Water Spaniel ist der größte und einer der ältesten Spaniels. Entwickelt wurde er im 19. Jahrhundert in Irland, vor allem von Justin McCarthy aus Dublin, dessen Rüde Boatswain als Stammvater der Rasse gilt. Er wurde gezüchtet, um Enten und Gänse aus kalten irischen Flüssen und Sümpfen zu apportieren. Mit seinen engen, leberbraunen Locken, einem Lockenschopf auf dem Kopf und einer glatten „Rattenrute“ ist er einer der ungewöhnlichsten Jagdhunde.
+Im 19. Jahrhundert in Irland von Justin McCarthy gezüchtet, um Enten und Gänse aus eiskalten Flüssen und Mooren zu apportieren, ist der Irish Water Spaniel der größte aller Spaniels – und zugleich der charmante Clown unter den Jagdhunden. Hinter seinen engen leberbraunen Locken, dem Schopf und der glatten „Rattenrute“ steckt ein echter Leistungssportler auf Augenhöhe mit [Magyar Vizsla](/de/vergleich/irish-water-spaniel-vs-magyar-vizsla/) und [Deutsch Kurzhaar](/de/vergleich/deutsch-kurzhaar-vs-irish-water-spaniel/).
 
-### Was die Größe eines Irish Water Spaniels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 56–61 cm Schulterhöhe und 25–31 kg für Rüden sowie 53,5–58,5 cm und 20,5–26,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und gut bemuskelt. Der [Hundebox-Rechner](/calculators/crate-size/#breed=irish-water-spaniel) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+In seiner Familie ist der Irish Water Spaniel überschwänglich, verspielt und enorm anhänglich. Fremden gegenüber bleibt er meist freundlich, aber **natürlich reserviert** – deutlich zurückhaltender als ein klassischer Labrador. Für Wasser und Apportierarbeit geboren, blüht er beim Schwimmen, Dummytraining und im [Obedience](/de/hundesport/#obedience) richtig auf.
 
-### Irish Water Spaniel, Magyar Vizsla und Kurzhaar
+### Typische Herausforderungen
 
-Der [Magyar Vizsla](/compare/irish-water-spaniel-vs-vizsla/) ist etwa gleich groß und etwas leichter. Der [Deutsch Kurzhaar](/compare/german-shorthaired-pointer-vs-irish-water-spaniel/) ist etwas größer und etwa gleich schwer. Der Irish Water Spaniel wird oft für einen Pudel oder Curly Coated Retriever gehalten, hat aber seinen eigenen Lockenschopf und eine kahle, rattenähnliche Rute.
+- **Eigenwilliger Dickkopf:** Intelligent genug, um Kommandos kritisch zu hinterfragen – eintöniger Drill langweilt ihn schnell; Training muss kreativ und konsequent sein.
+- **Hoher Bewegungsdrang:** Dieser 20–31 kg schwere Wasserhund braucht tägliche Auslastung durch Laufen, Schwimmen oder Apportierarbeit, um im Haus ruhig zu bleiben.
+- **Aufwendige Lockenpflege:** Haart kaum, verfilzt aber ohne wöchentliches Bürsten und regelmäßiges Trimmen alle paar Wochen rasch; nach dem Schwimmen brauchen die Schlappohren sorgfältige Kontrolle.
+- **Lange Junghundphase:** Behält seinen albernen Schalk oft bis ins dritte Lebensjahr und braucht geduldiges Impulskontroll-Training.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Irish Water Spaniels sind klug, verspielt und clownesk mit ihrer Familie und Fremden gegenüber oft zurückhaltend. Sie brauchen täglich viel Bewegung, vor allem Schwimmen und Apportieren, und Kopfarbeit. Sie können stur sein, das Training sollte also konsequent sein und Spaß machen.
+- **Passt hervorragend zu:** Naturverbundenen, wasserbegeisterten Menschen oder Jagd- und Hundesport-Fans, die Humor, klare Führung und Fellpflege schätzen.
+- **Passt eher nicht zu:** Bequemen Stadthaushalten, extrem reinlichen Wohnungen oder Haltern, die einen pausenlos gehorsamen Jedermanns-Hund erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lockige Fell haart wenig, muss aber alle paar Wochen gebürstet und geschnitten werden, damit es nicht verfilzt. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Schilddrüsenunterfunktion und eine Empfindlichkeit gegenüber manchen Medikamenten. Irish Water Spaniels werden oft 12–13 Jahre alt.
+Achte auf Eltern-Befunde für **Hüftdysplasie (HD)**, **Schilddrüsenunterfunktion** und **Augen**, und sprich mit dem Tierarzt über bekannte **Medikamenten-Unverträglichkeiten** sowie **Ohrenentzündungen**. Die Lebenserwartung liegt bei 12–13 Jahren ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 124 (Irish Water Spaniel); Irish Water Spaniel Club of America.*
+*Quellen: FCI-Standard Nr. 124; AKC-Rassestandard; Irish Water Spaniel Club of America.*

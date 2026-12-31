@@ -1,23 +1,23 @@
-Der Bouvier des Flandres stammt aus Flandern, der Region zwischen Nordfrankreich und Belgien. Bauern setzten ihn als Allround-Hofhund ein: zum Viehtreiben (*Bouvier* heißt „Kuhhirte“), zum Bewachen des Hofs und zum Karrenziehen. Im Ersten Weltkrieg diente er als Melde- und Sanitätshund, und die Rasse verschwand fast, als die Kämpfe Flandern verwüsteten. Sie wurde aus wenigen Überlebenden neu aufgebaut, vor allem aus einem Rüden namens Nic de Sottegem. Lucky, der Bouvier von US-Präsident Ronald Reagan, machte die Rasse in den USA kurzzeitig berühmt. Heute ist er ein ruhiger, treuer und kraftvoller Arbeitshund.
+Auf den Bauernhöfen Flanderns zwischen Belgien und Nordfrankreich geschmiedet – zum Treiben schwerer Rinderherden (*Bouvier* = „Kuhhirte“), Ziehen von Karren und Bewachen der Höfe, später im Ersten Weltkrieg als Sanitätshund eingesetzt –, ist der bärtige, kräftige Bouvier des Flandres **ein nervenstarker, kraftvoller und tief loyaler Wach- und Treibhund**, der gelassene Würde mit echter Muskelkraft vereint.
 
-### Was die Größe eines Bouviers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 62–70 cm Schulterhöhe für Rüden und 59,5–67,5 cm für Hündinnen. Bouviers wiegen etwa 32–50 kg. Einem Erwachsenen reicht ein Bouvier etwa bis zur Mitte des Oberschenkels. Er ist kompakt, quadratisch und sehr kräftig, und sein zotteliges Fell lässt ihn noch größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bouvier-des-flandres).
+In einer souverän geführten Familie zeigt sich der Bouvier ausgesprochen **ausgeglichen, würdevoll, sanft zu bekannten Kindern und innig treu**; er bewacht Haus und Hof souverän ohne hysterisches Kläffen. Im [Obedience](/de/hundesport/#obedience), Fährten, Hüten, Zughundesport und Gebrauchshundesport überzeugt er durch Belastbarkeit – und teilt diese eindrucksvolle 35–50-kg-Wächterpräsenz mit dem schlankeren, schnelleren [Beauceron](/de/vergleich/beauceron-vs-bouvier-des-flandres/) und dem schärferen [Riesenschnauzer](/de/vergleich/riesenschnauzer-vs-bouvier-des-flandres/).
 
-### Bouvier und Beauceron
+### Typische Herausforderungen
 
-Der französische [Beauceron](/compare/beauceron-vs-bouvier-des-flandres/) ist ähnlich groß, aber kurzhaarig, meist schwarz-lohfarben und sportlicher gebaut. Beide sind kraftvolle Hüte- und Schutzhunde.
+- **Willensstarker Rindertreiber-Kopf:** Ruhig und besonnen, aber viel zu schwer und klug für inkonsequente Regeln – verlangt souveräne, faire, klare Führung und strukturierte Welpen-Sozialisierung mit Gästen und fremden Hunden.
+- **Pflegeintensives kaum haarendes Fell & nasser Bart:** Das raue Doppelfell landet kaum auf dem Sofa, verfilzt aber dicht ohne **gründliches Bürsten 2–3× pro Woche plus Schneiden/Trimmen alle 6–8 Wochen** auf Großhunde-Preisniveau ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=bouvier-des-flandres)), und schleppt Matsch, Blätter und Bart-Tropfen täglich ins Haus.
+- **Späte Reife & Familienanschluss:** Bleibt 2–3 Jahre lang verspielt, braucht täglich eine gute Stunde flotte Bewegung plus Kopfarbeit und verträgt isolierte Zwingerhaltung nicht.
+- **Wärmeempfindlichkeit:** Das dichte dunkle Fell heizt im Hochsommer schnell auf.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Bouviers sind ruhig, ausgeglichen und ihrer Familie ergeben und von Natur aus beschützend. Sie sind intelligent und willig, können aber eigenständig und dominant sein, deshalb brauchen sie konsequente, souveräne Erziehung und frühe Sozialisierung. Sie brauchen täglich Bewegung und Kopfarbeit und glänzen beim Hüten, bei der Fährtenarbeit, in der Unterordnung und im Schutzdienst. Am glücklichsten sind sie mitten im Familienleben, nicht allein im Zwinger.
+- **Passt hervorragend zu:** Souveränen, aktiven Familien oder erfahrenen Haltern mit Platz und Pflegebudget auf der Suche nach einem ruhigen, nervenstarken, kaum haarenden Wächter.
+- **Passt eher nicht zu:** Zögerlichen Ersthaltern, Ordnungsfans ohne Toleranz für nasse Bärte, Sparern beim Salonbudget oder heißen kleinen Wohnungen.
 
-### Fellpflege
+### Gesundheit & Vorsorge
 
-Das raue, zerzauste Doppelfell haart wenig, braucht aber viel Pflege: zweimal pro Woche gründliches Bürsten und alle 6–8 Wochen Schneiden oder Trimmen. Der Bart sammelt Futter und Wasser und muss regelmäßig gesäubert werden. Das Fell fängt Schmutz und Laub ein, rechne also mit Dreck im Haus.
+Achte auf Eltern-Befunde für **Hüften (HD)**, **Ellbogen (ED)**, **Herzultraschall (SAS)**, **Augenuntersuchungen (Glaukom / Gonioskopie / Katarakt)**, **Schilddrüse** und familiäre Freiheit von **Kehlkopflähmung (Larynxparalyse)** – und bleibe wachsam bei **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Schilddrüsenunterfunktion, Augenkrankheiten (grüner und grauer Star) und Larynxparalyse, eine erbliche Lähmung des Kehlkopfs. Bouviers werden oft 10–12 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 191 (Bouvier des Flandres); American Bouvier des Flandres Club.*
+*Quellen: FCI-Standard Nr. 191; AKC & American Bouvier des Flandres Club.*

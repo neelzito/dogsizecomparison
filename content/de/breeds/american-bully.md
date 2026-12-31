@@ -1,15 +1,23 @@
-Der American Bully ist eine junge Begleithunderasse aus den USA. Er entstand in den 1990er-Jahren aus dem [American Pit Bull Terrier](/de/rassen/american-pit-bull-terrier/), mit Einflüssen von [American Bulldog](/de/rassen/american-bulldog/), [Englischer Bulldogge](/de/rassen/englische-bulldogge/) und Olde English Bulldogge. Der United Kennel Club (UKC) erkannte ihn 2013 an, AKC und FCI tun das nicht.
+In den 1990er-Jahren in den USA aus dem [American Pit Bull Terrier](/de/vergleich/american-bully-vs-american-pit-bull-terrier/) mit Einkreuzung von Bulldog- und Olde-English-Bulldogge-Linien entwickelt – seit 2013 vom UKC anerkannt (nicht von FCI oder VDH) –, soll der **American Bully** (Pocket, Standard, Classic, XL) massive Statur mit sanfterem Begleithund-Wesen verbinden. Breiter als ein [American Staffordshire Terrier](/de/vergleich/american-bully-vs-american-staffordshire-terrier/) und ruhiger als ein [American Bulldog](/de/vergleich/american-bully-vs-american-bulldog/), steht und fällt sein Alltag mit seriöser Zucht und Rechtslage.
 
-### Was die Größe eines American Bully im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Bullys gibt es in mehreren Größen. Ein Standard-Rüde misst 43–51 cm Schulterhöhe, eine Hündin 40,5–48 cm. Der Pocket ist kleiner, der XL größer, bei Rüden über 51 bis 58,5 cm. Ein Gewicht gibt der Standard nicht vor. Ein Standard Bully ist viel schwerer, als seine Höhe vermuten lässt, Rüden oft etwa 30–39 kg.
+Gut gezogene American Bullies zeigen sich menschenfreundlich, verschmust und verspielt – nach moderaten Spaziergängen entspannen sie gern eng bei ihrer Familie. Sie sind **weniger rastlos als reine Arbeitsterrier**, bringen aber bei niedrigem Schwerpunkt enorme Muskelkraft auf die Leine. Kalkuliere Tierarzt-, Futter- und Versicherungskosten vorab im [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=american-bully).
 
-### Wesen und Bewegung
+### Typische Herausforderungen
 
-Der Rassestandard beschreibt einen sanften, freundlichen und selbstbewussten Begleithund. Er ist kräftig, deshalb zählen frühe Erziehung, ruhige Führung und gute Leinenführigkeit. Tägliche Spaziergänge und Spiel reichen den meisten. Schwer gebaute Hunde überhitzen schnell, also bei Wärme keine harte Belastung.
+- **DACH-Rasselisten & Einfuhrverbote:** Weil die FCI die Rasse nicht anerkennt, stufen Behörden in Deutschland, Österreich und Schweizer Kantonen American Bullies per Phänotyp häufig als Listenhund (Pitbull-/Staffordshire-Mix) ein – inklusive Einfuhrverbot nach Deutschland, Wesenstest oder Halteverbot; in Großbritannien gilt ein striktes XL-Bully-Verbot.
+- **Gewaltige Zugkraft:** Schon ein freundlicher 30–40-kg-Hund reißt unvorbereitete Halter um – ruhige Leinenführigkeit ab Welpenalter ist Pflicht.
+- **Hitzeempfindlichkeit:** Schwer gebaute, kurznasige Typen überhitzen im Sommer extrem schnell und eignen sich nicht für Ausdauersport.
+- **Unkontrollierte Zucht & Artgenossen-Reibung:** Boomende Hinterhofzucht führt zu unberechenbarem Wesen und teils deutlicher Unverträglichkeit gegenüber Fremdhunden.
 
-### Fell, Gesundheit und Recht
+### Passt gut vs. passt eher nicht
 
-Das kurze, glatte Fell braucht nur wöchentliches Bürsten. Frag den Züchter nach Hüften, Ellbogen, Herz und Atmung und meide Hunde, die auf extreme Breite oder sehr kurze Schnauzen gezüchtet sind. In Deutschland regeln die Bundesländer gefährliche Hunde unterschiedlich, und Kreuzungen mit gelisteten Rassen können unter die Regeln fallen. In Großbritannien ist der XL Bully eingeschränkt. Prüfe die Rechtslage vor dem Kauf oder einer Reise.
+- **Passt hervorragend zu:** Gut informierten, verantwortungsbewussten Haltern in rechtlich zulässigen Regionen, die funktionale Gesundheit statt Extrem-Optik wählen.
+- **Passt eher nicht zu:** Käufern auf der Suche nach „Exotic“-Prestige, Langstrecken-Joggern, Mietern ohne Genehmigung oder Regionen mit Listenhund-Verboten.
 
-*Quellen: UKC-Rassestandard American Bully; Informationen der britischen Regierung zu verbotenen Hunden.*
+### Wichtige Gesundheits- & Zucht-Risiken
+
+Meide extrem breite, krummbeinige oder flachnasige „Exotic“-Linien strikt: Sie leiden massiv unter **Atemnot (BOAS)**, **HD/ED**, **Wirbelsäulen-Fehlbildungen** und **Hautallergien**. Bestehe auf freiatmender, funktionaler Anatomie sowie **HD/ED-, Herz- und DNA-Befunden** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: UKC-Rassestandard (American Bully); Hundeverbringungs- und -einfuhrbeschränkungsgesetz (HundVerbrEinfG) & DACH-Landeshundegesetze.*

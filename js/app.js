@@ -458,8 +458,9 @@
       `<caption style="caption-side:bottom;text-align:left;padding-top:10px;color:var(--ink-3);font-size:12px">${DE ? `Größen in ${hU} am Widerrist, Gewichte in ${wU}. „vs. Nr. 1“ vergleicht die Durchschnittswerte mit der ersten Zeile. ⚠ = die Quelle nennt für einen Teil dieser Zeile keinen genauen Wert; Details beim Darüberfahren.` : `Heights in ${hU} at the withers, weights in ${wU}. “vs #1” compares averages to the first row. ⚠ = the source gives no exact figure for part of this row; hover for details.`}</caption>`;
   }
 
-  // ---------- traits & speed ----------
+  // ---------- traits, behaviour & speed ----------
   const TRAITS = window.BREED_TRAITS || {};
+  const BEHAV = window.BREED_BEHAV || {};
   const SPEED = window.BREED_SPEED || {};
   const TRAIT_META = DE ? [
     ["Energie", ["Niedrig", "Mittel", "Hoch"]],
@@ -475,6 +476,21 @@
     ["With children", ["Needs care", "Good", "Great"]],
     ["First-time owners", ["Experienced", "OK", "Great"]],
     ["Apartment living", ["Needs space", "Possible", "Good"]],
+  ];
+  const BEHAV_META = DE ? [
+    ["Bellen", ["Ruhig", "Mittel", "Bellfreudig"]],
+    ["Jagdtrieb", ["Gering", "Mittel", "Stark"]],
+    ["Wachtrieb", ["Offen", "Wachsam", "Schutztrieb"]],
+    ["Andere Hunde", ["Wählerisch", "Mittel", "Verträglich"]],
+    ["Trainierbar", ["Eigenständig", "Mittel", "Lernwillig"]],
+    ["Alleinbleiben", ["Klettenhund", "Mittel", "Eigenständig"]],
+  ] : [
+    ["Barking", ["Quiet", "Moderate", "Vocal"]],
+    ["Prey drive", ["Low", "Moderate", "High"]],
+    ["Guarding", ["Welcoming", "Alert", "Protective"]],
+    ["Other dogs", ["Selective", "Moderate", "Social"]],
+    ["Trainability", ["Independent", "Balanced", "Eager"]],
+    ["Alone time", ["Velcro", "Moderate", "Independent"]],
   ];
 
   function renderTraits() {
@@ -498,10 +514,11 @@
       return DE ? `~${r5(mid * 0.85)}–${r5(mid * 1.15)} €` : `~$${r5(mid * 0.85)}–$${r5(mid * 1.15)}`;
     };
     const hasSpeed = breeds.some((x) => SPEED[x.b.id]);
-    const head = `<thead><tr><th>#</th><th>${tx("Breed", "Rasse")}</th>${TRAIT_META.map(([lbl]) => `<th>${lbl}</th>`).join("")}<th>${tx("Daily walk", "Bewegung/Tag")}</th><th>${tx("Est. cost/mo", "Kosten/Mon.")}</th>${hasSpeed ? `<th>${tx("Sprint speed", "Sprinttempo")}</th>` : ""}</tr></thead>`;
+    const head = `<thead><tr><th>#</th><th>${tx("Breed", "Rasse")}</th>${BEHAV_META.map(([lbl]) => `<th>${lbl}</th>`).join("")}${TRAIT_META.map(([lbl]) => `<th>${lbl}</th>`).join("")}<th>${tx("Daily walk", "Bewegung/Tag")}</th><th>${tx("Est. cost/mo", "Kosten/Mon.")}</th>${hasSpeed ? `<th>${tx("Sprint speed", "Sprinttempo")}</th>` : ""}</tr></thead>`;
     const costBase = DE ? "/de/rechner/hundekosten/" : "/calculators/dog-cost/";
     const rows = breeds.map(({ b, idx, color }) => {
       const t = TRAITS[b.id];
+      const bh = BEHAV[b.id] || [2, 2, 2, 2, 2, 2];
       const sp = SPEED[b.id];
       let spCell = "";
       if (hasSpeed) {
@@ -513,7 +530,7 @@
           spCell = `<td><a href="${breedUrl(b)}#${DE ? "tempo" : "speed"}">${val}</a><span class="muted small">${sub}</span></td>`;
         }
       }
-      return `<tr><td><span class="dot" style="background:${color};display:inline-block"></span> ${idx + 1}</td><td class="breed"><a href="${breedUrl(b)}">${esc(b.dname)}</a></td>${t.map((v, i) => `<td><span class="tr-cell">${dots(v)}<span>${TRAIT_META[i][1][v - 1]}</span></span></td>`).join("")}<td>${exMin[t[0] - 1]}</td><td><a href="${costBase}#breed=${b.id}" title="${esc(tx("Open full cost breakdown", "Volle Kostenaufstellung öffnen"))}">${estCost(b, t)}</a></td>${spCell}</tr>`;
+      return `<tr><td><span class="dot" style="background:${color};display:inline-block"></span> ${idx + 1}</td><td class="breed"><a href="${breedUrl(b)}">${esc(b.dname)}</a></td>${bh.map((v, i) => `<td><span class="tr-cell">${dots(v)}<span>${BEHAV_META[i][1][v - 1]}</span></span></td>`).join("")}${t.map((v, i) => `<td><span class="tr-cell">${dots(v)}<span>${TRAIT_META[i][1][v - 1]}</span></span></td>`).join("")}<td>${exMin[t[0] - 1]}</td><td><a href="${costBase}#breed=${b.id}" title="${esc(tx("Open full cost breakdown", "Volle Kostenaufstellung öffnen"))}">${estCost(b, t)}</a></td>${spCell}</tr>`;
     }).join("");
     // Honest myth-busting trade-off notes under the traits table
     const notes = [];

@@ -1,19 +1,23 @@
-The Giant Schnauzer was developed in Bavaria in southern Germany from the Standard Schnauzer, probably crossed with larger breeds such as the Great Dane, the Bouvier des Flandres and black herding dogs. Farmers and cattle drovers used it to drive cattle to market and guard farms and butcher's shops. When cattle droving ended, the breed found new work as a police and military dog in Germany. Today it is a powerful, intelligent and loyal working dog and companion for experienced owners.
+Bred in Bavaria by scaling up the [Standard Schnauzer](/compare/standard-schnauzer-vs-giant-schnauzer/) to drive cattle to market and guard farms, breweries and butcher shops—before becoming a powerhouse German police and working breed—the Giant Schnauzer (*Riesenschnauzer*) is massive, commanding, fiercely territorial and **strictly a serious working guardian, never a casual giant pet**.
 
-### What a Giant Schnauzer's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 25.5–27.5 in (65–70 cm) at the shoulder for males and 23.5–25.5 in (60–65 cm) for females. Giants weigh about 34–43 kg (75–95 lb) for males and 25–36.5 kg (55–80 lb) for females. A Giant reaches roughly an adult's mid-thigh. It's big, square and strong. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=giant-schnauzer) suggests a 54″ (137 cm) crate for an average male.
+With its own trusted family, a well-trained Giant Schnauzer is deeply devoted, playful (maturing slowly until age 3) and keenly intelligent, thriving in [Obedience](/sports/#obedience), tracking, IGP protection sports and long hikes. With strangers, it is **reserved, imposing and intensely protective**—sharing a similar heavy working presence with fellow European farm guardians like the [Hovawart](/compare/giant-schnauzer-vs-hovawart/) and [Bouvier des Flandres](/compare/giant-schnauzer-vs-bouvier-des-flandres/).
 
-### Three Schnauzer sizes
+### Common challenges to watch for
 
-The Giant is the biggest of three related breeds. The [Standard Schnauzer](/compare/standard-schnauzer-vs-giant-schnauzer/) is much smaller, about 19 cm shorter and half the weight, and the Miniature Schnauzer is smaller still. They look alike, with the beard, eyebrows and wiry coat, but they're separate breeds with very different energy and space needs. Next to a [Hovawart](/compare/giant-schnauzer-vs-hovawart/), another German working dog, the Giant is similar in size.
+- **Formidable guarding & boundary testing:** A 35–45 kg guardian with high intelligence and strong will requires calm, experienced, consistent leadership and structured socialisation from puppyhood—permissive handling invites serious control issues.
+- **High energy & workaholic brain:** Needs 90–120 minutes of vigorous daily exercise plus real mental training; bored Giants quickly become noisy, pushy and destructive.
+- **Same-sex dog assertiveness & prey drive:** Often intolerant of pushy strange dogs and strongly drawn to chase wildlife or outdoor cats.
+- **High grooming cost & dripping beard:** Low-shedding wiry coat mats quickly without brushing twice weekly plus **stripping or clipping every 6–8 weeks** at giant-breed salon prices ([Dog Cost Calculator](/calculators/dog-cost/#breed=giant-schnauzer)), and the beard soaks every floor after drinking.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Giant Schnauzers are intelligent, energetic and protective. They're loyal to their family and wary of strangers. They need a lot of daily exercise and mental work, such as training, tracking, protection sports or agility. Without it, they can become hard to handle. They need early socialisation and consistent, confident training, so they're best for experienced owners.
+- **Thrives with:** Experienced working-dog owners, dog-sport handlers and active households with securely fenced yards who want a low-shedding, fiercely loyal guardian partner.
+- **Tough match for:** First-time dog owners, casual apartment dwellers, dog-park regulars or anyone skipping regular grooming and structured training.
 
-### Coat and health
+### Critical health watch-outs
 
-The wiry, weather-resistant coat sheds little but needs brushing a couple of times a week and clipping or hand-stripping every 6–8 weeks. Known health problems include hip and elbow dysplasia, hypothyroidism, eye diseases and toe cancer (squamous cell carcinoma), which is more common in black breeds. Giants often live 10–13 years.
+Verify breeders test parents for **hips (HD)**, **elbows (ED)**, **DCM (Dilated Cardiomyopathy)** DNA/cardiac checks, **PRA5**, **thyroid** and **eye exams**, watch black dogs closely for **digital squamous cell carcinoma (toe cancer)**, and know **GDV (bloat)** emergency signs ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 181 (Riesenschnauzer); Giant Schnauzer Club of America.*
+*Sources: FCI standard 181 (Riesenschnauzer); AKC breed standard; Giant Schnauzer Club of America.*

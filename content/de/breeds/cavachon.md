@@ -1,25 +1,23 @@
-Der Cavachon ist eine Kreuzung aus Cavalier King Charles Spaniel und Bichon Frisé. Gezielt gezüchtet wurde er zuerst in den 1990er-Jahren in den USA, und inzwischen ist er in Nordamerika und Großbritannien ein beliebter kleiner Familienhund. Er verbindet das sanfte, anhängliche Wesen des Cavaliers mit der Fröhlichkeit und dem oft wenig haarenden Fell des Bichons. Als Mischling ist der Cavachon von den großen Zuchtverbänden nicht anerkannt und hat keinen offiziellen Standard.
+In den 1990er-Jahren in den USA gezielt aus Cavalier King Charles Spaniel und Bichon Frisé gekreuzt, entstand der Cavachon als sanfter, fröhlicher Familien-Begleithund mit geringerem Haarverlust als beim reinen Cavalier. Etwas ruhiger als [Cockapoo](/de/vergleich/cavachon-vs-cockapoo/) oder [Zwerg-Schnoodle](/de/vergleich/cavachon-vs-zwerg-schnoodle/) und im weichen Begleithund-Charme eng verwandt mit dem [Cavapoo](/de/vergleich/cavachon-vs-cavapoo/), besitzt er als Hybridrasse keinen offiziellen Zuchtstandard.
 
-### Wie groß wird ein Cavachon?
+### Wesen & Verhalten im Alltag
 
-Die meisten Cavachons messen etwa 28–33 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 5,5–9 kg. Weil beide Elternrassen klein und recht ähnlich groß sind, schwanken Cavachons weniger als Doodle-Kreuzungen, die Welpen können sich aber trotzdem unterscheiden. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=cavachon) als Orientierung.
+Freundlich, verschmust und leicht zu begeistern, versteht sich der Cavachon meist hervorragend mit Kindern, Gästen, anderen Hunden und oft auch Katzen. Er liebt moderate tägliche Spaziergänge, kleine Tricks und vor allem engen Menschenkontakt. Da beide Elternrassen reine Gesellschaftshunde sind, passt er gut in Wohnungen und zu engagierten Einsteigern – solange er nicht stundenlang allein bleibt.
 
-Neben einem [Cavapoo](/compare/cavachon-vs-cavapoo/) ist ein Cavachon im Schnitt meist etwas größer und ähnlich schwer. Ein [Cockapoo](/compare/cavachon-vs-cockapoo/) und ein [Zwerg-Schnoodle](/compare/cavachon-vs-schnoodle-miniature/) sind ähnlich groß.
+### Typische Herausforderungen
 
-### Was die Größe eines Cavachons im Alltag bedeutet
+- **Hohe Trennungssensibilität:** Zwei extrem anhängliche Begleithund-Rassen bedeuten, dass lange Alleinzeiten rasch zu Stress, Jaulen oder Bellen führen.
+- **Pflegeintensives, unvorhersehbares Fell:** Kein garantierter Allergikerhund – die Fellstruktur schwankt je nach Welpe und verfilzt ohne regelmäßiges Bürsten, Augen-/Ohrenpflege und Friseurtermine alle 6–8 Wochen schnell.
+- **Knappe Flug-Gewichtsgrenze:** Mit 5,5–9 kg schaffen es nur leichtere Exemplare inklusive Tasche in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=cavachon).
+- **Fehlende Vereinskontrolle:** Ohne FCI-Standard sparen unseriöse Vermehrer oft an teuren, aber lebenswichtigen Eltern-Gesundheitstests.
 
-Ein Cavachon passt in Wohnungen, kleine Häuser und kleine Autos. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=cavachon). Er mag tägliche Spaziergänge und Spiel, braucht aber nicht viel Bewegung und ist am liebsten in der Nähe seiner Menschen.
+### Passt gut vs. passt eher nicht
 
-### Darf ein Cavachon in die Flugzeugkabine?
+- **Passt hervorragend zu:** Einfühlsamen Ersthaltern, Familien mit rücksichtsvollen Kindern, Senioren und Homeoffice-Haushalten mit Zeit für Nähe und Fellpflege.
+- **Passt eher nicht zu:** Vollzeit-Abwesenheit außer Haus, Allergikern mit Null-Haar-Erwartung oder Sparfüchsen bei Pflege- und Vorsorgekosten.
 
-Manchmal. Ein leichterer Cavachon in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Schwerere nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=cavachon).
+### Wichtige Gesundheits-Vorsorge
 
-### Fellpflege
-
-Das Fell von Cavachons ist weich und meist wellig oder lockig, oft weiß, cremefarben, apricot oder mit Blenheim-Zeichnung (Kastanienbraun und Weiß). Es haart wenig, verfilzt aber leicht, daher solltest du mehrmals pro Woche bürsten und alle 6–8 Wochen einen Schnitt einplanen. Halte die Ohren sauber und wisch Tränenspuren um die Augen weg. Kein Hund ist wirklich hypoallergen.
-
-### Wesen und Gesundheit
-
-Cavachons sind freundlich, sanft und gesellig und meist gut mit Kindern, anderen Hunden und Katzen. Sie sind arbeitswillig und recht leicht zu erziehen, viele tun sich aber schwer, allein zu bleiben. Sie können Gesundheitsprobleme beider Elternrassen erben, vor allem die Mitralklappenerkrankung des Cavaliers (eine Herzerkrankung), außerdem Augenprobleme, Patellaluxation und Allergien. Wähle einen Züchter, der beim Cavalier-Elternteil das Herz untersuchen lässt. Cavachons werden oft 12–15 Jahre alt.
+Mischlingszucht schützt **nicht** vor Erbkrankheiten der Eltern (Lebenserwartung 12–15 Jahre). Fordere zwingend belegte Eltern-Befunde für **Mitralklappen-Herzkrankheit (MVD)** des Cavaliers, **Patellaluxation**, **Augenuntersuchungen** und **Allergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: AKC-Rassestandards für Cavalier King Charles Spaniel und Bichon Frisé.*

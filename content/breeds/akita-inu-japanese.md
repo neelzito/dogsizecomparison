@@ -1,22 +1,23 @@
-The Akita Inu is a large Japanese spitz breed from the mountains of Akita Prefecture in northern Japan, where it was used to hunt bear, boar and deer. It was declared a natural monument of Japan in 1931. The breed's most famous dog is Hachikō, who waited at Shibuya Station in Tokyo for his owner every day for almost ten years after the owner died. His statue still stands there. In Japan the Akita symbolises loyalty, good health and happiness.
+Hailing from the snowy mountains of northern Japan's Akita Prefecture—where it tracked bear, wild boar and deer before becoming a national monument and symbol of loyalty through the famous story of Hachikō—the Japanese Akita Inu is a quiet, dignified, fiercely devoted spitz that demands respect and experienced handling.
 
-### Japanese Akita or American Akita?
+### Personality & everyday behaviour
 
-After the Second World War, Akitas taken to the US were bred towards a bigger, heavier type with more varied colours and a bear-like head. In Japan, breeders went back to the original, more fox-like type. Most kennel clubs now treat them as two breeds:
+At home, an Akita Inu is remarkably **calm, clean, cat-like in grooming habits and quiet**—rarely barking unless something genuinely warrants attention. With its own family it is profoundly loyal and affectionate on its own dignified terms, yet with strangers it stays **aloof and watchful**. Note that kennel clubs distinguish the lighter, fox-faced **Japanese Akita Inu** (red, white, sesame or brindle with *urajiro* markings) from the heavier, broader-headed [American Akita](/compare/akita-inu-japanese-vs-akita-american/), and both tower over their smaller cousin, the [Shiba Inu](/compare/shiba-inu-vs-akita-inu-japanese/).
 
-- **Akita Inu (Japanese Akita):** lighter and more fox-like, in red, white, sesame or brindle, always with white markings (*urajiro*). This page shows this type.
-- **[American Akita](/compare/akita-inu-japanese-vs-akita-american/):** about the same height but much heavier and broader, in almost any colour, often with a black mask.
+### Common challenges to watch for
 
-### What an Akita's size means at home
+- **Strong same-sex dog intolerance:** Adult Akitas very frequently do **not** tolerate unfamiliar dogs—especially of the same sex—making off-leash dog parks a poor fit; plan for calm, managed on-leash walks instead.
+- **High prey drive & independent mind:** Bred to hunt large game silently and think for itself; not a dog that blindly obeys off-leash around wildlife or outdoor cats.
+- **Natural guarding & serious presence:** Requires calm, fair, unwavering boundaries and thoughtful early socialisation from puppyhood—harsh confrontation destroys trust and can provoke defensiveness.
+- **Massive seasonal coat blows:** Clean and odourless year-round, yet blows mountains of dense undercoat twice a year.
 
-A male Japanese Akita stands about 64–70 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 30–34 kg (65–75 lb). Females are about 57–64 cm and 25–30 kg. It needs space, a big boot and, because of its height and deep chest, a large crate: the [crate size calculator](/calculators/crate-size/#breed=akita-inu-japanese) suggests 54″ (137 cm) for an average male. Next to a [Shiba Inu](/compare/shiba-inu-vs-akita-inu-japanese/), its small cousin, an Akita is about 25 cm taller and three times as heavy.
+### Best fit vs. poor fit
 
-### Temperament
+- **Thrives with:** Calm, experienced, confident owners with securely fenced space who want a quiet, spotless, deeply loyal single-dog guardian companion.
+- **Tough match for:** First-time dog owners, dog-park regulars, multi-dog same-sex households or families expecting a bouncy, everybody's-friend retriever.
 
-Akitas are loyal, dignified and calm at home, devoted to their family but reserved, even aloof, with strangers. They're naturally protective and often don't tolerate other dogs, especially of the same sex. An Akita needs early socialisation, a confident, consistent owner and a secure garden. It isn't the best choice for a first dog.
+### Health watch-outs
 
-### Coat and health
+Ask breeders for parent hip X-rays (**HD**), eye exams, **thyroid** panels and honest pedigree history for autoimmune disorders—especially **Sebaceous Adenitis (SA)** and **VKH (Uveodermatologic Syndrome)**—plus watch for deep-chested **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-The thick double coat sheds heavily, with one or two big moults a year. Known health problems include hip dysplasia, eye diseases, hypothyroidism, and sebaceous adenitis, an inflammatory skin disease. Akitas often live 10–12 years.
-
-*Sources: FCI standard No. 255 (Akita); AKC breed history; Akita Inu Hozonkai (AKIHO).*
+*Sources: FCI standard 255; AKC breed history; Akita Inu Hozonkai (AKIHO).*

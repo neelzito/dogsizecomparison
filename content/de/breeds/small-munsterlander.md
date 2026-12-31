@@ -1,19 +1,23 @@
-Der Kleine Münsterländer ist ein deutscher Vorstehhund aus dem Münsterland, entstanden Anfang des 20. Jahrhunderts aus alten deutschen langhaarigen Vogelhunden. Trotz seines Namens ist er keine kleine Ausgabe des Großen Münsterländers; die beiden haben eine unterschiedliche Geschichte. Er steht vor, apportiert und arbeitet Fährten und ist in Deutschland und Skandinavien ein beliebter Allround-Jagdbegleiter.
+Anfang des 20. Jahrhunderts im Münsterland aus alten deutschen Vogel- und Wachtelhunden herausgezüchtet – und trotz des Namens eigenständig vom Großen Münsterländer –, ist der Kleine Münsterländer ein ausdauernder, begeisterungsfähiger Vollgebrauchsjagdhund für Feld, Wald und Wasser.
 
-### Was die Größe eines Kleinen Münsterländers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 50–56 cm Schulterhöhe, und Kleine Münsterländer wiegen etwa 18–27 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=small-munsterlander). Für die Flugzeugkabine ist er zu schwer.
+Freundlich, lernbegierig und eng führerbezogen zeigt sich dieser mittelgroße Vorstehhund in der Familie herzlich und kinderlieb, sofern sein Arbeitsdrang ernst genommen wird. Gegenüber dem drahtigeren [Griffon Korthals](/de/vergleich/kleiner-muensterlaender-vs-griffon-korthals/) oder dem wasserbetonten [Barbet](/de/vergleich/barbet-vs-kleiner-muensterlaender/) wirkt er leichter, flinker und spürbar jagdpassionierter. Ohne jagdlichen Einsatz sind anspruchsvolle Dummyarbeit, Fährte oder [Mantrailing](/de/hundesport/#mantrailing) unverzichtbare Alternativen.
 
-### Kleiner Münsterländer und Griffon Korthals
+### Typische Herausforderungen
 
-Der [Griffon Korthals](/compare/small-munsterlander-vs-wirehaired-pointing-griffon/) ist etwas größer und schwerer, mit drahtigem Fell. Der Kleine Münsterländer ist braun-weiß oder braun geschimmelt, mit langem, befedertem Fell.
+- **Ausgeprägte Jagdpassion:** Für eigenständiges Vorstehen, Stöbern und Apportieren gezüchtet – verlässlicher Freilauf gelingt nur mit konsequentem Antijagd- und Impulskontrolltraining.
+- **Kopfarbeit statt bloßem Kilometerfressen:** Reines Joggen trainiert nur die Kondition; erst gezielte Nasen- und Apportierarbeit macht ihn drinnen wirklich ausgeglichen.
+- **Unruhe bei Unterforderung:** Ein unausgelasteter Münsterländer neigt rasch zu Fiepen, Rastlosigkeit und selbst gesuchten Beschäftigungen.
+- **Feinfühlig trotz Arbeitswillen:** Klare, konsequente und positive Führung holt das Beste aus ihm heraus; grobe Härte dämpft seine Arbeitsfreude.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Kleine Münsterländer sind freundlich, eifrig und anhänglich und sehr gut mit Kindern. Sie brauchen viel Bewegung und Kopfarbeit, am besten jagdliche Arbeit oder Apportieren. In Deutschland werden sie überwiegend jagdlich geführt.
+- **Passt hervorragend zu:** Jägern, Dummy- und Nasensport-Begeisterten sowie sehr aktiven Familien im Grünen, die täglich bei jedem Wetter trainieren wollen.
+- **Passt eher nicht zu:** Ruhigen Stadthaushalten, reinen Spaziergängern ohne Trainingslust oder Familien, die einen unkomplizierten Mitläufer suchen.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange Fell sollte zweimal pro Woche gebürstet werden. Bekannte Gesundheitsprobleme sind Hüftdysplasie. Sie werden oft 12–14 Jahre alt.
+Mit 12–14 Jahren Lebenserwartung gilt die Rasse als robust. Achte dennoch auf **Hüft-Auswertungen (HD)**, **Augenuntersuchungen** (u. a. Ektropium), offene Züchterangaben zu **Epilepsie** sowie regelmäßige Ohrenpflege nach dem Schwimmen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 102 (Kleiner Münsterländer Vorstehhund); Verband Kleiner Münsterländer.*
+*Quellen: FCI-Standard Nr. 102 (Kleiner Münsterländer); Verband Kleiner Münsterländer.*

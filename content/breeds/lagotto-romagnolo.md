@@ -1,23 +1,23 @@
-The Lagotto Romagnolo comes from the Romagna region of north-eastern Italy, where it was used for centuries as a water retriever in the marshes. Its name means "water dog of Romagna". When the marshes were drained in the 19th century, the Lagotto found a new job: hunting truffles. Today it is the only breed recognised specifically as a truffle-hunting dog. With its curly, woolly coat and teddy-bear face, it's also becoming popular as a family companion.
+Originally an Italian marsh water-retriever from Emilia-Romagna that pivoted into the world's **only purpose-bred truffle-hunting dog**, the curly-coated Lagotto Romagnolo looks like a teddy-bear doodle—yet is a centuries-old, predictable purebred with an extraordinary nose and a lively working streak.
 
-### What a Lagotto's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 17–19 in (43–48.5 cm) at the shoulder and about 28–35 lb (13–16 kg) for males, and 16–18 in (40.5–45.5 cm) and about 24–31 lb (11–14 kg) for females. A Lagotto reaches roughly an adult's knee. It's compact, square and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lagotto-romagnolo). It's too heavy for an airline cabin.
+Lagottos are affectionate, cheerful, razor-sharp dogs that love their family, get along well with children and other dogs and carry noticeably less wildlife prey drive than many sporting breeds—preferring instead to use their nose for [Mantrailing](/sports/#mantrailing), nosework and truffle hunting. Similar in weight to an [English Cocker Spaniel](/compare/english-cocker-spaniel-vs-lagotto-romagnolo/), the Lagotto is slightly taller, low-shedding and deeply eager to partner with an attentive owner.
 
-### Lagotto vs English Cocker and doodles
+### Common challenges to watch for
 
-The Lagotto is a little taller than an [English Cocker Spaniel](/compare/english-cocker-spaniel-vs-lagotto-romagnolo/) and similar in weight. With its curly coat, it's often mistaken for a doodle, but it's a purebred breed with a predictable size and temperament.
+- **Compulsive digging instinct:** Built to unearth truffles—without a designated digging sandpit and daily scent puzzles, your flowerbeds will not survive.
+- **High brain-work demand & alert barking:** Too bright to lounge passively all day; under-stimulated Lagottos become noisy watchdogs and chew creatively.
+- **Sensory sensitivity & stranger caution:** Some lines can be cautious or nervy around unfamiliar noises or strangers—calm, confidence-building socialisation from puppyhood matters hugely.
+- **Woolly curls mat fast:** Low-shedding rustic curls need trimming every 6–8 weeks ([Dog Cost Calculator](/calculators/dog-cost/#breed=lagotto-romagnolo))—and avoid puffing the curls out like a Poodle!
 
-### Nose and digging
+### Best fit vs. poor fit
 
-Lagottos have a superb nose and love to use it. Scent work and nose games are great for them, and truffle hunting is the ultimate. They also love to dig, which is useful for truffles and less so for your garden. Give your Lagotto a digging spot and plenty of mental work.
+- **Thrives with:** Active families, scentwork/truffle-hunting enthusiasts and allergy-conscious owners who want a purebred, predictable, long-lived (15–17 yr) low-shedding companion.
+- **Tough match for:** Perfectionist gardeners, busy commuters away 8+ hours or sedentary homes expecting a quiet low-energy plush dog.
 
-### Temperament and exercise
+### Critical DNA health watch-outs
 
-Lagottos are affectionate, lively and intelligent, devoted to their family and usually good with children. They need daily exercise and mental stimulation, and they're quick to learn with reward-based training. Without enough to do, they can become bored, noisy or destructive.
+Always verify breeders test parents via DNA for **BFJE (Benign Familial Juvenile Epilepsy)**, **LSD (Lagotto Storage Disease)** and **Furnishings (coat)**, plus **hips (HD)**, **patellar luxation** and annual **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The dense, woolly, curly coat sheds very little but mats easily, so it needs regular brushing and a trim every 6–8 weeks. It should never be brushed out into a fluffy look, which spoils the natural curls. Known health problems include benign juvenile epilepsy and a storage disease (LSD), both with DNA tests, along with hip dysplasia and eye conditions. Lagottos are long-lived, often 15–17 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 298 (Lagotto Romagnolo); Lagotto Romagnolo Club of America.*
+*Sources: FCI standard 298; AKC breed standard; Lagotto Romagnolo Club of America.*

@@ -1,19 +1,23 @@
-The Podengo Galego is the podenco of Galicia, in north-west Spain. It's found mostly in the provinces of Pontevedra and Ourense, where hunters use it to flush rabbits, hares and foxes out of dense gorse and heather. Like all Iberian podencos it shares a common origin with the Podenco Ibicenco, Podenco Andaluz, Portuguese Podengo and Pharaoh Hound, and it's closest to the medium Portuguese Podengo from just across the border. The Galician government (Xunta de Galicia) recognises it as a native breed with an official standard. The FCI does not recognise it.
+Bred in Galicia's rugged Pontevedra and Ourense hills to flush rabbits, hares and foxes from thorny gorse and heather, the Podengo Galego is a nimble, primitive Iberian hunter recognised officially by the Xunta de Galicia (not the FCI). Sharing ancient roots with the [Cirneco dell'Etna](/compare/cirneco-dell-etna-vs-podengo-galego/), it combines a light, athletic 10–15 kg frame with fierce independence and tireless stamina.
 
-### What a Podengo Galego's size means at home
+### Personality & everyday behaviour
 
-The official standard gives a height of 46–52 cm at the shoulder for males and 42–46 cm for females, and a weight of 10–15 kg. That's a light, medium-sized dog that reaches about knee height on an adult. It's about the size of the medium [Podenco Andaluz](/breeds/podenco-andaluz-medium/), but more lightly built. It's too heavy for most airline cabins.
+At home, a well-exercised Podengo Galego is affectionate, clean and deeply loyal to its household, often curling up in the sunniest spot available. Outdoors, however, it switches instantly into a three-sense hunter—scanning brush by sight, scent and razor-sharp hearing. Unlike softer sighthound mixes such as the [Silken Windsprite](/compare/podengo-galego-vs-silken-windsprite/), it stays **naturally wary of strangers** and quick to announce visitors with an alert bark.
 
-### Podengo Galego vs Podenco Andaluz and Portuguese Podengo
+### Common challenges to watch for
 
-Next to a medium [Podenco Andaluz](/breeds/podenco-andaluz-medium/), a Podengo Galego covers a similar height range but is usually lighter. The medium [Portuguese Podengo](/breeds/portuguese-podengo-medium/) is its closest relative and very similar in type, with a slightly wider height range.
+- **Unreliable off-lead recall:** Rabbits, cats and birds trigger an immediate chase reflex; most owners rely on secure fenced runs or a long line in game-rich countryside.
+- **Impressive jumping & escape skills:** Light, springy hindquarters clear low garden fences easily—expect a solid 1.8 m perimeter with no diggable gaps.
+- **Wary, primitive independence:** Responds poorly to heavy-handed drills; thrives on short, reward-based sessions and patience rather than strict [Obedience](/sports/#obedience) repetition.
+- **High daily movement needs:** Needs brisk daily walks plus safe sprint time or scent games like [Mantrailing](/sports/#mantrailing) to avoid pacing and nuisance barking.
 
-### Living with a Podengo Galego
+### Best fit vs. poor fit
 
-Podengos Galegos are clever, lively and tireless, with a strong hunting instinct. They hunt by scent, sight and hearing, so recall can be unreliable near rabbits, cats or birds, and they need a secure garden. The standard describes them as wary of strangers and alert, so they often bark when someone comes to the house. They need daily walks and a chance to run.
+- **Thrives with:** Active, outdoorsy owners with secure fencing who appreciate an athletic, low-grooming, independent primitive hound.
+- **Tough match for:** First-time handlers expecting off-lead reliability, multi-pet homes with free-roaming cats or rabbits, or low-activity households.
 
-### Care and health
+### Health watch-outs
 
-The coat is semi-short to medium length, thick and dense, usually cinnamon from sand to red, often with a white collar, chest and feet. It needs very little grooming. The standard gives no life span, and little breed-specific health data exists. Like other podencos, they're generally hardy and often live 12–14 years.
+Still a robust regional working landrace with a typical **12–14 year** lifespan and minimal documented breed-specific disease. Because formal registries are small, ask breeders about parent **hips**, **knees** and **eyes**, and review general screening basics in our [Genetic Health Guide](/genetics-health/).
 
-*Sources: official breed standard of the Podengo Galego, Xunta de Galicia (Consellería do Medio Rural).*
+*Sources: Official breed standard of the Podengo Galego, Xunta de Galicia (Consellería do Medio Rural).*

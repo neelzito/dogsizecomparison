@@ -1,19 +1,23 @@
-The Dogue de Bordeaux, or French Mastiff, is one of the oldest French breeds, from the Bordeaux region in south-west France. For centuries it worked as a guard, a drover of cattle, a hunter of boar and bear and, sadly, a fighting dog. The breed nearly vanished after the World Wars, but French enthusiasts rebuilt it. It became famous worldwide in 1989 as Tom Hanks's co-star in *Turner & Hooch*. With its massive head, red coat and serious expression, it is one of the most impressive mastiffs.
+One of France's oldest molossers—guarding châteaux, driving cattle and later winning hearts worldwide in *Turner & Hooch*—the massive-headed Dogue de Bordeaux (French Mastiff) pairs an intimidating lion-red silhouette with **deep, soulful devotion to its own household**.
 
-### What a Dogue's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 23.5–27 in (60–68.5 cm) at the shoulder for males and 23–26 in (58.5–66 cm) for females. It sets minimum weights of 110 lb (50 kg) for males and 99 lb (45 kg) for females, and many dogs are heavier. A Dogue reaches roughly an adult's mid-thigh. Its head is one of the largest of any breed relative to body size. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dogue-de-bordeaux).
+With its own family, a well-raised Dogue is calm, deeply affectionate, tender with familiar children and happiest snoozing quietly right beside your feet. It is naturally watchful and protective around strangers without being a frantic nuisance barker. Compared with its close English cousin, the [Bullmastiff](/compare/bullmastiff-vs-dogue-de-bordeaux/), the Dogue carries an even broader head, heavier wrinkles, shorter muzzle and slightly stockier bulk.
 
-### Dogue vs Bullmastiff
+### Common challenges to watch for
 
-The [Bullmastiff](/compare/bullmastiff-vs-dogue-de-bordeaux/) is a little taller on average and a little lighter. The Dogue has a broader head, more wrinkles and a shorter muzzle, and it is always some shade of fawn to mahogany.
+- **Heartbreakingly short lifespan:** Sadly one of the shortest-lived breeds at **5–8 years** on average—choosing breeders who openly track family longevity and heart health is paramount.
+- **Heavy-duty drool & facial-fold hygiene:** Famous for industrial-scale slobber; deep face wrinkles need daily wiping dry to prevent painful skin infections.
+- **Brachycephalic heat danger & stubbornness:** Short muzzle + 50–65 kg mass overheat fast in warm weather, and independent guarding instincts demand calm, consistent puppy socialisation and early leash manners (plus check regional BSL rules).
+- **Same-sex dog selectivity & giant budgets:** Can be assertive toward strange dogs, and vet/food bills run at giant-breed scale ([Dog Cost Calculator](/calculators/dog-cost/#breed=dogue-de-bordeaux)).
 
-### Temperament
+### Best fit vs. poor fit
 
-Dogues are calm, loyal and very affectionate with their family, often gentle with children they know. They're naturally protective and can be wary of strangers or other dogs. They're strong and stubborn, so early socialisation and consistent, confident training are essential. They need moderate exercise and struggle in the heat because of their short muzzle. Expect a lot of drool.
+- **Thrives with:** Calm, experienced, ground-floor households in mild climates wanting a devoted, low-exercise, dignified guardian and prepared emotionally/financially for a shorter lifespan.
+- **Tough match for:** First-time owners, tidy slobber-haters, hot humid climates, walk-up apartments or active running partners.
 
-### Health and a short life
+### Critical health watch-outs
 
-Unfortunately, the Dogue de Bordeaux has one of the shortest life spans of any breed, often only 5–8 years. Known problems include heart disease, cancer, bloat, hip and elbow dysplasia, and skin and eye problems in the facial folds. Choose a breeder who health-tests the parents, and ask how long their relatives lived.
+Always verify parent **cardiac echo (SAS / DCM)**, **hips (HD)**, **elbows (ED)**, **eyelid entropion/ectropion**, **hyperkeratosis (footpad)** DNA and **cancer/longevity** pedigree history, and stay alert for **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 116 (Dogue de Bordeaux); Dogue de Bordeaux Society of America.*
+*Sources: FCI standard 116; AKC breed standard; Dogue de Bordeaux Society of America.*

@@ -1,19 +1,23 @@
-Der Cirneco dell'Etna (gesprochen etwa „Tschir-NE-ko“) ist ein uralter Jagdhund aus Sizilien, benannt nach dem Ätna, dem Vulkan, an dessen Hängen er seit Jahrhunderten Kaninchen jagt. Er arbeitet auf hartem, scharfkantigem Lavagestein und setzt Nase, Augen und Ohren zugleich ein. Hunde wie er sind schon auf sizilianischen Münzen aus dem 5. Jahrhundert v. Chr. abgebildet. Er ist ein kleinerer Verwandter von Pharaonenhund und Podenco Ibicenco, mit denselben großen Stehohren und demselben schlanken Körperbau. Der AKC erkannte ihn 2015 an.
+Über Jahrtausende an den scharfkantigen Lavahängen des sizilianischen Ätna zur selbstständigen Kaninchenjagd geformt – mit Nase, Augen und riesigen Ohren zugleich –, ist der Cirneco dell'Etna ein ursprünglicher Primitivjäger, kein bloßer Mini-Windhund. Leichter und wendiger als ein [Whippet](/de/vergleich/cirneco-dell-etna-vs-whippet/) und ähnlich eigenständig wie ein [Basenji](/de/vergleich/basenji-vs-cirneco-dell-etna/), verbindet er katzenhafte Ruhe drinnen mit explosivem Jagdtempo draußen.
 
-### Was die Größe eines Cirnecos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 46–50 cm Schulterhöhe für Rüden und 42–46 cm für Hündinnen. Cirnechi wiegen etwa 9–12,5 kg (Rüden) und 8,5–11,5 kg (Hündinnen). Einem Erwachsenen reicht ein Cirneco etwa bis zum Knie. Er ist schlank, elegant und leicht. Wegen seiner Beinlänge und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=cirneco-dell-etna) eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist er zu schwer.
+Im Haus zeigt sich der Cirneco dell'Etna sanft, reinlich, anhänglich und ruhig – am glücklichsten eingekuschelt auf dem wärmsten Sonnenplatz. Draußen erwacht der vulkanerprobte Athlet: Er liebt freies Sprinten auf sicher eingezäuntem Gelände, Coursing und ausgiebige Wanderungen. Fremden begegnet er höflich reserviert statt aufdringlich.
 
-### Cirneco, Basenji und Whippet
+### Typische Herausforderungen
 
-Der [Basenji](/compare/basenji-vs-cirneco-dell-etna/) ist etwas kleiner und etwa gleich schwer. Der [Whippet](/compare/cirneco-dell-etna-vs-whippet/) ist etwas größer und schwerer. Der Cirneco ist immer lohfarben, manchmal mit weißen Abzeichen.
+- **Kompromissloser Hetz- & Jagdtrieb:** Auf eigenständige Kaninchenjagd selektiert, verpufft der Rückruf bei flüchtendem Wild, Eichhörnchen oder Katzen sofort – Freilauf gelingt nur auf sicher eingezäunten Flächen.
+- **Sensibler Freigeist:** Druck oder Strenge machen ihn sofort dicht; er arbeitet nur mit feiner, spielerischer, positiver Motivation ohne stures Drill-Training.
+- **Kälteempfindlichkeit:** Dünne Haut und kurzes Fell ohne Unterwolle lassen ihn bei Regen und Frost rasch frieren – ein gut sitzender Wintermantel gehört zur Pflichtausstattung.
+- **Sprungkraft & Ausbruchstalent:** Überwindet niedrige Gartenzäune mühelos, sobald draußen ein Hase vorbeihuscht.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Cirnechi sind mit ihrer Familie anhänglich, sanft und verspielt und Fremden gegenüber zurückhaltend. Sie sind eigenständige Jäger, daher kann der Rückruf in der Nähe von Kaninchen oder Katzen unzuverlässig sein, und sie brauchen einen sicher eingezäunten Garten. Sie brauchen täglich Bewegung und die Gelegenheit zu rennen. Sie sind sensibel und sprechen am besten auf sanfte Erziehung an.
+- **Passt hervorragend zu:** Ruhigen, aktiven Haltern mit sicher umzäuntem Garten, die ursprüngliche Windhund-Eigenständigkeit, saubere Eleganz im Haus und Coursing schätzen.
+- **Passt eher nicht zu:** Haushalten mit Kleintieren oder Freigänger-Katzen, Fans von ungesichertem Waldfreilauf oder strengen Kadavergehorsam-Erwartungen.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell braucht kaum Pflege. Cirnechi frieren leicht, im Winter hilft ein Mantel. Sie sind im Allgemeinen gesund und langlebig, oft 15–16 Jahre. Wie andere windhundartige Hunde können sie empfindlich auf manche Narkosemittel reagieren.
+Zählt zu den **gesündesten und langlebigsten Rassen** (oft 14–16 Jahre). Beachte die windhundtypische **Narkose-Empfindlichkeit**, gelegentliche **Patellaluxation**, **Augenuntersuchungen** sowie kleine Hautschrammen durch das feine Fell ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 199 (Cirneco dell'Etna); Cirneco dell'Etna Club of America.*
+*Quellen: FCI-Standard Nr. 199; AKC-Rassestandard; Cirneco dell'Etna Club of America.*

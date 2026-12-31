@@ -1,19 +1,23 @@
-Der Mastiff (oft English Mastiff oder Old English Mastiff genannt) gehört zu den größten und schwersten Hunderassen der Welt. Massige Hunde vom Mastiff-Typ wurden in Großbritannien seit über zweitausend Jahren als Wach- und Kriegshunde und leider auch für Tierkämpfe gehalten. Am Ende des Zweiten Weltkriegs war die Rasse in Großbritannien fast ausgestorben und wurde mit Hunden aus Nordamerika neu aufgebaut. Ein Mastiff namens Zorba hielt 1989 den Guinness-Rekord als schwerster Hund, mit etwa 155 kg. Der heutige Mastiff ist ein ruhiger, würdevoller und sanfter Familienwächter.
+Als eine der [schwersten Hunderassen der Welt](/de/ratgeber/schwerste-hunderassen/) – mit 70–100+ kg so schwer wie ein erwachsener Mensch und geprägt durch zwei Jahrtausende als britischer Gutshofwächter – verkörpert der English Mastiff stille Majestät pur: **ein unerschütterlicher, sanfter, schmusebedürftiger Familienwächter, der allein durch seine schiere Präsenz abschreckt**.
 
-### Was die Größe eines Mastiffs im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard nennt Mindestgrößen von 76 cm für Rüden und 70 cm für Hündinnen und kein Maximum. Die meisten Rüden messen etwa 76–91 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Hüfte, und wiegen etwa 73–105 kg. Hündinnen wiegen etwa 55–77 kg. Das ist so schwer wie ein erwachsener Mann. Für normale Boxen ist ein durchschnittlicher Rüde zu groß, wie der [Hundebox-Rechner](/calculators/crate-size/#breed=mastiff-english) zeigt. Er braucht einen Transporter oder ein sehr großes Auto, eine Rampe und ein Zuhause mit viel Platz. Auch Futter-, Tierarzt- und Medikamentenkosten sind riesig.
+Im eigenen Familienkreis sind Mastiffs berühmt für ihr ruhiges, geduldiges, liebevolles Wesen gegenüber rücksichtsvollen Kindern; nach moderaten täglichen Spaziergängen verschlafen sie den Großteil des Tages zufrieden neben ihren Menschen. Statt hektisch zu bellen oder aggressiv vorzustürmen, stellen sie sich bei fremdem Besuch ruhig zwischen Familie und Gast, bis ihr Mensch Entwarnung gibt. Im Vergleich zu anderen Riesen ist der Mastiff schwerer und breiter als die höhere [Deutsche Dogge](/de/vergleich/deutsche-dogge-vs-mastiff/) und der [Bernhardiner](/de/vergleich/mastiff-vs-bernhardiner/), und im Haus spürbar gelassener und weniger triebig als der sportlichere [Cane Corso](/de/vergleich/cane-corso-vs-mastiff/).
 
-### Mastiff, Deutsche Dogge, Bernhardiner und Cane Corso
+### Typische Herausforderungen
 
-Die [Deutsche Dogge](/compare/great-dane-vs-mastiff-english/) ist im Schnitt etwas kleiner und viel leichter und schlanker. Der [Bernhardiner](/compare/mastiff-english-vs-saint-bernard/) ist kleiner und leichter. Der [Cane Corso](/compare/cane-corso-vs-mastiff-english/) ist viel kleiner und sportlicher. Der [Spanische Mastiff](/compare/mastiff-english-vs-spanish-mastiff/) ist ähnlich groß, mit längerem Fell.
+- **Frühe Leinenführigkeit bei 80+ kg unverzichtbar:** So sanft er ist – ein untrainierter erwachsener Mastiff, der an der Leine zieht oder Gäste anlehnt, ist körperlich kaum zu stoppen; höfliche Manieren müssen im Welpenalter sitzen.
+- **Massiver Sabber, lautes Schnarchen & Blähungen:** Lose Lefzen verteilen zähe Speichelfäden an Hosen und Wänden – ein Sabbertuch gehört in jeden Raum.
+- **Riesenrasse-Kosten, Hitzeempfindlichkeit & Logistik:** Braucht Van/Kombi mit Rampe, ebenerdiges Wohnen, kühle Sommerräume und großzügige Rücklagen für Futter und gewichtsabhängige Tierarztmedikamente ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=mastiff-english)).
+- **Sensible Seele & kurze Lebenszeit:** Reagiert auf laute Strenge gekränkt, braucht 18–24 Monate strikte Gelenkschonung im Wachstum und erreicht leider meist nur **6–10 Jahre**.
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-Mastiffs sind ruhig, gutmütig und mit ihrer Familie sehr anhänglich. Sie sind von Natur aus beschützend, aber meist nicht aggressiv, und schrecken Eindringlinge allein durch ihre Größe ab. Mit mäßiger Bewegung sind sie zufrieden und verschlafen einen Großteil des Tages. Frühe Erziehung und Sozialisierung sind unverzichtbar, denn ein unerzogener 80-kg-Hund, der zieht oder anspringt, ist kaum zu halten. Rechne mit Sabber und lautem Schnarchen. In einigen deutschen Bundesländern gilt der Mastiff als Listenhund.
+- **Passt hervorragend zu:** Geräumigen, ebenerdigen Häusern, entspannten Familien mit großem Fahrzeug und ruhigen Haltern, die einen leisen, gemütlichen, kaum bellenden sanften Wächter suchen.
+- **Passt eher nicht zu:** Etagenwohnungen ohne Aufzug, Kleinwagen, heißen Regionen ohne Kühlung, Sabber-Allergikern oder Ausdauerläufern.
 
-### Wachstum und Gesundheit
+### Wichtige Gesundheitsvorsorge
 
-Mastiffwelpen wachsen sehr schnell und brauchen ein Welpenfutter für sehr große Rassen, einen schlanken Körper und Schutz vor harter Belastung und Treppen bis etwa 18–24 Monate. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Magendrehung, Herzerkrankungen, Lidprobleme und Knochenkrebs. Wie viele sehr große Rassen leben Mastiffs nicht lange, meist 6–10 Jahre.
+Achte auf Züchter mit Eltern-Befunden für **Hüften (HD)**, **Ellbogen (ED)**, DNA-Tests auf **Dominante PRA** und **CMR1**, **Herzultraschall**, **Augenlider (Entropium/Ektropium)** sowie Familien-Langlebigkeit (Osteosarkom) – und bleibe stets wachsam bei **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 264 (Mastiff); Rassestandard des Kennel Club; Guinness World Records.*
+*Quellen: FCI-Standard Nr. 264 (Mastiff); AKC & The Kennel Club Rassestandards; Guinness World Records.*

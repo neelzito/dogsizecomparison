@@ -1,19 +1,23 @@
-The Basset Fauve de Bretagne is a small French scent hound from Brittany, descended from the larger, now-extinct Grand Fauve de Bretagne. *Fauve* means "fawn", after its wiry red-gold coat. Hunters in Brittany used it in packs to hunt rabbits and hares through dense undergrowth. It's lively, compact and less long-bodied than the Basset Hound.
+Bred in rural Brittany to push rabbits and hares through thorny gorse and bramble in lively packs, the Basset Fauve de Bretagne ("fawn-coloured Basset of Brittany") is far nimbler and more athletic than its heavy-boned Basset Hound cousin. Closer in tempo and spirit to a [Beagle](/compare/basset-fauve-de-bretagne-vs-beagle/) or [Petit Basset Griffon Vendéen](/compare/basset-fauve-de-bretagne-vs-petit-basset-griffon-vendeen/), this wiry red-gold scenthound combines boundless cheerfulness at home with single-minded determination on a trail.
 
-### What a Basset Fauve's size means at home
+### Personality & everyday behaviour
 
-The breed standard calls for about 32–38 cm at the shoulder, and Basset Fauves weigh about 10.5–17.5 kg (23–38 lb). One reaches just below an adult's knee. Because of its long body, the [crate size calculator](/calculators/crate-size/#breed=basset-fauve-de-bretagne) suggests a 42″ (107 cm) crate for an average dog. It's too heavy for an airline cabin.
+Upbeat, social and remarkably adaptable, the Basset Fauve thrives on companionship—getting along easily with children, visitors and other dogs thanks to its pack-hunting roots. Give it structured nose work like [Mantrailing](/sports/#mantrailing), long sniffing walks and plenty of company, and it rewards you with an affectionate, clownish, easy-going housemate that settles peacefully on the couch.
 
-### Basset Fauve vs Beagle and PBGV
+### Common challenges to watch for
 
-A [Beagle](/compare/basset-fauve-de-bretagne-vs-beagle/) is about the same height and lighter. The [Petit Basset Griffon Vendéen](/compare/basset-fauve-de-bretagne-vs-petit-basset-griffon-vendeen/) is about the same size, with a longer, shaggier coat.
+- **Selective deafness on scent:** Once its nose locks onto a rabbit or deer trail, recall evaporates; long lines and secure fencing are essential outside enclosed areas.
+- **Pack-hound voice:** Quick to announce excitement, boredom or an intriguing scent with a surprisingly big, resonant hound bay.
+- **Escape artist instincts:** Low-slung but agile and persistent—will slip under loose garden fences or dig out to follow an interesting smell.
+- **Strong-willed independence:** Friendly and food-motivated, yet bred to make decisions ahead of the hunter rather than wait for micro-managed obedience cues.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Basset Fauves are friendly, cheerful and energetic, good with children and other dogs. They need plenty of exercise, and their nose leads them, so recall is often unreliable.
+- **Thrives with:** Active households, families with kids and multi-dog homes who enjoy long countryside walks, scent sports and a sunny, low-drama pack dog.
+- **Tough match for:** Owners insisting on reliable off-lead hikes in wildlife areas, noise-sensitive apartment neighbours, or anyone who wants robot-like obedience.
 
-### Coat and health
+### Health watch-outs
 
-The harsh, wiry coat needs weekly brushing and occasional hand-stripping. Basset Fauves are generally healthy and often live 13–16 years.
+One of the healthier, longer-lived hounds (13–16 years), though responsible breeders screen for **primary open-angle glaucoma (POAG)** via DNA, **epilepsy**, **heart conditions** and **thyroid** issues ([Genetic Health Guide](/genetics-health/)). Hand-strip the harsh coat a few times a year to keep it weatherproof.
 
-*Sources: FCI standard No. 36 (Basset Fauve de Bretagne); AKC breed information; The Kennel Club breed standard.*
+*Sources: FCI standard No. 36 (Basset Fauve de Bretagne); The Kennel Club breed standard; AKC breed information.*

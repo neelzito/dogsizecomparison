@@ -1,23 +1,23 @@
-The West Highland White Terrier comes from the western Highlands of Scotland, where small, hardy terriers hunted foxes, badgers and vermin among the rocks. According to a well-known story, Colonel Edward Malcolm of Poltalloch began breeding white terriers in the 19th century after one of his reddish terriers was shot by mistake for a fox. Whatever the truth of the story, the white "Poltalloch terriers" became the Westie, recognised in the early 1900s. Today it is a confident, cheerful and independent companion.
+Bred in Scotland's western Highlands to hunt foxes, badgers and rats among rocky cairns—and famously selected for bright white coats so hunters wouldn't mistake them for quarry—the West Highland White Terrier ("Westie") is a bold, cheerful, sturdy little dynamo with unmistakable terrier self-confidence.
 
-### What a Westie's size means at home
+### Personality & everyday behaviour
 
-A Westie stands about 28 cm at the shoulder (males) and 25 cm (females), around mid-shin on an adult, and weighs about 7–9 kg (15–20 lb). It is compact and sturdy, with a deep chest and short legs. It suits flats and small homes, and it enjoys walks and play. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=west-highland-white-terrier). Most adult Westies are too heavy for the cabin once you add a carrier, since many airlines cap dog and carrier at 8 kg (17.6 lb).
+Westies are upbeat, friendly, inquisitive dogs that **love their families, generally enjoy older respectful children and carry a big-dog swagger in a compact body**. Unlike clingy companion breeds, they are **happily independent**—enjoying sofa time on their own terms without melting down every time you leave the room. Compared with their Scottish cousins, Westies are slightly heavier and bolder than the shaggy [Cairn Terrier](/compare/west-highland-white-terrier-vs-cairn-terrier/) and noticeably more outgoing with strangers than the reserved [Scottish Terrier](/compare/west-highland-white-terrier-vs-scottish-terrier/).
 
-### Westie vs Cairn and Scottie
+### Common challenges to watch for
 
-These three Scottish terriers are closely related and similar in height. The [Cairn Terrier](/compare/west-highland-white-terrier-vs-cairn-terrier/) is a little lighter, with a shaggier coat in sandy, grey or brindle shades. The [Scottish Terrier](/compare/west-highland-white-terrier-vs-scottish-terrier/) is heavier, with a long head, a beard and usually a black coat.
+- **Stubborn terrier mind & selective recall:** Independent hunters who negotiate every cue—keep training short, funny, reward-based and never assume off-leash reliability near rabbits or squirrels.
+- **Digging, chasing & alert barking:** Built to go to ground and sound the alarm at garden visitors; secure fences and nosework games channel that drive constructively.
+- **Small-pet prey drive:** Rodents, hamsters and bolting outdoor cats can trigger instant pursuit.
+- **Coat maintenance:** Low-shedding harsh double coat needs brushing several times a week plus **hand-stripping or clipping every 6–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=west-highland-white-terrier)).
 
-### Coat care
+### Best fit vs. poor fit
 
-The Westie's double coat has a harsh outer layer and a soft undercoat. It sheds little but needs brushing a few times a week and regular trimming. Show dogs are hand-stripped to keep the coat harsh and white. Pet Westies are often clipped, which makes the coat softer. Keeping a Westie truly white takes effort, so expect some light-brown staining around the mouth and feet.
+- **Thrives with:** Apartments or houses, active first-time owners with a sense of humour, families with older children and owners wanting a hardy, self-assured small dog that handles moderate solo time well.
+- **Tough match for:** Homes with free-roaming small rodents, quiet-only neighbours who cannot tolerate alert barks, or people expecting soft, instant obedience.
 
-### Temperament
+### Critical skin & health watch-outs
 
-Westies are friendly, curious and self-assured, with a real terrier spirit. They like to dig, chase and bark at intruders, and they can be stubborn. They do well with patient, reward-based training. Most get on well with people, but small pets may trigger their prey drive.
+Westies have a notably high rate of **atopic dermatitis** (chronic itchy skin allergies—keep ears, paws and belly dry and watch diet/environmental triggers) and senior **idiopathic pulmonary fibrosis ("Westie lung disease")**, plus **CMO** (jaw bone disorder), **patellar luxation** and **Legg-Calvé-Perthes** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Skin problems are the Westie's best-known health issue. Allergic skin disease (atopic dermatitis) is common and often shows up as itching, licking and red skin. Westies are also prone to a lung disease in older age (pulmonary fibrosis, sometimes called "Westie lung disease") and to some joint problems. They often live 13–15 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 85 (West Highland White Terrier).*
+*Sources: FCI standard 85; AKC & The Kennel Club breed standards.*

@@ -1,11 +1,23 @@
-Der American Hairless Terrier entstand 1972 in Louisiana, als in einem Wurf von [Rat Terriern](/breeds/rat-terrier/) eine einzelne haarlose Hündin geboren wurde. Die Züchter Edwin und Willie Scott bauten daraus eine eigene, gesunde Nackthund-Linie ohne die Zahnprobleme dominanter Haarlos-Gene (wie beim [Chinesischen Schopfhund](/breeds/chinese-crested/)) auf; es gibt auch eine behaarte Varietät.
+1972 in Louisiana aus einem einzelnen haarlosen Welpen in einem Rat-Terrier-Wurf entstanden – gezielt über ein rezessives Gen weitergezüchtet, wodurch die Zahnprobleme dominanter Nackthund-Mutationen vermieden werden –, verbindet der **American Hairless Terrier** (den es auch behaart gibt) echten Farm-Terrier-Schwung mit haarfreiem Alltag. Kooperativer und feiner zu führen als ein klassischer [Welsh Terrier](/de/vergleich/american-hairless-terrier-vs-welsh-terrier/), kombiniert er flinke Sportlichkeit mit verschmuster Wärme unter der Decke.
 
-### Leichter, sportlicher Terrier
+### Wesen & Verhalten im Alltag
 
-Mit **30,5–40,5 cm** Schulterhöhe und **5,4–12,7 kg** Gewicht ist der American Hairless Terrier muskulös, ausgewogen gebaut und sehr wendig. Sehr leichte Hunde um 5,5–6,5 kg passen noch unter die 8-kg-Kabinengrenze im Flugzeug, schwerere Exemplare sind für eine Tasche unter dem Sitz meist zu groß. Für zu Hause passt meist eine M-Box (etwa 76 cm); siehe [Hundebox-Rechner](/calculators/crate-size/#breed=american-hairless-terrier).
+Neugierig, fröhlich und blitzschnell lernend, begeistert sich der 5,4–12,7 kg leichte Terrier für Tricks, Suchspiele und [Agility](/de/hundesport/#agility). Seiner Familie gegenüber ist er anhänglich und verspielt; ungewohnte Geräusche meldet er **aufmerksam und flink**. Leichtere Vertreter um 5,5–6,5 kg passen häufig noch ins [Flugzeugkabinen-Limit](/de/rechner/flugzeugkabine/#breed=american-hairless-terrier).
 
-### Hautpflege statt Fellverlust
+### Typische Herausforderungen
 
-Da kein Fell ausfällt, interessiert die haarlose Variante viele Menschen mit leichter Hundehaar-Allergie (Allergene in Hautschuppen und Speichel bleiben jedoch). Statt Bürsten braucht die Haut Sonnenschutz bei starker Sonne, Kleidung bei Kälte und gelegentliches mildes Baden. Die Hunde sind fröhlich, neugierig, lernwillig und bei täglichen Spaziergängen gut für Wohnungen geeignet.
+- **Ganzjährige Hautpflege statt Bürsten:** Nackte Haut braucht im Sommer Hundesonnencreme, bei Kälte gutsitzende Mäntel und milde Pflege gegen Pickelchen oder Sonnenbrand.
+- **Keine Allergie-Garantie:** Zwar fallen keine Haare an, doch Allergene in Speichel und Hautschuppen bleiben bestehen – vorheriges Kennenlernen ist Pflicht.
+- **Echter Terrier-Jagd- und Buddeltrieb:** Mäuse, Eichhörnchen und Kleintiere wecken sofortigen Beutetrieb, und im Garten wird mit Leidenschaft gegraben.
+- **Wachsames Bellen & Beschäftigungsdrang:** Meldet Besucher zuverlässig und verlangt tägliche Spaziergänge plus Kopfarbeit gegen Langeweile.
+
+### Passt gut vs. passt eher nicht
+
+- **Passt hervorragend zu:** Aktiven Wohnungs- oder Hausbesitzern – teils auch leichten Allergikern –, die Spaß an klugem Training, Kuscheln und sorgfältiger Hautpflege haben.
+- **Passt eher nicht zu:** Ganzjahres-Outdoor-Haltung, Haushalten mit Kleinnagern oder Menschen ohne Geduld für Sonnenschutz und Winterkleidung.
+
+### Gesundheit & Vorsorge
+
+Mit 14–16 Jahren sehr langlebig und robust. Achte auf den DNA-Test für **PLL (Primäre Linsenluxation)** sowie Befunde für **Patellaluxation**, **Legg-Calvé-Perthes**, **Herz** und seriöse Nackthund-Verpaarung ([Fellfarben- & Genetik-Guide](/de/fellfarben-genetik/), [Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: AKC-Rassestandard; UKC-Rassestandard (American Hairless Terrier).*

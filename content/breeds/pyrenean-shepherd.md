@@ -1,19 +1,23 @@
-The Pyrenean Shepherd (*Berger des Pyrénées*) is the smallest French herding dog, from the Pyrenees mountains. For centuries it herded sheep on the high pastures, often working alongside the much bigger Great Pyrenees, which guarded the flock. During the First World War, Pyrenean Shepherds served as messengers and search dogs. They come in two types: the **rough-faced**, with a shaggy coat, and the **smooth-faced**, with shorter hair on the face.
+France's smallest herding breed—working high Pyrenean mountain pastures for centuries alongside the giant Great Pyrenees and later serving as nimble World War I couriers and search dogs—the Pyrenean Shepherd (*Berger des Pyrénées*) is pure electricity in a 7–13.5 kg frame. Offered in rough-faced (*à poil long*, FCI 141) and smooth-faced (*à face rase*, FCI 138) varieties, it matches the [Mudi](/compare/mudi-vs-pyrenean-shepherd/) in compact size yet pushes speed and emotional sensitivity even higher.
 
-### What a Pyrenean Shepherd's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 15.5–21 in (39.5–53.5 cm) at the shoulder for males and 15–20.5 in (38–52 cm) for females, with the smooth-faced type allowed a little taller. Pyr Sheps weigh about 7–13.5 kg (15–30 lb). One reaches roughly an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=pyrenean-shepherd). It's too heavy for an airline cabin.
+Fiercely devoted—often attaching like velcro to one primary handler—the "Pyr Shep" is bright, mischievous and endlessly observant. Built to read a shepherd's faintest whistle across steep mountain slopes, it is a world-class rocket in [Agility](/sports/#agility), [Obedience](/sports/#obedience), herding and tracking. Around unfamiliar people, however, it stays **naturally cautious, sharp-eyed and slow to warm up**.
 
-### Pyrenean Shepherd vs Mudi
+### Common challenges to watch for
 
-The [Mudi](/compare/mudi-vs-pyrenean-shepherd/) is about the same size. The Pyrenean Shepherd is lean, light and very quick on its feet.
+- **High-voltage energy & thin nerves:** Needs daily structured physical and mental outlets plus a deliberately taught calm off-switch; under-stimulated Pyr Sheps quickly become anxious or frantic.
+- **Extreme environmental sensitivity:** Fast to notice every sudden noise, shadow or harsh tone—intensive, gentle early socialisation is critical to avoid shyness or fear-based reactivity.
+- **Vocal alertness & motion chasing:** Ready to bark at movement and herd joggers, cyclists or running children without early impulse control.
+- **Coat quirks:** Rough-faced coats can form loose cords around the hindquarters and need routine combing behind ears and legs to stop tight mats.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Pyr Sheps are intense, energetic and very loyal, often bonding closely with one person and wary of strangers. They need a lot of exercise and mental work, and they're fast learners who excel at agility and herding. They can be vocal.
+- **Thrives with:** Committed dog-sport handlers, trail runners and patient, gentle owners who want an intensely bonded, ultra-agile, extraordinarily long-lived partner.
+- **Tough match for:** Chaotic households with rough young kids, casual first-time owners, harsh trainers, or sedentary routines.
 
-### Coat and health
+### Health watch-outs
 
-The rough coat needs occasional brushing and can form loose cords on the hindquarters. Pyr Sheps are generally healthy and among the longest-lived breeds, often well into their teens. Known problems include hip dysplasia and eye conditions.
+Among the **longest-lived breeds**, frequently reaching **14–17 years**. Verify parent screening for **hip dysplasia (HD)**, **eye exams (PRA)**, **patellar luxation** and **idiopathic epilepsy** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 141 (Berger des Pyrénées à poil long).*
+*Sources: FCI standards 141 & 138 (Berger des Pyrénées); AKC breed standard.*

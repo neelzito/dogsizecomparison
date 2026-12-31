@@ -1,25 +1,23 @@
-Despite its name, the American Eskimo Dog has nothing to do with the Arctic. It descends from white German Spitz dogs brought to the US by German immigrants. During and after the First World War, anti-German feeling led owners to rename the breed the "American Eskimo". In the early 20th century, "Eskies" were stars of travelling circuses, where their intelligence and striking white coats made them crowd favourites. Today the Eskie is a bright, lively and affectionate companion.
+Despite its Arctic-sounding name, the **American Eskimo Dog** descends from white German Spitz dogs brought by immigrants to the US, renamed around World War I and famous in the early 20th century as dazzling circus trick performers. Available in Toy, Miniature and Standard sizes, this bright white spitz is more eager to please than a [Finnish Spitz](/compare/american-eskimo-dog-vs-finnish-spitz/), closely mirroring the [Japanese Spitz](/compare/japanese-spitz-vs-american-eskimo-dog/) while offering a sharper, smaller alternative to a [Samoyed](/compare/samoyed-vs-american-eskimo-dog/).
 
-### Three sizes
+### Personality & everyday behaviour
 
-The AKC recognises three sizes, measured at the shoulder:
+Quick-witted, theatrical and deeply devoted to its family, the "Eskie" thrives when given daily mental jobs—shining in trick work, [Agility](/sports/#agility) and [Obedience](/sports/#obedience). Indoors it loves being right in the middle of household action, while remaining **alert, vigilant and selective with unfamiliar visitors**.
 
-- **Toy:** 9–12 in (23–30.5 cm)
-- **Miniature:** over 12 in up to 15 in (30.5–38 cm)
-- **Standard:** over 15 in up to 19 in (38–48.5 cm)
+### Common challenges to watch for
 
-This page shows the Standard size, which weighs about 11.5–16 kg (25–35 lb) and reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=american-eskimo-dog) suggests a 36″ (91 cm) crate for an average Standard Eskie. Toys and Miniatures need smaller crates, and many Toys fit an airline cabin carrier.
+- **Hair-trigger alarm barking:** Classic spitz watchdog reflexes mean every delivery van, hallway step or passing bird gets announced unless trained early.
+- **Strong separation sensitivity:** Bonds tightly and hates long solo workdays, often barking or shredding cushions when left alone too long.
+- **Stranger wariness:** Naturally cautious around new people; requires upbeat, structured socialisation to stay confident rather than snappy or shy.
+- **Heavy seasonal moulting & boredom:** That glamorous double coat blows out dramatically twice a year, and an under-stimulated Eskie invents noisy mischief.
 
-### Eskie vs Finnish Spitz and German Spitz
+### Best fit vs. poor fit
 
-The [Finnish Spitz](/compare/american-eskimo-dog-vs-finnish-spitz/) is a little taller and similar in weight, with a fox-red coat. The Eskie is closely related to the German Spitz and the Japanese Spitz, which look very similar but are recognised separately by different kennel clubs.
+- **Thrives with:** Engaged, home-present owners who enjoy daily brushing, active walks and teaching tricks or dog sports to a clever, responsive companion.
+- **Tough match for:** Long-hour commuters, noise-sensitive apartment blocks or low-effort buyers who dislike vacuuming white fur.
 
-### Temperament
+### Health watch-outs
 
-Eskies are clever, eager to please and quick to learn, and they love to show off tricks. They're affectionate with their family and alert watchdogs that bark at anything unusual. They can be reserved with strangers. They need daily exercise and mental stimulation, and they don't like being left alone for long.
+Often living 13–15 years, Eskies should still have parent clearance for **PRA (progressive retinal atrophy)** via DNA, **hip dysplasia**, **patellar luxation**, **juvenile cataracts** and **diabetes** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The thick white double coat sheds a lot, with heavy moults once or twice a year. It needs brushing several times a week, more during moults. Surprisingly, the coat tends to shed dirt well. Known health problems include hip dysplasia, loose kneecaps, progressive retinal atrophy (PRA), for which a DNA test exists, and diabetes. Eskies often live 13–15 years.
-
-*Sources: AKC breed standard and breed history; United Kennel Club breed standard; American Eskimo Dog Club of America.*
+*Sources: AKC breed standard; UKC breed standard; American Eskimo Dog Club of America.*

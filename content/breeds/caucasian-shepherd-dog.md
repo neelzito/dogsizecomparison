@@ -1,23 +1,23 @@
-The Caucasian Shepherd Dog (*Kavkazskaya Ovcharka*) is a large livestock guardian from the Caucasus Mountains, in today's Georgia, Armenia, Azerbaijan and southern Russia. For centuries, shepherds used it to protect flocks from wolves, bears and thieves. In the Soviet era it was bred as a guard dog for military sites, prisons and borders, including the Berlin Wall. It's a massive, powerful and fiercely protective dog, and it needs a very experienced owner.
+Forged in the brutal Caucasus Mountains to fight off wolves and bears—and later selected during the Soviet era to guard military bases, prisons and borders—the massive Caucasian Shepherd Dog (*Kavkazskaya Ovcharka*) is **one of the most intensely protective, fearless and uncompromising guardian breeds in the world**, strictly reserved for highly experienced rural handlers.
 
-### What a Caucasian Shepherd's size means at home
+### Personality & everyday behaviour
 
-The AKC standard gives typical heights of about 23–30 in (58.5–76 cm) at the shoulder and weights of about 45–77 kg (100–170 lb), and many males are heavier. A Caucasian Shepherd reaches roughly an adult's mid-thigh. With its thick coat and broad head, it looks enormous, and its weight puts it in the giant size class on this site. It needs a large vehicle, a very secure property and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=caucasian-shepherd-dog).
+Within its immediate trusted family, a properly raised Caucasian Shepherd can be deeply devoted, steady and calm. Toward anyone outside that inner circle, however, it is **fiercely suspicious, territorial and lightning-fast to act without hesitation**—more intensely defensive even than fellow mountain titans like the [Tibetan Mastiff](/compare/tibetan-mastiff-vs-caucasian-shepherd-dog/) or heavy estate molossers like the [Neapolitan Mastiff](/compare/caucasian-shepherd-dog-vs-neapolitan-mastiff/).
 
-### Caucasian vs Tibetan Mastiff, Neapolitan Mastiff and Tosa
+### Common challenges to watch for
 
-The [Tibetan Mastiff](/compare/tibetan-mastiff-vs-caucasian-shepherd-dog/) is a little taller on average but usually lighter. The [Neapolitan Mastiff](/compare/caucasian-shepherd-dog-vs-neapolitan-mastiff/) and the [Tosa](/compare/caucasian-shepherd-dog-vs-tosa/) are taller and a little heavier on average, but short-coated.
+- **Extreme territorial defense at 50–80+ kg:** Will guard home, yard and family decisively against uninvited strangers, tradespeople or unfamiliar dogs—**never a breed for busy open-door homes, children's playdates or dog parks**.
+- **Autonomous stubborn will:** Bred to take charge without waiting for orders; requires calm, rock-solid, expert leadership from puppyhood and fortress-grade perimeter fencing.
+- **Strict bans & legal restrictions:** Banned or heavily regulated across multiple countries (including Denmark, Russia-export rules, several German states and many insurers/landlords)—**verify local laws thoroughly first**.
+- **Heavy shedding & heat stress:** Thick double coat thrives in sub-zero snow yet struggles in hot summers and blows mountains of undercoat seasonally.
 
-### Laws and restrictions
+### Best fit vs. poor fit
 
-The Caucasian Shepherd is banned or restricted in a number of countries, regions and cities, and some insurers and landlords have rules for it. Check the current laws where you live, and where you plan to travel or move, before getting one.
+- **Thrives with:** Isolated rural properties, working livestock farms and veteran guardian-breed handlers with serious fencing and quiet low-visitor lifestyles.
+- **Tough match for:** First-time owners, suburbs or cities, frequent-guest family homes, renters or anyone wanting a sociable companion.
 
-### A serious guardian
+### Health watch-outs
 
-Caucasian Shepherds are devoted to their family but deeply suspicious of strangers, and they will defend their territory without hesitation. They're independent and strong-willed, bred to make their own decisions. They need extensive socialisation from puppyhood, a very experienced and confident owner, and a large, securely fenced property. They aren't suitable for first-time owners, busy households or homes with frequent visitors.
+Relatively sturdy for a giant breed (often 10–12 years). Insist on parent **hips (HD)**, **elbows (ED)**, **cardiac screening** and **eye checks**, keep weight strictly lean to protect giant joints, and monitor for **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The thick double coat comes in short, medium and long varieties. It sheds heavily once or twice a year and needs regular brushing. Caucasian Shepherds cope well with cold but struggle with heat. Known health problems include hip and elbow dysplasia, obesity and heart problems. They often live 10–12 years.
-
-*Sources: AKC breed information; FCI standard No. 328 (Caucasian Shepherd Dog); Russian Kennel Club (RKF).*
+*Sources: FCI standard 328 (Caucasian Shepherd Dog); AKC FSS & RKF breed standards.*

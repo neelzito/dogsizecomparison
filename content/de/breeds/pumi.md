@@ -1,19 +1,23 @@
-Der Pumi ist ein ungarischer Hütehund, entstanden im 17. und 18. Jahrhundert aus Kreuzungen des Pulis mit Hunden vom Terrier-Typ aus Frankreich und Deutschland. Er arbeitete auf ungarischen Höfen an Rindern, Schafen und Schweinen und fing auch Ratten. Bekannt ist er für sein lockiges Fell, seinen verschmitzten Ausdruck und seine Stehohren mit gekippten Spitzen. Der AKC erkannte ihn 2016 an.
+Im 17. und 18. Jahrhundert in Ungarn aus der Kreuzung des Puli mit französischen und deutschen terrierartigen Hofhunden hervorgegangen, trieb der Pumi Rinder, Schafe und Schweine und hielt Höfe rattenfrei. Mit seinen unverwechselbaren gekippten Stehohren und korkenzieherartigen Locken vereint der 10–13 kg leichte Wirbelwind das Tempo des [Mudi](/de/vergleich/mudi-vs-pumi/) mit deutlich mehr Terrier-Schneid als der weichere [Islandhund](/de/vergleich/islandhund-vs-pumi/).
 
-### Was die Größe eines Pumis im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 40,5–47 cm Schulterhöhe für Rüden und 38–44,5 cm für Hündinnen, bei etwa 12–13 kg für Rüden und 10–11 kg für Hündinnen. Einem Erwachsenen reicht ein Pumi bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pumi). Für die Flugzeugkabine ist er zu schwer.
+Hellwach, blitzschnell und seiner Bezugsperson innig ergeben, lebt der Pumi für gemeinsame Aufgaben und glänzt im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Dogdance und Hütesport. Hinter dem charmanten Lockenkopf steckt kein Plüsch-Begleiter, sondern **echter Arbeitswille kombiniert mit kritischer Distanz zu Fremden** – er ist von morgens bis abends einsatzbereit.
 
-### Pumi, Mudi, Puli und Islandhund
+### Typische Herausforderungen
 
-Der [Mudi](/compare/mudi-vs-pumi/) ist etwas kleiner und leichter. Der Puli hat Schnurfell. Der [Islandhund](/compare/icelandic-sheepdog-vs-pumi/) ist etwas größer und schwerer.
+- **Extrem stimmfreudig:** Pumik bellen vor Begeisterung, beim Melden, beim Hüten und aus Langeweile – sie zählen zu den lautesten kleinen Hütehunden und fordern hellhörige Mietshäuser stark heraus.
+- **Terrier trifft Hütehund:** Verbindet hohe Reizempfänglichkeit mit zähem Jagdtrieb auf Kleintiere; braucht kluge geistige Auslastung und gezielt geübte Ruhepausen.
+- **Spezielle Lockenpflege:** Das kaum haarende Fell wird nie fluffig ausgebürstet, sondern alle 2–3 Wochen durchgekämmt, nass an der Luft gelockt und regelmäßig mit der Schere in Form getrimmt.
+- **Reserviertheit bei Fremden:** Neigt bei Hektik oder ungebetener Nähe zu Abwehrbellen; frühe, souveräne Sozialisierung beugt Reaktivität vor.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Pumis sind lebhaft, klug und bellfreudig, ihrer Familie ergeben und Fremden gegenüber misstrauisch. Sie brauchen viel Bewegung und Kopfarbeit und glänzen beim Hüten und im Agility.
+- **Passt hervorragend zu:** Hundesport-Fans, aktiven Wanderern und erfahrenen Haltern, die einen ausdrucksstarken, kaum haarenden und hochfokussierten Arbeitspartner suchen.
+- **Passt eher nicht zu:** Lärmempfindlichen Nachbarn, entspannten Ersthaltern, die sich vom „Teddy-Gesicht“ täuschen lassen, oder bewegungsarmen Haushalten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lockige Fell haart wenig und muss alle paar Wochen gekämmt und geschnitten werden. Ausgebürstet wird es nie. Bekannte Gesundheitsprobleme sind Hüftdysplasie und degenerative Myelopathie. Pumis werden oft 12–13 Jahre alt.
+Zäh und agil mit einer typischen Lebenserwartung von **12–13 Jahren**. Achte auf Zuchtnachweise für **Hüftdysplasie (HD)**, **DM (Degenerative Myelopathie)** per DNA, **Patellaluxation** sowie **Primäre Linsenluxation (PLL)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 56 (Pumi).*
+*Quellen: FCI-Standard Nr. 56 (Pumi); AKC-Rassestandard; Hungarian Pumi Club of America.*

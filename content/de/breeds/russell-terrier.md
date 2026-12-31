@@ -1,19 +1,23 @@
-Der Russell Terrier ist der Name, den der AKC dem kurzbeinigen Russell-Terrier gibt, der im Großteil der Welt, auch bei FCI und Kennel Club, Jack Russell Terrier heißt. Er stammt von den Fuchsjagd-Terriern von Reverend John Russell im Devon des 19. Jahrhunderts ab und wurde in Australien zu einem kleineren, etwas langgestreckteren Typ weiterentwickelt. Der AKC erkannte ihn 2012 an.
+Abstammend von den Fuchsjagd-Terriern des Pfarrers John Russell im Devon des 19. Jahrhunderts und in Australien zum kompakten, kurzläufigen Bauhund weiterentwickelt – beim AKC als Russell Terrier, bei der FCI als [Jack Russell Terrier](/de/vergleich/jack-russell-terrier-vs-russell-terrier/) geführt –, vereint dieser 4–7 kg leichte Wirbelwind **echten Arbeitsmut und Hochdruck-Temperament** im Handgepäckformat.
 
-### Was die Größe eines Russell Terriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 25,5–30,5 cm Schulterhöhe, und Russell Terrier wiegen etwa 4–7 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=russell-terrier). Leichtere Hunde passen unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=russell-terrier).
+Furchtlos, blitzgescheit und immer voller Tatendrang startet der Russell Terrier in jeden Tag. Bei aktiven Menschen ist er ein witziger, anhänglicher Partner, der im [Agility](/de/hundesport/#agility), bei Suchspielen, Tricks und langen Wanderungen aufblüht. Auch wenn leichtere Vertreter laut [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=russell-terrier) sogar mit in die Kabine passen, ist er alles andere als ein gemütlicher Schoßhund.
 
-### Russell Terrier, Jack Russell und Parson Russell
+### Typische Herausforderungen
 
-Der [Jack Russell Terrier](/compare/jack-russell-terrier-vs-russell-terrier/) (FCI) ist im Grunde derselbe Hund. Der Parson Russell Terrier ist der größere, quadratische Typ.
+- **Unbändiger Jagd- und Buddeltrieb:** Für die Baujagd gezüchtet, gräbt er Gärten um, schlüpft unter Zäunen durch und hetzt Katzen, Kaninchen und Kleintiere ohne Zögern.
+- **Großhund-Selbstbewusstsein:** Seine geringe Größe ignoriert er völlig – ohne saubere Sozialisierung legt er sich furchtlos mit deutlich größeren Hunden an.
+- **Unterforderung macht laut und kreativ:** Fehlen Kopf- und Laufarbeit, folgen rasch Dauerbellen, Zerstörungswut und eigene Projekte.
+- **Cleverer Eigenkopf:** Er begreift Kommandos in Minuten, hinterfragt aber wackelige Regeln sofort – humorvolle, konsequente Führung über positive Bestärkung ist entscheidend.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Russell Terrier sind kühn, energiegeladen und klug, echte Arbeitsterrier. Sie brauchen viel Bewegung, graben und jagen gern und brauchen einen sicheren Garten. Gelangweilte Russells können laut und zerstörerisch werden.
+- **Passt hervorragend zu:** Sportlichen, humorvollen und konsequenten Haltern mit ausbruchsicherem Garten, die einen handlichen Aktiv- und Sportbegleiter suchen.
+- **Passt eher nicht zu:** Menschen, die einen ruhigen Begleithund für kurze Runden erwarten, Haushalten mit Kleintieren oder wenig Zeit für Erziehung.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das glatte, gebrochene oder raue Fell braucht wöchentliches Bürsten. Bekannte Gesundheitsprobleme sind Linsenluxation, Taubheit und Patellaluxation. Russell Terrier werden oft 12–14 Jahre alt.
+Zäh und langlebig (12–14 Jahre), dennoch sind bei den Eltern DNA- und Fachuntersuchungen auf **Primäre Linsenluxation (PLL)**, **Ataxie (LOA/SCA)**, **Patellaluxation** und **angeborene Taubheit (BAER)** unverzichtbar ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 345 (Jack Russell Terrier).*
+*Quellen: AKC-Rassestandard; FCI-Standard Nr. 345 (Jack Russell Terrier).*

@@ -1,19 +1,23 @@
-The Kangal Shepherd Dog is the national dog of Turkey, named after the town of Kangal in Sivas province in central Anatolia. Turkish shepherds have used it for centuries to protect flocks from wolves, bears and jackals. It typically wears a spiked collar for protection, and it patrols and guards with great independence. In Turkey the Kangal is a source of national pride: it has appeared on stamps and coins, and exports of pure Kangals have been restricted. Since the 1990s, Kangals have also been used in Namibia and Kenya to protect livestock from cheetahs.
+Turkey's national treasure from the Sivas highlands of central Anatolia—still protecting sheep flocks from wolves, bears and even Namibian cheetahs without human supervision—the Kangal Shepherd Dog is **a supreme working livestock guardian**: calm, noble and remarkably gentle with its own flock and family, yet utterly unsuited to ordinary city or suburban pet life.
 
-### What a Kangal's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 72–78 cm at the shoulder and about 48–60 kg for males, and 65–73 cm and about 40–50 kg for females. A Kangal reaches roughly an adult's mid-thigh. It's tall, powerful and athletic, heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=kangal-shepherd-dog)) and a large, securely fenced property.
+Inside its own territory with family and livestock, a Kangal is steady, deeply loyal, protective of children in its household and remarkably balanced—saving its legendary strength and speed strictly for real threats. Unlike fluffy mountain guardians such as the [Great Pyrenees](/compare/great-pyrenees-vs-kangal-shepherd-dog/), the short-coated, black-masked Kangal handles blazing heat as well as freezing winters, sharing deep Anatolian roots with the closely related [Anatolian Shepherd Dog](/compare/kangal-shepherd-dog-vs-anatolian-shepherd-dog/) (the FCI merged its Anatolian standard into Kangal in 2018).
 
-### Kangal vs Anatolian Shepherd and Great Pyrenees
+### Common challenges to watch for
 
-The [Anatolian Shepherd](/compare/kangal-shepherd-dog-vs-anatolian-shepherd-dog/) is very similar in size. The FCI renamed its Anatolian standard "Kangal Shepherd Dog" in 2018, but some clubs still keep the two apart. The Kangal is always a solid dun or fawn with a black mask. The [Great Pyrenees](/compare/great-pyrenees-vs-kangal-shepherd-dog/) is about the same height and a little lighter, with a long white coat.
+- **True autonomous working guardian:** Bred to patrol vast acreage and make lethal threat decisions without waiting for a command—off-leash recall is notoriously unreliable and standard obedience drills hold little appeal.
+- **Massive territory, fencing & night barking:** Needs acreage and tall, heavy-duty perimeter fencing; confined to a small backyard or flat, pent-up patrolling instincts fuel frustration, escapes and relentless night barking.
+- **Serious stranger & strange-dog caution:** Intensely territorial toward uninvited people and unfamiliar roaming dogs—requires expert, calm management and **strict local BSL/permit checks** (restricted in several German states and European regions).
+- **Heavy seasonal shedding:** Dense short double coat blows heavily twice a year.
 
-### A livestock guardian
+### Best fit vs. poor fit
 
-Kangals are calm, loyal and gentle with their family and animals, and very protective. They're independent, bred to work without commands, so training takes patience, and recall is often unreliable. They need a large, secure property, early socialisation and an experienced owner. They're happiest with a job, ideally guarding livestock. In some countries and regions, large guardian breeds are subject to special rules, so check local laws.
+- **Thrives with:** Working farms, ranches and vast rural fenced estates with experienced livestock-guardian handlers who give the dog a real territorial purpose.
+- **Tough match for:** Cities, suburbs, first-time owners, dog parks or anyone expecting a casual family pet.
 
-### Care and health
+### Health watch-outs
 
-The short, dense double coat sheds heavily once or twice a year but otherwise needs little care. Kangals cope well with both heat and cold. They're generally hardy. Known problems include hip dysplasia, entropion and sensitivity to anaesthesia. Kangals often live 12–15 years.
+Exceptionally hardy and long-lived for a giant breed (**12–15 years**). Verify parent **hips (HD)**, **elbows (ED)** and **eyelid entropion**, and always alert your vet to **giant/guardian anaesthesia sensitivity** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 331 (Kangal Shepherd Dog); United Kennel Club breed standard; Cheetah Conservation Fund.*
+*Sources: FCI standard 331 (Kangal Shepherd Dog); UKC breed standard; Cheetah Conservation Fund.*

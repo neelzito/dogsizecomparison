@@ -1,23 +1,23 @@
-Der Chow-Chow ist eine der ältesten Hunderassen und stammt aus Nordchina, wo er jahrhundertelang als Wach-, Jagd- und Zughund diente. Genetische Studien zählen ihn zu den Rassen, die den alten Vorfahren moderner Hunde am nächsten stehen. Ende des 18. Jahrhunderts kamen Chows nach Großbritannien, und Königin Victoria trug dazu bei, sie in Mode zu bringen. Die löwenartige Mähne, der grimmige Ausdruck, der stelzende Gang und die blauschwarze Zunge machen die Rasse sofort erkennbar.
+Als eine der ältesten Urrassen der Welt – über Jahrtausende in Nordchina als Palastwächter, Jagd- und Zughund gehalten – sieht der löwenmähnige Chow-Chow mit seiner blau-schwarzen Zunge zwar aus wie ein kuscheliger Teddybär, verhält sich im Alltag aber deutlich eher wie **eine stolze, eigenständige und extrem territoriale Hauskatze**.
 
-### Was die Größe eines Chows im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Chow-Chow misst etwa 43–51 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt etwa 20–32 kg. Sein schweres Fell lässt ihn viel größer wirken, als er ist. Er ist quadratisch und massiv, mit breitem Kopf und geraden, steifen Hinterbeinen. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chow-chow). Für die Flugzeugkabine sind Chows zu schwer.
+Chow-Chows sind ruhige, makellos saubere, leise (kaum kläffende) und ihrer engsten Familie tief treue Begleiter – bleiben aber **Fremden gegenüber distanziert, misstrauisch und wenig begeistert von Umarmungen oder ruppigem Anfassen**. Sie geben sich mit moderaten täglichen Spaziergängen zufrieden, werden erstaunlich leicht stubenrein und verkraften Alleinzeiten viel entspannter als anhängliche Gesellschaftshunde. Mit seinem ebenfalls blauzüngigen chinesischen Vetter, dem faltigen [Shar-Pei](/de/vergleich/shar-pei-vs-chow-chow/), teilt er stille Würde und ausgeprägten Schutzinstinkt unter deutlich üppigerem Fell.
 
-### Chow-Chow und Shar-Pei
+### Typische Herausforderungen
 
-Der Chow und der [Shar-Pei](/compare/chinese-shar-pei-vs-chow-chow/) sind beide alte chinesische Rassen, und beide haben eine blauschwarze Zunge. Sie sind ähnlich groß, doch der Shar-Pei ist etwas leichter, mit seinen berühmten Falten und kurzem, harschem Fell statt der Mähne des Chows.
+- **Kein plüschiger Kuschelbär:** Viele Chow-Chows mögen kein ungefragtes Streicheln durch Fremde oder hektische Kleinkinder – Gäste sollten ihm höflich Raum lassen.
+- **Natürlicher Schutztrieb & Artgenossen-Selektivität:** Bewacht Haus und Familie ernsthaft und toleriert aufdringliche oder gleichgeschlechtliche Hunde oft nicht; ruhige, frühe Sozialisierung ist entscheidend.
+- **Eigenständiger Stolz:** Spult keine Kunststücke aus Gefallsucht ab – ruhige, respektvolle, glasklare Führung funktioniert, Druck niemals.
+- **Hitzeempfindlichkeit & dichtes Doppelfell:** Langhaar-Chows überhitzen im Sommer rasch und verfilzen ohne 3× wöchentliches Bürsten bis auf die Haut (Kurzhaar-Chows haaren saisonal genauso stark, filzen aber weniger).
 
-### Rau- oder Kurzhaar
+### Passt gut vs. passt eher nicht
 
-Chows gibt es mit zwei Fellarten: dem bekannten rauen Fell, lang und dicht mit Mähne, und dem kürzeren glatten Fell. Beide haben ein dichtes Doppelfell, das stark haart, besonders saisonal, und mehrmals pro Woche gebürstet werden muss. Hitze macht Chows zu schaffen, an warmen Tagen brauchen sie Schatten, kühle Böden und Ruhe.
+- **Passt hervorragend zu:** Ruhigen Erwachsenenhaushalten oder erfahrenen Haltern mit entspanntem Alltag, die einen sauberen, würdevollen, leisen Wächter mit Respekt vor persönlicher Distanz suchen.
+- **Passt eher nicht zu:** Familien mit stürmischen Kleinkindern auf der Suche nach einem Plüschhund, Hundewiesen-Fans oder heißen Dachwohnungen ohne Kühlung.
 
-### Wesen
+### Gesundheit & Vorsorge
 
-Chows sind würdevoll, eigenständig und oft distanziert, katzenhafter als die meisten Hunde. Ihrer Familie sind sie sehr treu, Fremden gegenüber aber zurückhaltend, und sie können beschützend sein. Grobe Spiele oder viel Anfassen mögen sie meist nicht. Frühe Sozialisierung und ruhige, konsequente Erziehung sind unverzichtbar. Ein Chow lebt nicht dafür, zu gefallen, und passt zu Haltern, die seine Eigenständigkeit respektieren. Chows brauchen nur mäßig Bewegung und sind meist reinlich und leicht stubenrein zu bekommen.
+Achte auf Züchter mit Eltern-Befunden für **Hüften (HD)**, **Ellbogen (ED)**, **Patellaluxation**, **Augenlid-Entropium** (sehr häufig bei übertypisierten Gesichtsfalten – unbedingt gemäßigte Linien wählen!), **Schilddrüse** und **Glaukom** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Lidprobleme (Entropium) und Schilddrüsenunterfunktion. Wegen der tief liegenden Augen und des schweren Gesichts sind Augenkontrollen wichtig. Chows werden oft 8–12 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 205 (Chow-Chow); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 205; AKC & The Kennel Club Rassestandards.*

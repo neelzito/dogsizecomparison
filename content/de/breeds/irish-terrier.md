@@ -1,23 +1,23 @@
-Der Irish Terrier ist eine der ältesten Terrierrassen und wurde jahrhundertelang auf irischen Höfen eingesetzt, um Ratten, Otter und anderes Raubzeug zu jagen und das Haus zu bewachen. Sein feuerrotes Fell und sein kühnes Wesen brachten ihm den Spitznamen „Draufgänger“ ein. Im Ersten Weltkrieg dienten Irish Terrier als Melde- und Wachhunde in den Schützengräben, und ihr Mut wurde berühmt. Heute ist die Rasse ein treuer, temperamentvoller Begleiter und seltener, als ihr Ruf es verdient.
+Als „Daredevil“ berühmt – einst unerschrockener Ratten- und Otterjäger auf irischen Höfen sowie Meldehund in den Schützengräben des Ersten Weltkriegs –, verbindet der Irish Terrier feuriges Terrier-Temperament mit tiefer Familientreue. Anders als sanftere Begleiter wie der [Kromfohrländer](/de/vergleich/irish-terrier-vs-kromfohrlaender/) bleibt er im Kern ein mutiger, reaktionsschneller Vollblutjäger.
 
-### Was die Größe eines Irish Terriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe, bei etwa 12 kg für Rüden und 11,5 kg für Hündinnen. Einem Erwachsenen reicht ein Irish Terrier etwa bis zum Knie. Er ist schlank, rassig und für einen Terrier hochbeinig, länger in den Beinen als viele seiner Verwandten. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=irish-terrier). Für die Flugzeugkabine ist er zu schwer.
+Mit rund 11,5–12 kg bringt dieser hochläufige Terrier die Präsenz eines großen Hundes im handlichen Format mit. Zuhause zeigt er sich verschmust, witzig und eng an seine Menschen gebunden, meist geduldig mit respektvollen Kindern. Draußen schaltet er sofort auf Arbeitsmodus – wachsam, sportlich und begeistert bei Wanderungen, Joggingrunden oder [Agility](/de/hundesport/#agility).
 
-### Irish Terrier und andere Terrier
+### Typische Herausforderungen
 
-Der Irish Terrier liegt zwischen den kleineren Welsh und Lakeland Terriern und dem viel größeren Airedale. Neben einem [Kromfohrländer](/compare/irish-terrier-vs-kromfohrlander/) ist er etwas größer und ähnlich schwer. Sein einfarbig rotes Fell, von Goldrot bis tiefem Rot, unterscheidet ihn von den meisten anderen Terriern.
+- **Unverträglichkeit mit Artgenossen:** Mutig und schnell bereit, Provokationen anzunehmen – vor allem bei gleichgeschlechtlichen Hunden sind gute Sozialisierung und vorausschauendes Management Pflicht.
+- **Starker Jagdtrieb:** Eichhörnchen, Katzen und Kaninchen lösen sofortige Verfolgung aus; sicherer Freilauf erfordert konsequentes Rückruftraining.
+- **Eigenständiger Dickkopf:** Zu schlau für öde Drill-Übungen – reagiert am besten auf abwechslungsreiche, faire und konsequente Führung.
+- **Trimmfell-Pflege:** Haart kaum, doch für harte Struktur und sattes Rot muss das Drahthaar mehrmals jährlich getrimmt werden (Scheren macht es weich und blass).
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Irish Terrier sind kühn, energiegeladen und äußerst treu, mit ihrer Familie anhänglich und meist gut mit Kindern. Sie haben einen starken Jagdtrieb und können mit anderen Hunden streitlustig sein, besonders mit gleichgeschlechtlichen, deshalb sind frühe Sozialisierung und Aufsicht wichtig. Sie brauchen täglich Bewegung und geistige Beschäftigung und haben Freude an Laufen, Wandern, Agility und Spielen. Sie sind klug, aber eigenständig, das Training sollte also konsequent und abwechslungsreich sein.
+- **Passt hervorragend zu:** Aktiven, souveränen Menschen, die tägliche Outdoor-Action lieben, echten Terrier-Humor schätzen und einen langlebigen (13–15 Jahre) Gefährten suchen.
+- **Passt eher nicht zu:** Sorglosen Hundewiesen-Stammgästen, Haushalten mit Kleintieren oder sehr bequemen Ersthundehaltern.
 
-### Fellpflege
+### Gesundheit & Vorsorge
 
-Das dichte, drahtige Fell haart sehr wenig und hält das Wetter ab. Damit Struktur und Farbe erhalten bleiben, wird es traditionell ein paar Mal im Jahr getrimmt. Scheren ist einfacher, macht das Fell aber weicher und die Farbe stumpfer. Der Bart muss regelmäßig gesäubert werden.
+Der Irish Terrier gilt als ausgesprochen robust. Achte dennoch auf den DNA-Test auf **erbliche Fußballen-Hyperkeratose** (rissige, verhornte Ballen), frage nach **Cystinurie** (Harnsteinen) und prüfe reguläre **Augenuntersuchungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Irish Terrier sind im Allgemeinen gesund. Bekannte Probleme sind die erbliche Ballenhyperkeratose (verdickte, rissige Pfotenballen), für die es einen DNA-Test gibt, und Zystinurie (Blasensteine) sowie einige Augenerkrankungen. Sie werden oft 13–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 139 (Irish Terrier); Irish Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 139; AKC-Rassestandard; Irish Terrier Club of America.*

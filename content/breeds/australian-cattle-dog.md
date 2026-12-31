@@ -1,23 +1,23 @@
-The Australian Cattle Dog was developed in the 19th century by Australian cattle farmers who needed a tough dog to drive half-wild cattle over huge distances in heat and rough country. Breeders crossed working collies with the dingo, Australia's wild dog, and later added a little Dalmatian and Black and Tan Kelpie. The result is one of the hardiest herding breeds in the world. Cattle Dogs are also called Blue Heelers or Red Heelers, after their coat colour and their habit of nipping at cattle's heels. A Cattle Dog called Bluey holds the Guinness record for the oldest dog: he lived to 29 years and 5 months.
+Forged in 19th-century Australia by crossing working collies with native dingoes to drive stubborn, half-wild cattle across scorching outback trails, the Australian Cattle Dog ("Blue Heeler" or "Red Heeler") is **one of the toughest, sharpest, most tireless working herders on Earth**—famous for outlasting almost every human and holding the Guinness longevity record (Bluey, 29 years).
 
-### What a Cattle Dog's size means at home
+### Personality & everyday behaviour
 
-A male Cattle Dog stands about 46–51 cm at the shoulder, roughly an adult's knee, and females about 43–48 cm. Both weigh about 16–22.5 kg (35–50 lb). It's compact, muscular and very agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=australian-cattle-dog). It's too heavy for an airline cabin.
+Cattle Dogs are fiercely loyal "velcro shadows"—often bonding intensely to one primary person—while staying **naturally suspicious and watchful around strangers**. Indoors with an active owner they are alert, witty problem-solvers; outdoors they excel at herding, [Agility](/sports/#agility), [Obedience](/sports/#obedience), canicross and rugged mountain trails. Compared with the sleeker [Australian Kelpie](/compare/australian-cattle-dog-vs-australian-kelpie/) and softer, eye-herding [Border Collie](/compare/australian-cattle-dog-vs-border-collie/), the Cattle Dog is stockier, grittier and works physically by nipping heels.
 
-### Cattle Dog vs Kelpie and Border Collie
+### Common challenges to watch for
 
-The [Australian Kelpie](/compare/australian-cattle-dog-vs-australian-kelpie/), another Australian herder, is very similar in size, usually with a leaner, lighter-boned look. The [Border Collie](/compare/australian-cattle-dog-vs-border-collie/) is about as heavy but slightly taller, with a longer coat and a softer, more eye-based herding style. The Cattle Dog works by nipping at heels.
+- **Hard-wired heel nipping & motion herding:** Built to bite 600 kg cattle into line—running children, cyclists, joggers and skateboarders easily trigger instinctive ankle-nipping without firm redirection.
+- **Relentless workaholic energy:** Needs 2+ hours of genuine physical and mental work daily; a bored Heeler quickly shreds furniture, barks incessantly or develops obsessive pacing.
+- **Stranger wariness & dog bossiness:** Strongly territorial and often pushy or intolerant with unfamiliar dogs—early, calm, structured socialisation is vital.
+- **Tough, stubborn independence:** Unlike softer collies, Heelers absorb pressure and push back—calm, fair, ultra-consistent leadership works far better than yelling.
 
-### A working dog first
+### Best fit vs. poor fit
 
-Cattle Dogs are intelligent, alert and tireless. They need a lot of daily exercise and a real job for their brain: herding, agility, obedience, canicross or long, varied hikes. A bored Cattle Dog can become destructive, noisy or obsessive, and may herd children, cats or cyclists by nipping their heels. They're very loyal and often bond closely with one person. They can be wary of strangers and make good watchdogs.
+- **Thrives with:** Ranch/rural properties, ultra-active runners, hikers and serious dog-sport handlers wanting an indestructible, loyal, wash-and-wear working partner.
+- **Tough match for:** Casual first-time owners, apartment commuters, busy young-kid households expecting an easy family pet, or sedentary routines.
 
-### Coat and care
+### Critical DNA & hearing watch-outs
 
-The short, weather-resistant double coat sheds heavily once or twice a year but otherwise needs little grooming. Puppies are born white and develop their blue or red speckled coat as they grow, an inheritance from the Dalmatian.
+Because puppies are born white before developing their blue or red speckling, congenital deafness is a major breed risk—**always insist on puppy BAER hearing tests**. Also verify parent **PRA-prcd** and **PLL (Primary Lens Luxation)** DNA tests, **hips (HD)** and **elbows (ED)** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Cattle Dogs are generally hardy and long-lived, often 12–16 years. Known health problems include deafness, so ask about BAER hearing tests, progressive retinal atrophy (PRA), for which a DNA test exists, and hip dysplasia.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 287 (Australian Cattle Dog); Guinness World Records (Bluey).*
+*Sources: FCI standard 287; AKC breed standard; Guinness World Records (Bluey).*

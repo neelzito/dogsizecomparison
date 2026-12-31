@@ -1,19 +1,23 @@
-Der Groenendael ist die langhaarige schwarze Varietät des Belgischen Schäferhunds. Entwickelt wurde er in den 1890er-Jahren von Nicholas Rose, einem Züchter, der auf dem Château de Groenendael bei Brüssel lebte und mit einem Paar schwarzer, langhaariger Hütehunde züchtete. Groenendaels dienten im Ersten Weltkrieg als Melde- und Sanitätshunde und später als Polizeihunde. In den USA nennt der AKC die Rasse „Belgian Sheepdog“. Er ist ein eleganter, intelligenter und sehr anhänglicher Begleiter.
+Die tiefschwarze, langhaarige Varietät des Belgischen Schäferhundes – genetisch direkt verwandt mit dem falbfarbenen [Tervueren](/de/vergleich/groenendael-vs-tervueren/) und dem kurzhaarigen [Malinois](/de/vergleich/malinois-vs-groenendael/) ([Belgische & Holländische Schäferhunde im Überblick](/de/ratgeber/belgische-und-hollaendische-schaeferhunde/)) – ist der Groenendael **ein eleganter, extrem anhänglicher und blitzschneller Arbeitshund**, der jede Stimmung seines Menschen spiegelt.
 
-### Eine Rasse oder vier?
+### Wesen & Verhalten im Alltag
 
-Die FCI führt den Belgischen Schäferhund als eine Rasse mit vier Fellvarietäten: Groenendael (lang, schwarz), [Tervueren](/compare/belgian-sheepdog-groenendael-vs-belgian-tervuren/) (lang, falb bis mahagoni), [Malinois](/compare/belgian-malinois-vs-belgian-sheepdog-groenendael/) (kurz, falb) und Laekenois (rau). Der AKC führt Groenendael, Tervueren und Malinois als getrennte Rassen. Alle sind etwa gleich groß und gleich gebaut.
+Groenendaels sind außergewöhnlich kluge, hellwache und stark menschenbezogene Schäferhunde, die komplexe Aufgaben lieben und im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Fährten, Rettungshundesport und Hüten glänzen. Viele Linien sind emotional etwas weicher und eine Spur weniger extrem als harte Arbeits-Malinois, bringen aber dennoch echte Wachsamkeit, **natürliche Distanz gegenüber Fremden** und gewaltigen Kopfarbeitsdrang mit.
 
-### Was die Größe eines Groenendaels im Alltag bedeutet
+### Typische Herausforderungen
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen. Groenendaels wiegen etwa 25–34 kg (Rüden) und 20,5–27 kg (Hündinnen). Einem Erwachsenen reicht ein Groenendael etwa bis zur Mitte des Oberschenkels, und sein langes Fell lässt ihn größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=belgian-sheepdog-groenendael).
+- **Hoher täglicher Arbeitsanspruch:** Normale Gassirunden genügen niemals – ohne täglich 90+ Minuten echte Bewegung plus Kopfarbeit kippt angestaute Energie in hektisches Kreisen, Fiepen oder Bellen.
+- **Große Sensibilität & Risiko für Scheu:** Harsche Stimmen brechen das Vertrauen rasch, während mangelnde Sozialisierung natürliche Vorsicht gegenüber Fremden in unsichere Reaktivität drehen kann; ruhiger, positiver Aufbau zählt.
+- **Bewegungsreiz & Hütetrieb:** Fahrräder, Jogger, Autos und rennende Kinder verlangen klare Impulskontrolle.
+- **Üppiges schwarzes Doppelfell:** Die lange schwarze Mähne braucht 2× wöchentliches Bürsten und wechselt zweimal jährlich massiv Unterwolle.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Groenendaels sind intelligent, aufmerksam und sehr treu, oft tief mit ihrer Familie verbunden und Fremden gegenüber wachsam. Sie sind sensibel und sprechen am besten auf sanfte, konsequente Erziehung an. Sie brauchen täglich viel Bewegung und Kopfarbeit und glänzen beim Hüten, in der Unterordnung, im Agility und bei der Fährtenarbeit. Ohne genug Beschäftigung können sie ängstlich oder zerstörerisch werden. Meist sind sie etwas weniger intensiv als Malinois aus Arbeitslinien.
+- **Passt hervorragend zu:** Aktiven Hundesportlern, Wanderern, Läufern und ruhigen, engagierten Haltern, die einen eleganten, messerscharfen, tief ergebenen Schatten suchen.
+- **Passt eher nicht zu:** Bequemen Ersthaltern, gemütlichen Sofaroutinen, grobem Erziehungsstil oder Vollzeitpendlern mit 8+ Stunden Abwesenheit.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange schwarze Doppelfell haart stark, besonders saisonal, und sollte zweimal pro Woche gebürstet werden. Groenendaels sind im Allgemeinen gesund. Bekannte Probleme sind Hüft- und Ellbogendysplasie, Epilepsie, Augenkrankheiten und Schilddrüsenunterfunktion. Sie werden oft 12–14 Jahre alt.
+Agil und langlebig (oft 12–14 Jahre); prüfe Eltern-Befunde für **Hüften (HD)**, **Ellbogen (ED)**, jährliche **Augenuntersuchungen**, **Schilddrüse** sowie offene Familienhistorie zu **idiopathischer Epilepsie** und **Magenkarzinom** (erhöhtes Risiko bei langhaarigen Belgischen Schäferhunden) ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard (Belgian Sheepdog) und Rassegeschichte; FCI-Standard Nr. 15 (Chien de Berger Belge); Belgian Sheepdog Club of America.*
+*Quellen: FCI-Standard Nr. 15 (Chien de Berger Belge); AKC & Belgian Sheepdog Club of America.*

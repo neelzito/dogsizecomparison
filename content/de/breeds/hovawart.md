@@ -1,23 +1,23 @@
-Der Hovawart ist eine deutsche Wachhunderasse, deren Name aus dem Mittelhochdeutschen kommt: *hova* (Hof) und *wart* (Wächter). Hunde dieses Typs bewachten im mittelalterlichen Deutschland Höfe und Güter, doch Anfang des 20. Jahrhunderts war der alte Typ verschwunden. In den 1920er-Jahren erschufen Kurt Friedrich König und andere den Hovawart neu, aus Hofhunden aus Schwarzwald und Harz, gekreuzt mit Rassen wie Kuvasz, Neufundländer und Deutschem Schäferhund. Heute ist er ein vielseitiger Arbeits- und Familienhund, beliebt in Deutschland und Skandinavien.
+Wörtlich „Hofwächter“ im Mittelhochdeutschen (*hova* + *wart*) – in den 1920er-Jahren in Deutschland bewusst als gesunder, eigenständiger Hof- und Gebrauchshund neu aufgebaut –, täuscht der Hovawart Laien täglich: Ein **blonder Hovawart** mag auf den ersten Blick wie ein schlanker Golden Retriever wirken, doch in seiner Brust schlägt das ernsthafte Herz eines echten europäischen Schutzhundes wie [Riesenschnauzer](/de/vergleich/riesenschnauzer-vs-hovawart/) oder [Dobermann](/de/vergleich/dobermann-vs-hovawart/).
 
-### Was die Größe eines Hovawarts im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 63–70 cm Schulterhöhe für Rüden und 58–65 cm für Hündinnen. Die Werte auf dieser Seite, etwa 58,5–71 cm und 29,5–41 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Hovawart etwa bis zur Mitte des Oberschenkels. Er ist kräftig, sportlich und etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=hovawart).
+In Schwarzmarken, Schwarz oder Blond gezüchtet, ist der Hovawart ein selbstsicherer, tief loyaler und vielseitiger Gebrauchshund, der im [Mantrailing](/de/hundesport/#mantrailing), in der Rettungshundearbeit, im [Obedience](/de/hundesport/#obedience), Fährten und IGP-Sport glänzt. In seiner eigenen Familie ist er bei guter Auslastung innig treu und ruhig; Fremden gegenüber bleibt er **natürlich reserviert, wachsam und territorial** – er sichert sein Grundstück ernsthaft, ohne nervös zu kläffen.
 
-### Hovawart, Riesenschnauzer, Dobermann und Malamute
+### Typische Herausforderungen
 
-Der [Riesenschnauzer](/compare/giant-schnauzer-vs-hovawart/) und der [Alaskan Malamute](/compare/alaskan-malamute-vs-hovawart/) sind ähnlich groß. Der [Dobermann](/compare/doberman-pinscher-vs-hovawart/) ist etwas größer und schwerer. Ein blonder Hovawart wird oft für einen Golden Retriever gehalten, ist aber schlanker, hochbeiniger und hat das Wesen eines Wachhunds.
+- **Langsame Reife (2–3 Jahre) & souveränes Grenzentesten:** Junge Hovawarte hinterfragen halbherzige Regeln regelmäßig – sie verlangen ruhige, faire, glasklar konsequente Führung (niemals grobe Härte, aber auch niemals Laissez-faire).
+- **Ernsthafter Schutztrieb:** Verteidigt Hof und Familie eigenständig, wenn er nicht sauber angeleitet wird – frühe, wohlüberlegte Besucher-Routinen und Sozialisierung sind Pflicht.
+- **Hoher geistiger & körperlicher Anspruch:** Braucht täglich 90+ Minuten sinnvolle Auslastung, Such- oder Sportarbeit; ein gelangweilter 35–40-kg-Wächter übernimmt sonst eigene Revierkontrolle.
+- **Eigenständiger Denker:** Selbstständiger als ein Golden Retriever – schätzt sinnvolle Zusammenarbeit statt öder Kunststück-Wiederholungen.
 
-### Drei Farben
+### Passt gut vs. passt eher nicht
 
-Hovawarts gibt es in drei Farben: **Schwarz**, **Schwarzmarken** (Schwarz mit goldenen Abzeichen) und **Blond**. Alle haben ein mittellanges, leicht gewelltes Fell mit wenig Unterwolle.
+- **Passt hervorragend zu:** Souveränen, aktiven, hundeerfahrenen Haltern (und Hundesport- oder Rettungshunde-Teams) mit sicher eingezäuntem Grundstück, die einen gesunden, langlebigen (10–14 Jahre) Naturwächter suchen.
+- **Passt eher nicht zu:** Ersthaltern, die einen blonden Hovawart für einen Golden Retriever halten, engen Stadtwohnungen oder lässigen Hundewiesen-Runden.
 
-### Wesen und Erziehung
+### Gesundheit & Vorsorge
 
-Hovawarts sind treu, selbstbewusst und beschützend, mit ihrer Familie anhänglich und Fremden gegenüber von Natur aus misstrauisch. Sie werden spät erwachsen, oft erst mit 2–3 Jahren. Sie sind intelligent, aber eigenständig, und brauchen konsequente, faire Erziehung und frühe Sozialisierung. Sie brauchen viel Bewegung und Kopfarbeit und glänzen bei Fährtenarbeit, Rettungshundearbeit, Unterordnung und Schutzdienst.
+Dank extrem strenger deutscher Vereins-Zuchtordnungen zählt der Hovawart zu den **gesündesten großen Gebrauchshunderassen überhaupt**. Achte dennoch auf Eltern-Befunde für **Hüften (HD)**, **DM (Degenerative Myelopathie)** per DNA, **Schilddrüse**, **Augen** und **Lebershunt (PSS)**-Welpenkontrolle ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fell und Gesundheit
-
-Das Fell haart saisonal und braucht wöchentliches Bürsten. Hovawarts sind im Allgemeinen gesund, auch dank strenger deutscher Zuchtregeln. Bekannte Probleme sind Hüftdysplasie, Schilddrüsenunterfunktion und degenerative Myelopathie. Sie werden oft 10–14 Jahre alt.
-
-*Quellen: FCI-Standard Nr. 190 (Hovawart); Rasseinformationen des AKC; Hovawart-Zuchtgemeinschaft Deutschland.*
+*Quellen: FCI-Standard Nr. 190; Hovawart-Zuchtgemeinschaft Deutschland (HZD) & RZV.*

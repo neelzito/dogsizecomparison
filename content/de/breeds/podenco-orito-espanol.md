@@ -1,19 +1,23 @@
-Der Podenco Orito Español ist ein mittelgroßer spanischer Jagdhund, mit dem vor allem in Zentral- und Südspanien Kaninchen gejagt werden. Der spanische Zuchtverband (RSCE) erkennt ihn als ethnische Gruppe an, einen endgültigen veröffentlichten Standard gibt es aber noch nicht, und die FCI erkennt ihn nicht an. Er hat den typischen Podenco-Körperbau: schlank, wendig, mit großen Stehohren und scharfen Sinnen.
+Von der spanischen RSCE als eigenständige ethnische Gruppe anerkannt (noch ohne endgültigen FCI-Standard), trägt der mittelgroße **Podenco Orito Español** seinen Namen nach den charakteristischen goldbraunen Abzeichen (*orito*) auf dunklem Grund. Für die Kaninchenjagd im trockenen Buschland Mittel- und Südspaniens selektiert, vereint er **sanfte, ruhige Anhänglichkeit im Haus** mit hellwachem Meute-Jagdtrieb.
 
-### Was die Größe eines Oritos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Weil es keinen endgültigen Standard gibt, schwanken die veröffentlichten Größen. Die Werte auf dieser Seite, etwa 40–50 cm Schulterhöhe und 14–22 kg, sind häufig genannte Bereiche, keine offiziellen. Einem Erwachsenen reicht ein Orito bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=podenco-orito-espanol) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll).
+Mit 14–22 kg ähnlich wendig wie der [Podengo Português (mittel)](/de/vergleich/podenco-orito-espanol-vs-podengo-portugues-mittel/) – und deutlich hochbeiniger und schneller als ein niederläufiger Stöberhund wie der [Grand Basset Griffon Vendéen](/de/vergleich/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/) – nutzt der Orito Nase, Gehör und Augen gleichermaßen. Dank Meuteprägung zeigt er sich meist sehr sozial mit Artgenossen, glänzt beim [Mantrailing](/de/hundesport/#mantrailing) und entspannt daheim wunderbar leise.
 
-### Orito, Podengo Português und GBGV
+### Typische Herausforderungen
 
-Der [Podengo Português (mittel)](/compare/podenco-orito-espanol-vs-portuguese-podengo-medium/) ist etwa gleich groß. Der [Grand Basset Griffon Vendéen](/compare/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/) ist ähnlich schwer, aber länger und niedriger.
+- **Ausgeprägter, eigenständiger Jagdtrieb:** Bei Wild, Katzen oder Vögeln schaltet er blitzschnell um – Schleppleine und eingezäunte Ausläufe gehören zum Alltag.
+- **Wendiger Kletter- & Ausbruchskünstler:** Überwindet Zäune geschickt und schlüpft aus normalen Halsbändern; hohe Einfriedung und Sicherheitsgeschirr sind Pflicht.
+- **Größenvarianz & Tierschutz-Sensibilität:** Da noch kein finaler Standard besteht und viele Oritos aus spanischen Tierheimen stammen, variieren Größe und anfangs auch Scheu deutlich.
+- **Kälteempfindlich & sensibel bei Druck:** Das kurze Fell friert bei Nässe rasch; grobe Strenge verschreckt diesen feinfühligen Hund sofort.
 
-### Leben mit einem Orito
+### Passt gut vs. passt eher nicht
 
-Oritos sind mit ihrer Familie anhänglich und sanft und meist gut mit anderen Hunden. Ihr Jagdtrieb ist stark, daher kann der Rückruf unzuverlässig sein, und sie brauchen einen sicheren Garten. Wie andere Podencos landen viele in spanischen Tierheimen und werden ins Ausland vermittelt.
+- **Passt hervorragend zu:** Aktiven, geduldigen Haltern (gern mit Zweithund) und sicher eingezäuntem Auslauf, die Nasenarbeit, lange Runden und liebevolle Sensibilität schätzen.
+- **Passt eher nicht zu:** Haushalten mit Katzen oder Kleintieren, strengen Kommandohaltern oder Fans von unangeleinten Waldtouren.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell ist pflegeleicht. Rassespezifische Gesundheitsdaten gibt es kaum. Oritos sind im Allgemeinen robust und werden oft 12–14 Jahre alt.
+Rassespezifische Zuchtdaten sind noch spärlich, doch gilt der Orito als robust mit 12–14 Jahren Lebenserwartung. Bei spanischen Tierschutzhunden sind vollständige **Mittelmeerkrankheiten-Tests** (**Leishmaniose**, **Ehrlichiose**, **Anaplasmose**, **Herzwürmer**) sowie der Hinweis auf mögliche **Narkose-Empfindlichkeit** essenziell ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: Real Sociedad Canina de España (RSCE); spanische Podenco-Rassevereinigungen.*
+*Quellen: Real Sociedad Canina de España (RSCE); spanische Podenco-Verbände.*

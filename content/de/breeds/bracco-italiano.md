@@ -1,19 +1,23 @@
-Der Bracco Italiano ist ein uralter italienischer Vorstehhund. Hunde wie er erscheinen auf Gemälden und Fresken der Renaissance, und Adelsfamilien wie die Medici und die Gonzaga hielten ihn für die Vogeljagd mit Netzen und später mit dem Gewehr. Ende des 19. Jahrhunderts war er fast ausgestorben, doch italienische Liebhaber belebten ihn neu. Mit seinen langen Ohren, den losen Lefzen und dem sanften Ausdruck sieht er aus wie eine Mischung aus Vorstehhund und Laufhund. Der AKC erkannte ihn 2022 an.
+Schon auf Renaissance-Fresken verewigt und an den Höfen der Medici und Gonzaga für die Vogeljagd geschätzt, zählt der Bracco Italiano zu den ältesten Vorstehhunden Europas. Eng verwandt mit dem rauhaarigen [Spinone Italiano](/de/vergleich/bracco-italiano-vs-spinone-italiano/), vereint dieser kurzhaarige, langohrige Italiener sanfte Familienwärme im Haus mit beeindruckender Ausdauer im Feld.
 
-### Was die Größe eines Braccos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 58–67 cm Schulterhöhe für Rüden und 55–62 cm für Hündinnen. Die Werte auf dieser Seite, etwa 53,5–68,5 cm und 25–41 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Bracco etwa bis zur Mitte des Oberschenkels. Er ist kräftig, muskulös und quadratisch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bracco-italiano).
+Anders als nervöse, überdrehte Vorstehhunde arbeitet der Bracco Italiano im raumgreifenden, ausdauernden Trab und wirkt im Alltag angenehm gelassen. Seiner Familie ist er innig ergeben, meist freundlich zu Kindern wie Artgenossen und blüht in enger Zusammenarbeit auf – ob jagdlich, beim [Mantrailing](/de/hundesport/#mantrailing), in der Fährtenarbeit oder bei langen Touren durch Wald und Feld.
 
-### Bracco und Spinone
+### Typische Herausforderungen
 
-Der [Spinone Italiano](/compare/bracco-italiano-vs-spinone-italiano/), der andere italienische Vorstehhund, ist im Schnitt etwas größer und schwerer, mit drahtigem Fell. Der Bracco ist kurzhaarig, in Weiß-Orange oder Weiß-Kastanie.
+- **Echter Ausdauerbedarf:** Braucht täglich mindestens 90 Minuten freie Bewegung und Nasenarbeit – kurze Blockrunden lasten einen 30–40 kg schweren Vorstehhund nicht aus.
+- **Sehr sensibel in der Führung:** Auf groben Ton oder harte Korrekturen macht der Bracco sofort dicht; er braucht faire, ruhige und wertschätzende Erziehung.
+- **Sabber & lange Behänge:** Lockere Lefzen sorgen nach dem Trinken für Tropfspuren, und die schweren Schlappohren müssen regelmäßig kontrolliert und gereinigt werden.
+- **Ausgeprägte Passion für Federwild:** Arbeitet methodisch statt hektisch, bleibt aber ein Vollblut-Jagdhund mit konsequentem Rückruf-Trainingsbedarf.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Braccos sind sanft, anhänglich und gesellig, prima mit Kindern und anderen Hunden. Sie jagen in schnellem Trab mit hoher Nase. Sie brauchen täglich Bewegung und Platz zum Rennen, und sie sind sensibel, daher funktioniert sanfte Erziehung am besten. Rechne mit etwas Sabber.
+- **Passt hervorragend zu:** Aktiven, naturverbundenen Menschen, Jägern und Nasenarbeit-Fans, die einen sanften, treuen und gutmütigen Vorstehhund suchen.
+- **Passt eher nicht zu:** Peniblen Sauberkeitsfanatikern, bequemen Stadtwohnungen oder ungeduldigen, strengen Trainern.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell braucht wenig Pflege, die langen Ohren aber regelmäßige Reinigung. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Magendrehung und Nierenerkrankungen. Braccos werden oft 10–14 Jahre alt.
+Grundsätzlich solide (10–14 Jahre). Prüfe bei Züchtern gezielt **HD/ED**, **Augen- und Lidfehlstellungen (Entropium/Ektropium)**, **erbliche Nierenerkrankungen** sowie **Magendrehungs-Prophylaxe** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 202 (Bracco Italiano); AKC-Rassestandard; Bracco Italiano Club of America.*
+*Quellen: FCI-Standard Nr. 202 (Bracco Italiano); AKC; Bracco Italiano Club of America.*

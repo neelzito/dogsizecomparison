@@ -1,19 +1,23 @@
-Der Norwegische Lundehund gehört zu den ungewöhnlichsten Hunderassen der Welt. Gezüchtet wurde er auf den abgelegenen Inseln Nordnorwegens, um an steilen Klippen und in engen Felsspalten Papageitaucher (*Lunde*) zu jagen. Dafür entwickelte er sechs Zehen an jedem Fuß, extrem bewegliche Schultern, mit denen er die Vorderbeine seitlich ausstrecken kann, einen Hals, den er nach hinten biegen kann, bis der Kopf die Wirbelsäule berührt, und Ohren, die er verschließen kann. Als die Papageitaucherjagd verboten wurde, starb die Rasse fast aus und wurde aus einer Handvoll Hunde neu aufgebaut.
+Auf abgelegenen Inseln Nordnorwegens gezüchtet, um steile Klippen zu erklimmen und Papageitaucher (*Lunde*) aus engen Felsspalten zu holen, ist der Norwegische Lundehund anatomisch einzigartig: sechs Zehen pro Pfote, seitlich abspreizbare Schultern, ein bis zum Rücken biegsamer Hals und verschließbare Ohren. Ähnlich hoch wie ein [Beagle](/de/vergleich/beagle-vs-norwegischer-lundehund/), aber viel leichter – eher wie ein [Podengo Português (klein)](/de/vergleich/norwegischer-lundehund-vs-podengo-portugues-klein/) und oft leicht genug für den [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=norwegian-lundehund) –, erinnert er im Wesen oft an eine wendige Bergkatze.
 
-### Was die Größe eines Lundehunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 33–38 cm Schulterhöhe für Rüden und 30,5–35,5 cm für Hündinnen, bei etwa 6,5–8 kg für Rüden und 5,5–7 kg für Hündinnen. Einem Erwachsenen reicht ein Lundehund bis knapp unter das Knie. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=norwegian-lundehund). Ein leichter Lundehund passt womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=norwegian-lundehund).
+Aufmerksam, verspielt und fein beobachtend schließt sich der Lundehund ruhigen, geduldigen Menschen eng an und liebt Klettern, Schnüffeln und Entdecken. Spielerisches [Agility](/de/hundesport/#agility) oder Nasenspiele machen ihm zu seinen Bedingungen Spaß, doch sein ursprünglicher Eigenwille bleibt stets präsent – inklusive der Vorliebe, Futter zu verstecken und erhöhte Aussichtspunkte zu besetzen.
 
-### Lundehund, Beagle und Podengo Português (klein)
+### Typische Herausforderungen
 
-Der Lundehund ist etwa [so groß wie ein Beagle](/compare/beagle-vs-norwegian-lundehund/), aber viel leichter. Der [Podengo Português (klein)](/compare/norwegian-lundehund-vs-portuguese-podengo-pequeno/) ist kleiner.
+- **Berüchtigt schwer stubenrein zu bekommen:** Viele Lundehunde brauchen extrem lange – oder lebenslanges Management –, um besonders bei Regen oder Kälte zuverlässig sauber zu bleiben.
+- **Scheu & reserviert bei Fremden:** Reagiert auf fremde Menschen, Lärm oder hektische Bewegungen häufig vorsichtig bis schreckhaft.
+- **Kletter- und Ausbruchskünstler:** Sechs Zehen und enorme Gelenkigkeit überwinden Zäune, schlüpfen durch winzige Spalten und winden sich aus Halsbändern – Sicherheitsgeschirr ist Pflicht.
+- **Urtypischer Eigensinn:** Grobe Erziehung führt sofort zum Rückzug; nur sanfte, geduldige Motivation schafft Kooperation.
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-Lundehunde sind aufmerksam, verspielt und eigenständig. Stubenrein werden sie manchmal schwer, und Fremden gegenüber sind sie oft zurückhaltend. Sie brauchen täglich Bewegung und klettern und erkunden gern.
+- **Passt hervorragend zu:** Engagierten, ruhigen Liebhabern seltener Urtypen, die striktes Fütterungsmanagement und eigenwillige Marotten liebevoll tragen.
+- **Passt eher nicht zu:** Ersthaltern, turbulenten Familien mit Kleinkindern oder Menschen, die einen unkompliziert erziehbaren Begleithund wünschen.
 
-### Gesundheit
+### Wichtige Gesundheits-Vorsorge
 
-Wegen der kleinen Gründerpopulation neigt die Rasse zum „Lundehund-Syndrom“, einer Gruppe von Verdauungsstörungen, die die Nährstoffaufnahme beeinträchtigen. Sorgfältiges Futter und regelmäßige Tierarztkontrollen sind wichtig. Lundehunde werden oft 12–15 Jahre alt.
+Da die Rasse aus nur einer Handvoll Überlebender neu aufgebaut wurde, ist das **Lundehund-Syndrom** (schwere chronische Darm- und Nährstoffaufnahme-Störung) eine ernste Gefahr, die fettarme Spezialdiät und engmaschige Tierarztbetreuung erfordert. Informiere dich über offizielle nordische Outcross-Gesundheitsprogramme (Lebenserwartung 12–15 Jahre; [Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 265 (Norsk Lundehund); Norwegian Lundehund Club of America.*
+*Quellen: FCI-Standard Nr. 265 (Norwegischer Lundehund / Norsk Lundehund); AKC; Norwegian Lundehund Club of America.*

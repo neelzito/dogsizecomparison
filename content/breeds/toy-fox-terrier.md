@@ -1,19 +1,23 @@
-The Toy Fox Terrier was developed in the US in the early 20th century by crossing small Smooth Fox Terriers with toy breeds such as the Chihuahua, the Italian Greyhound and the Manchester Terrier. The result was a tiny terrier that kept its ratting instinct and energy. It was a favourite on farms and later in circuses. The AKC recognised it in 2003.
+Created in early 20th-century America by scaling down the Smooth Fox Terrier with Chihuahua, Italian Greyhound and Manchester Terrier lines—starring first as fearless farm ratters and later as agile circus performers—the Toy Fox Terrier ("TFT") packs genuine **working terrier fire, speed and wash-and-wear ease** into a tiny 2–4 kg pocket frame.
 
-### What a Toy Fox Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 8.5–11.5 in (21.5–29 cm) at the shoulder, and Toy Fox Terriers weigh about 2–4 kg (3.5–9 lb). One reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=toy-fox-terrier). It's ideal for cabin travel. Check with the [airline cabin check](/calculators/airline-cabin/#breed=toy-fox-terrier).
+TFTs are bright, comical, fiercely devoted little athletes that love learning tricks, chasing balls and burrowing directly under your duvet afterward. They are deeply affectionate with their family and bolder than many tiny lapdogs, yet their smooth glossy coat needs practically zero grooming. Roughly the size of a [Papillon](/compare/papillon-vs-toy-fox-terrier/), the TFT trades long butterfly feathers for sleek terrier attitude and sharper ratting focus.
 
-### Toy Fox Terrier vs Papillon and Rat Terrier
+### Common challenges to watch for
 
-The [Papillon](/compare/papillon-vs-toy-fox-terrier/) is about the same size, but long-coated. The Rat Terrier is a bigger relative.
+- **Genuine prey drive & big-dog boldness:** Still a tiny ratter around hamsters, mice, squirrels and birds—and fearless enough to challenge giant dogs if off-leash without supervision.
+- **High energy & alert barking:** Far zippier than a sleepy purse dog; needs daily play, walks and brain games or turns vocal at every hallway noise.
+- **Fragile tiny frame & cold sensitivity:** Fine 2–4 kg bones can be hurt by rough toddlers or leaps off high beds, and the sleek single coat needs a sweater in winter.
+- **Housetraining & dental care:** Tiny jaws require regular tooth brushing, and cold rain can test puppy potty consistency.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Toy Fox Terriers are lively, clever and affectionate, with big terrier spirit. They need daily play and walks, and they learn tricks quickly. They feel the cold.
+- **Thrives with:** Active apartments, humorous owners who enjoy trick training or mini agility, and travellers (effortlessly meets [airline cabin weight rules](/calculators/airline-cabin/#breed=toy-fox-terrier)).
+- **Tough match for:** Homes with loose small pet rodents, rough toddlers, or silent-only neighbours with zero bark tolerance.
 
-### Care and health
+### Health watch-outs
 
-The short, smooth coat needs almost no grooming. Known health problems include loose kneecaps and Legg-Calvé-Perthes disease. Toy Fox Terriers often live 13–15 years.
+Long-lived (often 13–15 years), Toy Fox Terriers should come from parents tested for **PLL (Primary Lens Luxation)** and **CHG (Congenital Hypothyroidism with Goiter)** DNA, plus **patellar luxation**, **Legg-Calvé-Perthes** and **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; United Kennel Club breed standard.*
+*Sources: AKC & UKC breed standards; American Toy Fox Terrier Club.*

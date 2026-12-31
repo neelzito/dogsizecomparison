@@ -1,23 +1,23 @@
-The Pekingese is an ancient breed from China, where it was kept for centuries as a companion of the imperial family in the Forbidden City in Beijing (Peking). Owning one outside the palace was forbidden. In 1860, during the Second Opium War, British and French troops looted the Old Summer Palace and took several Pekingese back to Europe. One, named Looty, was given to Queen Victoria. Known as the "lion dog", the Pekingese is dignified, brave and independent, with a rolling gait and a lion-like mane.
+Guarded strictly inside Beijing's Forbidden City for centuries as the sacred "lion dog" of China's imperial court, the Pekingese never forgot its royal status—combining a brave, dignified, intensely independent spirit with a tiny low-slung body built for palace cushions rather than mountain trails.
 
-### What a Pekingese's size means at home
+### Personality & everyday behaviour
 
-The AKC standard sets a maximum weight of 14 lb (6.4 kg), and most Pekes weigh about 3–6 kg. They stand only about 15–23 cm at the shoulder, around ankle height on an adult. They're low, heavy-fronted and longer than tall, and surprisingly heavy when you pick them up. A Peke suits any home and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=pekingese).
+Pekingese are devoted, quiet, low-energy companions that love their own household deeply yet treat strangers with **cool, royal indifference**. They are bold, stubborn and rarely needy, enjoying short leisurely strolls and afternoon naps on a high perch. Compared with the leggier, wiry-coated [Brussels Griffon](/compare/brussels-griffon-vs-pekingese/), the Pekingese is heavier-fronted, flatter-faced and far more serene and dignified indoors.
 
-### Flying with a Pekingese
+### Common challenges to watch for
 
-A Pekingese usually fits the cabin weight limit. Even with a carrier, it stays under the 8 kg (17.6 lb) many airlines set. Check with the [airline cabin check](/calculators/airline-cabin/#breed=pekingese). Because of its very flat face, the cabin is usually the only option: many airlines don't accept snub-nosed breeds in the hold.
+- **Severe brachycephalic breathing & heat limits:** Extremely flat face restricts airflow—expect snoring, fast fatigue and acute heatstroke danger in warm weather; exercise only at cool hours and never leave in warm rooms or cars.
+- **Fragile prominent eyes & long back:** Large bulging eyes scratch easily (check any redness or squinting immediately), and short legs + long spine raise **IVDD** back-disc risk (keep weight lean and block sofa jumping).
+- **Royal stubbornness:** Independent and proud—housetraining and cues require patience, soft handling and tasty rewards rather than confrontation.
+- **Heavy double coat & facial fold hygiene:** Long mane mats fast without daily brushing (or regular puppy trims), and the deep nose wrinkle must be wiped dry daily to prevent skin infections.
 
-### Pekingese vs Brussels Griffon
+### Best fit vs. poor fit
 
-The [Brussels Griffon](/compare/brussels-griffon-vs-pekingese/) is a similar size, also flat-faced, but leggier and wiry-coated, with a monkey-like expression.
+- **Thrives with:** Quiet adult or senior apartments, home-based owners who want a calm, proud, low-exercise companion (easily fits [airline cabin weight rules](/calculators/airline-cabin/#breed=pekingese), and flat-faced breeds should never fly in cargo!).
+- **Tough match for:** Active hikers/runners, hot climates without air conditioning, rough young children or owners avoiding daily brushing and wrinkle care.
 
-### Breathing, eyes and back
+### Health watch-outs
 
-The Pekingese's very flat face shortens its airways, so many snore, struggle in the heat and tire quickly. Exercise in the cool part of the day and avoid hot cars entirely. The large, prominent eyes are easily injured, so see a vet promptly if one looks red or cloudy. The long back and short legs can be prone to disc problems, so keep your Peke lean and discourage jumping.
+Prioritise breeders actively selecting for **open nostrils and BOAS breathing clarity**, **eye exams**, **patellar luxation**, **IVDD** back health and **heart auscultation** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and temperament
-
-The long, thick double coat needs daily brushing to prevent mats. Many pet owners keep it trimmed shorter. Pekes are affectionate with their family but independent and often aloof with strangers. They're not built for long walks, but they enjoy short strolls and play. They often live 12–14 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 207 (Pekingese).*
+*Sources: FCI standard 207; AKC & The Kennel Club breed standards.*

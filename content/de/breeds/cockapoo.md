@@ -1,25 +1,23 @@
-Der Cockapoo ist eine Kreuzung aus Cocker Spaniel und Pudel, meist Zwerg- oder Toypudel. Er ist eine der ältesten „Designer“-Kreuzungen: In den USA wurden Cockapoos etwa seit den 1950er- und 60er-Jahren gezüchtet. In den 2000er-Jahren wurden sie in Großbritannien sehr beliebt und gehören dort heute zu den häufigsten Mischlingen. Viele lieben ihr freundliches, fröhliches Wesen und ihr lockiges oder welliges Fell, das oft wenig haart. Als Mischling ist der Cockapoo von den großen Zuchtverbänden nicht anerkannt und hat keinen offiziellen Rassestandard.
+Als eine der ältesten „Designer“-Kreuzungen – schon seit den 1950er-Jahren gezüchtet und heute einer der beliebtesten Familienhunde Großbritanniens – verbindet der Cockapoo den fröhlichen English oder American Cocker Spaniel mit einem Zwerg- oder Toypudel zu einem **aufgeweckten, sportlichen und cleveren Begleiter**, der meist spürbar mehr Tempo mitbringt als der ruhigere [Cavapoo](/de/vergleich/cockapoo-vs-cavapoo/).
 
-### Wie groß wird ein Cockapoo?
+### Wesen & Verhalten im Alltag
 
-Weil es keinen Standard gibt, hängt die Größe eines Cockapoos vor allem von der Größe des Pudel-Elternteils ab:
+Cockapoos sind lebensfrohe, verschmuste und menschenbezogene Gute-Laune-Hunde, die **Kinder lieben, Gäste herzlich begrüßen und meist gut mit anderen Hunden harmonieren**. Weil beide Ausgangsrassen aktive Jagd- und Wasserhunde sind, lieben Cockapoos lange Spaziergänge, Apportieren, Agility und Suchspiele – deutlich energiegeladener, als Käufer mit Schoßhund-Erwartung oft ahnen, besonders bei Nachkommen aus englischen Cocker-Arbeitslinien.
 
-- **Toy-Cockapoo** (Toypudel als Elternteil): meist unter etwa 25 cm und unter 5 kg
-- **Miniatur-Cockapoo** (Zwergpudel als Elternteil): meist etwa 28–38 cm und 6–10 kg
-- **Maxi- oder Standard-Cockapoo** (größerer Pudel als Elternteil): noch größer, bis etwa 15 kg oder mehr
+### Typische Herausforderungen
 
-Das sind informelle Bezeichnungen der Züchter, keine offiziellen Größen. Die Werte auf dieser Seite zeigen den typischen Bereich für den verbreiteten Miniatur-Typ: etwa 25–38 cm Schulterhöhe, einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und 5–11 kg. Welpen aus demselben Wurf können am Ende recht unterschiedlich groß sein; frag den Züchter also nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=cockapoo) als grobe Orientierung.
+- **Mehr Jagd- und Bewegungsdrang als erwartet:** Besonders Cockapoos mit Arbeits-Cocker-Anteil jagen begeistert Vögel oder Eichhörnchen und brauchen täglich 60–90 Minuten echte Bewegung plus Kopfarbeit, um drinnen gelassen zu ruhen.
+- **Hohes Risiko für Trennungsstress:** Sehr eng an seine Menschen gebunden – 8+ Stunden tägliche Einsamkeit führen ohne frühes, kleinschrittiges Training rasch zu Jammern oder Bellen.
+- **Unberechenbares Fell & Salonbudget:** Gewellte oder lockige Felle haaren kaum, verfilzen hinter Schlappohren und am Geschirr aber rasch ohne **3× wöchentliches Bürsten plus Scheren alle 6–8 Wochen** ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=cockapoo)) – und kein Mischling ist wirklich allergenfrei.
+- **Empfindliche Schlappohren:** Nach Regen oder Schwimmen wöchentlich kontrollieren und trocknen.
 
-### English oder American Cocker?
+### Passt gut vs. passt eher nicht
 
-Beide Cocker-Rassen werden verwendet. Britische Cockapoos stammen meist vom [English Cocker Spaniel](/breeds/english-cocker-spaniel/) ab, der etwas größer und sportlicher ist. Amerikanische Cockapoos kommen oft vom kleineren [American Cocker Spaniel](/breeds/american-cocker-spaniel/). Auch deshalb sind Cockapoos so unterschiedlich.
+- **Passt hervorragend zu:** Aktiven Familien, engagierten Ersthaltern mit Spaß an Spaziergängen und Training sowie Haushalten mit regelmäßiger Gesellschaft (nur kleinere Toypudel-Cockapoos passen in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=cockapoo)).
+- **Passt eher nicht zu:** Vollzeitpendlern ohne Betreuung, Sparern beim Pflegebudget oder ruhigen Haushalten, die versehentlich eine Arbeitslinie wählen.
 
-### Was die Größe eines Cockapoos im Alltag bedeutet
+### Gesundheit & Vorsorge
 
-Ein typischer Cockapoo passt in Wohnungen ebenso wie in Häuser und problemlos in einen Kleinwagen, meist in eine Box von etwa 61 cm Länge (24 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=cockapoo). Kleinere Cockapoos passen womöglich in eine Kabinentasche, die meisten liegen aber über der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Cockapoos sind lebhafte, gesellige Hunde, die tägliche Spaziergänge und Spiel brauchen und ungern lange allein bleiben.
+Mischlingszucht schützt nicht vor Erbkrankheiten der Eltern – verlange Eltern-DNA-Befunde für **PRA-prcd**, **FN (Familiäre Nephropathie)** und **vWD1** sowie **Patellaluxation**, **Hüften (HD)** und jährliche **Augenuntersuchungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fellpflege
-
-Das Fell eines Cockapoos kann eng gelockt wie beim Pudel sein, locker gewellt oder eher glatt wie beim Spaniel. „Wenig haarend“ ist nicht dasselbe wie „hypoallergen“: Kein Hund ist völlig allergenfrei. Lockiges und welliges Fell verfilzt leicht und muss daher mehrmals pro Woche gebürstet und alle 6–8 Wochen geschnitten werden. Kontrolliere und reinige die Hängeohren regelmäßig, um Entzündungen vorzubeugen. Cockapoos werden oft 13–16 Jahre alt oder älter.
-
-*Quellen: The Cockapoo Club of Great Britain; AKC-Rassestandards für Pudel und Cocker Spaniels.*
+*Quellen: Cockapoo Club of Great Britain; AKC Cocker-Spaniel- & Pudel-Gesundheitsstandards.*

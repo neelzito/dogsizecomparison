@@ -1,27 +1,23 @@
-The Jack Russell Terrier is named after the Reverend John "Jack" Russell, a hunting parson in Devon in the 19th century, who bred small, white, tough terriers that could run with foxhounds and bolt foxes from their dens. White coats made the dogs easy to tell apart from the fox. Over time, Russell-type terriers split into several breeds, and today the name can mean slightly different dogs depending on the country.
+Bred by 19th-century English parson John Russell to run alongside foxhounds and bolt foxes straight from underground dens, the Jack Russell Terrier packs the stamina, courage and intensity of a 30 kg working dog into a spring-loaded 6–7 kg body. It is hilarious, endlessly clever and completely fearless—never mistake its small size for a low-energy lapdog.
 
-### Jack Russell, Parson Russell or Russell Terrier?
+### Personality & everyday behaviour
 
-- **Jack Russell Terrier (FCI, The Kennel Club):** the shorter-legged type, 25–30 cm at the shoulder and about 5–6 kg, slightly longer than tall. This page shows this type.
-- **[Parson Russell Terrier](/compare/jack-russell-terrier-vs-parson-russell-terrier/):** the taller, square-built type, about 33–36 cm, closer to the original hunting dogs.
-- **[Russell Terrier](/compare/jack-russell-terrier-vs-russell-terrier/) (AKC):** the American name for the short-legged type, about 25–30 cm.
+A Jack Russell is always ready for action: hiking, digging, learning circus tricks, chasing balls, flying through [Agility](/sports/#agility) or [Flyball](/sports/#flyball) courses, and keeping a hawk-like eye on the backyard. Deeply loyal and entertaining with its family, it retains a **bold, independent terrier streak**—quick to voice opinions and **frequently feisty or selective with unfamiliar dogs**.
 
-In everyday use, "Jack Russell" is often used for any small, mostly white working terrier, so sizes of pet dogs vary a lot.
+### Common challenges to watch for
 
-### What a Jack Russell's size means at home
+- **Relentless prey drive & digging:** Squirrels, mice, rats, rabbits and backyard cats trigger instant tunnel-vision pursuit; secure fencing (extending underground!) and long lines are essential.
+- **Big engine in a tiny frame:** Needs 90+ minutes of real physical and mental activity daily—a bored Jack Russell destroys cushions, digs craters and barks nonstop.
+- **Vocal watchdog:** Fast to bark at noises, guests and wildlife unless calm settling is taught early.
+- **Incredible jumping ability:** Can clear surprisingly tall garden fences and counters from a standstill.
 
-A Jack Russell stands around mid-shin on an adult and weighs about 5–6 kg (11–13 lb). It fits in a flat or small car and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=jack-russell-terrier). But don't let the size fool you: this is a high-energy working terrier that needs a lot of exercise and mental stimulation every day.
+### Best fit vs. poor fit
 
-### Flying with a Jack Russell
+- **Thrives with:** Active, energetic owners who love hiking, agility, trick training or country life and enjoy a bold, clever, compact dynamo (bonus: many fit [airline cabin limits](/calculators/airline-cabin/#breed=jack-russell-terrier)).
+- **Tough match for:** Calm apartment life with little daily exercise, multi-pet homes with hamsters/rabbits/unfamiliar cats, or owners wanting a soft, automatically compliant pet.
 
-A Jack Russell is one of the few active terrier breeds that usually fits the airline cabin. With a light carrier, it stays under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=jack-russell-terrier).
+### Health & look-alike notes
 
-### Living with a Jack Russell
+One of the hardiest, longest-living breeds (often 13–16+ years), with screening focused on Primary Lens Luxation (**PLL**), Spinocerebellar Ataxia (**SCA/LOA**), patellar luxation and deafness in predominantly white dogs. Confused by the three Russell names? See our [Jack Russell vs Parson Russell vs Russell Terrier guide](/articles/jack-russell-vs-parson-russell-vs-russell-terrier/).
 
-Jack Russells are clever, fearless and full of energy. They love to dig, chase and explore, and they can be escape artists, so a secure garden is essential. Their prey drive is strong, so small pets may not be safe, and recall can be unreliable near squirrels or rabbits. A bored Jack Russell can be noisy and destructive. With enough exercise, training and games, they are bright, funny and affectionate companions.
-
-### Health
-
-Jack Russells are generally hardy and long-lived, often 13–16 years. Known problems include loose kneecaps, lens luxation (a displaced lens in the eye), deafness, and late-onset ataxia, a nerve disease. DNA tests exist for some of these, so ask breeders for the results.
-
-*Sources: FCI standard No. 345 (Jack Russell Terrier); The Kennel Club breed standard; AKC breed standards (Russell Terrier, Parson Russell Terrier).*
+*Sources: FCI standard 345; Australian National Kennel Council & The Kennel Club.*

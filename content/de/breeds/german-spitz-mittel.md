@@ -1,19 +1,23 @@
-Der Deutsche Spitz ist einer der ältesten Hundetypen Europas und wurde in Deutschland jahrhundertelang als Hof- und Haushund zum Wachen gehalten. Die FCI führt ihn als eine Rasse in fünf Größen: Wolfsspitz (Keeshond), Großspitz, Mittelspitz, Kleinspitz und Zwergspitz (Pomeranian). Diese Seite zeigt den Mittelspitz, einen lebhaften, wachsamen und ergebenen Begleiter.
+Über Jahrhunderte war der Deutsche Spitz der klassische mitteleuropäische Hof- und Hauswächter – wachsam, unbestechlich und sprichwörtlich standorttreu statt auf Wildspuren unterwegs. Genau in der Mitte der fünf FCI-Spitzgrößen angesiedelt, ist der Mittelspitz etwas temperamentvoller und stimmfreudiger als der eng verwandte [Japan-Spitz](/de/vergleich/mittelspitz-vs-japan-spitz/) und deutlich sportlicher als eine [Französische Bulldogge](/de/vergleich/franzoesische-bulldogge-vs-mittelspitz/).
 
-### Was die Größe eines Mittelspitzes im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 30–38 cm Schulterhöhe, mit entsprechendem Gewicht. Die meisten wiegen etwa 7–11,5 kg. Einem Erwachsenen reicht ein Mittelspitz bis knapp unter das Knie. Sein dichtes, abstehendes Fell lässt ihn rund und flauschig wirken. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=german-spitz-mittel). Die meisten liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Aufgeweckt, fröhlich und eng an seine Familie gebunden, liebt es der Mittelspitz, mitten im Alltag dabei zu sein. Er lernt ausgesprochen schnell und glänzt bei Tricks, Begleithunde-Arbeit oder [Agility](/de/hundesport/#agility). Da er jahrhundertelang als Hauswächter statt als Jagdhund gezüchtet wurde, bringt er meist **kaum Jagdtrieb** mit – nach sauberem Training sind entspannte Freilaufrunden gut machbar. Fremden gegenüber bleibt er höflich reserviert, aber nicht aggressiv.
 
-### Spitzgrößen und Verwandte
+### Typische Herausforderungen
 
-Der Wolfsspitz ist viel größer, der Zwergspitz viel kleiner. Der [Japan-Spitz](/compare/german-spitz-mittel-vs-japanese-spitz/), der von weißen Deutschen Spitzen abstammt, ist etwa gleich groß, etwas leichter und immer weiß. Neben einer [Französischen Bulldogge](/compare/french-bulldog-vs-german-spitz-mittel/) ist der Mittelspitz etwas größer und leichter.
+- **Wachsame Bellfreude:** Als geborener Melder kommentiert er jedes fremde Geräusch und jeden Paketboten; ein ruhiges Abbruchsignal gehört ins Welpen-Einmaleins.
+- **Starke Menschenbindung:** Bleibt ungern stundenlang allein und verkümmert abseits der Familie – schrittweises Alleinbleib-Training ist wichtig.
+- **Misstrauen bei fremdem Besuch:** Mag es nicht, bedrängt zu werden; er sollte selbst entscheiden dürfen, wann er neue Menschen begrüßt.
+- **Üppiges Doppelfell & Kabinenlimit:** Haart im Fellwechsel stark ab (zweimal wöchentlich bürsten, niemals scheren), und mit 7–11,5 kg überschreitet er oft das Flugzeug-Handgepäcklimit ([Flugzeugkabinen-Rechner](/de/rechner/flugzeugkabine/#breed=german-spitz-mittel)).
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Mittelspitze sind fröhlich, wachsam und sehr an ihre Familie gebunden, geborene Wachhunde, die alles Neue melden. Fremden gegenüber können sie misstrauisch sein. Sie brauchen tägliche Spaziergänge und Spiel und sind klug und recht leicht zu erziehen. Allein bleiben sie ungern.
+- **Passt hervorragend zu:** Aktiven Singles, Paaren oder Familien – auch engagierten Ersthaltern –, die einen klugen, langlebigen (13–15 Jahre), jagdarmen Begleiter für gemeinsame Ausflüge suchen.
+- **Passt eher nicht zu:** Sehr hellhörigen Wohnungen mit strengem Ruhegebot, Vollzeit-Berufstätigen ohne Betreuung oder Menschen, die einen jedem Fremden zugeneigten Hund erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Doppelfell haart ein- bis zweimal im Jahr stark und sollte zweimal pro Woche gebürstet werden. Schere es nicht. Deutsche Spitze sind im Allgemeinen gesund. Bekannte Probleme sind Patellaluxation und Augenerkrankungen. Sie werden oft 13–15 Jahre alt.
+Zählt zu den gesündesten, robustesten europäischen Rassen. Achte bei der Zucht auf **Patellaluxation (PL)**, **Augenuntersuchungen (PRA/Katarakt)** und gute **Zahnpflege** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 97 (Deutscher Spitz); Verein für Deutsche Spitze; Rasseinformationen des AKC.*
+*Quellen: FCI-Standard Nr. 97 (Deutscher Spitz); Verein für Deutsche Spitze; AKC-Rasseinformationen.*

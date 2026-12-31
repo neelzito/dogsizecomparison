@@ -1,11 +1,23 @@
-The Barbet (French Water Dog) is an ancient French sporting breed named for its beard (*barbe*). Historically used to flush and retrieve waterfowl from cold marshes, the Barbet contributed to the ancestry of several modern water and curly-coated breeds, including the [Standard Poodle](/breeds/standard-poodle/) and [Briard](/breeds/briard/).
+An ancient French marsh retriever named after its shaggy beard (*barbe*), the Barbet was bred to plunge into icy wetlands, flush waterfowl and bring game softly back to hand. Far rarer than its Poodle descendants—and noticeably calmer and more methodical than high-octane gun dogs like the [Irish Red and White Setter](/compare/barbet-vs-irish-red-and-white-setter/) or [Small Münsterländer](/compare/barbet-vs-small-munsterlander/)—it is a cheerful, people-oriented sporting dog wrapped in a serious curly coat.
 
-### Medium-to-large water dog
+### Personality & everyday behaviour
 
-Adults stand **48.5–62 cm (19–24.5 in)** at the shoulder and weigh **15.9–29.5 kg (35–65 lb)**, putting the Barbet in the same broad size bracket as a mid-sized retriever or [Spanish Water Dog](/breeds/spanish-water-dog/). Most adults need a 36″ or 42″ crate; check the [crate size calculator](/calculators/crate-size/#breed=barbet).
+Social, funny and deeply attached to human company, the Barbet shines as an all-round outdoor partner for swimming, hiking, [Obedience](/sports/#obedience) and retrieving games. Unlike sharper pointing breeds such as the [Wirehaired Pointing Griffon](/compare/barbet-vs-wirehaired-pointing-griffon/), most Barbets settle calmly indoors once their exercise and mental needs are met, greeting guests warmly and getting along well with children and other dogs.
 
-### Curly, low-shedding coat
+### Common challenges to watch for
 
-The Barbet's dense, woolly, curly coat protects it in icy water and sheds very little, so it does not drop much hair around the house. However, that coat requires thorough brushing and combing down to the skin several times a week—especially after swimming or muddy walks—or regular trimming to prevent painful mats. Barbets are cheerful, social, water-loving dogs that thrive with active families and plenty of outdoor exercise.
+- **Demanding curly coat:** Sheds very little, yet dense curls mat to the skin quickly—especially after mud and swimming—requiring thorough line-brushing several times a week plus regular trims (budget for grooming via the [Dog Cost Calculator](/calculators/dog-cost/#breed=barbet)).
+- **Velcro attachment:** Bred to work closely beside a hunter; prolonged daily solitude easily triggers whining or separation anxiety.
+- **Irresistible water & mud magnet:** Every pond, ditch and rain puddle looks like a workplace—towels and muddy-paw routines become daily life.
+- **Playful adolescent exuberance:** Slow to finish maturing; bouncy greetings and bird-chasing instincts need patient impulse-control training.
 
-*Sources: AKC breed standard; FCI standard No. 105 (Barbet).*
+### Best fit vs. poor fit
+
+- **Thrives with:** Active families or couples who love wet-weather walks, swimming and hands-on grooming—and want a warm, biddable low-shedding sporting dog without Poodle-level intensity.
+- **Tough match for:** Neat-freaks who dread muddy coats, owners out of the house 9+ hours a day, or anyone expecting a wash-and-wear coat.
+
+### Health watch-outs
+
+Because the Barbet was revived from a very small gene pool, verify responsible diversity breeding alongside screening for **hip and elbow dysplasia (HD/ED)**, **progressive retinal atrophy (PRA)**, **epilepsy** and chronic **ear infections** ([Genetic Health Guide](/genetics-health/)).
+
+*Sources: FCI standard No. 105 (Barbet); AKC breed standard; Barbet Club of America.*

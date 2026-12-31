@@ -1,19 +1,23 @@
-The American Water Spaniel was developed in the 19th century around the Great Lakes, especially in Wisconsin, where hunters needed a compact retriever that could work from small boats, flush birds and retrieve ducks from cold water. It's the state dog of Wisconsin. With its dense, curly liver-brown coat, it looks like a small Irish Water Spaniel, its likely ancestor.
+Developed in 19th-century Wisconsin to work out of tiny duck skiffs—flushing upland birds and plunging into icy Great Lakes water without tipping the boat—the **American Water Spaniel** (FCI No. 301, Wisconsin's state dog) is a compact 11.5–20.5 kg all-round gundog. Slightly stockier than a [Boykin Spaniel](/compare/american-water-spaniel-vs-boykin-spaniel/) and far livelier than a low-slung [Sussex Spaniel](/compare/american-water-spaniel-vs-sussex-spaniel/), it combines keen retriever drive with gritty spaniel focus.
 
-### What an AWS's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 15–18 in (38–45.5 cm) at the shoulder, with weights of about 30–45 lb (13.5–20.5 kg) for males and 25–40 lb (11.5–18 kg) for females. An AWS reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=american-water-spaniel). It's too heavy for an airline cabin.
+Devoted, cheerful and deeply bonded to its family, the AWS thrives on swimming, dummy retrieving, upland hikes, [Agility](/sports/#agility) and [Obedience](/sports/#obedience). Unlike an endlessly outgoing Golden Retriever, however, it is typically **more reserved with strangers and sensitive to tone**, working closely for owners who earn its trust.
 
-### AWS vs Boykin and Sussex Spaniel
+### Common challenges to watch for
 
-The [Boykin Spaniel](/compare/american-water-spaniel-vs-boykin-spaniel/) is about the same size and a little lighter. The [Sussex Spaniel](/compare/american-water-spaniel-vs-sussex-spaniel/) is shorter but heavier and longer-bodied.
+- **Intense bird & water obsession:** Ponds, marshland and waterfowl trigger instant flushing and swimming urges—recall around birds requires thorough proofing.
+- **Sensitive yet opinionated:** Responds poorly to harsh corrections, shutting down or turning stubborn; upbeat, reward-based training unlocks its keen work ethic.
+- **Vocal excitement & restlessness:** Whines or barks when bored or frustrated and needs 60–90+ minutes of brisk daily activity plus mental tasks.
+- **Oily, curly double coat:** Sheds moderately, holds a distinct "wet retriever" scent, and needs weekly brushing plus routine ear drying after swims.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-American Water Spaniels are eager, friendly and energetic, devoted to their family and sometimes reserved with strangers. They need plenty of daily exercise and love swimming and retrieving.
+- **Thrives with:** Hunters, swimmers, kayakers and outdoorsy families who want a hardy, mid-sized sporting partner eager for wet-weather adventure.
+- **Tough match for:** Sedentary households, strict sofa-only city routines or impatient, heavy-handed trainers.
 
-### Coat and health
+### Health watch-outs
 
-The curly, oily coat sheds moderately and needs weekly brushing. Known health problems include hip dysplasia and eye conditions. They often live 10–14 years.
+Typically living 10–14 years, AWS buyers should check parent **hips (HD)**, **eye exams (PRA/cataracts)**, **heart screening (mitral valve disease)**, **DM** DNA status and history of **pattern baldness/flank alopecia** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; American Water Spaniel Club.*
+*Sources: FCI standard No. 301; AKC breed standard; American Water Spaniel Club.*

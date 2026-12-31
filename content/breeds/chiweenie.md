@@ -1,19 +1,23 @@
-The Chiweenie is a cross between a Chihuahua and a Dachshund, usually a Miniature Dachshund. It became popular in the US in the 1990s and 2000s as a small, lively companion. Chiweenies vary a lot in looks: some have the Dachshund's long body and short legs, others the Chihuahua's apple head and large ears. As a crossbreed, it has no official standard.
+Bred by crossing a Chihuahua with a (usually Miniature) Dachshund in 1990s–2000s America, the Chiweenie has no working registry or fixed standard—yet its personality is unmistakably shaped by both parents: a bold, burrow-hunting scent hound packed into a pocket-sized watchdog. Expect far more grit, voice and opinion than a plush lapdog like a [Maltipoo](/compare/chiweenie-vs-maltipoo/).
 
-### How big does a Chiweenie get?
+### Personality & everyday behaviour
 
-Most Chiweenies stand about 15–25 cm at the shoulder, around ankle height on an adult, and weigh about 2.5–5.5 kg (5–12 lb). Size depends on the parents, especially on whether the Dachshund parent is a Miniature or a Standard. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=chiweenie) as a rough guide. Next to a [Maltipoo](/compare/chiweenie-vs-maltipoo/), a Chiweenie is usually a little shorter and lighter.
+Devoted, comical and fiercely loyal, most Chiweenies pick a favourite human and shadow them from sofa to kitchen, burrowing under blankets the moment the room cools down. Outside, they stride with big-dog bravado—alert, playful and eager to sniff every hedge, while still compact enough to travel easily in the [airline cabin](/calculators/airline-cabin/#breed=chiweenie).
 
-### What a Chiweenie's size means at home
+### Common challenges to watch for
 
-A Chiweenie suits any home, including small flats. Because many have the Dachshund's long body, the [crate size calculator](/calculators/crate-size/#breed=chiweenie) suggests a 30″ (76 cm) crate for an average dog. Measure yours, as shorter-bodied Chiweenies fit a smaller crate. Chiweenies easily fit airline cabin limits. Check with the [airline cabin check](/calculators/airline-cabin/#breed=chiweenie).
+- **Alert barking & stranger wariness:** Chihuahua vigilance meets Dachshund watchdog instincts—doorbells, hallway footsteps and unfamiliar guests trigger sharp barking without calm early training.
+- **Selective stubbornness & house-training:** Dachshund independence makes them slow to accept wet grass or rigid drills; short, food-motivated sessions work far better than nagging.
+- **Unpredictable genetics:** As a crossbreed, coat, body length and temperament swing widely between littermates—never assume every puppy inherits the calmest traits.
+- **Resource or lap guarding:** Intense one-person bonding can curdle into snappy possessiveness if boundaries aren't kept gently from day one.
 
-### Protect the back
+### Best fit vs. poor fit
 
-Long-bodied Chiweenies can inherit the Dachshund's risk of disc problems (IVDD). Keep your dog lean, use ramps or steps instead of letting it jump off furniture, and support its back when lifting.
+- **Thrives with:** Attentive adult households, flats or city dwellers who enjoy a cheeky, affectionate velcro companion and respect small-dog boundaries.
+- **Tough match for:** Toddlers who handle dogs roughly, thin-walled apartments with zero bark tolerance or buyers expecting an effortless off-the-shelf lapdog.
 
-### Temperament and health
+### Health watch-outs
 
-Chiweenies are affectionate, playful and loyal, often bonding closely with one person. They can be wary of strangers and quick to bark, and some are stubborn to train. They need daily walks and play. Known health problems include back problems, dental disease, loose kneecaps and allergies. Chiweenies are long-lived, often 12–16 years.
+Long-backed Chiweenies inherit the Dachshund's **intervertebral disc disease (IVDD)** risk—keep them lean, use sofa ramps and support the spine when lifting. Also monitor **patellar luxation**, **dental crowding**, **allergies** and parent health tests ([Genetic Health Guide](/genetics-health/)). Lifespan typically reaches 12–16 years.
 
-*Sources: AKC breed standards for the Chihuahua and the Dachshund.*
+*Sources: AKC breed standards for Chihuahua & Dachshund; veterinary IVDD guidance.*

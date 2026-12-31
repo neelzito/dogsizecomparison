@@ -1,19 +1,23 @@
-The Swedish Vallhund is an ancient Swedish cattle dog, often called the "Viking dog", whose ancestors herded cattle on farms for over a thousand years. It's low, sturdy and agile, and it drives cattle by nipping at their heels. In the 1940s, Count Björn von Rosen helped save it from extinction. It looks a little like a Corgi with a wolf-grey coat, and some Vallhunds are born with a natural bobtail.
+An ancient Swedish farm cattle heeler nicknamed the "Viking dog"—rescued from near-extinction in the 1940s by Count Björn von Rosen—the Swedish Vallhund (*Västgötaspets*) packs the stamina, grit and wit of a full-sized working herder into a compact, wolf-sable body built to nip cattle heels and dodge flying hooves.
 
-### What a Vallhund's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 12.5–13.5 in (32–34.5 cm) at the shoulder for males and 11.5–12.5 in (29–32 cm) for females, and Vallhunds weigh about 9–16 kg (20–35 lb). A Vallhund reaches just below an adult's knee. Because of its long body, it usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=swedish-vallhund). It's too heavy for an airline cabin.
+Cheerful, fearless and perpetually upbeat, the Vallhund is a true big dog on short legs. It shares obvious silhouette and possible ancient roots with the [Pembroke Welsh Corgi](/compare/pembroke-welsh-corgi-vs-swedish-vallhund/), yet often feels slightly more athletic, rugged and keen to work alongside its handler. Friendly with people and quick to pick up cues, it excels in [Agility](/sports/#agility), [Obedience](/sports/#obedience), herding, rallying and long trail hikes.
 
-### Vallhund vs Pembroke Corgi
+### Common challenges to watch for
 
-The [Pembroke Welsh Corgi](/compare/pembroke-welsh-corgi-vs-swedish-vallhund/) is a little shorter and about the same weight. The two may share ancestry, but nobody knows which came first.
+- **Very vocal "Vallhund talk":** Barks eagerly as an alert watchdog and chats through yodels, grumbles and chirps—requires early quiet cues if neighbours live close.
+- **Heel-nipping herding instinct:** Bred to control 600 kg cattle from behind; fast-running children, joggers or bikes can trigger circling and ankle nips unless redirected early.
+- **Surprising stamina & busy brain:** Short legs fool newcomers—this is a high-energy working breed that needs solid daily exercise plus mental puzzles, not quick lawn breaks.
+- **Heavy seasonal shedding:** Its dense, weatherproof wolf-grey double coat blows thick drifts of undercoat once or twice a year.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Vallhunds are friendly, energetic and clever, alert watchdogs and vocal. They need daily exercise and mental work, and they excel at herding and agility.
+- **Thrives with:** Active, playful owners and dog-sport enthusiasts wanting a tough, portable, healthy herding partner with huge personality.
+- **Tough match for:** Quiet-apartment seekers, low-energy households or owners annoyed by daily hair tumbleweeds and enthusiastic vocal commentary.
 
-### Coat and health
+### Health watch-outs
 
-The double coat sheds heavily once or twice a year. Known health problems include hip dysplasia and retinopathy. Vallhunds often live 12–15 years.
+Robust and long-lived (12–15 years), yet insist on parent **hip dysplasia (HD)** scores and eye/DNA clearances for **Swedish Vallhund retinopathy** (a breed-specific progressive eye disease), while keeping that long back lean ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 14 (Västgötaspets).*
+*Sources: FCI standard No. 14 (Västgötaspets); AKC breed standard and history.*

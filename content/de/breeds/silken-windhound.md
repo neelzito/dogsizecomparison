@@ -1,15 +1,23 @@
-Der Silken Windhound ist eine junge amerikanische Rasse. Francie Stull begann in den 1980er-Jahren in Kentucky, Barsois mit kleineren Windhunden und Lurchern zu kreuzen. Ziel war ein Hund mit dem Aussehen und dem sanften Wesen des Barsois, aber in einer alltagstauglicheren Größe. 1999 wurde die International Silken Windhound Society gegründet, 2011 erkannte der United Kennel Club die Rasse an. Von der FCI ist sie nicht anerkannt. Silkens sind noch selten, haben aber eine treue Anhängerschaft unter Freunden von Coursing und Windhundrennen.
+In den 1980er-Jahren in Kentucky von Francie Stull aus Barsois und kleineren Windhunden entwickelt, um die seidige Eleganz des Barsois im handlichen 10–25-kg-Format zu vereinen – und seit 2011 vom UKC anerkannt –, ist der Silken Windhound ein **sanfter, ungewöhnlich kooperativer Windhund im Mini-Barsoi-Look**, eng verwandt in seiner Wirkung mit dem [Silken Windsprite](/de/vergleich/silken-windsprite-vs-silken-windhound/) und deutlich führiger als ursprüngliche Jäger wie der [Podenco Valenciano](/de/vergleich/podenco-valenciano-vs-silken-windhound/).
 
-### Was die Größe eines Silken Windhounds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der Rassestandard erlaubt für beide Geschlechter 47–59,5 cm Schulterhöhe, also etwa vom Knie bis zur Mitte des Oberschenkels eines Erwachsenen. Rüden wiegen meist etwa 15–25 kg, Hündinnen etwa 10–20 kg; der Standard selbst nennt kein Gewicht. Ein Silken ist damit etwa so groß wie ein [Whippet](/de/rassen/whippet/), wirkt mit seinem langen, seidigen Fell aber wie ein [Barsoi](/breeds/borzoi/) im Kleinformat. Ein großer Barsoi-Rüde ist rund 25 cm größer und mehr als doppelt so schwer.
+Anhänglich, freundlich und im Haus wohltuend leise, rollt sich ein Silken entspannt auf dem Sofa zusammen und harmoniert meist hervorragend mit Kindern und Artgenossen. Anders als viele eigenständige Windhunde arbeitet er gern positiv mit seinem Menschen zusammen – beim Coursing, Windhundrennen, [Agility](/de/hundesport/#agility) oder sogar als Therapiehund.
 
-### Wesen und Bewegung
+### Typische Herausforderungen
 
-Silkens sind anhänglich, sanft und gesellig, meist freundlich zu Menschen und anderen Hunden und im Haus ruhig. Sie sind kooperativer als viele andere Windhunde und lassen sich mit freundlicher, belohnungsbasierter Erziehung gut führen. Ihr Jagdtrieb ist trotzdem ausgeprägt, und sie sprinten sehr schnell. Freilauf ist deshalb meist nur auf sicher eingezäunten Flächen ratsam. Tägliche Spaziergänge und regelmäßige Gelegenheiten zum Rennen halten sie ausgeglichen.
+- **Angeborener Sichtjagd-Reflex:** Trotz überdurchschnittlicher Führigkeit schaltet ein flüchtender Hase oder eine Katze den Rückruf blitzschnell aus – echter Freilauf gehört in sicher eingezäunte Flächen.
+- **Hohe Sensibilität:** Laute Strenge, Druck oder hektische Haushalte verunsichern den Silken sofort; er blüht nur unter ruhiger, freundlicher Führung auf.
+- **Echter Galoppbedarf:** Reine Leinenspaziergänge reichen einem Windhund nicht – regelmäßiges, sicheres Auslaufen im freien Sprint macht ihn erst wirklich ausgeglichen.
+- **Seidige Befederung pflegen:** Dank kaum vorhandener Unterwolle pflegeleichter als gedacht, aber die Fransen hinter den Ohren, an Ellenbogen und Hosen verfilzen ohne wöchentliches Bürsten.
 
-### Fell und Gesundheit
+### Passt gut vs. passt eher nicht
 
-Das Fell ist lang und seidig, hat aber wenig Unterwolle und ist deshalb pflegeleichter, als es aussieht: Ein- bis zweimal Bürsten pro Woche verhindert meist Verfilzungen. Silkens gelten als gesund und langlebig und werden oft 14 Jahre und älter. Viele tragen den MDR1-Gendefekt, der sie empfindlich gegenüber einigen gängigen Medikamenten wie Ivermectin macht. Frag den Züchter nach einem Test und informiere deinen Tierarzt. Wie andere Windhunde können sie zudem empfindlich auf manche Narkosemittel reagieren.
+- **Passt hervorragend zu:** Einfühlsamen, ruhigen Haltern (auch engagierten Ersthaltern), die einen reinlichen, stillen und langlebigen (14+ Jahre) Begleiter suchen und Zugang zu eingezäunten Laufwiesen oder Coursing haben.
+- **Passt eher nicht zu:** Menschen, die verlässlichen Freilauf im Wildgebiet erwarten, sehr groben Haushalten oder dem Wunsch nach einem Wachhund.
 
-*Quellen: UKC-Rassestandard; Rassestandard und Geschichte der International Silken Windhound Society.*
+### Wichtige Gesundheits-Vorsorge
+
+Insgesamt sehr gesund und langlebig (oft 14+ Jahre), doch in vielen Linien kommen die **MDR1-Arzneimittelunverträglichkeit** (Vorsicht bei bestimmten Wirkstoffen wie Ivermectin) sowie **CEA (Collie Eye Anomaly)** vor – unbedingt Eltern-DNA-Tests verlangen und beim Tierarzt windhundgerechte Narkosen sicherstellen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: UKC-Rassestandard; International Silken Windhound Society (ISWS).*

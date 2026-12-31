@@ -1,19 +1,23 @@
-The Kuvasz is a large white guardian breed from Hungary, used for centuries to protect livestock and estates against wolves, bears and intruders. In the 15th century, King Matthias Corvinus of Hungary famously kept Kuvaszok as guards and hunting dogs. The breed nearly died out during the Second World War, when many were killed, but it was rebuilt from a small number of survivors. Today the Kuvasz is still used as a working guardian, and as a loyal, protective family dog for experienced owners.
+Guarding Hungarian flocks, royal estates (famously under King Matthias Corvinus) and homesteads against wolves, bears and intruders for centuries—and painstakingly rebuilt after near-extinction in World War II—the Kuvasz is an athletic, white giant built for serious, independent protection. Standing as tall and heavy as a [Black Russian Terrier](/compare/black-russian-terrier-vs-kuvasz/) (32–52 kg), it is even more autonomous, sensitive and intensely territorial.
 
-### What a Kuvasz's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 28–30 in (71–76 cm) at the shoulder and about 100–115 lb (45.5–52 kg) for males, and 26–28 in (66–71 cm) and about 70–90 lb (32–41 kg) for females. A Kuvasz reaches roughly an adult's mid-thigh. It's tall, muscular and athletic. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=kuvasz) suggests a 54″ (137 cm) crate for an average male.
+Beneath its dignified, flowing white coat sits a remarkably devoted, affectionate family guardian that often develops a quiet clownish streak with its own people. Toward outsiders, however, a Kuvasz is **deeply watchful, wary and unyielding** when it senses a threat to its household or property—scanning boundaries silently rather than engaging in nervous yapping.
 
-### Kuvasz vs Komondor, Great Pyrenees and Black Russian
+### Common challenges to watch for
 
-The Komondor, the other big Hungarian guardian, is a little taller and heavier on average, with a corded coat. The Great Pyrenees is similar in size, with a heavier coat. The [Black Russian Terrier](/compare/black-russian-terrier-vs-kuvasz/) is about the same height and weight, but black.
+- **Serious guarding instinct & slow maturity:** Takes 2–3 years to mature fully, testing boundaries along the way; requires calm, fair, unwavering leadership—never harsh force, which destroys trust.
+- **Independent decision-maker:** Bred to protect flocks solo; it evaluates every cue rather than obeying blindly, making casual dog-park life and unreliable off-lead walks risky.
+- **Suspicious of visitors:** Without disciplined early socialisation and clear guest protocols, protective instincts can escalate around tradespeople or unfamiliar children.
+- **Heavy seasonal shedding & giant upkeep:** Its dirt-shedding double coat blows heavily twice a year, and food, vet and fencing costs add up fast (estimate with the [dog cost calculator](/calculators/dog-cost/#breed=kuvasz)).
 
-### Temperament and training
+### Best fit vs. poor fit
 
-Kuvaszok are loyal, brave and very protective of their family and territory, and naturally wary of strangers. They're independent and intelligent, bred to make their own decisions, so training takes patience and consistency. They need early socialisation, an experienced owner and a large, securely fenced property. They need daily exercise and do best with a job, such as guarding livestock.
+- **Thrives with:** Experienced guardian-breed owners with a large, securely fenced rural or low-traffic property who respect a proud, intelligent 10–12 yr protector.
+- **Tough match for:** First-time buyers, urban flats, busy households with constant drop-in guests or anyone wanting an outgoing white Golden Retriever substitute.
 
-### Coat and health
+### Health watch-outs
 
-The thick, white double coat ranges from wavy to straight. It sheds heavily, especially seasonally, and needs brushing at least once or twice a week. Surprisingly, it tends to shed dirt well. Known health problems include hip and elbow dysplasia, hypothyroidism and osteochondrosis (a joint condition). Kuvaszok often live 10–12 years.
+Prioritise parent screening for **hip and elbow dysplasia (HD/ED)**, **osteochondrosis (OCD)** (protect growing joints carefully), **hypothyroidism** and **PRA/eye exams**, and learn acute signs of **bloat (GDV)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 54 (Kuvasz); Kuvasz Fanciers of America.*
+*Sources: FCI standard No. 54; AKC breed standard; Kuvasz Fanciers of America.*

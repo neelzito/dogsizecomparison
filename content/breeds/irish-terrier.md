@@ -1,23 +1,23 @@
-The Irish Terrier is one of the oldest terrier breeds, used on Irish farms for centuries to hunt rats, otters and other vermin, and to guard the home. Its fiery red coat and bold temperament earned it the nickname "the Daredevil". During the First World War, Irish Terriers served as messenger and sentry dogs in the trenches, and their courage became famous. Today the breed is a loyal, spirited companion, and less common than its reputation deserves.
+Nicknamed the "Daredevil" for its fearless work hunting rats and otters on Irish farms—and carrying messages through First World War trenches—the Irish Terrier is a lean, fiery-red athlete that pairs fierce family devotion with unfiltered terrier grit. Unlike softer companions such as the [Kromfohrländer](/compare/irish-terrier-vs-kromfohrlander/), it is a bold, spring-loaded hunter through and through.
 
-### What an Irish Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 18 in (45.5 cm) at the shoulder, with weights of about 27 lb (12 kg) for males and 25 lb (11.5 kg) for females. An Irish Terrier reaches roughly an adult's knee. It's lean, racy and leggy for a terrier, longer in the leg than many of its cousins. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=irish-terrier). It's too heavy for an airline cabin.
+At around 11.5–12 kg, this leggy terrier brings big-dog presence without giant-dog bulk. Inside the home it is affectionate, witty and deeply attached to its people, often clownish and tolerant with respectful children. Outdoors, however, it switches straight into high-drive mode—alert, fast and eager for trail runs, [Agility](/sports/#agility) or structured tracking games.
 
-### Irish Terrier vs other terriers
+### Common challenges to watch for
 
-The Irish Terrier sits between the smaller Welsh and Lakeland Terriers and the much larger Airedale. Next to a [Kromfohrländer](/compare/irish-terrier-vs-kromfohrlander/), it's a little taller and similar in weight. Its solid red coat, from golden to deep red, sets it apart from most other terriers.
+- **Same-sex dog reactivity:** Historically fearless and quick to accept a challenge; calm early socialisation and careful dog-park management are essential.
+- **Relentless prey drive:** Squirrels, cats and rabbits trigger an instant chase, making reliable off-lead recall a serious ongoing project.
+- **Independent, stubborn streak:** Smart enough to outthink dull drills; responds best to upbeat, varied, consistent positive training.
+- **Wiry coat upkeep:** Sheds very little, yet keeping its weatherproof texture and rich red colour requires hand-stripping several times a year (clipping softens and fades it).
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Irish Terriers are bold, energetic and fiercely loyal, affectionate with their family and usually good with children. They have a strong prey drive and can be combative with other dogs, especially of the same sex, so early socialisation and supervision are important. They need daily exercise and mental stimulation and enjoy running, hiking, agility and games. They're clever but independent, so training should be consistent and varied.
+- **Thrives with:** Active, confident owners who love daily outdoor adventures, appreciate spirited terrier humour and welcome a loyal, long-lived (13–15 yr) sidekick.
+- **Tough match for:** Casual off-lead dog-park regulars, multi-pet homes with free-roaming small animals or hands-off first-time buyers.
 
-### Coat care
+### Health watch-outs
 
-The dense, wiry coat sheds very little and keeps out the weather. To keep its texture and colour, it's traditionally hand-stripped a few times a year. Clipping is easier but softens the coat and dulls the colour. The beard needs regular cleaning.
+Irish Terriers are notably robust. Always verify parent DNA clearance for **hereditary footpad hyperkeratosis** (cracked, thickened pads), ask about **cystinuria** (bladder stones) and check routine **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Irish Terriers are generally healthy. Known problems include hereditary footpad hyperkeratosis (thickened, cracked paw pads), for which a DNA test exists, and cystinuria (bladder stones), along with some eye conditions. They often live 13–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 139 (Irish Terrier); Irish Terrier Club of America.*
+*Sources: FCI standard No. 139; AKC breed standard; Irish Terrier Club of America.*

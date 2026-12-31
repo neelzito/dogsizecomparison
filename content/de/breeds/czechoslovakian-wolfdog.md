@@ -1,23 +1,23 @@
-Der Tschechoslowakische Wolfhund begann als militärisches Experiment. 1955 kreuzte die tschechoslowakische Armee unter Karel Hartl Deutsche Schäferhunde mit Karpatenwölfen. Man hoffte, Kraft, Ausdauer und Sinne des Wolfs mit der Ausbildbarkeit des Schäferhunds für den Grenzdienst zu verbinden. Offiziell anerkannt wurde die Rasse 1982 in der Tschechoslowakei und 1999 von der FCI. Mit seinem wolfsähnlichen Aussehen, den bernsteinfarbenen Augen und dem grauen Fell ist er auffallend, aber sehr anspruchsvoll im Zusammenleben.
+Entstanden 1955 in einem Militärversuch der tschechoslowakischen Armee unter Karel Hartl – durch Kreuzung Deutscher Schäferhunde mit Karpatenwölfen für den Grenzschutz (FCI-Anerkennung 1999) –, sieht der Tschechoslowakische Wolfhund nicht nur aus wie ein [Wolf](/de/vergleich/tschechoslowakischer-wolfhund-vs-wolf/), sondern verhält sich wie ein kompromissloser Gebrauchshund mit echtem Wolfserbe, nicht wie ein exotischer [Siberian Husky](/de/vergleich/siberian-husky-vs-tschechoslowakischer-wolfhund/). Arbeitsfreudiger und forscher als der [Saarloos Wolfhund](/de/vergleich/tschechoslowakischer-wolfhund-vs-saarloos-wolfhund/), gehört er zu den anspruchsvollsten Rassen überhaupt.
 
-### Was die Größe eines Tschechoslowakischen Wolfhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard nennt Mindestmaße: mindestens 65 cm für Rüden und 60 cm für Hündinnen, bei Mindestgewichten von 26 und 20 kg. Die meisten Rüden messen etwa 65–75 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich, für seine Größe leichter, als er aussieht. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=czechoslovakian-wolfdog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Extrem rudelbezogen, hochsensibel und ausdauernd athletisch, bindet sich der Tschechoslowakische Wolfhund tief an seine Familie, begegnet Fremden aber wölfisch misstrauisch. Er glänzt beim Zughundesport, langen Geländeläufen und [Mantrailing](/de/hundesport/#mantrailing), verweigert jedoch stupiden Drill – er verlangt Partnerschaft, Abwechslung und glasklare Alltagsstrukturen.
 
-### Wolfhund, Malinois und Deutscher Schäferhund
+### Typische Herausforderungen
 
-Der Tschechoslowakische Wolfhund ist [größer als ein Malinois](/compare/belgian-malinois-vs-czechoslovakian-wolfdog/) und ähnlich schwer. Er ist schlanker und hochbeiniger als ein Deutscher Schäferhund, mit schmalerer Brust und wolfsähnlicherem Kopf und Gangwerk.
+- **Massive Trennungsangst & Ausbruchskunst:** Als echtes Rudeltier erträgt er Alleinsein kaum – Türen zerlegen, Zäune überklettern und Untergraben sind typisch; ein normaler Büro-Alltag scheitert meist.
+- **Scheuheit, Jagdtrieb & Artgenossen-Konflikte:** Hohe Reizempfindlichkeit auf Bewegung, starker Beutetrieb und häufige Unverträglichkeit mit gleichgeschlechtlichen Hunden verlangen umfassende Welpen-Sozialisierung.
+- **Anspruchsvolle Führung:** Eigenständiger als ein [Malinois](/de/vergleich/malinois-vs-tschechoslowakischer-wolfhund/) – Härte zerstört das Vertrauen dauerhaft, Inkonsequenz überlässt dem 30-kg-Hund das Kommando.
+- **Rechtslage & Heulen:** In manchen Ländern oder Regionen gelten Hybrid-Auflagen oder Einfuhrverbote (vorab prüfen!); statt klassischem Bellen kommuniziert er oft mit weithin hörbarem Heulen.
 
-### Gesetze und Einschränkungen
+### Passt gut vs. passt eher nicht
 
-Wegen seiner Wolfsabstammung behandeln manche Länder, Regionen oder Städte den Tschechoslowakischen Wolfhund als Wolfshybriden, was Sondergenehmigungen, Auflagen oder ein Verbot bedeuten kann. Prüfe die aktuellen Regeln an deinem Wohnort und an Orten, an die du reisen oder ziehen willst, bevor du einen aufnimmst.
+- **Passt hervorragend zu:** Sehr erfahrenen Hundeprofis mit ausbruchsicherem, großem Grundstück auf dem Land, viel Zeit und sportlichem Ausdauer-Alltag.
+- **Passt eher nicht zu:** Ersthaltern, Stadtwohnungen, Optik-Käufern auf der Suche nach einem „Hauswolf“ oder Vollzeit-Berufstätigen ohne Betreuung.
 
-### Nicht für die meisten Haushalte
+### Gesundheit & Vorsorge
 
-Tschechoslowakische Wolfhunde sind intelligent, treu und sehr an ihre Familie gebunden, haben aber viele wolfsähnliche Eigenschaften behalten. Sie können eigenständig, misstrauisch oder scheu gegenüber Fremden sein, reagieren stark auf Bewegung und Beute und heulen eher, als dass sie bellen. Sie brauchen enorm viel Bewegung und geistige Beschäftigung, umfassende Sozialisierung vom Welpenalter an und geduldige, erfahrene Führung. Viele kommen schlecht allein zurecht und können zerstörerisch werden, und sie sind geschickte Ausbruchskünstler. Sie passen zu sehr erfahrenen, aktiven Haltern mit sicheren, großzügigen Grundstücken.
+Insgesamt robust und langlebig (12–16 Jahre), dennoch unbedingt Eltern-Befunde für **HD/ED**, **DM (Degenerative Myelopathie)** und **hypophysären Zwergwuchs** per DNA prüfen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Das dichte Doppelfell haart stark, besonders im Frühjahr und Herbst. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, degenerative Myelopathie und hypophysärer Zwergwuchs, für die es DNA-Tests gibt. Tschechoslowakische Wolfhunde werden oft 12–16 Jahre alt.
-
-*Quellen: FCI-Standard Nr. 332 (Tschechoslowakischer Wolfhund); Rasseinformationen des AKC; Czechoslovakian Wolfdog Club of America.*
+*Quellen: FCI-Standard Nr. 332; AKC-Rasseprofil; Czechoslovakian Wolfdog Club of America.*

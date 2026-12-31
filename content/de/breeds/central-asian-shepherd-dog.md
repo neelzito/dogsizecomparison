@@ -1,23 +1,23 @@
-Der Zentralasiatische Owtscharka ist ein uralter Herdenschutzhund aus den Steppen und Bergen Zentralasiens, im heutigen Turkmenistan, Kasachstan, Usbekistan und den Nachbarländern. Seit Jahrtausenden schützen nomadische Hirten mit ihm Herden und Lager vor Wölfen und anderen Raubtieren. In Turkmenistan ist die Rasse unter dem Namen Alabai ein Nationalsymbol, mit einer großen goldenen Statue in der Hauptstadt. Er ist ein massiger, eigenständiger und äußerst beschützender Hund.
+Über Jahrtausende in den Steppen und Gebirgen Turkmenistans (wo der **Alabai** als Nationalsymbol gilt), Kasachstans und Usbekistans geformt, um Nomadenherden eigenständig gegen Wölfe und Bären zu verteidigen, zählt der Zentralasiatische Owtscharka zu den ernsthaftesten Herdenschutzhunden weltweit. An Masse mit [Bernhardiner](/de/vergleich/zentralasiatischer-owtscharka-vs-bernhardiner/) und [Mastino Napoletano](/de/vergleich/zentralasiatischer-owtscharka-vs-mastino-napoletano/) vergleichbar – und historisch dem [Wolf](/de/vergleich/zentralasiatischer-owtscharka-vs-wolf/) gewachsen –, vertraut er auf eigenes Urteil statt blinden Gehorsam.
 
-### Was die Größe eines Zentralasiatischen Owtscharkas im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC nennt Mindestgrößen von etwa 70 cm für Rüden und 65 cm für Hündinnen, und viele Hunde sind größer. Rüden wiegen typischerweise etwa 50–79 kg, Hündinnen 40–65 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=central-asian-shepherd-dog)) und ein großes, sicheres Grundstück.
+Im Kreis seiner Familie wirkt ein erwachsener Owtscharka ruhig, würdevoll und tief loyal. Tagsüber spart er Kraft, doch in der Dämmerung schaltet er auf aufmerksamen Patrouillen-Modus. Unangekündigte Fremde oder fremde Hunde auf seinem Territorium stellt er eindrucksvoll und ohne Zögern.
 
-### Zentralasiate, Bernhardiner und Mastino Napoletano
+### Typische Herausforderungen
 
-Der [Bernhardiner](/compare/central-asian-shepherd-dog-vs-saint-bernard/) ist etwa gleich groß und meist schwerer. Der [Mastino Napoletano](/compare/central-asian-shepherd-dog-vs-neapolitan-mastiff/) ist etwa gleich groß, aber kurzhaarig und sehr faltig.
+- **Eigenständiges Herdenschutz-Denken:** Gezüchtet für autonome Entscheidungen ohne Menschen – klassisches [Obedience](/de/hundesport/#obedience) oder sicherer Freilauf widersprechen seinem Wesen.
+- **Kompromisslose Territorialität:** Besucher brauchen klare Sicherungs-Routinen, ein mindestens 2 m hohes, ausbruchsicheres Grundstück ist Pflicht, und fremde Hunde werden selten geduldet.
+- **Rasselisten & Auflagen im DACH-Raum:** Als Listenhund u. a. in Bayern (Kategorie 2) sowie in mehreren Schweizer Kantonen (z. B. Zürich, Genf, Tessin) reglementiert – prüfe unbedingt lokale Vorgaben und [Hundekosten](/de/rechner/hundekosten/#breed=central-asian-shepherd-dog).
+- **Nachtaktives Melden & Fellwechsel:** Tiefer, weithin hörbarer Wachlaut in der Nacht und massiver zweimal jährlicher Fellwechsel.
 
-### Gesetze und Einschränkungen
+### Passt gut vs. passt eher nicht
 
-Zentralasiatische Owtscharkas sind in manchen Ländern, Regionen und Städten verboten oder nur mit Auflagen erlaubt. Prüfe die aktuellen Gesetze an deinem Wohnort und an Orten, an die du reisen oder ziehen willst, bevor du einen aufnimmst.
+- **Passt hervorragend zu:** Sehr erfahrenen Herdenschutzhund-Kennern mit weitläufigem, massiv eingezäuntem ländlichem Grundstück und souveräner, ruhiger Konsequenz.
+- **Passt eher nicht zu:** Ersthaltern, Vorstädten, Mietwohnungen, Hundewiesen oder Familien mit viel unangekündigtem Kinderbesuch.
 
-### Ein ernsthafter Wächter
+### Gesundheit & Vorsorge
 
-Diese Hunde sind mit ihrer Familie ruhig und treu, aber stark beschützend und Fremden gegenüber misstrauisch. Sie sind eigenständig und dafür gezüchtet, selbst zu entscheiden. Sie brauchen umfassende Sozialisierung, sehr erfahrene Halter und ein sicher eingezäuntes Grundstück. Für Ersthundehalter sind sie nicht geeignet.
+Für einen 45–79 kg schweren Giganten erstaunlich robust und langlebig (12–14 Jahre). Achte dennoch streng auf **HD/ED-Befunde**, **Herzchecks**, langsames Wachstum und **Magendrehungs-Vorsorge** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Das kurze oder lange Doppelfell haart ein- bis zweimal im Jahr stark. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie. Zentralasiatische Owtscharkas werden oft 12–14 Jahre alt.
-
-*Quellen: Rasseinformationen des AKC; FCI-Standard Nr. 335 (Zentralasiatischer Owtscharka).*
+*Quellen: FCI-Standard Nr. 335 (Zentralasiatischer Owtscharka); AKC.*

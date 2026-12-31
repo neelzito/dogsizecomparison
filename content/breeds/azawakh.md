@@ -1,19 +1,23 @@
-The Azawakh is a sighthound from the Sahel region of West Africa, named after the Azawakh valley in today's Mali and Niger. Tuareg and other nomadic peoples have kept it for centuries to hunt gazelles and hares, and to guard their camps. It's extraordinarily lean and long-legged, built for speed and endurance in desert heat. Azawakhs reached Europe in the 1970s, and the AKC recognised the breed in 2019.
+Bred for centuries by Tuareg and Sahel nomads in present-day Mali and Niger to course gazelles across scorching plains and guard encampments at night, the Azawakh is far more than a graceful desert sprinter. Unlike friendlier Mediterranean sighthounds such as the [Ibizan Hound](/compare/azawakh-vs-ibizan-hound/), the Azawakh pairs explosive [sighthound speed](/speed/) with genuine **territorial guarding instincts** and razor-sharp sensitivity.
 
-### What an Azawakh's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 25–29 in (63.5–73.5 cm) at the shoulder for males and 23.5–27.5 in (59.5–70 cm) for females. Azawakhs weigh only about 20–25 kg (44–55 lb) for males and 15–20 kg (33–44 lb) for females. An Azawakh reaches roughly an adult's mid-thigh. It's so light for its height that its weight puts it in the medium size class on this site, and its bones and muscles are clearly visible under the skin. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=azawakh) suggests a 54″ (137 cm) crate for an average male.
+Inside its trusted inner circle, an Azawakh is intensely devoted, physically affectionate and surprisingly cat-like—curling into soft blankets and leaning gently against its chosen people. Outside, it shifts instantly into an alert, scanning sentinel. Strangers are met with cool detachment rather than tail-wagging warmth; once it accepts someone, however, that bond runs deep for life.
 
-### Azawakh vs Ibizan Hound and Sloughi
+### Common challenges to watch for
 
-The [Ibizan Hound](/compare/azawakh-vs-ibizan-hound/) is a little shorter and about the same weight. The Sloughi, another African sighthound, is similar in height but less extremely lean.
+- **Extreme wariness of strangers:** Camp-guarding heritage makes uninvited touch or crowded urban streets stressful; careful, calm early socialisation is non-negotiable.
+- **Instant sight-chase reflex:** Built to overtake desert game—off-lead runs are only safe in tall, securely fenced enclosures far from roads and small animals.
+- **Cold intolerance:** Paper-thin skin, minimal body fat and a fine single coat mean winter coats and warm bedding are everyday necessities in temperate climates.
+- **Sensitive to harsh handling:** Shuts down or becomes defensive under loud voices or heavy obedience pressure; respects quiet trust and short, positive sessions.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Azawakhs are loyal, sensitive and devoted to their family, but aloof and suspicious with strangers, a legacy of their work as camp guardians. They need early, careful socialisation and gentle, patient training. Like all sighthounds, they have a strong urge to chase and need regular chances to run in a large, secure area. They love warmth and dislike cold and rain.
+- **Thrives with:** Calm, experienced sighthound or primitive-breed owners with secure running spaces and warm, peaceful homes who admire quiet devotion and feline independence.
+- **Tough match for:** First-time owners, bustling households with frequent unannounced visitors, off-lead trail hikers or anyone expecting a social café dog.
 
-### Care and health
+### Health watch-outs
 
-The short, fine coat needs almost no grooming, but it gives little protection from the cold, so a coat is essential in winter. Known health problems include heart disease, autoimmune conditions, seizures and sensitivity to anaesthesia, as in other sighthounds. Azawakhs often live 12–15 years.
+Generally long-lived (12–15 years), yet buyers should screen lines carefully for **dilated cardiomyopathy (DCM)**, **epilepsy/seizures**, **autoimmune thyroiditis** and **myositis**. Like other lean sighthounds, Azawakhs require **sighthound-aware anaesthesia protocols** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 307 (Azawakh); American Azawakh Association.*
+*Sources: FCI standard No. 307 (Azawakh); AKC breed standard; American Azawakh Association.*

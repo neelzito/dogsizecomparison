@@ -1,23 +1,23 @@
-The Hovawart is a German guardian breed whose name comes from Middle High German *hova* (farm or court) and *wart* (watchman). Dogs of this type guarded farms and estates in medieval Germany, but by the early 20th century the old type had disappeared. In the 1920s, Kurt Friedrich König and others recreated the Hovawart from farm dogs of the Black Forest and Harz region, crossed with breeds such as the Kuvasz, Newfoundland and German Shepherd. Today it's a versatile working and family dog, popular in Germany and Scandinavia.
+Literally meaning "yard watchman" (*hova* + *wart*) in Middle High German—reconstructed in 1920s Germany as a hardy, healthy, independent estate guardian—the Hovawart fools casual onlookers every day: a **blond Hovawart** may look like a leaner Golden Retriever, yet its true heart beats far closer to a serious European working guardian like the [Giant Schnauzer](/compare/giant-schnauzer-vs-hovawart/) or [Doberman](/compare/doberman-pinscher-vs-hovawart/).
 
-### What a Hovawart's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 63–70 cm at the shoulder for males and 58–65 cm for females. The figures on this page, about 58.5–71 cm and 29.5–41 kg (65–90 lb), cover both sexes. A Hovawart reaches roughly an adult's mid-thigh. It's strong, athletic and a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=hovawart).
+Coming in black-and-gold, solid black or blond, Hovawarts are self-assured, deeply devoted, versatile working dogs that excel in [Mantrailing](/sports/#mantrailing), search-and-rescue, [Obedience](/sports/#obedience), tracking and IGP protection sports. With their own family they are intensely loyal and calm once properly exercised; with strangers they stay **naturally reserved, watchful and territorial**—scanning their home perimeter seriously without constant nervous yapping.
 
-### Hovawart vs Giant Schnauzer, Doberman and Malamute
+### Common challenges to watch for
 
-The [Giant Schnauzer](/compare/giant-schnauzer-vs-hovawart/) and the [Alaskan Malamute](/compare/alaskan-malamute-vs-hovawart/) are similar in size. The [Doberman](/compare/doberman-pinscher-vs-hovawart/) is a little taller and heavier. A blond Hovawart is often mistaken for a Golden Retriever, but it's leaner, longer-legged and has a guardian's temperament.
+- **Slow 2–3 year maturity & boundary testing:** Adolescent Hovawarts regularly challenge half-hearted rules; they require calm, fair, ultra-consistent leadership—never harsh confrontation, yet never laissez-faire permissiveness.
+- **Serious guarding instinct:** Will defend property and family if not clearly guided—thoughtful early socialisation with welcome guests and calm visitor protocols are essential.
+- **High mental & physical workload:** Needs 90+ minutes daily of structured walks, tracking or sport work; a bored 35–40 kg guardian invents its own territorial policing.
+- **Independent problem-solver:** Smarter and more self-reliant than a Golden Retriever—respects clear purpose rather than meaningless repetitive tricks.
 
-### Three colours
+### Best fit vs. poor fit
 
-Hovawarts come in three colours: **black**, **black and gold** (black with gold markings) and **blond**. All have a medium-long, slightly wavy coat with a light undercoat.
+- **Thrives with:** Confident, outdoorsy, experienced owners (and dog-sport or search-and-rescue handlers) with fenced property who want a healthy, long-lived (10–14 yr) natural guardian.
+- **Tough match for:** First-time buyers mistaking a blond Hovawart for a Golden Retriever, busy inner-city flats or casual dog-park lifestyles.
 
-### Temperament and training
+### Health watch-outs
 
-Hovawarts are loyal, confident and protective, affectionate with their family and naturally wary of strangers. They mature slowly, often not until 2–3 years. They're intelligent but independent, so they need consistent, fair training and early socialisation. They need plenty of exercise and mental work, and they excel at tracking, search and rescue, obedience and protection sports.
+Thanks to strict German club breeding protocols, Hovawarts are among the **healthiest large working breeds**. Still verify parent **hips (HD)**, **DM (Degenerative Myelopathy)** DNA, **thyroid**, **eye exams** and **liver shunt (PSS)** puppy screening ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The coat sheds seasonally and needs weekly brushing. Hovawarts are generally healthy, thanks partly to strict German breeding rules. Known problems include hip dysplasia, hypothyroidism and degenerative myelopathy. They often live 10–14 years.
-
-*Sources: FCI standard No. 190 (Hovawart); AKC breed information; Hovawart-Zuchtgemeinschaft Deutschland.*
+*Sources: FCI standard 190; Hovawart-Zuchtgemeinschaft Deutschland (HZD) & RZV.*

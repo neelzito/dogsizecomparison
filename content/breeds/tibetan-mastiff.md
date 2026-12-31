@@ -1,23 +1,23 @@
-The Tibetan Mastiff is an ancient guardian breed from the Himalayas. For centuries, nomadic herders and monasteries in Tibet used these massive, thick-coated dogs to guard flocks, tents and villages against wolves, leopards and intruders. They were often tied up by day and let loose at night. In the 2000s and 2010s, Tibetan Mastiffs became a status symbol in China, and some puppies reportedly sold for very high prices before the trend collapsed. Today the breed is a powerful, independent guardian that needs an experienced owner.
+Guarding nomadic Tibetan camps and Himalayan monasteries against snow leopards, wolves and intruders for millennia—tied by day and patrolling freely by night—the lion-maned Tibetan Mastiff (*Do-Khyi*) is **one of the most ancient, autonomous, fiercely territorial guardians on Earth**, never a fluffy oversized companion dog.
 
-### What a Tibetan Mastiff's size means at home
+### Personality & everyday behaviour
 
-The AKC standard sets minimum heights of 26 in (66 cm) for males and 24 in (61 cm) for females. Most males stand about 66–76 cm at the shoulder, roughly an adult's mid-thigh, and weigh about 41–68 kg (90–150 lb). Females weigh about 32–54.5 kg (70–120 lb). The huge mane makes it look even bigger, and its weight puts it in the giant size class on this site. It needs a large vehicle, a secure garden and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tibetan-mastiff).
+With its own trusted family, a Tibetan Mastiff is calm, dignified, surprisingly quiet indoors during the day and deeply devoted on its own terms. Once dusk falls or strangers approach the boundary, however, millennia of Himalayan guarding take over: it stays **aloof, intensely suspicious of unfamiliar guests and completely independent in decision-making**, much like fellow mountain guardians such as the [Caucasian Shepherd Dog](/compare/tibetan-mastiff-vs-caucasian-shepherd-dog/) and Portuguese [Estrela Mountain Dog](/compare/estrela-mountain-dog-vs-tibetan-mastiff/).
 
-### Tibetan Mastiff vs Caucasian Shepherd and Estrela
+### Common challenges to watch for
 
-The [Caucasian Shepherd](/compare/tibetan-mastiff-vs-caucasian-shepherd-dog/), another mountain guardian, is a little shorter on average but usually heavier. The Portuguese [Estrela Mountain Dog](/compare/estrela-mountain-dog-vs-tibetan-mastiff/) is a little smaller and lighter. All of these livestock guardians are independent and protective.
+- **Nocturnal guarding & booming barking:** Wired to sleep by day and patrol loudly all night—a serious clash in suburban neighbourhoods with close neighbours.
+- **Extreme independence & poor off-leash recall:** Smart yet utterly unbiddable by retriever standards; calmly ignores cues it finds pointless and requires tall, rock-solid physical fencing (never invisible electric wire).
+- **Serious stranger & dog management:** Uninvited visitors, noisy children's playdates and unfamiliar dogs require careful, experienced management—not a dog-park or open-house breed.
+- **Massive annual coat blow & heat intolerance:** Sheds mountains of dense wool once a year in spring/summer, hates summer heat, and intact females cycle only once annually like wild canids.
 
-### Temperament
+### Best fit vs. poor fit
 
-Tibetan Mastiffs are calm, loyal and devoted to their family but aloof and suspicious with strangers. They're strongly protective and independent, bred to make their own decisions. They can be stubborn and hard to train, and they need extensive early socialisation and a confident, experienced owner. Many are nocturnal guardians that bark at night, which may not suit close neighbours. Like wild canines, females usually come into season only once a year.
+- **Thrives with:** Quiet, rural, heavily fenced properties and deeply experienced, calm owners who respect autonomous livestock-guardian instincts.
+- **Tough match for:** First-time dog owners, suburbs or apartments, households with constant visiting kids/friends or anyone wanting eager obedience.
 
-### Coat and care
+### Health watch-outs
 
-The thick double coat sheds heavily once a year, usually in spring or summer, and needs a lot of brushing during the moult. The rest of the year it needs weekly brushing. Tibetan Mastiffs cope well with cold but struggle with heat.
+Relatively long-lived for a giant guardian (often 10–12 years); verify breeders test parents for **hips (HD)**, **elbows (ED)**, **thyroid**, **eye exams (entropion/PRA)** and **CIDN (Canine Inherited Demyelinative Neuropathy)** history ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Known health problems include hip and elbow dysplasia, hypothyroidism, eye problems and some inherited nerve diseases. Tibetan Mastiffs are long-lived for a giant breed, often 10–12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 230 (Do-Khyi); American Tibetan Mastiff Association.*
+*Sources: FCI standard 230 (Do-Khyi); AKC breed standard; American Tibetan Mastiff Association.*

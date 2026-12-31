@@ -1,19 +1,23 @@
-Der Grand Basset Griffon Vendéen (GBGV) ist ein französischer Laufhund aus der Vendée und der größere Vetter des Petit Basset Griffon Vendéen. Sein Name bedeutet „großer, niedriger, rauhaariger Hund aus der Vendée“. Gezüchtet wurde er, um in der Meute Hasen und Kaninchen durch dichtes Brombeergestrüpp zu jagen. Er ist fröhlich, gesellig und voller Energie.
+Wörtlich „großer, niederläufiger, rauhaariger Laufhund aus der Vendée“, wurde der Grand Basset Griffon Vendéen (GBGV) im Westen Frankreichs gezüchtet, um in fröhlichen Meuten durch dichtes Dornengestrüpp Hasen und Kaninchen aufzuspüren. Unbeschwerter und meutefreudiger als ein ernster Schweißspezialist wie der [Bayerische Gebirgsschweißhund](/de/vergleich/bayerischer-gebirgsschweisshund-vs-grand-basset-griffon-vendeen/) und kräftiger gebaut als ein [Podenco Orito Español](/de/vergleich/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/), ist er ein zotteliger Optimist, den seine Nase regiert.
 
-### Was die Größe eines GBGV im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 39,5–45,5 cm Schulterhöhe, und GBGVs wiegen etwa 18–20,5 kg. Einem Erwachsenen reicht ein GBGV bis knapp unter das Knie. Er ist länger als hoch und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=grand-basset-griffon-vendeen). Für die Flugzeugkabine ist er zu schwer.
+Fröhlich, herzlich und ausgesprochen sozial mit Kindern wie Artgenossen, zeigt der GBGV kaum Schärfe oder Scheu. Sein Meutehund-Erbe macht ihn zum echten Teamplayer, der auf langen Feldrunden, bei Suchspielen und im [Mantrailing](/de/hundesport/#mantrailing) voll aufblüht. Sind Nase und Beine erst einmal richtig gefordert, kuschelt er sich mit charmant-struppiger Gelassenheit aufs Sofa.
 
-### GBGV, PBGV und Bayerischer Gebirgsschweißhund
+### Typische Herausforderungen
 
-Der [Petit Basset Griffon Vendéen](/breeds/petit-basset-griffon-vendeen/) ist kleiner. Der [Bayerische Gebirgsschweißhund](/compare/bavarian-mountain-scent-hound-vs-grand-basset-griffon-vendeen/) ist größer und schwerer. Der [Podenco Orito Español](/compare/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/) ist etwa gleich groß.
+- **Nase an, Ohren aus:** Nimmt er eine frische Wildspur auf, blendet er alles andere aus – sicher eingezäunter Garten und Schleppleine gehören zum Alltag.
+- **Klangvolle Laufhund-Stimme:** Auf Spurlaut gezüchtet, gibt er bei Aufregung, Langeweile oder Einsamkeit gern lautstark Hals.
+- **Charmanter Eigenwille:** Niemals boshaft, aber ohne schmackhafte Motivation und geduldige Konsequenz sieht er wenig Sinn in trockenem Gehorsam.
+- **Alleinbleiben & Ohrenpflege:** Als Meutehund leidet er unter langen Alleinzeiten; die langen Hängeohren und das raue Fell brauchen wöchentliche Kontrolle und Bürsten.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-GBGVs sind freundlich, aufgeschlossen und gut mit anderen Hunden. Sie brauchen viel Bewegung, und ihre Nase führt sie. Sie sind lautfreudig.
+- **Passt hervorragend zu:** Humorvollen, aktiven Familien – besonders Mehrhundehaushalten – mit sicherem Garten, die Freude an Naturrunden, Nasenarbeit und einem geselligen Laufhund haben.
+- **Passt eher nicht zu:** Lärmempfindlichen Mietwohnungen, Freilauf-Perfektionisten oder Vollzeit-Berufstätigen ohne Betreuung.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das raue Fell braucht wöchentliches Bürsten. Bekannte Gesundheitsprobleme sind Augenerkrankungen und Hüftdysplasie. GBGVs werden oft 13–15 Jahre alt.
+Insgesamt robust und langlebig (13–15 Jahre). Achte bei Züchtern auf **Augenuntersuchungen (POAG/Glaukom-DNA)**, **HD-Befunde**, **Epilepsie-Freiheit** in den Linien und regelmäßige **Ohrenkontrolle** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 33 (Grand Basset Griffon Vendéen).*
+*Quellen: FCI-Standard Nr. 33 (Grand Basset Griffon Vendéen); AKC-Rassestandard; Grand Basset Griffon Vendéen Club of America.*

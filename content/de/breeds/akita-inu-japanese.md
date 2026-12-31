@@ -1,22 +1,23 @@
-Der Akita Inu ist eine große japanische Spitzrasse aus den Bergen der Präfektur Akita im Norden Japans, wo er zur Jagd auf Bär, Wildschwein und Hirsch eingesetzt wurde. 1931 wurde er zum japanischen Naturdenkmal erklärt. Der berühmteste Hund der Rasse ist Hachikō, der nach dem Tod seines Besitzers fast zehn Jahre lang jeden Tag am Bahnhof Shibuya in Tokio auf ihn wartete. Seine Statue steht noch heute dort. In Japan steht der Akita für Treue, Gesundheit und Glück.
+Aus den verschneiten Bergen der nordjapanischen Präfektur Akita stammend – wo er Bären, Wildschweine und Hirsche jagte, bevor er zum japanischen Naturdenkmal und durch die Geschichte von Hachikō zum weltweiten Symbol unerschütterlicher Treue wurde –, ist der japanische Akita Inu ein ruhiger, würdevoller und extrem loyaler Urtyp-Spitz für erfahrene Hände.
 
-### Japanischer oder Amerikanischer Akita?
+### Wesen & Verhalten im Alltag
 
-Nach dem Zweiten Weltkrieg wurden die in die USA gebrachten Akitas zu einem größeren, schwereren Typ mit mehr Farben und bärenartigem Kopf gezüchtet. In Japan kehrten die Züchter zum ursprünglichen, eher fuchsähnlichen Typ zurück. Die meisten Zuchtverbände führen sie heute als zwei Rassen:
+Im Haus wirkt der Akita Inu erstaunlich **ruhig, sauber, fast katzenartig reinlich und leise** – er bellt kaum, solange es keinen handfesten Anlass gibt. Seiner Familie gegenüber zeigt er tiefe, würdevolle Zuneigung zu seinen eigenen Bedingungen, bleibt gegenüber Fremden jedoch **distanziert und wachsam**. Wichtig: Die großen Verbände trennen den leichteren, fuchsgesichtigeren **japanischen Akita Inu** (Rot, Weiß, Sesam oder Gestromt mit weißem *Urajiro*) vom schwereren, breiteren [Amerikanischen Akita](/de/vergleich/akita-inu-vs-amerikanischer-akita/) – beide überragen ihren kleineren Vetter, den [Shiba Inu](/de/vergleich/shiba-inu-vs-akita-inu/), deutlich.
 
-- **Akita Inu (Japanischer Akita):** leichter und fuchsähnlicher, in Rot, Weiß, Sesam oder gestromt, immer mit weißen Abzeichen (*Urajiro*). Diese Seite zeigt diesen Typ.
-- **[Amerikanischer Akita](/compare/akita-inu-japanese-vs-akita-american/):** etwa gleich groß, aber viel schwerer und breiter, in fast jeder Farbe, oft mit schwarzer Maske.
+### Typische Herausforderungen
 
-### Was die Größe eines Akitas im Alltag bedeutet
+- **Starke Unverträglichkeit mit Artgenossen:** Erwachsene Akitas tolerieren fremde Hunde – besonders desselben Geschlechts – sehr häufig **nicht**; Hundewiesen passen meist nicht, ruhige, vorausschauend geführte Leinenspaziergänge schon.
+- **Hoher Jagdtrieb & eigenständiger Kopf:** Für stille Großwildjagd und selbstständige Entscheidungen gezüchtet; kein Hund für sorgenlosen Freilauf bei Wild oder fremden Katzen.
+- **Natürlicher Schutztrieb & Präsenz:** Braucht ruhige, faire, glasklare Grenzen und behutsame Sozialisierung ab dem Welpenalter – grober Druck zerstört das Vertrauen und weckt Gegenwehr.
+- **Gewaltiger Fellwechsel:** Das ganze Jahr über sauber und geruchsarm, wirft aber zweimal jährlich Berge dichter Unterwolle ab.
 
-Ein Rüde des Japanischen Akitas misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–34 kg. Hündinnen messen etwa 57–64 cm und wiegen 25–30 kg. Er braucht Platz, einen großen Kofferraum und wegen seiner Größe und tiefen Brust eine große Box: Der [Hundebox-Rechner](/calculators/crate-size/#breed=akita-inu-japanese) empfiehlt für einen durchschnittlichen Rüden etwa 137 cm Länge (54 Zoll). Neben einem [Shiba Inu](/compare/shiba-inu-vs-akita-inu-japanese/), seinem kleinen Verwandten, ist ein Akita etwa 25 cm größer und dreimal so schwer.
+### Passt gut vs. passt eher nicht
 
-### Wesen
+- **Passt hervorragend zu:** Ruhigen, erfahrenen, souveränen Haltern mit sicher eingezäuntem Grundstück, die einen leisen, makellos sauberen, tief loyalen Einzel- und Wachhund schätzen.
+- **Passt eher nicht zu:** Ersthaltern, Hundewiesen-Fans, Mehrhundehaltung mit gleichgeschlechtlichen Hunden oder Familien, die einen überschwänglichen Jeder-Mensch-Freund erwarten.
 
-Akitas sind treu, würdevoll und zu Hause ruhig, ihrer Familie ergeben, Fremden gegenüber aber zurückhaltend bis distanziert. Sie sind von Natur aus beschützend und vertragen andere Hunde oft nicht, besonders gleichgeschlechtliche. Ein Akita braucht frühe Sozialisierung, souveräne, konsequente Halter und einen sicher eingezäunten Garten. Als Ersthund ist er nicht die beste Wahl.
+### Gesundheit & Vorsorge
 
-### Fell und Gesundheit
+Frage Züchter nach Eltern-Befunden für Hüft-Röntgen (**HD**), Augenuntersuchungen, **Schilddrüse** sowie offener Linienhistorie zu Autoimmunerkrankungen – insbesondere **Sebadenitis (SA)** und **VKH (Uveodermatologisches Syndrom)** – und achte auf Anzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-Das dichte Doppelfell haart stark, mit ein oder zwei großen Fellwechseln im Jahr. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenkrankheiten, Schilddrüsenunterfunktion und Sebadenitis, eine entzündliche Hauterkrankung. Akitas werden oft 10–12 Jahre alt.
-
-*Quellen: FCI-Standard Nr. 255 (Akita); Rassegeschichte des AKC; Akita Inu Hozonkai (AKIHO).*
+*Quellen: FCI-Standard Nr. 255; AKC Rassegeschichte; Akita Inu Hozonkai (AKIHO).*

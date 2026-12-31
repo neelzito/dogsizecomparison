@@ -1,15 +1,23 @@
-The Russian Toy is a tiny Russian companion dog, developed in the early 20th century from English Toy Terriers brought to Russia. It became popular with the Russian aristocracy. After the Russian Revolution and the Second World War, it was rebuilt from a small number of dogs. Breeders later developed a long-haired variety alongside the smooth one. It's an elegant, lively and affectionate little dog.
+Originally bred from English Toy Terriers for the Russian aristocracy—and painstakingly rebuilt in Moscow after the Second World War in both smooth- and fringed long-coated varieties—the Russian Toy is a featherweight **1.5–3 kg velcro companion** with the **alert spark of a miniature terrier**, lighter and finer-boned than a [Toy Poodle](/compare/russian-toy-vs-toy-poodle/).
 
-### What a Russian Toy's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 20–28 cm at the shoulder and a weight of up to about 3 kg. Most weigh about 1.5–3 kg (3–6.5 lb). A Russian Toy reaches around mid-shin on an adult. It's fine-boned and long-legged for its size. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=russian-toy). It's ideal for cabin travel. Check with the [airline cabin check](/calculators/airline-cabin/#breed=russian-toy).
+Cheerful, intensely devoted and surprisingly athletic for its size, the Russian Toy shadows its chosen person from room to room and delights in interactive play, trick training and brisk walks. Far from a timid ornament, well-bred Russian Toys are bright, curious little watchdogs—and effortlessly portable, passing almost every [airline cabin check](/calculators/airline-cabin/#breed=russian-toy) with room to spare.
 
-### Russian Toy vs Toy Poodle and Chihuahua
+### Common challenges to watch for
 
-A [Toy Poodle](/compare/russian-toy-vs-toy-poodle/) is about the same size, with a curly coat. A Chihuahua is shorter and similarly light. The Russian Toy has very long, fringed ears in the long-haired variety.
+- **Extreme physical fragility:** Fine, deer-like legs fracture easily from sofa jumps, dropped grips or boisterous larger dogs—ramps and strict supervision are mandatory.
+- **Sharp, vocal watchdog streak:** Quick to sound the alarm at hallway footsteps or unfamiliar visitors; calm interruption training prevents chronic yapping.
+- **Separation sensitivity & cold intolerance:** Bred purely to live beside humans, they dislike long hours alone and shiver quickly without a fitted winter coat.
+- **Tiny-dog dental & social pitfalls:** Carrying them everywhere breeds fear-biting and nervousness—they still need feet-on-the-ground socialisation with gentle people and calm small dogs.
 
-### Temperament and care
+### Best fit vs. poor fit
 
-Russian Toys are cheerful, alert and very attached to their people. They need gentle handling because their legs break easily, and they feel the cold. They need short daily walks and play. Known health problems include fractures, loose kneecaps and dental problems. Russian Toys often live 12–14 years.
+- **Thrives with:** Gentle adults, retirees or city-flat dwellers who work from home or travel often and want a lively, deeply bonded pocket companion.
+- **Tough match for:** Families with rough-and-tumble toddlers, households with heavy playful dogs, or owners away at an office all day.
+
+### Health watch-outs
+
+Often reaching 12–14 years, Russian Toys need vigilant care against **leg fractures**, **retained baby teeth and periodontal disease**, **patellar luxation**, **Legg-Calvé-Perthes disease** and **hypoglycaemia** in puppies ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: FCI standard No. 352 (Russian Toy); AKC breed information; Russian Kennel Club (RKF).*

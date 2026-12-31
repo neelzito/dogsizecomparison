@@ -1,19 +1,23 @@
-Der Jindo stammt von der Insel Jindo vor der Südwestküste Südkoreas, wo er seit Jahrhunderten Hirsche, Wildschweine und kleineres Wild jagt, oft in kleinen Gruppen. 1962 wurde er zum Naturdenkmal Koreas erklärt. Berühmt ist die Rasse für ihre Treue und ihren Heimfindesinn. 1993 machte eine Jindo-Hündin namens Baekgu Schlagzeilen, als sie aus etwa 300 km Entfernung allein nach Jindo zurückfand. Er ist ein reinlicher, eigenständiger und sehr ergebener Hund.
+Von der südwestkoreanischen Insel Jindo stammend – wo er jahrhundertelang in kleinen Meuten Hirsche und Wildschweine jagte und 1962 zum Naturdenkmal erklärt wurde –, ist der Jindo legendär für seine bedingungslose Treue und seinen Heimfindetrieb (berühmt durch Hündin Baekgu, die rund 300 km zu ihrer Besitzerin zurücklief). Im Format nahe am [Mittelschnauzer](/de/vergleich/jindo-vs-mittelschnauzer/), ist er jedoch weitaus ursprünglicher, eigenständiger und wählerischer.
 
-### Was die Größe eines Jindos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der Rassestandard verlangt 49,5–56 cm Schulterhöhe für Rüden und 45,5–52 cm für Hündinnen. Jindos wiegen etwa 18–22,5 kg (Rüden) und 13,5–18 kg (Hündinnen). Einem Erwachsenen reicht ein Jindo etwa bis zum Knie. Er ist ein mittelgroßer, sportlicher Spitz. Der [Hundebox-Rechner](/calculators/crate-size/#breed=korean-jindo) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Extrem reinlich, im Haus angenehm ruhig und erstaunlich schnell stubenrein, baut der Jindo eine tiefe, oft lebenslange Bindung zu seiner Bezugsperson oder Familie auf. Außerhalb dieses Kreises bleibt er **kühl distanziert, wachsam und territorial**. Mit 14–23 kg athletisch und ausdauernd, schätzt er zügige Wanderungen und klare Routinen statt hektischem Hundetrubel.
 
-### Jindo, Shiba und Mittelschnauzer
+### Typische Herausforderungen
 
-Ein Jindo ist größer und schwerer als ein Shiba Inu und sieht ein wenig aus wie ein kleiner Akita. Neben einem [Mittelschnauzer](/compare/korean-jindo-vs-standard-schnauzer/) ist er etwas größer und etwa gleich schwer.
+- **Kompromissloser Jagdtrieb:** Jahrhundertelange eigenständige Jagd macht Katzen, Kleintiere und Wild zu unwiderstehlichen Zielen – zuverlässiger Freilauf in Wildgebieten ist kaum realistisch.
+- **Meisterhafter Ausbruchskünstler:** Beeindruckende Sprung-, Kletter- und Buddelkraft erfordern einen hohen, tief gesicherten Zaun.
+- **Artgenossen- & Fremden-Distanz:** Oft unverträglich mit fremden (besonders gleichgeschlechtlichen) Hunden und reserviert bei Besuch; Hundewiesen meiden und früh ruhig sozialisieren.
+- **Eigenständig & starker Fellwechsel:** Reagiert nur auf faire, souveräne Konsequenz (niemals Zwang) und verliert ein- bis zweimal jährlich enorme Mengen Unterwolle.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Jindos sind treu, intelligent und sehr eigenständig und binden sich oft an eine Person. Fremden gegenüber sind sie zurückhaltend, vertragen andere Hunde womöglich nicht und haben einen starken Jagdtrieb. Außerdem sind sie Ausbruchskünstler und brauchen einen hohen, sicheren Zaun. Sie brauchen täglich Bewegung und geduldige, konsequente Erziehung.
+- **Passt hervorragend zu:** Erfahrenen, ruhigen, aktiven Haltern (ideal als Einzelhund) mit ausbruchsicherem Grundstück, die Reinlichkeit, tiefe Loyalität und Langlebigkeit (14–15 Jahre) suchen.
+- **Passt eher nicht zu:** Ersthaltern, Haushalten mit Katzen oder Kleintieren, Hundewiesen-Stammgästen oder instabilen Lebenssituationen (Besitzerwechsel verkraftet er schwer).
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Doppelfell haart ein- bis zweimal im Jahr stark. Jindos gelten als reinlich und werden leicht stubenrein. Sie sind im Allgemeinen gesund. Bekannte Probleme sind Schilddrüsenunterfunktion und Allergien. Jindos werden oft 14–15 Jahre alt.
+Der Jindo zählt zu den **gesündesten mittelgroßen Rassen** und erreicht oft 14–15 Jahre. Achte auf Zuchtlinien-Checks für **Schilddrüsenunterfunktion**, **Hüftdysplasie** sowie **Haut- oder Futterallergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: Rasseinformationen des AKC; FCI-Standard Nr. 334 (Korea Jindo Dog); Korean Jindo Dog Association.*
+*Quellen: FCI-Standard Nr. 334 (Korea Jindo Dog); AKC-Rasseprofil; Korean Jindo Dog Association.*

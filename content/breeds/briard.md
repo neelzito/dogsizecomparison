@@ -1,23 +1,23 @@
-The Briard (*Berger de Brie*) is an old French herding breed from the Brie region east of Paris. It herded and guarded sheep, often working independently over large areas. During the First World War, Briards served the French army as sentries, messengers and search dogs, finding wounded soldiers on the battlefield. With its long, shaggy coat, beard and eyebrows, it has been described as "a heart wrapped in fur". Like the Beauceron, it has double dewclaws on its hind legs, which the standard requires.
+An ancient French sheepdog from the Brie region—serving as WWI battlefield sentries and search dogs and famously dubbed **"a heart wrapped in fur"**—the long-coated, double-dewclawed Briard (*Berger de Brie*) is deeply devoted and tender with its own family, yet far more **strong-willed, protective and grooming-intensive** than its shaggy storybook charm suggests.
 
-### What a Briard's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 23–27 in (58.5–68.5 cm) at the shoulder for males and 22–25.5 in (56–65 cm) for females. Briards typically weigh about 25–45.5 kg (55–100 lb). A Briard reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=briard).
+With their own trusted household, Briards are fiercely loyal, funny, sensitive companions with extraordinary memories (remembering both kindness and slights for years!) that excel at herding, [Agility](/sports/#agility), [Obedience](/sports/#obedience) and tracking. Compared with the softer, more biddable [White Swiss Shepherd](/compare/briard-vs-white-swiss-shepherd-dog/), the Briard is noticeably **more independent, territorial and reserved with strangers**, keeping a watchful guardian eye over children and home.
 
-### Briard vs White Swiss Shepherd and Saarloos
+### Common challenges to watch for
 
-The [White Swiss Shepherd](/compare/briard-vs-white-swiss-shepherd-dog/) is about the same size, with a smoother white coat. The [Saarloos Wolfdog](/compare/briard-vs-saarloos-wolfdog/) is taller and a little heavier. The Briard's long coat can be black, grey or tawny.
+- **Formidable coat commitment & wet beard:** That iconic long wavy coat sheds little yet mats to solid felt unless **line-brushed down to the skin 2–3× a week** (taking hours weekly!), traps leaves/mud/snow relentlessly and drips after every water bowl ([Dog Cost Calculator](/calculators/dog-cost/#breed=briard)).
+- **Independent herding & guarding mind:** Strong-willed and slow to mature—requires calm, patient, consistent positive leadership and broad early socialisation so stranger caution never escalates into over-protectiveness.
+- **Herding kids & same-sex dog pushiness:** May round up running children or act assertive toward unfamiliar dogs.
+- **Serious daily exercise:** Needs 90 minutes of brisk exercise and real mental tasks daily.
 
-### Temperament and training
+### Best fit vs. poor fit
 
-Briards are loyal, intelligent and protective, very devoted to their family and often reserved with strangers. They have a strong herding instinct and may try to herd children or other pets. They can be independent and strong-willed, so they need early socialisation and consistent, positive training. They need daily exercise and mental work, and they excel at herding, agility and obedience.
+- **Thrives with:** Confident, active, humorous owners who genuinely enjoy regular grooming and want a deeply loyal, protective, athletic French herding guardian.
+- **Tough match for:** First-time owners wanting an easy, low-grooming pet, neat minimalists hating muddy beards or anyone avoiding weekly coat work.
 
-### Coat care
+### Critical DNA & health watch-outs
 
-The Briard's long, slightly wavy coat is a major commitment. It needs a thorough brush, down to the skin, at least a couple of times a week to prevent mats. The beard collects food, water and dirt and needs regular cleaning. The coat sheds little but traps everything from leaves to snow, so expect mess.
+Verify breeders test parents via DNA for **CSNB (Congenital Stationary Night Blindness)**—an inherited eye disease preventable through screening!—plus **hips (HD)**, **thyroid**, **eU (ectopic ureters)** screening and deep-chested **GDV (bloat)** awareness ([Genetic Health Guide](/genetics-health/)). Double rear dewclaws are required by the breed standard.
 
-### Health
-
-Known health problems include hip dysplasia, bloat, hypothyroidism, and congenital stationary night blindness, an inherited eye disease for which a DNA test exists. Briards often live about 12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 113 (Berger de Brie); Briard Club of America.*
+*Sources: FCI standard 113 (Berger de Brie); AKC & Briard Club of America.*

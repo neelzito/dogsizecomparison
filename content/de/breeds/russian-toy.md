@@ -1,15 +1,23 @@
-Der Russkiy Toy ist ein winziger russischer Begleithund, entstanden Anfang des 20. Jahrhunderts aus English Toy Terriern, die nach Russland kamen. Beim russischen Adel wurde er beliebt. Nach der Russischen Revolution und dem Zweiten Weltkrieg wurde er aus wenigen Hunden neu aufgebaut. Später entwickelten Züchter neben der glatthaarigen eine langhaarige Varietät. Er ist ein eleganter, lebhafter und anhänglicher kleiner Hund.
+Ursprünglich aus English Toy Terriern für den russischen Adel entwickelt und nach dem Zweiten Weltkrieg in Moskau in Kurz- und Langhaar-Varietät mühsam neu aufgebaut, ist der Russkiy Toy ein federleichter **1,5–3 kg schwerer Kletten-Begleiter** mit dem **wachen Funken eines Mini-Terriers** – noch zierlicher und feingliedriger als ein [Toypudel](/de/vergleich/russkiy-toy-vs-toypudel/).
 
-### Was die Größe eines Russkiy Toy im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 20–28 cm Schulterhöhe und ein Gewicht bis etwa 3 kg. Die meisten wiegen etwa 1,5–3 kg. Einem Erwachsenen reicht ein Russkiy Toy etwa bis zur Mitte des Schienbeins. Er ist feingliedrig und für seine Größe hochbeinig. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=russian-toy). Für Reisen in der Kabine ist er ideal; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=russian-toy).
+Fröhlich, extrem menschenbezogen und für seine winzige Größe erstaunlich agil, folgt der Russkiy Toy seiner Bezugsperson auf Schritt und Tritt und liebt kleine Tricks, Intelligenzspiele sowie flotte Spaziergänge. Gut gezogene Vertreter sind keine ängstlichen Accessoires, sondern helle, neugierige Mini-Wachhunde – und dank ihres Minimalgewichts im [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=russian-toy) nahezu überall reisetauglich.
 
-### Russkiy Toy, Toypudel und Chihuahua
+### Typische Herausforderungen
 
-Ein [Toypudel](/compare/russian-toy-vs-toy-poodle/) ist etwa gleich groß, mit lockigem Fell. Ein Chihuahua ist kleiner und ähnlich leicht. Die langhaarige Varietät des Russkiy Toy hat sehr lange, befranste Ohren.
+- **Extreme körperliche Zerbrechlichkeit:** Die feinen, rehartigen Beinchen brechen leicht beim Sprung vom Sofa, durch ungeschicktes Greifen oder grobe Großhunde – Rampen und Schutz sind Pflicht.
+- **Wachsamer Melder:** Geräusche im Treppenhaus oder fremde Besucher werden rasch lautstark kommentiert; ruhiges Abbruchtraining verhindert Dauerkläffen.
+- **Alleinbleiben & Kälteempfindlichkeit:** Rein für den engen Menschenkontakt gezüchtet, leidet er bei langen Arbeitstagen allein und friert draußen ohne gut sitzenden Mantel sofort.
+- **Handtaschen-Falle:** Wer ihn ständig trägt, fördert Unsicherheit und Schnappen – auch ein 2-kg-Hund braucht Bodenkontakt, Erziehung und sanfte Sozialisierung.
 
-### Wesen und Pflege
+### Passt gut vs. passt eher nicht
 
-Russkiy Toys sind fröhlich, wachsam und sehr an ihre Menschen gebunden. Sie brauchen einen behutsamen Umgang, weil ihre Beine leicht brechen, und sie frieren leicht. Sie brauchen kurze tägliche Spaziergänge und Spiel. Bekannte Gesundheitsprobleme sind Knochenbrüche, Patellaluxation und Zahnprobleme. Russkiy Toys werden oft 12–14 Jahre alt.
+- **Passt hervorragend zu:** Behutsamen Erwachsenen, Senioren oder Stadtwohnungs-Haltern im Homeoffice oder auf Reisen, die einen lebhaften, eng gebundenen Mini-Gefährten suchen.
+- **Passt eher nicht zu:** Haushalten mit stürmischen Kleinkindern, groben großen Hunden oder Vollzeit-Abwesenheit außer Haus.
 
-*Quellen: FCI-Standard Nr. 352 (Russkiy Toy); Rasseinformationen des AKC; Russischer Kynologenverband (RKF).*
+### Gesundheit & Vorsorge
+
+Bei einer Lebenserwartung von 12–14 Jahren stehen **Knochenbrüche**, **doppelte Milchzähne und Zahnstein**, **Patellaluxation**, **Morbus Legg-Calvé-Perthes** sowie **Unterzuckerung** bei Welpen im Fokus ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: FCI-Standard Nr. 352 (Russkiy Toy); AKC-Rasseinformationen; Russischer Kynologenverband (RKF).*

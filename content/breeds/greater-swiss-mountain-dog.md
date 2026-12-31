@@ -1,19 +1,23 @@
-The Greater Swiss Mountain Dog (*Grosser Schweizer Sennenhund*) is the largest and probably oldest of the four Swiss mountain dog breeds. For centuries, Swiss farmers used it as a draught dog to pull carts of milk and cheese, to drive cattle and to guard the farm. It was sometimes called "the poor man's horse". By 1900 it had almost disappeared. In 1908, the geologist Albert Heim recognised a large short-haired dog at a show as a distinct type and helped revive the breed. Today the "Swissy" is a calm, loyal and powerful family dog.
+The largest and oldest of Switzerland's four mountain breeds—historically called "the poor man's horse" for hauling heavy milk and cheese carts across alpine farms—the Greater Swiss Mountain Dog ("Swissy" / *Großer Schweizer Sennenhund*) offers the same iconic tricolour coat as the [Bernese Mountain Dog](/compare/bernese-mountain-dog-vs-greater-swiss-mountain-dog/) in a **taller, heavier, wash-and-wear short coat with a bolder watchdog voice**.
 
-### What a Swissy's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 25.5–28.5 in (65–72.5 cm) at the shoulder for males and 23.5–27 in (60–68.5 cm) for females. Swissies weigh about 52–63.5 kg (115–140 lb) for males and 38.5–50 kg (85–110 lb) for females. A Swissy reaches roughly an adult's mid-thigh. It's heavy enough to put it in the giant size class on this site. It needs a large vehicle and, because of its height and bulk, the [crate size calculator](/calculators/crate-size/#breed=greater-swiss-mountain-dog) suggests a 54″ (137 cm) crate for an average male.
+Swissies are confident, steady, deeply family-bonded working giants that adore their household, stay gentle with familiar children and love having a purposeful job like drafting (carting), pack hiking or rally. Compared with the softer Bernese and quieter [Bullmastiff](/compare/bullmastiff-vs-greater-swiss-mountain-dog/), the Swissy is slightly sharper as a territorial watchdog, slower to mature (staying goofy until 2–3 years) and far less prone to heavy drooling.
 
-### Swissy vs Bernese and Bullmastiff
+### Common challenges to watch for
 
-The [Bernese Mountain Dog](/compare/bernese-mountain-dog-vs-greater-swiss-mountain-dog/) has the same tricolour markings but a long coat, and it's a little shorter and clearly lighter. Next to a [Bullmastiff](/compare/bullmastiff-vs-greater-swiss-mountain-dog/), the Swissy is a little taller and similar in weight. The other two Swiss mountain dogs, the Appenzeller and the Entlebucher, are much smaller.
+- **Stubborn teenage giant power:** At 45–65 kg of hauling muscle, loose-leash walking and calm greetings must be drilled while young—plus expect slow housetraining compared with smaller breeds.
+- **Booming watchdog bark & velcro need:** Deep voice announces every delivery truck and driveway visitor, and Swissies hate being banished outdoors away from their family.
+- **Heat sensitivity & heavy seasonal shedding:** Short black double coat absorbs sun quickly (exercise early/late in summer) and blows thick undercoat twice a year.
+- **Giant-breed costs & lifespan:** Needs a large vehicle, ramp, joint protection during growth and giant-breed vet reserves ([Dog Cost Calculator](/calculators/dog-cost/#breed=greater-swiss-mountain-dog)), typically living **8–11 years**.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Swissies are confident, gentle and devoted to their family, and they make alert watchdogs with a loud bark. They're strong and can be stubborn, and puppies are boisterous, so early training and socialisation are important. They need daily exercise and enjoy pulling sports such as carting. They mature slowly and stay puppyish for two to three years.
+- **Thrives with:** Active rural or suburban families with ground-floor space and firm, good-humoured leadership who want a short-coated, less-drooly tricolour working giant.
+- **Tough match for:** Walk-up apartments, hot climates without cooling, tidy owners hating black shed hair, or passive handlers.
 
-### Care and health
+### Critical bloat, spleen & health watch-outs
 
-The short, dense double coat is easy to groom but sheds heavily, especially twice a year. Swissies struggle in the heat. Known health problems include bloat, splenic torsion (a twisted spleen), hip and elbow dysplasia, epilepsy, and "lick fits" (episodes of frantic licking and swallowing, often linked to stomach upset). Like other giant breeds, Swissies have a fairly short life, usually 8–11 years.
+Swissies have notably elevated risk of **GDV (bloat)** and **splenic torsion** (acute surgical emergencies—consider preventive gastropexy!), plus **"lick fits"** (frantic carpet/floor licking tied to GI reflux), **idiopathic epilepsy**, **hips (HD)**, **elbows/OCD shoulders**, **P2Y12 bleeding disorder** DNA and **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 58 (Grosser Schweizer Sennenhund); Greater Swiss Mountain Dog Club of America.*
+*Sources: FCI standard 58; AKC breed standard; Greater Swiss Mountain Dog Club of America.*

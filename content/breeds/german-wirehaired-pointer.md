@@ -1,23 +1,23 @@
-The German Wirehaired Pointer (*Deutsch Drahthaar*) was developed in Germany in the late 19th century. Hunters wanted a tough, versatile gundog that could work in any terrain and weather, point and retrieve birds, track wounded game, and handle cold water and thick brambles. Breeders crossed pointers with wire-haired breeds such as the Pudelpointer and Griffon. The result is the rough-coated cousin of the German Shorthaired Pointer, and one of the most popular hunting dogs in Germany today.
+Developed in late-19th-century Germany as the ultimate all-weather, all-terrain hunting partner—able to point upland birds, smash through icy brambles, swim freezing marshes and track wounded big game—the German Wirehaired Pointer (*Deutsch Drahthaar*) is **one of Europe's toughest, sharpest, highest-drive working gundogs**.
 
-### What a GWP's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males, with females smaller but not under 22 in (56 cm). GWPs weigh about 22.5–32 kg (50–70 lb). A GWP reaches roughly an adult's mid-thigh. It's muscular and athletic, and it needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=german-wirehaired-pointer).
+With their own active household, GWPs are intensely devoted, affectionate, goofy and laser-focused on working alongside their person—shining in real hunting, [Mantrailing](/sports/#mantrailing), dummy work and endurance trail running. Compared with the smoother German Shorthaired Pointer and the feathered [Large Münsterländer](/compare/german-wirehaired-pointer-vs-large-munsterlander/), the GWP is often a touch **more reserved with strangers, more protective of home and car, and even grittier in rough cover**.
 
-### GWP vs German Shorthaired Pointer
+### Common challenges to watch for
 
-The two are similar in size and build. The German Shorthaired Pointer has a short, smooth coat, while the GWP has a harsh, wiry, water-resistant coat with a distinctive beard and eyebrows. GWPs are often a little more reserved with strangers and more protective than GSPs.
+- **Extreme hunting & predator drive:** Bred to track and dispatch furred game as well as point birds—unsupervised outdoor cats, rabbits and small livestock are genuinely at risk, and off-leash reliability demands rigorous training.
+- **Nonstop working-athlete stamina:** Needs **2+ hours daily** of hard physical and nose-based work; under-exercised GWPs pace, whine, bark and dismantle furniture.
+- **Territorial edge & dog selectivity:** Can be watchful of visitors and assertive with unfamiliar dogs without calm, consistent early socialisation.
+- **Wiry coat & dripping beard:** Low-shedding harsh coat shrugs off thorns and cold water—brush weekly, check for burrs after woodland hikes, hand-strip occasionally and expect a wet beard after every drink.
 
-### Exercise: lots of it
+### Best fit vs. poor fit
 
-GWPs are working hunting dogs with huge stamina. They need at least one to two hours of hard exercise every day, such as running, swimming, retrieving, hunting or dog sports, plus mental challenges. They suit active owners, ideally with access to the countryside. Without enough to do, they can become noisy or destructive. Their hunting drive is strong, so small pets and wildlife may need protecting.
+- **Thrives with:** Hunters, ultra-runners, hikers and serious working/scent-sport handlers in rural or outdoor-rich homes who want an indestructible, long-lived (14–16 yr) partner.
+- **Tough match for:** Casual first-time owners, city apartments, homes with cats/small pets or anyone seeking an easygoing family retriever.
 
-### Coat care
+### Health watch-outs
 
-The wiry coat sheds little and dries quickly. It needs weekly brushing, and occasional hand-stripping helps it stay harsh. The beard should be cleaned after meals. The coat protects well against cold and brambles but holds burrs, so check it after walks.
+GWPs are notably hardy and long-lived (often 14–16 years). Verify breeders screen parents for **vWD2 (von Willebrand's disease type 2)** DNA, **hips (HD)**, **elbows (ED)**, **OCD shoulders**, **eye exams** and **thyroid**, and stay vigilant for deep-chested **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-GWPs are generally hardy and long-lived for their size, often 14–16 years. Known health problems include hip and elbow dysplasia, eye conditions, and von Willebrand's disease, a bleeding disorder for which a DNA test exists.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 98 (Deutsch Drahthaar); The Kennel Club breed standard.*
+*Sources: FCI standard 98 (Deutsch Drahthaar); AKC & The Kennel Club breed standards.*

@@ -1,19 +1,23 @@
-Der Boykin Spaniel ist ein kleiner amerikanischer Jagdhund aus South Carolina, entwickelt Anfang des 20. Jahrhunderts, um am Wateree River Wildtruthähne und Enten zu jagen. Der Überlieferung nach begann die Rasse mit einem kleinen braunen streunenden Spaniel, der nahe einer Kirche in Spartanburg gefunden und später von Whit Boykin gezüchtet wurde. Die Jäger brauchten einen Hund, der klein genug für ein schmales Boot war. Er ist der Staatshund von South Carolina, und der AKC erkannte ihn 2009 an.
+Anfang des 20. Jahrhunderts am Wateree River in South Carolina gezüchtet – als kompakter Jagdhund, der im schmalen Boot nicht kippt –, sollte der Boykin Spaniel Truthähne aufstöbern und Enten aus Sümpfen apportieren. Etwas leichter als der [American Water Spaniel](/de/vergleich/american-water-spaniel-vs-boykin-spaniel/) und in der Größe nah am [English Cocker Spaniel](/de/vergleich/boykin-spaniel-vs-english-cocker-spaniel/), ist der Staatshund South Carolinas ein fröhlicher, wasserverrückter Arbeits-Spaniel.
 
-### Was die Größe eines Boykins im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 39,5–45,5 cm Schulterhöhe und 13,5–18 kg für Rüden sowie 35,5–42 cm und 11,5–16 kg für Hündinnen. Einem Erwachsenen reicht ein Boykin bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=boykin-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Immer einfarbig leberbraun mit wachen Bernsteinaugen, verbindet der Boykin herzliche Familientauglichkeit mit ansteckendem Arbeitseifer. Gegenüber Kindern und Artgenossen zeigt er sich freundlich, verspielt und ausgesprochen lernwillig – ob beim Apportieren, Schwimmen, [Agility](/de/hundesport/#agility) oder [Obedience](/de/hundesport/#obedience). Nach echter Auslastung findet er im Haus angenehm zur Ruhe.
 
-### Boykin, American Water Spaniel und English Cocker
+### Typische Herausforderungen
 
-Der [American Water Spaniel](/compare/american-water-spaniel-vs-boykin-spaniel/) ist etwa gleich groß und etwas schwerer, mit engeren Locken. Der [English Cocker Spaniel](/compare/boykin-spaniel-vs-english-cocker-spaniel/) ist etwa gleich groß und etwas leichter. Boykins sind immer einfarbig leberfarben oder braun.
+- **Magnet für Wasser & Federwild:** Tümpel, Schlammgräben und Wasservögel lösen sofortigen Startimpuls aus – Impulskontrolle und Rückruf brauchen früh Übung.
+- **Großer Arbeitseifer im handlichen Format:** 12–18 kg täuschen schnell; als echter Jagdspaniel fordert er täglich 60–90 Minuten aktive Bewegung, Schwimmen oder Dummyarbeit.
+- **Sensible Zusammenarbeit:** Lernt mit positiver Motivation rasant, reagiert auf harte Korrekturen aber schnell verunsichert.
+- **Ohren- & Fellpflege nach jedem Bad:** Das gewellte Fell sammelt Kletten und Matsch, und ständig feuchte Schlappohren neigen ohne gründliches Trocknen zu Entzündungen.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Boykins sind freundlich, eifrig und energiegeladen, prima mit Kindern und anderen Hunden. Sie brauchen täglich viel Bewegung und lieben Schwimmen und Apportieren. Sie sind arbeitswillig und leicht zu erziehen.
+- **Passt hervorragend zu:** Aktiven Familien, Outdoor-Fans, Jägern und Hundesportlern, die bei jedem Wetter gern am Wasser und im Gelände unterwegs sind.
+- **Passt eher nicht zu:** Bequemen Couch-Haushalten, Putzfetischisten oder Haltern, die einen gemütlichen Begleit-Spaniel suchen.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das mittellange, wellige Fell braucht wöchentliches Bürsten, und die Ohren sollten regelmäßig kontrolliert werden. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenerkrankungen und belastungsinduzierter Kollaps (EIC), für den es einen DNA-Test gibt. Boykins werden oft 10–15 Jahre alt.
+Langlebig (10–15 Jahre), dennoch sind Gentests Pflicht: Prüfe Eltern-Befunde für **Hüften (HD)**, **Patella**, **Augen**, **Herz**, **DM** und vor allem den **EIC-DNA-Test (Exercise-Induced Collapse)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Boykin Spaniel Society.*
+*Quellen: AKC-Rassestandard; Boykin Spaniel Society.*

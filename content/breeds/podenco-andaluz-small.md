@@ -1,19 +1,23 @@
-The small Podenco Andaluz (*Podenco Andaluz chico*) is the smallest of the three sizes of the Andalusian Hound. In southern Spain it hunted rabbits in thick brambles and scrub, where bigger dogs couldn't follow. It has the same large upright ears, keen senses and lively personality as its bigger relatives. For the breed's history and its three sizes and coats, see the [medium Podenco Andaluz](/breeds/podenco-andaluz-medium/).
+The smallest of Andalusia's three warren-hound sizes (*Podenco Andaluz chico*, RSCE No. 401; not FCI-recognised), this 5–11 kg dynamo was bred to dive straight into dense Spanish brambles and rock crevices after rabbits where larger hounds couldn't follow. Don't let the dainty frame fool you: beneath the big radar ears beats a **spring-loaded, fearless miniature hunter** with boundless charm.
 
-### What a small Podenco's size means at home
+### Personality & everyday behaviour
 
-The RSCE standard (No. 401) calls for 35–42 cm at the shoulder for males and 32–41 cm for females, and about 8 kg ± 3 kg. A small Podenco reaches just below an adult's knee. Because of its legs and big ears, the [crate size calculator](/calculators/crate-size/#breed=podenco-andaluz-small) suggests a 36″ (91 cm) crate for an average dog. Lighter dogs may fit the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=podenco-andaluz-small).
+Lively, playful and intensely affectionate with its household, the small Podenco Andaluz comes in smooth, wiry or long coats and typically mixes effortlessly with other dogs. Similar in compact agility to the [Norwegian Lundehund](/compare/norwegian-lundehund-vs-podenco-andaluz-small/), it shines in [Agility](/sports/#agility), nose work and brisk hikes—and lighter individuals can even fit [airline cabins](/calculators/airline-cabin/#breed=podenco-andaluz-small)—before burrowing right under your duvet at night.
 
-### Small Podenco vs Lundehund and Maneto
+### Common challenges to watch for
 
-The [Norwegian Lundehund](/compare/norwegian-lundehund-vs-podenco-andaluz-small/) is about the same size. The [Maneto](/breeds/maneto/), another Andalusian hunter, is shorter-legged.
+- **Big-hound prey drive in a tiny body:** Bolts instantly after mice, birds, rabbits or squirrels—long-line management and cat-free caution are just as vital as with larger Podencos.
+- **Shocking jumping & squeezing ability:** Clears surprisingly tall fences, climbs garden netting and slips through narrow gaps; secure containment and a snug harness are mandatory.
+- **Sensitive rescue temperament:** Many small Podencos arrive via Spanish shelters and can start out timid around noise or strangers, needing gentle, reward-based confidence building.
+- **Quick-trigger alertness & cold sensitivity:** More vocal and excitable than larger Podencos, and fine smooth coats shiver rapidly in wet winter weather.
 
-### Living with a small Podenco
+### Best fit vs. poor fit
 
-Small Podencos are affectionate, playful and lively, good with other dogs. They're agile jumpers and climbers with a strong prey drive, so they need a secure garden and careful recall training. Many are adopted from Spanish shelters.
+- **Thrives with:** Active, gentle singles, couples or families with older children who want a portable, clever, playful hound and enjoy fenced play or dog sports.
+- **Tough match for:** Homes with pet rodents, birds or indoor cats, noisy harsh households or anyone expecting a passive lapdog.
 
-### Care and health
+### Health watch-outs
 
-The coat can be smooth, wiry or long and is easy to care for. Small Podencos are generally hardy and often live 12–14 years.
+Generally sturdy with a 12–14 year lifespan. For Spanish rescues, insist on full **Mediterranean vector-borne disease screening** (**Leishmaniasis**, **Ehrlichiosis**, **heartworm**), watch **patellar luxation** in smaller dogs and note **sighthound-like anaesthetic sensitivity** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: RSCE breed standard No. 401 (Podenco Andaluz).*

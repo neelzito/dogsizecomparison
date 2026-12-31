@@ -1,19 +1,23 @@
-Der Pyrenäenberghund (in den USA Great Pyrenees genannt) ist ein Herdenschutzhund aus den Pyrenäen zwischen Frankreich und Spanien. Jahrhundertelang schützten Hirten mit ihm ihre Herden vor Wölfen und Bären. Er lebte Tag und Nacht bei den Schafen und arbeitete selbstständig, ohne dass ein Hirte Kommandos gab. Im 17. Jahrhundert wurde er am französischen Königshof kurzzeitig zur Mode, und Ludwig XIV. erklärte ihn zum „königlichen Hund Frankreichs“. Bis heute arbeitet er in vielen Ländern als Herdenschutzhund und wird auch als ruhiger, majestätischer Familienhund gehalten.
+In den Pyrenäen zwischen Frankreich und Spanien über Jahrhunderte gezüchtet, um Schafherden Tag und Nacht eigenständig gegen Wölfe und Bären zu verteidigen, ist der Pyrenäenberghund (Great Pyrenees) majestätisch, ruhig und tief liebevoll gegenüber seiner Familie – bleibt aber **ein echter, autonomer Herdenschutzhund und niemals ein gehorsamer Apportierhund**.
 
-### Was die Größe eines Pyrenäenberghunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Rüde misst etwa 69–82 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels, Hündinnen messen etwa 64–74 cm. Der AKC-Standard nennt nur Mindestgewichte (etwa 45 kg für Rüden und 38,5 kg für Hündinnen), und viele Hunde sind schwerer. Sein dichtes weißes Fell lässt ihn noch größer wirken. Er braucht viel Platz, ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=great-pyrenees).
+Im eigenen Familienkreis zeigt sich der Pyrenäenberghund außerordentlich geduldig, sanft zu Kindern und still anhänglich; tagsüber ruht er gern entspannt an der Tür und behält alles im Blick. Draußen und nach Einbruch der Dunkelheit schaltet jedoch das jahrhundertealte Schutzprogramm ein: Er patrouilliert sein Revier, bewertet Situationen selbstständig und warnt Eindringlinge mit tiefer, weit tragender Stimme – genau wie seine Herdenschutz-Verwandten [Anatolischer Hirtenhund](/de/vergleich/pyrenaeenberghund-vs-anatolischer-hirtenhund/), [Kangal](/de/vergleich/pyrenaeenberghund-vs-kangal/) und [Komondor](/de/vergleich/pyrenaeenberghund-vs-komondor/).
 
-### Pyrenäenberghund, Anatolischer Hirtenhund, Kangal und Komondor
+### Typische Herausforderungen
 
-Das sind alles große Herdenschutzhunde. Der [Anatolische Hirtenhund](/compare/great-pyrenees-vs-anatolian-shepherd-dog/) und der [Kangal](/compare/great-pyrenees-vs-kangal-shepherd-dog/) sind ähnlich groß, aber kurzhaarig und falbfarben mit schwarzer Maske. Der [Komondor](/compare/great-pyrenees-vs-komondor/) ist etwa gleich groß, mit seinem einzigartigen weißen Schnurfell.
+- **Ausdauerndes nächtliches Bellen:** Darauf gezüchtet, nachts wachsam zu sein und Raubtiere stimmlich abzuschrecken – häufiger Konfliktpunkt in dicht besiedelten Wohngebieten.
+- **Unabhängiger Kopf & notorisch unsicherer Rückruf:** Trifft eigene Entscheidungen und ignoriert sinnlos erscheinende Kommandos gelassen; ohne festen Zaun wandert ein Pyrenäenberghund kilometerweit auf Revierkontrolle.
+- **Massiver Zaun & ruhiges Besuchermanagement:** Braucht ein hoch und stabil eingezäuntes Grundstück (unsichtbare Stromzäune halten ihn selten auf) sowie souverän geführte Begegnungen mit Gästen und fremden Hunden.
+- **Gewaltiger Fellwechsel:** Schmutz fällt erstaunlich gut aus dem weißen Fell, doch im Frühjahr fliegen trotz wöchentlichen Bürstens ganze Wolken Unterwolle durchs Haus.
 
-### Ein Wächter, kein Apportierhund
+### Passt gut vs. passt eher nicht
 
-Der Pyrenäenberghund wurde gezüchtet, um selbst zu denken und seine Herde zu schützen. Deshalb kann er eigenständig, stur und langsam im Gehorchen sein, und viele haben keinen zuverlässigen Rückruf. Er ist von Natur aus beschützend und bellt viel, besonders nachts, wenn traditionell die Raubtiere kamen. Er braucht einen sicher eingezäunten Garten, frühe Sozialisierung und geduldige Erziehung. Mit seiner Familie ist er sanft und ruhig.
+- **Passt hervorragend zu:** Ländlichen Anwesen, Höfen oder großen, sicher eingezäunten Grundstücken mit geduldigen, ruhigen Haltern, die eigenständige Herdenschutz-Weisheit schätzen und keinen perfekten Hundeplatz-Gehorsam erwarten.
+- **Passt eher nicht zu:** Stadtwohnungen, engen Vorortsiedlungen mit strenger Nachtruhe, Ersthaltern mit Freilauf-Traum oder Menschen, die Eigensinn frustriert.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Doppelfell haart stark, besonders im Frühjahr, und sollte mindestens wöchentlich gebürstet werden. Trotz seiner Länge stößt es Schmutz meist gut ab. Pyrenäenberghunde haben doppelte Afterkrallen an den Hinterbeinen, die der Rassestandard verlangt. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Magendrehung, Patellaprobleme und Knochenkrebs. Sie werden oft 10–12 Jahre alt.
+Achte auf Eltern-Befunde für **Hüften (HD)**, **Patellaluxation**, **Augenuntersuchungen**, DNA-Tests auf **CMR1 / DM** sowie Familienhistorie zu **Osteosarkom**, und kenne die Akutzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Doppelte Afterkrallen an den Hinterläufen sind rassetypisch und vom Standard gefordert.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 137 (Chien de Montagne des Pyrénées); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 137 (Chien de Montagne des Pyrénées); AKC & The Kennel Club Rassestandards.*

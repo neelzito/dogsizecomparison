@@ -1,23 +1,23 @@
-Der Wolfsspitz, international oft Keeshond genannt, war im 17. und 18. Jahrhundert Begleit- und Wachhund auf den Lastkähnen und Höfen der Niederlande. Der Name Keeshond geht auf Cornelis (Kees) de Gyselaer zurück, einen Anführer der Patrioten in den politischen Kämpfen der Niederlande in den 1780er-Jahren, dessen Hund zum Symbol der Partei wurde. Als die Patrioten unterlagen, geriet die Rasse aus der Mode, überlebte aber auf Kähnen und Höfen. Züchter in England belebten sie im 20. Jahrhundert neu. Bekannt ist er für sein fuchsähnliches Gesicht, das plüschige graue Fell und die hellen „Brillen“ um die Augen.
+Über Jahrhunderte als fröhlicher, hellhöriger Wachhund auf niederländischen Lastkähnen und deutschen Höfen geschätzt – in der FCI als **Wolfsspitz** der größte Vertreter des Deutschen Spitzes und naher großer Vetter des Zwergspitzes (Pomeranian) –, trägt der silbergraue Keeshond mit seiner hellen „Brille“ um die Augen den liebevollen Beinamen **„der lächelnde Holländer“**: herzlich, treu, jagdarm und unermüdlich aufmerksam.
 
-### Was die Größe eines Wolfsspitzes im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 43 cm für Hündinnen. Wolfsspitze wiegen etwa 16–20,5 kg. Einem Erwachsenen reicht ein Wolfsspitz etwa bis zum Knie, und sein dichtes Fell lässt ihn viel größer wirken, als er ist. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=keeshond). Für die Flugzeugkabine ist er zu schwer.
+Anders als distanzierte asiatische Spitze sind Wolfsspitze **überaus freundliche, verschmuste und fröhliche Familienhunde**, die Kinder lieben, willkommene Gäste herzlich begrüßen und sich meist problemlos mit anderen Hunden und Hauskatzen verstehen. Sie haben kaum Jagd- oder Streuntrieb (bleiben von Natur aus dicht bei Hof und Mensch!), glänzen im [Agility](/de/hundesport/#agility), Rally Obedience und als Besuchshunde und melden Besucher zuverlässig ohne Aggression.
 
-### Keeshond oder Wolfsspitz?
+### Typische Herausforderungen
 
-Die FCI führt den Keeshond als größte Varietät des Deutschen Spitzes, den Wolfsspitz; zur Rasse gehören fünf Größen bis hinunter zum Zwergspitz. AKC und Kennel Club führen den Keeshond als eigene Rasse. So oder so ist er ein naher Verwandter des [Mittelspitzes](/breeds/german-spitz-mittel/) und des [Zwergspitzes](/breeds/pomeranian/).
+- **Ausgeprägte Wachsamkeit & Meldebellen:** Jahrhunderte als Kahn- und Hofwächter haben ihn darauf programmiert, jeden Schritt, jede Klingel und jeden Radfahrer anzukündigen – ruhige Abbruchsignale ab dem Welpenalter sind besonders in Mehrfamilienhäusern unverzichtbar.
+- **Starkes Nähebedürfnis:** Tief familienbezogen; neigt zu Trennungsbellen, wenn er draußen isoliert oder 8+ Stunden allein gelassen wird.
+- **Üppiges Doppelfell & Sommerhitze:** Der silbergraue Plüschkragen verlangt **1–2× wöchentliches Durchbürsten bis auf die Haut** (täglich beim gewaltigen halbjährlichen Fellwechsel!) und **darf niemals geschoren werden** (das Fell isoliert gegen Hitze genauso wie gegen Kälte).
+- **Weiches Gemüt & leichtes Übergewicht:** Arbeitet begeistert für freundliche Belohnungen, verträgt grobe Strenge nicht und setzt unter dem dicken Fell schnell unbemerkt Pfunde an.
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-Wolfsspitze sind freundlich, anhänglich und lebhaft, sehr an ihre Familie gebunden und meist gut mit Kindern und anderen Haustieren. Sie sind aufmerksame Wachhunde, die Besuch melden, aber nicht aggressiv. Sie brauchen tägliche Spaziergänge und Spiel und lernen gern, besonders mit Belohnung. Lange allein bleiben sie ungern.
+- **Passt hervorragend zu:** Familien, aufmerksamen Ersthaltern, gemütlichen bis aktiven Spaziergängern und Besuchshund-Fans auf der Suche nach einem lächelnden, treuen, jagdarmen Begleiter mit Wachinstinkt.
+- **Passt eher nicht zu:** Hellhörigen Wohnungen mit Null-Belltoleranz, peniblen Haar-Allergikern, heißen Sommerregionen ohne Kühlung oder Vollzeitpendlern.
 
-### Fellpflege
+### Wichtige PHPT- & Gesundheitsvorsorge
 
-Das dichte Doppelfell des Wolfsspitzes hat eine dichte Unterwolle und langes, harsches Deckhaar. Es haart das ganze Jahr mäßig und ein- bis zweimal im Jahr stark. Es braucht mindestens ein- bis zweimal pro Woche gründliches Bürsten bis auf die Haut, im Fellwechsel täglich. Schere es nicht, denn das Fell isoliert gegen Hitze wie gegen Kälte.
+Achte unbedingt auf Züchter mit Eltern-DNA-Test auf **PHPT (Primärer Hyperparathyreoidismus)** – eine schwere erbliche Kalzium-Stoffwechselstörung, die per DNA-Test zuverlässig vermeidbar ist! – sowie **Hüften (HD)**, **Patellaluxation**, **Augen**, **Schilddrüse** und **Epilepsie**-Freiheit in der Linie ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Wolfsspitze sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie, Patellaluxation, Schilddrüsenunterfunktion und primärer Hyperparathyreoidismus, eine Störung des Kalziumhaushalts, für die es einen DNA-Test gibt. Sie werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 97 (Deutscher Spitz, Wolfsspitz/Keeshond); Keeshond Club of America.*
+*Quellen: FCI-Standard Nr. 97 (Deutscher Spitz / Wolfsspitz); AKC & The Kennel Club Rassestandards; Keeshond Club of America.*

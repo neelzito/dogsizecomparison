@@ -1,21 +1,23 @@
-The Cavapoo (also called the Cavoodle in Australia) is a cross between a Cavalier King Charles Spaniel and a Poodle, usually a Miniature or Toy Poodle. It was first bred in Australia in the 1990s and has since become one of the most popular small crossbreeds in Australia, the UK and beyond. It combines the Cavalier's sweet, affectionate nature with the Poodle's intelligence and often low-shedding coat. As a crossbreed, it has no official standard.
+Combining the famously gentle [Cavalier King Charles Spaniel](/compare/cavalier-king-charles-spaniel-vs-cavapoo/) with a Miniature or Toy Poodle, the Cavapoo (or "Cavoodle") has rocketed to the top of family and apartment wish lists—offering a **sweet, bright, compact, deeply affectionate companion** that is typically calmer than a zippier [Cockapoo](/compare/cockapoo-vs-cavapoo/) and slightly sturdier than a tiny [Maltipoo](/compare/cavapoo-vs-maltipoo/).
 
-### How big does a Cavapoo get?
+### Personality & everyday behaviour
 
-A Cavapoo's size depends on the Poodle parent. Most are about 23–36 cm at the shoulder, around mid-shin on an adult, and weigh about 4.5–11 kg (10–24 lb). Cavapoos with a Toy Poodle parent are at the small end, and those with a Miniature Poodle parent at the larger end. Puppies in one litter can still differ quite a bit, so ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=cavapoo) as a guide.
+Cavapoos are warm, cheerful, emotionally sensitive little dogs that **love children, welcome guests warmly and get along smoothly with other dogs and cats**. They pick up tricks and house manners eagerly through gentle positive reinforcement, love daily walks and fetch, and happily curl onto your lap afterward—making them one of the most approachable small companions for attentive first-time owners.
 
-Next to a [Cavalier](/compare/cavalier-king-charles-spaniel-vs-cavapoo/), a Cavapoo is usually similar in size or a little smaller. A [Cockapoo](/compare/cockapoo-vs-cavapoo/) tends to be slightly bigger and more energetic, while a [Maltipoo](/compare/cavapoo-vs-maltipoo/) is usually smaller.
+### Common challenges to watch for
 
-### What a Cavapoo's size means at home
+- **Severe separation-anxiety risk:** Blending two ultra-attached velcro breeds produces a dog that genuinely struggles if left alone for long 8+ hour workdays—teach calm solo time gradually from week one.
+- **Unpredictable adult size & coat upkeep:** Depending on Toy vs. Miniature Poodle parentage, weights swing from 4.5 to 11 kg; wavy/curly coats shed little yet mat fast around ears and collars without **brushing 3× a week plus salon clips every 6–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=cavapoo)).
+- **Floppy-ear infections & sensitive tummy:** Check feathered ears weekly and watch for fussy eating or mild food sensitivities.
+- **Careless "designer" breeding:** High demand fuels puppy mills—never buy without seeing parent health tests.
 
-A Cavapoo is an easy size for flats, small cars and laps, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cavapoo). It enjoys daily walks and play but doesn't need hours of exercise. Cavapoos are very people-focused and often struggle when left alone for long.
+### Best fit vs. poor fit
 
-### Can a Cavapoo fly in the cabin?
+- **Thrives with:** Work-from-home owners, families with gentle kids, apartments, seniors and first-time owners (smaller Toy-Poodle-sired Cavapoos often fit [airline cabin weight rules](/calculators/airline-cabin/#breed=cavapoo)).
+- **Tough match for:** Full-time commuters away all day with no dog sitter or people avoiding regular brushing and grooming bills.
 
-Smaller Cavapoos often can. Many airlines limit dog and carrier together to 8 kg (17.6 lb), which leaves about 6.5 kg for the dog. A Cavapoo from a Toy Poodle parent may fit, but larger ones won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=cavapoo).
+### Critical heart & DNA watch-outs
 
-### Coat and health
+**Crossbreeding does NOT eliminate Cavalier heart disease:** always verify the Cavalier parent has a clean **cardiologist heart auscultation/echo for MVD (Mitral Valve Disease)** and **SM (Syringomyelia)** awareness, plus both parents tested for **PRA-prcd**, **EFS / CCDE (Dry Eye Curly Coat)** and **patellar luxation** ([Genetic Health Guide](/genetics-health/)).
 
-Coats range from tight curls to loose waves. They shed little but tangle easily, so brush several times a week and book a trim every 6–8 weeks. Floppy ears need regular cleaning. Cavapoos can inherit the Cavalier's heart disease (mitral valve disease), along with eye problems and loose kneecaps. Choose a breeder who heart-tests the Cavalier parent and screens both parents' eyes and joints.
-
-*Sources: Cavapoo Club UK; AKC breed standards for the Cavalier King Charles Spaniel and the Poodle.*
+*Sources: Cavapoo Club UK; Cavalier & Poodle veterinary screening benchmarks.*

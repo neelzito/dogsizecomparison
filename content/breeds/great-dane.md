@@ -1,23 +1,23 @@
-The Great Dane is one of the tallest dog breeds in the world, and also one of the gentlest. Despite its name, it isn't Danish: it was developed in Germany, where it is called the *Deutsche Dogge* (German mastiff). German nobles used these big, fast dogs to hunt wild boar and to guard their estates. Over time breeders softened the temperament, and today's Great Dane is a calm, friendly companion that is often called a "gentle giant". Great Danes have held the Guinness World Record for the tallest dog several times.
+Originally bred in Germany as a noble boar hound and estate guardian ("Deutsche Dogge"), the modern Great Dane has been selected for generations to be an astonishingly gentle, affectionate giant—often called the "Apollo of dogs" outdoors and a 70 kg lapdog on the sofa indoors.
 
-### What a Great Dane's size means at home
+### Personality & everyday behaviour
 
-A male Great Dane stands about 76–81 cm at the shoulder, roughly an adult's hip height, and can easily rest its head on a dining table. On its hind legs it can be taller than most people. Everything about owning one is large: a crate of 54″ (137 cm) or bigger (try the [crate size calculator](/calculators/crate-size/#breed=great-dane)), a large estate car or van, a big bed and a big food bill. Its long, swinging tail can clear a coffee table. Because it is so heavy, it flies in the hold, and many airlines need a special giant-size travel crate for it.
+Despite towering over nearly every other breed, a well-bred Great Dane is **remarkably calm, quiet and gentle indoors**, often spending much of the day sprawled across a couch or mattress. Danes are affectionate, people-loving and polite with considerate children, while their sheer size and deep resonant bark naturally deter intruders without needing sharp aggression. They are emotionally sensitive and respond far better to warm, consistent guidance than harsh handling.
 
-### How fast a Great Dane puppy grows
+### Common challenges to watch for
 
-Great Danes grow extremely fast: from about 1 kg at birth to 45 kg (100 lb) or more by their first birthday. They usually reach their full height at around 15–18 months but keep filling out until about 2–3 years. Growing that fast puts a lot of strain on young bones and joints, so:
+- **Every everyday logistics item scales up:** Head easily clears kitchen counters (counter-surfing!), wagging tails sweep coffee tables clean, and a 65–80 kg dog needs a large SUV boot and giant-size budget ([Dog Cost Calculator](/calculators/dog-cost/#breed=great-dane)).
+- **Life-threatening bloat (GDV) risk:** Great Danes have the **highest bloat/stomach-torsion risk of any breed**—many vets discuss preventative gastropexy during spay/neuter, plus calm rest around meals.
+- **Slow growth & fragile puppy joints:** Growing from 1 kg to 65+ kg in 18 months demands carefully balanced large-breed nutrition and zero forced jogging/jumping until growth plates close.
+- **Short lifespan & separation sensitivity:** Typical lifespan is 7–10 years; Danes bond tightly and don't enjoy long daily isolation.
 
-- Feed a large- or giant-breed puppy food, and don't add extra calcium.
-- Keep puppies lean rather than chubby.
-- Avoid long runs, lots of jumping and endless stairs until the growth plates close.
+### Best fit vs. poor fit
 
-The [puppy weight calculator](/calculators/puppy-weight/#breed=great-dane) estimates adult weight from your puppy's current weight.
+- **Thrives with:** Calm, prepared households (even spacious flats with lifts!) who want a sweet, dignified, moderate-energy giant and can comfortably afford giant-breed food and vet bills.
+- **Tough match for:** Walk-up apartments with steep stairs, tight budgets, endurance joggers, or households unwilling to learn early bloat warning signs.
 
-### Bloat and life span
+### Health & coat genetics watch-outs
 
-Great Danes are the breed most at risk of gastric dilatation-volvulus (GDV, or "bloat"), where the stomach fills with gas and twists. It is a life-threatening emergency. Studies estimate that more than a third of Great Danes have bloat at some point in their lives. To lower the risk, feed two or three smaller meals a day rather than one large one, and avoid hard exercise right after eating. Many owners also ask their vet about a preventive gastropexy, an operation that stitches the stomach in place, often done at the same time as neutering. Signs of bloat include a swollen belly, retching without bringing anything up, and restlessness. If you see them, go to a vet at once.
+Prioritise breeders screening parents for **DCM** (Dilated Cardiomyopathy — annual cardiologist echo/Holter), hips/elbows (**HD/ED**), wobbler syndrome and eyes ([Genetic Health Guide](/genetics-health/)). Never cross two harlequin/merle Danes carelessly due to **Double-Merle** deafness/eye defects ([Coat Colour & Merle Calculator](/coat-genetics/)). Compare with the [Irish Wolfhound](/compare/great-dane-vs-irish-wolfhound/) and [English Mastiff](/compare/great-dane-vs-mastiff-english/).
 
-Like most giant breeds, Great Danes have a short life, usually 7–10 years.
-
-*Sources: AKC breed standard and breed history; Glickman et al., JAVMA (2000) on bloat risk factors in large and giant breeds.*
+*Sources: FCI standard 235 (DDC Germany); AKC & The Kennel Club standards.*

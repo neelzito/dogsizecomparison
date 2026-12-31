@@ -1,19 +1,23 @@
-The Catahoula Leopard Dog is named after Catahoula Parish in Louisiana, where it was developed to hunt wild hogs and round up semi-wild cattle in the swamps and woods. Its ancestors probably included dogs kept by Native Americans and dogs brought by Spanish and French settlers. It's the state dog of Louisiana. The breed is known for its striking merle "leopard" coat and its often pale or mismatched "glass" eyes.
+Forged in Louisiana's swamps and timberlands to bay aggressive wild hogs and round up semi-feral cattle—earning its title as Louisiana's state dog—the Catahoula Leopard Dog is a rugged, independent working powerhouse. While matching long-coated herders like the [Old English Sheepdog](/compare/catahoula-leopard-dog-vs-old-english-sheepdog/) or [Bergamasco](/compare/bergamasco-sheepdog-vs-catahoula-leopard-dog/) in height, this sleek, webbed-footed athlete brings far sharper intensity, stamina and grit than casual pet buyers expect from its striking merle coat.
 
-### What a Catahoula's size means at home
+### Personality & everyday behaviour
 
-Catahoulas usually stand about 56–61 cm at the shoulder, roughly an adult's mid-thigh, and weigh about 22.5–43 kg (50–95 lb). Their size varies a lot, because they were bred for working ability rather than looks. A Catahoula is muscular and athletic. The [crate size calculator](/calculators/crate-size/#breed=catahoula-leopard-dog) suggests a 42″ (107 cm) crate for an average adult.
+Deeply loyal and affectionate with its own household, a well-channelled Catahoula is clever, athletic and endlessly resourceful—excelling in herding, [Mantrailing](/sports/#mantrailing), tracking, [Agility](/sports/#agility) and endurance trail work. Bred to think on its feet while flanking dangerous livestock, it stays naturally protective of home turf and politely cautious around unfamiliar visitors.
 
-### Catahoula vs Old English Sheepdog and Bergamasco
+### Common challenges to watch for
 
-The [Old English Sheepdog](/compare/catahoula-leopard-dog-vs-old-english-sheepdog/) and the [Bergamasco](/compare/bergamasco-sheepdog-vs-catahoula-leopard-dog/) are similar in size, but both have heavy, long coats. The Catahoula has a short, flat coat in merle, solid or brindle colours.
+- **Relentless working-dog energy:** Needs 90–120+ minutes daily of vigorous physical and mental work; a bored Catahoula chews drywall, escapes yards and herds passing cyclists.
+- **Strong-willed independence:** Respects calm, consistent leadership rather than mindless repetition—adolescent boundary-testing can overwhelm hesitant first-time owners.
+- **Territorial & prey instincts:** Naturally suspicious of strangers and keen to chase wildlife or small animals; thorough early socialisation and high fencing are essential.
+- **Same-sex friction & working variability:** Sizes and drive levels swing widely across lines (22–43 kg), and adult dogs can be assertive with unfamiliar same-sex dogs.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Catahoulas are intelligent, energetic and independent, loyal to their family and often wary of strangers. They were bred to work hard all day, so they need a lot of exercise and a job: herding, tracking, agility or long, active days outdoors. They can be strong-willed and need consistent, confident training and early socialisation.
+- **Thrives with:** Experienced, outdoorsy handlers, ranchers, trail runners and dog-sport enthusiasts who want a tough, agile all-weather partner with a real job.
+- **Tough match for:** Flats, sedentary households or buyers drawn mainly to blue "glass" eyes and merle spots.
 
-### Merle and health
+### Critical genetics & health watch-outs
 
-As in other merle breeds, two merle dogs should never be bred together, because "double merle" puppies have a high risk of deafness and blindness. Other known problems include hip dysplasia and eye conditions. Catahoulas often live 10–14 years.
+Generally robust (10–14 yr), yet merle genetics carry severe risks: **never buy from a merle-to-merle breeding**, as double-merle puppies face high rates of **congenital deafness and blindness** ([Coat & Colour Genetics](/coat-genetics/)). Verify **BAER hearing tests**, **hips (HD)** and **eye clearances** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: United Kennel Club breed standard; AKC breed information; National Association of Louisiana Catahoulas.*
+*Sources: United Kennel Club (UKC) breed standard; National Association of Louisiana Catahoulas (NALC); AKC breed information.*

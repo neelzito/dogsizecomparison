@@ -1,23 +1,23 @@
-The Spanish Water Dog (*Perro de Agua Español*) is a versatile working dog from Spain, especially Andalusia. It herded sheep and goats inland, and on the coast it helped fishermen by retrieving nets and objects from the water. It's known for its woolly, curly coat, which forms cords as it grows. The breed was recognised by the FCI in 1985 and the AKC in 2015. Today it's still used for herding and water work in Spain, and it's increasingly popular as an active family dog.
+An ancient Andalusian Jack-of-all-trades (*Perro de Agua Español*) that herded sheep and goats inland while retrieving nets and gear for fishermen along the Spanish coast, the Spanish Water Dog is no fluffy doodle: underneath its rustic woolly curls lives an intense, vigilant, deeply loyal working farm dog.
 
-### What a Spanish Water Dog's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 17.5–19.75 in (44.5–50 cm) at the shoulder and 40–49 lb (18–22 kg) for males, and 15.75–18 in (40–45.5 cm) and 31–40 lb (14–18 kg) for females. A Spanish Water Dog reaches roughly an adult's knee. It's athletic, rustic and sturdy, a little longer than tall. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=spanish-water-dog). It's too heavy for an airline cabin.
+Athletic, sharp and tireless, this medium-sized worker bonds tightly to its family and thrives when given real partnership—whether in [Agility](/sports/#agility), [Obedience](/sports/#obedience), water retrieving, herding or scent work. Compared with the similarly sized [Polish Lowland Sheepdog](/compare/polish-lowland-sheepdog-vs-spanish-water-dog/), it is lighter-footed, less groomed and driven by a strong instinct to watch over both people and territory.
 
-### Spanish Water Dog vs Portuguese Water Dog and PON
+### Common challenges to watch for
 
-The Portuguese Water Dog is a little taller and heavier, and it's clipped rather than corded. The [Polish Lowland Sheepdog](/compare/polish-lowland-sheepdog-vs-spanish-water-dog/) is about the same size, with a long, shaggy coat.
+- **Natural wariness of strangers:** Watchful and protective by design; without broad, positive early socialisation, reserve can harden into fear-based reactivity toward visitors or joggers.
+- **No-brush corded coat rules:** Its low-shedding woolly coat is **never brushed**—it forms natural cords as it grows and is traditionally shorn evenly once or twice a year, requiring careful cord separation and thorough drying.
+- **High mental & physical needs:** Needs vigorous daily exercise plus brainwork; under-stimulated dogs become vocal, obsessive fence-patrollers.
+- **Herding & chasing instincts:** Can nip at heels or chase fast-moving kids and bikes unless impulse control is taught early.
 
-### The coat: never brushed
+### Best fit vs. poor fit
 
-The Spanish Water Dog's single coat is woolly and curly, and it's traditionally never brushed. As it grows, it forms natural cords. Most owners shear the whole coat once or twice a year, as Spanish shepherds did, rather than trimming it into a shape. The coat sheds very little.
+- **Thrives with:** Active, consistent owners—especially dog-sport handlers or outdoor families—who respect a rustic working temperament and want a devoted partner.
+- **Tough match for:** Casual first-time buyers expecting a happy-go-lucky Poodle mix, busy city cafés or owners who want a plush, brushable coat.
 
-### Temperament and exercise
+### Health watch-outs
 
-Spanish Water Dogs are intelligent, loyal and hard-working, devoted to their family and often reserved with strangers, so early socialisation is important. They're energetic and need plenty of daily exercise and mental work, and they excel at herding, agility, scent work and water sports. They can be protective and vocal.
+Living 12–14 years, Spanish Water Dogs should have parent clearances for **hip dysplasia (HD)**, **PRA (progressive retinal atrophy)**, **congenital hypothyroidism with goitre (CHG)** and **neuroaxonal dystrophy (NAD)** via DNA tests, plus routine **ear-canal care** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Known health problems include hip dysplasia, eye diseases such as progressive retinal atrophy (PRA), hypothyroidism, and congenital hypothyroidism with goitre and neuroaxonal dystrophy, both of which have DNA tests. Spanish Water Dogs often live 12–14 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 336 (Perro de Agua Español); Spanish Water Dog Club of America.*
+*Sources: FCI standard No. 336 (Perro de Agua Español); AKC & Spanish Water Dog Club of America.*

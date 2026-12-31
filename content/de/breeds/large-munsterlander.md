@@ -1,19 +1,23 @@
-Der Große Münsterländer stammt aus dem Münsterland im Nordwesten Deutschlands. Er geht auf langhaarige deutsche Vorstehhunde zurück. Als der Verein für Deutsch Langhaar Anfang des 20. Jahrhunderts nur noch braune Hunde zuließ, gründeten die Züchter der schwarz-weißen Hunde 1919 eine eigene Rasse. Er ist ein vielseitiger Jagdhund, der vorsteht, apportiert und Fährten arbeitet, mit langem, befedertem schwarz-weißem Fell.
+1919 im nordwestdeutschen Münsterland vom Deutsch-Langhaar abgespalten, als dessen Verein schwarz-weiße Hunde ausschloss, ist der Große Münsterländer ein hochpassionierter Vollgebrauchshund für Feld, Wald und Wasser. Zuhause zeigt er sich erstaunlich anhänglich und ausgeglichen, doch in Ausdauer und Jagdtrieb steht er ernsthaften Vorstehhunden wie [Deutsch Drahthaar](/de/vergleich/deutsch-drahthaar-vs-grosser-muensterlaender/) oder [Pointer](/de/vergleich/grosser-muensterlaender-vs-pointer/) in nichts nach.
 
-### Was die Größe eines Großen Münsterländers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 60–65 cm Schulterhöhe für Rüden und 58–63 cm für Hündinnen, und Große Münsterländer wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=large-munsterlander).
+Stark führerbezogen und lernwillig, entspannt ein artgerecht ausgelasteter Großer Münsterländer ruhig im Haus und geht meist geduldig und sanft mit Kindern um. Anders als weit jagende Spezialisten hält er gern Kontakt zu seinem Menschen und brilliert im [Mantrailing](/de/hundesport/#mantrailing), Dummytraining, [Obedience](/de/hundesport/#obedience) und bei der Wasserarbeit. Er möchte aktiv mit dir zusammenarbeiten statt den Garten allein zu hüten.
 
-### Großer Münsterländer, Deutsch Drahthaar und Pointer
+### Typische Herausforderungen
 
-Der [Deutsch Drahthaar](/compare/german-wirehaired-pointer-vs-large-munsterlander/) ist etwa gleich groß, mit drahtigem Fell. Der [Pointer](/compare/large-munsterlander-vs-pointer-english/) ist etwas größer und schwerer. Trotz des Namens ist der Kleine Münsterländer eine eigene Rasse mit anderer Geschichte.
+- **Ausgeprägter Jagd- und Hetztrieb:** Federwild, Rehe, Hasen und Katzen lösen sofortige Verfolgung aus – konsequente Impulskontrolle und ein bombenfester Rückruf sind ab dem Welpenalter Pflicht.
+- **Hohes tägliches Arbeitspensum:** Braucht täglich mindestens 90 Minuten flotte Bewegung plus Nasen- oder Apportierarbeit; reine Leinenspaziergänge machen ihn rastlos.
+- **Langsame Reife & stürmische Begrüßung:** Bleibt bis zwei oder drei Jahre überschwänglich und rempelt Besucher gern an, wenn ruhiges Abwarten nicht trainiert wird.
+- **Starke Bindung & Trennungsempfindlichkeit:** Braucht engen Familienanschluss und verträgt lange Alleinbleibzeiten schlecht.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Große Münsterländer sind freundlich, sanft und arbeitsfreudig, gut mit Kindern. Sie brauchen viel Bewegung und Kopfarbeit, am besten jagdliche Arbeit, Fährtenarbeit oder Apportieren. In Deutschland werden sie überwiegend an Jäger abgegeben.
+- **Passt hervorragend zu:** Jägern, sehr sportlichen Outdoor-Menschen und aktiven Familien, die bei jedem Wetter Freude an täglicher Nasen-, Dummy- oder Wasserarbeit haben.
+- **Passt eher nicht zu:** Gemütlichen Haushalten, kleinen Stadtwohnungen ohne sichere Auslaufmöglichkeiten oder Haltern, die einen unkomplizierten Begleithund suchen.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange, befederte Fell sollte zweimal pro Woche gebürstet werden. Bekannte Gesundheitsprobleme sind Hüftdysplasie. Sie werden oft 12–14 Jahre alt.
+Insgesamt robust (12–14 Jahre). Achte bei den Elterntieren dennoch auf geprüfte **Hüften (HD)**, **Ellbogen (ED)**, **Augenuntersuchungen** sowie das **Magendrehungs-Risiko** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 118 (Großer Münsterländer Vorstehhund); Rasseinformationen des AKC.*
+*Quellen: FCI-Standard Nr. 118 (Großer Münsterländer); Verband Große Münsterländer (VGM); AKC.*

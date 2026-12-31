@@ -1,23 +1,23 @@
-The Ibizan Hound (*Podenco Ibicenco*) comes from the Balearic Islands of Spain, especially Ibiza, where it has been used for centuries to hunt rabbits, often in packs. It is one of the Mediterranean "warren hounds", along with the Pharaoh Hound and the Podencos, with a lean body, large upright ears and a keen nose, sight and hearing. Ibizan Hounds are famous for their jumping: they can leap straight up from a standstill, often well over 1.5 m, to see over scrub or spot prey.
+Shaped for centuries on Spain's Balearic Islands to hunt rabbits over rocky scrub using sight, scent and radar-like upright ears, the Ibizan Hound (*Podenco Ibicenco*) is a deer-like athlete famous for springing straight up over 1.5 metres from a standstill. Closer in primitive rabbit-hunting drive to the [Podenco Canario](/compare/podenco-canario-vs-ibizan-hound/) than to pure desert sprinters like the [Saluki](/compare/ibizan-hound-vs-saluki/) or [Azawakh](/compare/azawakh-vs-ibizan-hound/), it pairs breathtaking [sprinting speed](/speed/) with a goofy, couch-loving indoor streak.
 
-### What an Ibizan's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 23.5–27.5 in (59.5–70 cm) at the shoulder and about 50 lb (22.5 kg) for males, and 22.5–26 in (57–66 cm) and about 45 lb (20.5 kg) for females. An Ibizan reaches roughly an adult's mid-thigh. It's tall and very light for its height, so its weight puts it in the medium size class on this site. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/#breed=ibizan-hound) suggests a 54″ (137 cm) crate for an average male.
+Smooth- or wire-coated, the Ibizan is gentle, quietly affectionate and delightfully clownish with its own household—often curling up like a cat on the warmest cushion after a proper run. With strangers it stays politely reserved rather than pushy. Outdoors, however, its calm facade vanishes the instant movement flickers in the brush: every muscle locks onto pursuit with lightning agility.
 
-### Ibizan vs Pharaoh, Podenco Canario and Saluki
+### Common challenges to watch for
 
-- The [Pharaoh Hound](/breeds/pharaoh-hound/) is a little shorter and similar in weight, always red or tan.
-- The [Podenco Canario](/compare/podenco-canario-vs-ibizan-hound/) is shorter, and the [Podenco Andaluz (Large)](/compare/podenco-andaluz-large-vs-ibizan-hound/) is a little shorter but heavier.
-- The [Saluki](/compare/ibizan-hound-vs-saluki/) is about the same height and weight, but a classic sighthound with feathered ears.
+- **Extraordinary vertical leap:** Standard garden fences are mere warm-ups; reliable containment usually requires at least a 1.8 m (6 ft) secure perimeter.
+- **Hair-trigger prey drive & tricky recall:** Squirrels, rabbits, cats and small fluffies trigger instant pursuit—off-leash running belongs strictly inside securely fenced enclosures.
+- **Sensitive, independent mind:** Harsh words or repetitive obedience drills cause instant shutdown; responds to gentle humour, short sessions and high-value rewards.
+- **Thin skin & winter chill:** Little body fat and short coat mean Ibizans shiver easily in cold rain and need a snug winter coat plus soft bedding.
 
-Ibizans can be smooth-coated or wire-coated, in red, white or red-and-white.
+### Best fit vs. poor fit
 
-### Living with an Ibizan Hound
+- **Thrives with:** Calm, sighthound-savvy owners with high-fenced yards or access to secure running fields who appreciate an elegant, quiet, slightly feline companion.
+- **Tough match for:** Low-fenced gardens, households with outdoor cats or small pets, or owners seeking a biddable off-leash hiking buddy.
 
-Ibizans are gentle, affectionate and often clownish with their family, and reserved with strangers. They need daily exercise, including a chance to run in a large, secure area, and a high fence, ideally 1.8 m (6 ft) or more, because of their jumping. Their hunting instinct is strong, so recall is often unreliable and small pets may not be safe. They're sensitive and independent, so gentle, reward-based training works best.
+### Health watch-outs
 
-### Care and health
+Generally sturdy (11–14 years). Confirm breeder screening for **BAER hearing (deafness)**, **eye exams (cataracts/retinal dysplasia)**, **hip scoring**, **axonal dystrophy** and **sighthound anaesthetic sensitivity** ([Genetic Health Guide](/genetics-health/)).
 
-The coat needs little grooming. Ibizans feel the cold and appreciate a coat in winter. Like other sighthounds, they can be sensitive to some anaesthetics. Known health problems include deafness, eye diseases, allergies and seizures. Ibizans often live 11–14 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 89 (Podenco Ibicenco); Ibizan Hound Club of the United States.*
+*Sources: FCI standard No. 89 (Podenco Ibicenco); AKC breed standard; Ibizan Hound Club of the United States.*

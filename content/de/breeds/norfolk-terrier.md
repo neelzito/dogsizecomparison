@@ -1,19 +1,23 @@
-Der Norfolk Terrier ist einer der kleinsten Arbeitsterrier und stammt aus East Anglia in England. Bis 1964 wurde er zusammen mit dem Norwich Terrier ausgestellt, dann trennte der Kennel Club die beiden. Der AKC folgte 1979. Der Hauptunterschied sind die Ohren: Beim Norfolk kippen sie nach vorn, beim Norwich stehen sie aufrecht. Gezüchtet, um Ratten zu jagen und Füchse aus dem Bau zu sprengen, ist der Norfolk ein furchtloser, fröhlicher kleiner Hund.
+In Ostengland gezüchtet, um Hof-Ratten zu fangen und Füchse aus Bauen zu sprengen – 1964 vom britischen Kennel Club (1979 vom AKC) vom stehohrigen [Norwich Terrier](/de/vergleich/norfolk-terrier-vs-norwich-terrier/) getrennt –, gehört der kippohrige Norfolk Terrier zu den kleinsten echten Arbeitsterriern. Lass dich von rund 5 kg Gewicht und kabinentauglicher Größe ([Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=norfolk-terrier)) nicht täuschen: In ihm steckt furchtloser Großhund-Mut.
 
-### Was die Größe eines Norfolks im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 23–25,5 cm Schulterhöhe und etwa 5–5,5 kg. Einem Erwachsenen reicht ein Norfolk etwa bis zur Mitte des Schienbeins. Er ist kompakt, kurzbeinig und robust. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=norfolk-terrier). Unter die Kabinengrenze passt er meist; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=norfolk-terrier).
+Fröhlich, verschmust und dank historischer Meute-Arbeit meist deutlich sozialverträglicher mit anderen Hunden als schärfere Einzeljäger, ist der Norfolk Terrier ein herrlich unkomplizierter Begleiter. Er liebt flotte Runden, Suchspiele und [Agility](/de/hundesport/#agility), kuschelt sich danach aber genauso gern aufs Sofa. Robust und anpassungsfähig fühlt er sich auf dem Land wie in der Stadt wohl.
 
-### Norfolk und Norwich
+### Typische Herausforderungen
 
-Der [Norwich Terrier](/compare/norfolk-terrier-vs-norwich-terrier/) hat dieselbe Größe und denselben Körperbau, aber Stehohren. Beide gibt es in Rot, Weizen, Schwarz-Loh oder Grizzle.
+- **Angeborene Buddel- & Jagdlust:** Mäuse, Eichhörnchen, Kaninchen und fremde Katzen lassen den Rückruf rasch vergessen – Gärten müssen sicher und untergrabsicher eingezäunt sein.
+- **Wachsamer Melder:** Kommentiert fremde Geräusche oder Wild schnell mit kräftiger Stimme, wenn ein ruhiges Abbruchsignal nicht früh sitzt.
+- **Typischer Terrier-Eigensinn:** Klug genug für blitzschnelles Lernen, aber völlig unbeeindruckt von öder Wiederholung – kurze, spaßige Einheiten mit Belohnung wirken am besten.
+- **Trimmpflege statt Schere:** Das raue, kaum haarende Drahthaar sollte zweimal jährlich fachgerecht getrimmt statt geschoren werden, um Struktur und Wetterschutz zu erhalten.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Norfolks sind anhänglich, kühn und voller Energie und mit anderen Hunden meist umgänglicher als viele Terrier. Sie brauchen tägliche Spaziergänge und Spiel. Sie graben gern und jagen Kleintieren nach, ein sicher eingezäunter Garten ist also Pflicht, und der Rückruf kann unzuverlässig sein.
+- **Passt hervorragend zu:** Aktiven Singles, Reisenden und Familien mit rücksichtsvollen Kindern, die einen mutigen, geselligen und langlebigen (12–16 Jahre) Kleinterrier suchen.
+- **Passt eher nicht zu:** Haushalten mit Kleintieren wie Kaninchen oder Hamstern, makellosen Ziergärten oder Haltern mit Wunsch nach blindem Freilauf.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das harte, drahtige Fell haart wenig und wird traditionell zweimal im Jahr getrimmt. Bekannte Gesundheitsprobleme sind Herzerkrankungen (Mitralklappenerkrankung), Hüftdysplasie und Patellaluxation. Norfolks werden oft 12–16 Jahre alt.
+Insgesamt robust und langlebig; achte bei Züchtern auf Untersuchungen zu **Mitralklappen-Herzerkrankungen**, **Hüften (HD)**, **Patellaluxation** und **Augen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Norfolk Terrier Club.*
+*Quellen: FCI-Standard Nr. 272 (Norfolk Terrier); AKC; The Kennel Club; Norfolk Terrier Club.*

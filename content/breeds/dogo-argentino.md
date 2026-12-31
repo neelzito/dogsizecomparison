@@ -1,23 +1,23 @@
-The Dogo Argentino was developed in the 1920s in Córdoba, Argentina, by Dr Antonio Nores Martínez. He wanted a brave, athletic dog that could hunt big game such as wild boar and puma in packs, and also guard the family. He crossed the old Córdoba fighting dog with breeds including the Great Dane, Boxer, Bull Terrier, Pointer and Great Pyrenees. The result was a powerful, all-white dog with great stamina. The FCI recognised it in 1973 and the AKC in 2020.
+Created in 1920s Córdoba, Argentina by Dr Antonio Nores Martínez from the extinct Córdoba fighting dog blended with Great Dane, Boxer, Pointer, Bull Terrier and Great Pyrenees, the Dogo Argentino was engineered to hunt wild boar and puma in packs and guard rural estates. Sharing the raw physical power of a [Cane Corso](/compare/cane-corso-vs-dogo-argentino/)—and built for grit far closer to big-game confrontation than a gentle [Bernese Mountain Dog](/compare/bernese-mountain-dog-vs-dogo-argentino/)—this 40+ kg all-white athlete demands serious, experienced stewardship.
 
-### What a Dogo's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 24–26.5 in (61–67.5 cm) at the shoulder for males and 24–25.5 in (61–65 cm) for females. Dogos weigh about 36.5–45.5 kg (80–100 lb). A Dogo reaches roughly an adult's mid-thigh. It's muscular, athletic and very strong. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dogo-argentino).
+Inside its own home, a well-bred, well-raised Dogo Argentino is deeply devoted, affectionate, stoic and surprisingly goofy with trusted family members. Outdoors it moves with coiled, fearless energy—thriving on structured conditioning, weight-pulling, [Mantrailing](/sports/#mantrailing) and crisp [Obedience](/sports/#obedience) with a calm, decisive handler who channels its drive constructively.
 
-### Dogo vs Cane Corso
+### Common challenges to watch for
 
-The [Cane Corso](/compare/cane-corso-vs-dogo-argentino/) is a little taller and heavier, with a short, dark coat. The Dogo is always white, sometimes with one dark patch on the head.
+- **Breed bans & strict legal restrictions:** Outlawed in the UK (Dangerous Dogs Act 1991), Australia, Norway and several regions; elsewhere it often triggers mandatory licences, muzzles, higher taxes and travel bans—check local laws first.
+- **Formidable prey drive & dog-aggression risk:** Bred to catch and hold dangerous game, many adults are intolerant of unfamiliar or same-sex dogs and unsafe around roaming cats or livestock.
+- **Extreme physical strength:** A 40–45 kg muscular powerhouse can drag an unprepared handler effortlessly—rock-solid leash manners and early socialisation from puppyhood are non-negotiable.
+- **Serious guarding instinct:** Protective of family and territory; sloppy leadership or encouragement of suspicion rapidly creates a public liability.
 
-### Laws and restrictions
+### Best fit vs. poor fit
 
-The Dogo Argentino is banned or restricted in a number of countries. In the UK, for example, it is one of the types banned under the Dangerous Dogs Act 1991. Elsewhere, owners may need a licence, insurance or a muzzle in public. Rules change, so check the current laws where you live, and where you plan to travel or move, before getting one.
+- **Thrives with:** Seasoned, physically capable working-molosser handlers with secure rural/suburban fencing, clear legal permission and time for daily structured training.
+- **Tough match for:** First-time owners, casual dog-park regulars, urban flats, multi-dog/cat households or anyone shopping for an intimidating status symbol.
 
-### Temperament
+### Health watch-outs
 
-A well-bred Dogo is loyal, affectionate with its family and often playful. But it was bred to hunt big game and to guard, so it has a strong prey drive and can be protective and intolerant of other dogs. It needs an experienced owner, extensive early socialisation and consistent training, plus plenty of daily exercise and mental work. It isn't a good choice for first-time owners.
+Because of its solid white coat, **congenital deafness** is a primary breed concern—insist on documented **BAER hearing testing** for both parents and puppies ([Coat Genetics Guide](/coat-genetics/), [Genetic Health Guide](/genetics-health/)). Also screen **hip dysplasia (HD)**, **hypothyroidism**, **skin allergies** and protect pink noses/ears from **sunburn**. Lifespan averages 9–14 years.
 
-### Care and health
-
-The short white coat needs very little grooming, but white dogs burn easily, so protect the nose and ears from strong sun. Deafness in one or both ears is common, as in other white breeds, so ask breeders whether puppies have been BAER hearing tested. Hip dysplasia, skin allergies and hypothyroidism also occur. Dogos often live 9–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 292 (Dogo Argentino); UK Dangerous Dogs Act 1991.*
+*Sources: FCI standard 292; AKC breed standard; UK Dangerous Dogs Act 1991.*

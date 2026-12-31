@@ -1,17 +1,23 @@
-The Silken Windsprite is a small, long-haired sighthound. Walter A. Wheeler Jr. began breeding it in the United States around 1958, aiming for the small feathered sighthounds seen in old paintings. He described his dogs as purebred [Whippets](/breeds/whippet/) with a longhair gene, so they became known as Longhaired Whippets. Modern DNA tests show that the breed descends from the Whippet, the [Shetland Sheepdog](/breeds/shetland-sheepdog/) and the [Borzoi](/breeds/borzoi/). The first dog came to Germany in 2001, and the German Kennel Club (VDH) recognised the breed nationally in 2014. The FCI does not recognise it. In the US and Canada it has been called simply "Windsprite" since 2017.
+Developed in the United States from 1958 by Walter A. Wheeler Jr. to recreate the feathered miniature sighthounds of Renaissance paintings—and backed by modern DNA tracing it to the [Whippet](/compare/silken-windsprite-vs-whippet/), Shetland Sheepdog and Borzoi—the Silken Windsprite delivers a rare blend: sighthound grace and sofa-loving calm paired with noticeably softer, more handler-focused biddability than most pure coursing breeds.
 
-### What a Silken Windsprite's size means at home
+### Personality & everyday behaviour
 
-The VDH standard gives an ideal height of 47–55 cm (18½–21½ in) at the withers for males and 44–53 cm (17½–21 in) for females, and says that harmonious proportions matter more than the exact number. It sets no weight; most dogs weigh roughly 9–16 kg (20–35 lb). That is about Whippet size.
+Recognised nationally by Germany's VDH (though not yet FCI-recognised) and called simply "Windsprite" in North America since 2017, this gentle, low-barking companion thrives on close human contact. Indoors it curls quietly beside you for hours; outdoors it lights up for free sprints, [Agility](/sports/#agility), dog dancing and lure coursing. Compared with the larger [Silken Windhound](/compare/silken-windsprite-vs-silken-windhound/), it stays a compact, Whippet-sized athlete.
 
-The name is easy to confuse with the [Silken Windhound](/breeds/silken-windhound/), a separate American breed with its own standard. The Windhound can be a little taller, up to 59.5 cm (23½ in), and is usually heavier.
+### Common challenges to watch for
 
-### Temperament and exercise
+- **Variable sighthound prey drive:** Many Windsprites show milder hunting instincts than a pure Whippet, yet individual dogs will still bolt after rabbits or deer—always proof recall inside secure fencing first.
+- **Emotional sensitivity:** Harsh corrections or chaotic households shut this soft breed down fast; it responds to calm, reward-based guidance.
+- **Velcro attachment:** Bred to stay close to people, it can struggle if left alone for long workdays without gradual independence training.
+- **Silky coat maintenance:** Feathering behind the ears, elbows and trousers needs brushing every few days to prevent knots.
 
-Windsprites are friendly, gentle dogs that bond closely with their people and bark little. They enjoy agility, dog dancing and, in some cases, lure coursing, and then like to stretch out on the sofa. The breed club describes many of them as having less hunting drive than a typical sighthound, but this differs from dog to dog, so test recall somewhere safely fenced first.
+### Best fit vs. poor fit
 
-### Coat and health
+- **Thrives with:** Gentle, active households wanting a clean, quiet, people-oriented sighthound for hiking, dog sports and evening sofa duty.
+- **Tough match for:** Heavy-handed trainers, long solo workday schedules or owners expecting guaranteed off-lead reliability around wildlife.
 
-The silky, medium-length coat comes in all colours and needs brushing every few days. Two inherited conditions are known in the breed: the MDR1 gene defect, which makes a dog sensitive to some common drugs such as ivermectin, and Collie Eye Anomaly (CEA). Ask the breeder for test results for both, and tell your vet about the MDR1 status.
+### Health watch-outs
 
-*Sources: VDH breed standard no. 997; Silken Windsprite Club e.V. breed history and health pages.*
+Because of its Shetland Sheepdog ancestry, insist on DNA clearances for the **MDR1 drug-sensitivity gene** (critical before giving ivermectin or certain anaesthetics) and **Collie Eye Anomaly (CEA)** ([Genetic Health Guide](/genetics-health/)).
+
+*Sources: VDH breed standard No. 997; Silken Windsprite Club e.V.*

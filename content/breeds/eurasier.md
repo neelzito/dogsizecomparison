@@ -1,19 +1,23 @@
-The Eurasier was developed in Germany in the 1960s by Julius Wipfel. His aim was a calm, family-friendly spitz-type companion. He crossed the German Wolfspitz with the Chow Chow, producing what was first called the "Wolf-Chow", and later added the Samoyed. The FCI recognised the breed in 1973 as the Eurasier, reflecting its European and Asian roots. It's a balanced, gentle and devoted family dog, still more common in Germany and Switzerland than elsewhere.
+Deliberately created in 1960s Germany by Julius Wipfel—combining the Wolfspitz (Keeshond), Chow Chow and Samoyed to craft **a calm, quiet, low-prey-drive, devoted family spitz**—the Eurasier delivers one of the most balanced temperaments in the spitz world: dignified and clean like a Chow, yet far gentler and more family-connected.
 
-### What a Eurasier's size means at home
+### Personality & everyday behaviour
 
-The breed standard gives about 52–60 cm at the shoulder for males and 48–56 cm for females. The figures on this page, about 48.5–61 cm and 18–32 kg (40–70 lb), cover both sexes. A Eurasier reaches roughly an adult's knee, and its thick coat makes it look larger. Its weight puts it at the lower end of the large size class on this site. It needs a medium-to-large car boot, and the [crate size calculator](/calculators/crate-size/#breed=eurasier) suggests a 42″ (107 cm) crate for an average adult.
+Eurasiers are calm, even-tempered, remarkably quiet (rarely nuisance barkers) and deeply bonded to their household, settling peacefully indoors after moderate daily walks and enjoying gentle companionship with respectful children and other dogs. Unlike exuberant extroverts such as the [Standard Poodle](/compare/eurasier-vs-standard-poodle/) or athletic [Dalmatian](/compare/dalmatian-vs-eurasier/), Eurasiers stay **politely reserved with strangers without nervousness or aggression**—typically ignoring passers-by while remaining quietly watchful at home.
 
-### Eurasier vs Chow Chow, Keeshond and Samoyed
+### Common challenges to watch for
 
-The Eurasier is a little taller than the Chow Chow and less heavy-set, and usually more relaxed with strangers. Next to a [Standard Poodle](/compare/eurasier-vs-standard-poodle/) or a [Dalmatian](/compare/dalmatian-vs-eurasier/), it's about the same height, with a thick spitz coat and a fox-like head. Eurasiers come in many colours, including red, fawn, wolf-grey, black and black and tan, and some have a blue-black or spotted tongue from the Chow.
+- **Extreme emotional sensitivity & family need:** Bred strictly to live inside the family circle—hates kennel/garden isolation, wilts immediately under yelling or harsh training, and dislikes long 8+ hour solo days.
+- **Mild spitz independence:** Smart and willing to cooperate with a respected, gentle partner, yet will politely switch off if drilled endlessly on repetitive obedience tricks.
+- **Heavy seasonal coat blows:** Plush double coat needs thorough weekly brushing (daily during spring/autumn moults, when mountains of soft undercoat shed out) and dislikes hot summer afternoons.
+- **Low-key sporting drive:** Happy hikers and family walkers, yet generally not intense agility or fetch fanatics.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Eurasiers are calm, even-tempered and very attached to their family. They're often reserved with strangers but rarely aggressive. They're sensitive and don't do well when left alone for long or kept outside away from their people. They need daily walks and play but are moderate in energy, and they respond best to gentle, consistent training.
+- **Thrives with:** Calm families, gentle first-time owners, suburban homes or spacious flats wanting a quiet, clean, low-prey-drive, affectionate medium-large spitz.
+- **Tough match for:** Harsh trainers, competitive high-speed dog-sport handlers, neat freaks hating seasonal fur or households leaving a dog isolated outdoors.
 
-### Coat and health
+### Health watch-outs
 
-The thick, medium-length double coat sheds a lot, especially once or twice a year, and needs brushing at least weekly, more during moults. Known health problems include hip dysplasia, kneecap problems, hypothyroidism and eyelid problems (entropion). Eurasiers often live 12–16 years.
+Long-lived (often 12–16 years), Eurasiers benefit from strong European club screening—verify parent **hips (HD)**, **patellar luxation**, **eyelid entropion/distichiasis**, **hypothyroidism**, **DWLM (Dandy-Walker-Like Malformation)** DNA and **EPI (pancreatic insufficiency)** history ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 291 (Eurasier); AKC breed information; Eurasier Klub (Germany).*
+*Sources: FCI standard 291; Eurasier Klub (Germany); AKC FSS breed profile.*

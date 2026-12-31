@@ -1,19 +1,23 @@
-Der Bernhardiner ist nach dem Hospiz auf dem Großen Sankt Bernhard benannt, einer Herberge für Reisende auf einem der höchsten Pässe der Schweizer Alpen. Ab dem 17. Jahrhundert hielten die Mönche dort große Hunde, die sie durch Schnee und Nebel führten und halfen, verirrte oder verschüttete Reisende zu finden. Der berühmteste, Barry, soll Anfang des 19. Jahrhunderts mehr als 40 Menschen gerettet haben. Sein Präparat ist bis heute im Naturhistorischen Museum Bern ausgestellt. Das Bild vom Bernhardiner mit dem Schnapsfässchen um den Hals ist ein Mythos, das sanfte, geduldige Wesen der Rasse aber ist echt.
+Weltberühmt durch das Hospiz auf dem Großen St. Bernhard in den Schweizer Alpen – wo der legendäre Rettungshund Barry Dutzende im Schnee verirrte Reisende rettete –, trug der Bernhardiner zwar historisch nie ein echtes Schnapsfässchen, doch sein Ruf als **ruhiger, geduldiger, tief loyaler sanfter Riese** ist völlig echt.
 
-### Was die Größe eines Bernhardiners im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Bernhardiner-Rüde misst etwa 71–76 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 64–82 kg. Hündinnen messen etwa 66–71 cm und wiegen 55–64 kg. Mit seinem massigen Kopf und Körper füllt ein Bernhardiner einen Raum und ein Auto. Er braucht einen Transporter oder einen sehr großen Kombi, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=saint-bernard)) und einen kräftigen, ruhigen Menschen an der Leine. Rechne mit viel Sabber.
+Bernhardiner sind ausgesprochen gelassene, menschenfreundliche und gutmütige Familienhunde, die sanft mit Kindern umgehen und freundliche Gäste sowie andere Hunde meist entspannt begrüßen. Im Haus sind sie ruhige, wenig fordernde Begleiter, die nach moderaten Spaziergängen am liebsten auf kühlen Fliesen dösen. Unter den Riesenrassen ist der Bernhardiner etwas höher und schwerer als der wasserliebende [Neufundländer](/de/vergleich/neufundlaender-vs-bernhardiner/), deutlich massiger als der [Berner Sennenhund](/de/vergleich/berner-sennenhund-vs-bernhardiner/) und nur knapp kleiner als der gewaltige [English Mastiff](/de/vergleich/mastiff-vs-bernhardiner/).
 
-### Bernhardiner, Neufundländer, Mastiff und Berner
+### Typische Herausforderungen
 
-Der Bernhardiner ist [etwas größer und schwerer als ein Neufundländer](/compare/newfoundland-vs-saint-bernard/) und [viel schwerer als ein Berner Sennenhund](/compare/bernese-mountain-dog-vs-saint-bernard/). Der [Mastiff](/compare/mastiff-english-vs-saint-bernard/) ist noch größer, sowohl höher als auch schwerer.
+- **Gewaltiger Sabber & starkes Haaren:** Die losen Lefzen verteilen nach jedem Trinken zähe Speichelfäden an Kleidung, Wänden und Türrahmen; sowohl Kurz- als auch Langhaar-Bernhardiner haaren ganzjährig stark.
+- **Extreme Hitzeempfindlichkeit:** Für eisige Alpenpässe gebaut – sommerliche Hitze birgt akute Hitzschlaggefahr; Spaziergänge gehören in den frühen Morgen und späten Abend.
+- **Riesenrasse-Kosten & frühe Leinenführigkeit:** Ein 60–85 kg schwerer Hund an der Leine ist ohne saubere Erziehung im Welpenalter kaum noch zu halten, und Futter-, Auto- sowie Tierarztkosten liegen auf Riesen-Niveau ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=saint-bernard)).
+- **Rasantes Wachstum & kurze Lebenszeit:** Gelenke bis 18–24 Monate strikt vor Treppen und Sprüngen schützen; die durchschnittliche Lebenserwartung liegt leider nur bei **8–10 Jahren**.
 
-### Kurzhaar oder Langhaar
+### Passt gut vs. passt eher nicht
 
-Bernhardiner gibt es mit zwei Fellarten: kurzhaarig (glatt, dicht und näher an den ursprünglichen Hospizhunden) und langhaarig. Beide haaren stark, besonders zweimal im Jahr, und müssen mindestens wöchentlich gebürstet werden. Beide sind für kalte Berge gezüchtet und leiden unter Hitze, im Sommer brauchen sie also Schatten, Wasser und Ruhe.
+- **Passt hervorragend zu:** Kühleren Regionen, ebenerdigen Häusern mit großem Kombi/Van, entspannten Familien mit Kindern und gelassenen Haltern ohne Allergie gegen Haare, Sabber und hohe Tierarztkosten.
+- **Passt eher nicht zu:** Heißen Regionen, Etagenwohnungen ohne Aufzug, makellosen Haushalten oder ambitionierten Joggern.
 
-### Wachstum und Gesundheit
+### Gesundheit & Vorsorge
 
-Welpen wachsen enorm schnell und nehmen in der Spitze mehrere Kilo pro Monat zu. Füttere ein Welpenfutter für sehr große Rassen, halte sie schlank und schütze ihre Gelenke vor Springen, Treppen und langen Spaziergängen, bis sich die Wachstumsfugen mit etwa 18 Monaten schließen. Bekannte Probleme sind Hüft- und Ellbogendysplasie, Magendrehung, Herzerkrankungen (dilatative Kardiomyopathie), Lidprobleme und Knochenkrebs. Wie die meisten sehr großen Rassen leben Bernhardiner nicht lange, meist 8–10 Jahre.
+Suche Züchter mit Eltern-Befunden für **Hüften (HD)**, **Ellbogen (ED)**, **Herzultraschall (DCM / Dilatative Kardiomyopathie)**, **Augenlid-Fehlstellungen (Entropium/Ektropium)** sowie nachweislicher Familien-Langlebigkeit (Osteosarkom) – und kenne die Akutsymptome einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 61 (St. Bernhardshund); Naturhistorisches Museum Bern (Barry).*
+*Quellen: FCI-Standard Nr. 61; AKC Rassestandard; Naturhistorisches Museum Bern.*

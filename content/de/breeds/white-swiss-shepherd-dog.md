@@ -1,19 +1,23 @@
-Der Weiße Schweizer Schäferhund (*Berger Blanc Suisse*) stammt von weißen Deutschen Schäferhunden ab. In frühen Schäferhundlinien kamen weiße Hunde vor, doch ab den 1930er-Jahren schlossen deutsche Züchter weiße Hunde aus der Zucht aus. In Nordamerika blieben weiße Schäferhunde aber beliebt und wurden als „American-Canadian White Shepherds“ weitergezüchtet. In den 1970er-Jahren kamen einige in die Schweiz, wo Züchter sie zu einer eigenen Rasse entwickelten. 2011 erkannte die FCI sie endgültig an, mit der Schweiz als Ursprungsland. Heute ist er ein sanfter, intelligenter und vielseitiger Familien- und Arbeitshund.
+Aus weißen Deutschen Schäferhundlinien hervorgegangen, in Nordamerika bewahrt und in der Schweiz als eigene FCI-Rasse gefestigt – mit **geraderem Rücken und spürbar weicherem, sanfterem, weniger scharfem Wesen** als viele arbeitende [Deutsche Schäferhunde](/de/vergleich/deutscher-schaeferhund-vs-weisser-schweizer-schaeferhund/) –, gehört der schneeweiße Weiße Schweizer Schäferhund (*Berger Blanc Suisse*) zu den vielseitigsten und familienfreundlichsten großen Schäferhunden überhaupt.
 
-### Was die Größe eines Weißen Schweizer Schäferhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 60–66 cm Schulterhöhe und etwa 30–40 kg für Rüden sowie 55–61 cm und etwa 25–35 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist gut bemuskelt und elegant, etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=white-swiss-shepherd-dog).
+Weiße Schweizer sind ausgesprochen liebevolle, feinfühlige und kooperative Hunde, die **ihre Familie vergöttern, wunderbar mit Kindern harmonieren und meist gut mit anderen Hunden auskommen**. Wachsam genug, um Besuch ohne übersteigerte Schärfe zu melden, glänzen sie im [Obedience](/de/hundesport/#obedience), [Agility](/de/hundesport/#agility), Fährten, als Besuchshunde und auf langen Familientouren – weicher und leichtführiger als eigenständige französische Hütehunde wie der [Briard](/de/vergleich/briard-vs-weisser-schweizer-schaeferhund/).
 
-### Weißer Schweizer und Deutscher Schäferhund
+### Typische Herausforderungen
 
-Der Weiße Schweizer Schäferhund ist [etwa so groß wie ein Deutscher Schäferhund](/compare/german-shepherd-dog-vs-white-swiss-shepherd-dog/), aber immer reinweiß, und sein Rücken ist gerade statt abfallend. Die meisten Weißen Schweizer sind im Wesen auch etwas weicher und ruhiger als Deutsche Schäferhunde aus Arbeitslinien. Der französische [Briard](/compare/briard-vs-white-swiss-shepherd-dog/) ist ähnlich groß, mit langem, zotteligem Fell.
+- **Hohe Sensibilität & Risiko für Ängstlichkeit:** Das weiche Wesen hat eine Kehrseite – harsche Korrekturen zerstören Vertrauen sofort, und manche Linien neigen ohne ruhigen, souveränen Welpenaufbau zu Unsicherheit bei Feuerwerk, Menschenmengen oder Fremden.
+- **Starkes Familienbedürfnis:** Extrem menschenbezogen; verträgt Zwingerhaltung oder volle 8+-Stunden-Arbeitstage allein schlecht.
+- **Tägliche Kopf- und Bewegungsarbeit:** Bleibt ein sportlicher Schäferhund mit rund 90 Minuten täglichem Auslauf-, Such- oder Trainingsbedarf für innere Ruhe.
+- **Schneestürme aus weißen Haaren:** Sowohl Stockhaar als auch Langstockhaar haaren ganzjährig heftig – 2–3× wöchentlich bürsten und helle Fussel auf dunkler Kleidung einplanen.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Weiße Schweizer Schäferhunde sind freundlich, anhänglich und arbeitswillig, ihrer Familie ergeben und meist gut mit Kindern und anderen Hunden. Sie sind wachsam, aber nicht aggressiv, und Fremden gegenüber manchmal zurückhaltend. Sie sind intelligent und leicht zu erziehen und machen sich gut in Unterordnung, Agility, Fährtenarbeit und als Therapiehunde. Sie brauchen täglich Bewegung und Kopfarbeit und bleiben ungern lange allein.
+- **Passt hervorragend zu:** Aktiven Familien, engagierten, sanften Schäferhund-Einsteigern, Wanderern und Hundesport- oder Besuchshund-Teams auf der Suche nach einem weicheren, anhänglichen weißen Schäferhund.
+- **Passt eher nicht zu:** Groben Kasernenhof-Trainern, Schwarz-Kleidung-Perfektionisten mit Haarallergie, ruhigen Sofaroutinen oder Vollzeitpendlern.
 
-### Fell und Gesundheit
+### Wichtige DNA- & Gesundheitsvorsorge
 
-Weiße Schweizer Schäferhunde gibt es mit mittellangem (Stockhaar) oder langem Fell. Beide haben eine dichte Unterwolle, die stark haart, besonders saisonal; rechne also mit weißen Haaren überall und bürste mehrmals pro Woche. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, degenerative Myelopathie und die MDR1-Medikamentenempfindlichkeit, für die es DNA-Tests gibt. Weiße Schweizer Schäferhunde werden oft 12–14 Jahre alt.
+Prüfe unbedingt Eltern-DNA-Tests für **MDR1**-Arzneimittelunverträglichkeit (wichtig vor Wurmkuren/Narkosen!) und **DM (Degenerative Myelopathie)** sowie **Hüften (HD)**, **Ellbogen (ED)**, **Wirbelsäule/LÜW**, **Augen** und achte auf einen teils **sensiblen Magen-Darm-Trakt** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 347 (Berger Blanc Suisse); Schweizerische Kynologische Gesellschaft (SKG); Rassestandard des United Kennel Club.*
+*Quellen: FCI-Standard Nr. 347 (Berger Blanc Suisse); Schweizerische Kynologische Gesellschaft (SKG); UKC Rassestandard.*

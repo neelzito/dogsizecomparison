@@ -1,23 +1,23 @@
-Der Lagotto Romagnolo stammt aus der Romagna im Nordosten Italiens, wo er jahrhundertelang als Wasserapportierhund in den Sümpfen arbeitete. Sein Name bedeutet „Wasserhund aus der Romagna“. Als die Sümpfe im 19. Jahrhundert trockengelegt wurden, fand der Lagotto eine neue Aufgabe: die Trüffelsuche. Heute ist er die einzige Rasse, die eigens als Trüffelhund anerkannt ist. Mit seinem lockigen, wolligen Fell und dem Teddybärgesicht wird er auch als Familienhund immer beliebter.
+Ursprünglich ein italienischer Sumpf-Wasserapportierhund aus der Emilia-Romagna, der sich nach der Trockenlegung der Sümpfe zur **einzigen offiziell anerkannten Trüffelsuchhund-Rasse der Welt** wandelte, sieht der lockige Lagotto Romagnolo zwar aus wie ein Teddy-Doodle – ist aber eine jahrhundertealte, planbare Rasse mit fantastischer Nase und lebhaftem Arbeitswillen.
 
-### Was die Größe eines Lagottos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 43–48,5 cm Schulterhöhe und etwa 13–16 kg für Rüden sowie 40,5–45,5 cm und etwa 11–14 kg für Hündinnen. Einem Erwachsenen reicht ein Lagotto etwa bis zum Knie. Er ist kompakt, quadratisch und robust. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=lagotto-romagnolo). Für die Flugzeugkabine ist er zu schwer.
+Lagottos sind anhängliche, fröhliche und blitzgescheite Hunde, die ihre Familie lieben, gut mit Kindern und Artgenossen auskommen und deutlich weniger Wildjagdtrieb tragen als viele andere Jagdhunde – stattdessen blühen sie bei [Mantrailing](/de/hundesport/#mantrailing), Nasenarbeit und Trüffelsuche auf. Im Gewicht dem [English Cocker Spaniel](/de/vergleich/english-cocker-spaniel-vs-lagotto-romagnolo/) ähnlich, ist der Lagotto etwas hochbeiniger, kaum haarend und hoch motiviert für echte Teamarbeit.
 
-### Lagotto, English Cocker und Doodles
+### Typische Herausforderungen
 
-Der Lagotto ist etwas größer als ein [English Cocker Spaniel](/compare/english-cocker-spaniel-vs-lagotto-romagnolo/) und ähnlich schwer. Mit seinem lockigen Fell wird er oft für einen Doodle gehalten, ist aber eine reinrassige Rasse mit vorhersehbarer Größe und vorhersehbarem Wesen.
+- **Leidenschaftliches Buddeln:** Darauf gezüchtet, Trüffel aus der Erde zu graben – ohne eigenen Buddelplatz und tägliche Suchspiele überleben deine Blumenbeete nicht.
+- **Hoher Kopfarbeitsbedarf & Meldebellen:** Zu klug für reines Sofaleben; unterforderte Lagottos werden wachsame Kläffer und knabbern kreativ.
+- **Sensibilität & Fremden-Vorsicht:** Manche Linien reagieren vorsichtig oder nervös auf fremde Geräusche oder Menschen – ruhiger, selbstbewusstseinsstärkender Aufbau im Welpenalter zahlt sich enorm aus.
+- **Rustikale Locken verfilzen rasch:** Das kaum haarende Wollfell braucht alle 6–8 Wochen einen Schnitt ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=lagotto-romagnolo)) – und sollte niemals pudelartig aufgekämmt werden!
 
-### Nase und Graben
+### Passt gut vs. passt eher nicht
 
-Lagottos haben eine hervorragende Nase und setzen sie gern ein. Nasenarbeit und Suchspiele sind ideal für sie, Trüffelsuche die Krönung. Außerdem graben sie gern, was bei Trüffeln nützlich ist, im Garten weniger. Gib deinem Lagotto eine Buddelecke und viel Kopfarbeit.
+- **Passt hervorragend zu:** Aktiven Familien, Nasenarbeit- und Suchspiel-Fans sowie allergiebewussten Haushalten, die eine planbare, sehr langlebige (15–17 Jahre), kaum haarende Rasse suchen.
+- **Passt eher nicht zu:** Perfektionistischen Ziergärtnern, Vollzeitpendlern mit 8+ Stunden Abwesenheit oder gemütlichen Haushalten auf der Suche nach einem ruhigen Plüschhund.
 
-### Wesen und Bewegung
+### Wichtige DNA-Vorsorge
 
-Lagottos sind anhänglich, lebhaft und intelligent, ihrer Familie ergeben und meist gut mit Kindern. Sie brauchen täglich Bewegung und geistige Beschäftigung und lernen mit belohnungsbasiertem Training schnell. Ohne genug Beschäftigung können sie sich langweilen und laut oder zerstörerisch werden.
+Achte zwingend auf Eltern-DNA-Tests für **BFJE (Benigne Familiäre Juvenile Epilepsie)**, **LSD (Lagotto-Speicherkrankheit)** und **Furnishings (Fellgenetik)** sowie **Hüften (HD)**, **Patellaluxation** und jährliche **Augenuntersuchungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fell und Gesundheit
-
-Das dichte, wollige, lockige Fell haart sehr wenig, verfilzt aber leicht und braucht daher regelmäßiges Bürsten und alle 6–8 Wochen einen Schnitt. Es sollte nie zu einem flauschigen Look ausgebürstet werden, das zerstört die natürlichen Locken. Bekannte Gesundheitsprobleme sind die gutartige juvenile Epilepsie und eine Speicherkrankheit (LSD), für die es jeweils DNA-Tests gibt, außerdem Hüftdysplasie und Augenerkrankungen. Lagottos werden alt, oft 15–17 Jahre.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 298 (Lagotto Romagnolo); Lagotto Romagnolo Club of America.*
+*Quellen: FCI-Standard Nr. 298; AKC Rassestandard; Lagotto Romagnolo Club of America.*

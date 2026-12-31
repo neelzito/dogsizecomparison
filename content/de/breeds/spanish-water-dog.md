@@ -1,23 +1,23 @@
-Der Spanische Wasserhund (*Perro de Agua Español*) ist ein vielseitiger Arbeitshund aus Spanien, vor allem aus Andalusien. Im Landesinneren hütete er Schafe und Ziegen, an der Küste half er Fischern, indem er Netze und Gegenstände aus dem Wasser holte. Bekannt ist er für sein wolliges, lockiges Fell, das beim Wachsen Schnüre bildet. Die FCI erkannte die Rasse 1985 an, der AKC 2015. Heute wird er in Spanien noch zum Hüten und für die Wasserarbeit eingesetzt und ist zunehmend als aktiver Familienhund beliebt.
+Als urwüchsiger andalusischer Allrounder (*Perro de Agua Español*), der im Landesinneren Schafe und Ziegen hütete und an der Küste Fischernetze aus dem Meer holte, ist der Spanische Wasserhund kein plüschiger Begleithund: Unter seinen wolligen Locken steckt ein kerniger, wachsamer und treuer Arbeitshund.
 
-### Was die Größe eines Spanischen Wasserhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 44,5–50 cm Schulterhöhe und 18–22 kg für Rüden sowie 40–45,5 cm und 14–18 kg für Hündinnen. Einem Erwachsenen reicht ein Spanischer Wasserhund etwa bis zum Knie. Er ist sportlich, rustikal und robust, etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=spanish-water-dog). Für die Flugzeugkabine ist er zu schwer.
+Sportlich, blitzgescheit und unermüdlich bindet sich dieser mittelgroße Arbeiter eng an seine Menschen und blüht bei echter Zusammenarbeit auf – ob im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), beim Wasserapport, Hüten oder in der Nasenarbeit. Gegenüber dem ähnlich großen [Polnischen Niederungshütehund](/de/vergleich/polnischer-niederungshuetehund-vs-spanischer-wasserhund/) wirkt er drahtiger, urwüchsiger im Zottelfell und spürbar wasserbegeisterter.
 
-### Spanischer Wasserhund, Portugiesischer Wasserhund und PON
+### Typische Herausforderungen
 
-Der Portugiesische Wasserhund ist etwas größer und schwerer und wird geschoren statt beschnürt. Der [Polnische Niederungshütehund](/compare/polish-lowland-sheepdog-vs-spanish-water-dog/) ist etwa gleich groß, mit langem, zotteligem Fell.
+- **Natürliche Fremdenskepsis:** Wachsam und territorial veranlagt – ohne breite, positive Frühsozialisierung kann Zurückhaltung in Misstrauen oder Verbellen von Besuchern umschlagen.
+- **Besondere Fellpflege ohne Bürste:** Das kaum haarende Lockenfell wird **niemals gebürstet**, sondern bildet Schnüre und wird traditionell 1–2 Mal jährlich einheitlich geschoren – Filzplatten müssen von Hand getrennt und gut getrocknet werden.
+- **Hoher Arbeitsbedarf:** Braucht täglich viel Bewegung plus Kopfarbeit; unterfordert neigt er zu Bellen und eigenmächtigem Kontrollverhalten.
+- **Hüte- und Bewegungsreize:** Ohne frühe Impulskontrolle neigt er dazu, rennende Kinder oder Radfahrer zu regulieren.
 
-### Das Fell: nie gebürstet
+### Passt gut vs. passt eher nicht
 
-Das Fell des Spanischen Wasserhunds ohne Unterwolle ist wollig und lockig und wird traditionell nie gebürstet. Beim Wachsen bildet es natürliche Schnüre. Die meisten Halter scheren das ganze Fell ein- bis zweimal im Jahr, wie es spanische Schäfer taten, statt es in Form zu schneiden. Das Fell haart sehr wenig.
+- **Passt hervorragend zu:** Aktiven, konsequenten Haltern und Hundesportlern, die einen loyalen, kernigen Arbeitshund mit echter Aufgabe suchen.
+- **Passt eher nicht zu:** Ersthaltern, die einen sorglosen Pudel-Mix erwarten, trubeligen Straßencafés oder Fans gebürsteter Plüschfrisuren.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Spanische Wasserhunde sind intelligent, treu und arbeitsfreudig, ihrer Familie ergeben und Fremden gegenüber oft zurückhaltend, deshalb ist frühe Sozialisierung wichtig. Sie sind energiegeladen, brauchen täglich viel Bewegung und Kopfarbeit und glänzen beim Hüten, im Agility, bei der Nasenarbeit und im Wassersport. Sie können beschützend und bellfreudig sein.
+Bei 12–14 Jahren Lebenserwartung sollten Elternbefunde für **Hüftdysplasie (HD)** sowie DNA-Tests auf **PRA**, **kongenitale Hypothyreose mit Struma (CHG)** und **Neuroaxonale Dystrophie (NAD)** vorliegen; zudem Ohren sauber halten ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenkrankheiten wie progressive Retinaatrophie (PRA), Schilddrüsenunterfunktion sowie die angeborene Schilddrüsenunterfunktion mit Kropf und die neuroaxonale Dystrophie, für die es jeweils DNA-Tests gibt. Spanische Wasserhunde werden oft 12–14 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 336 (Perro de Agua Español); Spanish Water Dog Club of America.*
+*Quellen: FCI-Standard Nr. 336 (Perro de Agua Español); AKC & Spanish Water Dog Club of America.*

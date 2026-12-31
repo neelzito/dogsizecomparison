@@ -1,24 +1,23 @@
-Der Rat Terrier ist ein amerikanischer Hofhund, entstanden Anfang des 20. Jahrhunderts aus Kreuzungen von Foxterriern, Manchester Terriern, Whippets, Beagles und anderen Rassen. Bauern setzten ihn ein, um Ratten und anderes Ungeziefer zu töten und Kleinwild zu jagen. Der Legende nach gab Präsident Theodore Roosevelt der Rasse ihren Namen, nachdem seine Terrier das Weiße Haus von Ratten befreit hatten. Der AKC erkannte den Rat Terrier 2013 an.
+Anfang des 20. Jahrhunderts auf amerikanischen Farmen aus Foxterriern, Manchester Terriern, Whippets und Beagles gezüchtet – der Legende nach von US-Präsident Theodore Roosevelt nach seinen Rattenfängern im Weißen Haus benannt –, ist der Rat Terrier (AKC-anerkannt seit 2013, nicht FCI-anerkannt) ein blitzschneller Hof- und Kleinwildjäger. In den Größen Miniature (25,5–33 cm) und Standard (33–45,5 cm) bei 4,5–11,5 kg tauscht er das drahtige Fell und die schärfere Kante eines [Lakeland Terrier](/de/vergleich/lakeland-terrier-vs-rat-terrier/) gegen pflegeleichtes Kurzhaar und höhere Kooperationsbereitschaft.
 
-### Zwei Größen
+### Wesen & Verhalten im Alltag
 
-Der AKC kennt zwei Größen, gemessen an der Schulter:
+Klug, wendig und herrlich verschmust verbindet der Rat Terrier draußen echten Arbeitsdrang mit großer Liebe zu warmen Sofadecken nach getaner Bewegung. Lernwilliger als viele klassische Erdhunde glänzt er im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience) und bei Suchspielen, bleibt dabei aber **aufmerksam, wachsam und Fremden gegenüber zunächst höflich reserviert**.
 
-- **Miniature:** 25,5–33 cm
-- **Standard:** über 33 bis 45,5 cm
+### Typische Herausforderungen
 
-Rat Terrier wiegen etwa 4,5–11,5 kg. Ein typischer reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=rat-terrier) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 76 cm Länge (30 Zoll). Miniatures passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=rat-terrier).
+- **Blitzschneller Beutetrieb:** Mäuse, Eichhörnchen, Kaninchen und flüchtende Katzen lösen sofortigen Jagdreflex aus – nichts für Haushalte mit Kleintieren und im Wildgebiet nur mit verlässlichem Rückruf ableinbar.
+- **Passioniertes Buddeln & Springen:** Whippet-Sprungkraft trifft auf Terrier-Grablust; Gärten brauchen lückenlose, untergrabsichere Zäune.
+- **Hoher Aktivitätsbedarf:** Im handlichen Format steckt volle Farmhund-Ausdauer – ohne flotte Spaziergänge und Kopfarbeit drohen Kläffen, Zerstörungswut und Dauer-Unruhe.
+- **Wachsames Bellen:** Meldet Besucher und Geräusche prompt – frühes Ruhetraining ist in Wohnungen wichtig (Miniatures passen oft in die Kabine, siehe [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=rat-terrier)).
 
-### Rat Terrier, Lakeland und Toy Fox Terrier
+### Passt gut vs. passt eher nicht
 
-Der [Lakeland Terrier](/compare/lakeland-terrier-vs-rat-terrier/) ist etwa gleich groß, mit drahtigem Fell. Der Toy Fox Terrier, ein naher Verwandter, ist kleiner.
+- **Passt hervorragend zu:** Aktiven Familien, Hundesport-Fans in Stadt oder Land und fröhlichen Haltern, die einen pflegeleichten, handlichen und blitzgescheiten Begleiter suchen.
+- **Passt eher nicht zu:** Haushalten mit Nagern, Ziervögeln oder Reptilien, sehr gemütlichen Menschen oder Haltern ohne Lust auf temperamentvolle Neugier.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Rat Terrier sind klug, lebhaft und anhänglich, ihrer Familie ergeben und Fremden gegenüber manchmal zurückhaltend. Sie brauchen täglich viel Bewegung und graben und jagen gern. Sie lernen schnell und machen sich gut im Agility und bei Baujagd-Prüfungen.
-
-### Pflege und Gesundheit
-
-Das kurze, glatte Fell braucht kaum Pflege. Rat Terrier sind im Allgemeinen robust. Bekannte Probleme sind Patellaluxation, Allergien und Zahnprobleme. Sie werden alt, oft 12–18 Jahre.
+Außergewöhnlich robust und langlebig (**12–18 Jahre**). Achte auf Zuchtbefunde für **Patellaluxation**, DNA-Test auf **PLL (Primäre Linsenluxation)**, **Morbus Legg-Calvé-Perthes** und **Herz/Hüfte**, sowie regelmäßige **Zahnpflege** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: AKC-Rassestandard und Rassegeschichte; Rat Terrier Club of America.*

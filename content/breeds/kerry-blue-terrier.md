@@ -1,23 +1,23 @@
-The Kerry Blue Terrier comes from County Kerry in south-west Ireland, where it was used as an all-round farm dog: hunting rats, badgers and otters, herding livestock and guarding the home. It became a symbol of Irish nationalism in the early 20th century, and Michael Collins owned a famous Kerry Blue. The breed's most striking feature is its soft, wavy blue-grey coat, which is born black and gradually lightens.
+Developed in County Kerry, Ireland, as an all-purpose farm terrier—dispatching vermin, badgers and otters while herding livestock and guarding the yard—the Kerry Blue Terrier packs serious muscle beneath its plush, wavy blue-grey coat. Though similar in outline to the [Soft Coated Wheaten Terrier](/compare/kerry-blue-terrier-vs-soft-coated-wheaten-terrier/), it carries noticeably sharper drive and terrier edge, closer in grit to an [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-kerry-blue-terrier/).
 
-### What a Kerry Blue's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18–19.5 in (45.5–49.5 cm) at the shoulder for males, with females slightly smaller. Males weigh about 15–18 kg (33–40 lb), and females a little less. A Kerry Blue reaches roughly an adult's knee. It's square, athletic and well-muscled. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=kerry-blue-terrier). It's too heavy for an airline cabin.
+Born jet black before gradually clearing to slate or silver-blue over 18 months (see our [Coat Genetics Guide](/coat-genetics/)), the Kerry Blue is clever, playful and fiercely loyal to its family. Alert and watchful around the home, this 15–18 kg athlete loves active jobs—excelling in [Agility](/sports/#agility), earthdog work, herding and brisk daily runs when given clear direction.
 
-### Kerry Blue vs Soft Coated Wheaten
+### Common challenges to watch for
 
-The [Soft Coated Wheaten Terrier](/compare/kerry-blue-terrier-vs-soft-coated-wheaten-terrier/), another Irish terrier, is about the same size. The two have a similar soft, wavy coat, but the Wheaten is wheat-coloured and usually more easy-going with other dogs. The [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-kerry-blue-terrier/) is a little taller and clearly heavier.
+- **Strong dog-on-dog & same-sex reactivity:** Proud and quick to respond to a challenge; skip chaotic off-lead dog parks and invest early in neutral-passing skills.
+- **High grooming time & budget:** Its soft, non-shedding single coat grows nonstop, requiring twice-weekly brushing and professional trims every 4–8 weeks (budget with the [dog cost calculator](/calculators/dog-cost/#breed=kerry-blue-terrier)).
+- **Relentless prey drive:** Small pets, squirrels and neighbourhood cats trigger strong chase instincts.
+- **Willful, sharp-minded thinker:** Needs firm, upbeat, consistent rules from puppyhood; inconsistent owners quickly get outmanoeuvred.
 
-### Born black, turning blue
+### Best fit vs. poor fit
 
-Kerry Blue puppies are born black. Their coat gradually clears to blue-grey, a process that can take up to 18 months or longer. Adult shades range from deep slate to light silver-blue.
+- **Thrives with:** Confident, active owners who want a bright, non-shedding, fiercely devoted sporting terrier (12–15 yr lifespan) and commit to regular grooming and structured exercise.
+- **Tough match for:** First-time owners wanting a low-maintenance, universally dog-friendly companion or homes with free-roaming cats and rabbits.
 
-### Temperament and exercise
+### Health watch-outs
 
-Kerry Blues are clever, lively and loyal, affectionate with their family and good watchdogs. Like many terriers, they can be strong-willed and may not get on with other dogs, especially of the same sex, so early socialisation is important. They need daily exercise and mental stimulation and enjoy agility, herding and earthdog trials.
+Always verify parent DNA clearances for **cerebellar abiotrophy (PNA)** and **Factor XI deficiency** (a bleeding disorder), alongside routine **eye exams** and monitoring for benign **skin cysts** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The soft, single coat sheds very little but grows continuously. It needs brushing a couple of times a week and a trim every 4–8 weeks. Known health problems include eye problems, skin cysts, and cerebellar abiotrophy (a nerve disease) and factor XI deficiency (a bleeding disorder), which have DNA tests. Kerry Blues often live 12–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 3 (Kerry Blue Terrier); United States Kerry Blue Terrier Club.*
+*Sources: FCI standard No. 3; AKC breed standard; United States Kerry Blue Terrier Club.*

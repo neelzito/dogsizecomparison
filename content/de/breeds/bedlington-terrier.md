@@ -1,19 +1,23 @@
-Der Bedlington Terrier stammt aus der Bergbaustadt Bedlington in Northumberland im Nordosten Englands. Bergleute und fahrende Roma züchteten ihn im 18. und 19. Jahrhundert als schnellen, zähen Terrier für die Jagd auf Ratten, Kaninchen und Dachse. Etwas Greyhound- oder Whippet-Blut gab ihm Tempo und einen gewölbten Rücken. Mit seinem weichen, lockigen Fell und dem birnenförmigen Kopf sieht er aus wie ein Lamm, doch darunter steckt ein echter Terrier.
+Lass dich vom lockigen Schäfchen-Look nicht täuschen: Im 18. und 19. Jahrhundert von nordenglischen Bergleuten in Northumberland für die Jagd auf Ratten, Kaninchen und Dachse gezüchtet – verfeinert mit Windhundblut für explosiven Antritt –, ist der Bedlington Terrier ein blitzschneller Jagdterrier im Schafspelz. Drinnen sanfter, draußen aber ebenso kernig wie der [Welsh Terrier](/de/vergleich/bedlington-terrier-vs-welsh-terrier/), verbindet er verschmuste Gemütlichkeit mit überraschender Härte und enormer Schnelligkeit.
 
-### Was die Größe eines Bedlingtons im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 42 cm Schulterhöhe für Rüden und 39,5 cm für Hündinnen bei etwa 7,5–10,5 kg. Einem Erwachsenen reicht ein Bedlington bis knapp unter das Knie. Er ist schlank, anmutig und hochbeinig, mit gewölbtem Rücken. Wegen seiner Beinlänge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=bedlington-terrier) für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist er zu schwer.
+In den eigenen vier Wänden zeigt sich der Bedlington Terrier überaus anhänglich, witzig und kuschelbedürftig – er rollt sich am liebsten direkt neben seinen Menschen zusammen. Draußen legt er den Schalter um: Mit federndem Galopp begeistert er im [Agility](/de/hundesport/#agility), Coursing und auf flotten Wanderungen und bleibt oft bis ins hohe Alter verspielt und fit.
 
-### Bedlington, Welsh Terrier und Whippet
+### Typische Herausforderungen
 
-Der [Welsh Terrier](/compare/bedlington-terrier-vs-welsh-terrier/) ist etwas kleiner und etwa gleich schwer, mit drahtigem schwarz-lohfarbenem Fell. Mit seinem gewölbten Rücken und dem schnellen Galopp erinnert der Bedlington auch an einen kleinen Whippet, und beide werden manchmal zu „Bedlington-Lurchern“ gekreuzt.
+- **Explosiver Hetz- und Jagdtrieb:** Schnell genug, um Kaninchen oder Eichhörnchen einzuholen – im ungesicherten Wildgebiet ist der Rückruf selten verlässlich.
+- **Terrier-Schneid bei Konflikten:** Sucht selten grundlos Streit, weicht aber bei Provokationen durch fremde Hunde keinen Millimeter zurück.
+- **Regelmäßige Scher- & Fellpflege:** Haart kaum, aber das weiche, dichte Fell verfilzt rasch und braucht regelmäßiges Bürsten sowie alle 6–8 Wochen einen Schnitt (Kosten im [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=bedlington-terrier) kalkulieren).
+- **Wachsames Melden:** Feine Ohren und typisches Terrier-Temperament sorgen für lautes Kommentieren an Tür und Gartenzaun ohne frühes Training.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Bedlingtons sind zu Hause sanft und anhänglich, oft ruhig und verschmust, draußen aber schnell und entschlossen. Sie brauchen täglich Bewegung und die Gelegenheit, auf sicherem Gelände zu rennen; wegen ihres Jagdtriebs ist der Rückruf oft unzuverlässig. Werden sie herausgefordert, können sie mit anderen Hunden raufen.
+- **Passt hervorragend zu:** Aktiven Singles, Paaren oder Familien mit rücksichtsvollen Kindern – in Wohnung oder Haus mit sicherem Zaun –, die einen wenig haarenden Kuschelhund mit sportlichem Outdoor-Temperament suchen.
+- **Passt eher nicht zu:** Haushalten mit Kleintieren, Fellpflege-Muffeln oder Menschen, die ein schüchternes Lämmchen auf der Hundewiese erwarten.
 
-### Fell und Gesundheit
+### Wichtige Gesundheitsvorsorge
 
-Das weiche, lockige Fell haart sehr wenig, muss aber zweimal pro Woche gebürstet und alle 6–8 Wochen geschoren werden. Bedlingtons kommen dunkel zur Welt (blau oder leberfarben) und hellen beim Heranwachsen auf. Die Rasse ist für die Kupferspeicherkrankheit bekannt, eine erbliche Lebererkrankung durch Kupferablagerung, für die es einen DNA-Test gibt. Auch Augenprobleme und Nierenerkrankungen kommen vor. Bedlingtons werden oft 11–16 Jahre alt.
+Kaufe niemals einen Bedlington Terrier ohne nachgewiesenen DNA-Test auf **Kupferspeicherkrankheit (COMMD1)** – diese erbliche Lebererkrankung kann unbehandelt tödlich verlaufen. Prüfe zudem Eltern-Befunde für **Augen (Retinadysplasie/PRA)**, **Nierendysplasie** und **Patellaluxation** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung: 11–16 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Bedlington Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 9 (Bedlington Terrier); AKC- & Kennel-Club-Rassestandards; Bedlington Terrier Club of America.*

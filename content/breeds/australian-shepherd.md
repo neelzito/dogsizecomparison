@@ -1,19 +1,23 @@
-Despite its name, the Australian Shepherd was developed in the United States. Its ancestors probably arrived in the 19th century with sheep imported from Australia, possibly together with Basque shepherds, which may explain the name. American ranchers in the West bred these dogs into tough, versatile herders that could work sheep and cattle all day in heat, cold and rough country. The breed became popular after the Second World War through rodeos, horse shows and films. Today the "Aussie" is a favourite with active families and in dog sports.
+Despite its name, the Australian Shepherd was developed on ranches in the western United States—not Australia—to work both stubborn cattle and sheep all day and keep watch over the homestead. That dual job shapes everything about living with one today: you get a deeply loyal, lightning-fast learner with a vocal, protective streak that needs real structure.
 
-### What an Aussie's size means at home
+### Personality & everyday behaviour
 
-A male Australian Shepherd stands about 51–58 cm at the shoulder, roughly an adult's knee, and weighs 22–30 kg (50–65 lb). Females are smaller and lighter, at about 46–53 cm and 18–25 kg. It is a medium-sized, well-muscled dog that is slightly longer than tall. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=australian-shepherd). It is too heavy for an airline cabin.
+An Aussie bonds tightly with its household ("velcro dog") and wants to be involved in everything you do. Compared with the quieter [Border Collie](/compare/border-collie-vs-australian-shepherd/), the Australian Shepherd works more upright ("loose eye"), uses more body pressure, and has a stronger **guarding and territorial instinct**—it notices visitors at the gate, keeps an eye on the car or yard, and is often reserved with strangers until invited to relax.
 
-### Aussie vs Miniature American Shepherd
+### Common challenges to watch for
 
-The [Miniature American Shepherd](/compare/australian-shepherd-vs-miniature-american-shepherd/) (sometimes called the "Mini Aussie") was bred from small Australian Shepherds and is now recognised as a separate breed by the AKC. It looks much the same but stands only about 33–46 cm. Next to the [Border Collie](/compare/border-collie-vs-australian-shepherd/), the Aussie is a little taller and stockier, often with a natural bobtail.
+- **Barking & guarding:** Many Aussies alert loudly to doorbells, joggers and noises outside; early calm-settling habits matter.
+- **Herding & heel-nipping:** Running children, bikes or scooters can trigger chasing or ankle-nipping unless redirected early.
+- **No built-in off-switch:** Endless fetch ramps up arousal rather than tiring an Aussie out—teaching calm rest on a mat in year one is essential.
+- **Separation sensitivity:** Closely bonded to their people and prone to restlessness or destructive chewing if left alone for long stretches without mental work.
 
-### Coat and colours
+### Best fit vs. poor fit
 
-Aussies have a medium-length, weather-resistant double coat that sheds a lot, especially in spring and autumn, so weekly brushing is the minimum. The breed is known for its merle colours (blue merle and red merle), often with white and copper markings and blue or odd-coloured eyes. Two merle dogs should never be bred together: about a quarter of their puppies may be "double merles", which are at high risk of deafness and blindness.
+- **Thrives with:** Active owners who enjoy daily training, hiking or dog sports (agility, mantrailing, rally obedience) and set calm, consistent boundaries.
+- **Tough match for:** Hands-off households, quiet thin-walled flats where barking is an issue, or families expecting an effortless, self-entertaining pet.
 
-### Energy and health
+### Coat, colours & health watch-outs
 
-Aussies are bred to work, and they need plenty of daily exercise and mental challenges. Bored Aussies may herd children or other pets, nip, bark or chew. Many Aussies carry a gene variant (MDR1) that makes them dangerously sensitive to some common medicines, including certain wormers. A simple DNA test shows whether your dog carries it, and it's worth telling your vet the result. Hip dysplasia and eye diseases are also known, so ask breeders for health test results for both parents.
+Aussies shed heavily twice a year and need weekly brushing. Their standard allows four base colours (black, red, blue merle, red merle); **never cross two merles** (25% risk of deaf/blind Double-Merle puppies—check our [Coat Colour & Merle Calculator](/coat-genetics/)). Because **MDR1** drug sensitivity is widespread in the breed, DNA-test your Aussie before routine wormers or anaesthesia, and look for parents cleared for hips/elbows (HD/ED) and hereditary cataracts (`HSF4`) in our [Genetic Health Guide](/genetics-health/). For a clearly smaller version with similar energy, compare the [Miniature American Shepherd](/compare/australian-shepherd-vs-miniature-american-shepherd/).
 
-*Sources: AKC breed standards (Australian Shepherd, Miniature American Shepherd) and breed history; Washington State University Veterinary Clinical Pharmacology Lab (MDR1).*
+*Sources: FCI standard 342; AKC breed standard; Washington State University Veterinary Clinical Pharmacology Lab (MDR1).*

@@ -1,23 +1,23 @@
-Der kleine Podengo Português (Pequeno) ist der kleinste der portugiesischen Kaninchenjäger und wird in Portugal seit Jahrhunderten eingesetzt, um in felsigem, verwachsenem Gelände Kaninchen zu jagen und auf Höfen und Schiffen Ratten zu fangen. Wie die spanischen Podencos und der Podenco Ibicenco jagt er mit Augen, Ohren und Nase, mit großen Stehohren und keilförmigem Kopf. Die FCI führt den Podengo Português als eine Rasse in drei Größen: Pequeno (klein), [Médio (mittel)](/breeds/portuguese-podengo-medium/) und [Grande (groß)](/breeds/portuguese-podengo-large/). Der AKC erkennt den Pequeno als eigene Rasse an.
+Jahrhundertelang in Portugal gezüchtet, um Kaninchen aus felsigen Bauen zu treiben und Höfe sowie Handelsschiffe von Ratten freizuhalten, ist der Podengo Português (klein) (*Pequeno*) alles andere als ein zerbrechlicher Zwerghund. Mit nur 4–6 kg in Glatt- oder bärtigem Rauhaar (FCI Nr. 94, beim AKC als eigene Rasse geführt) steckt in ihm echte Jagdhund-Power – deutlich athletischer als ein [Chihuahua](/de/vergleich/podengo-portugues-klein-vs-chihuahua/) und wendiger als ein [Zwergdackel](/de/vergleich/zwergdackel-vs-podengo-portugues-klein/).
 
-### Was die Größe eines Pequeno im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 20,5–30,5 cm Schulterhöhe und etwa 4–6 kg. Einem Erwachsenen reicht ein Pequeno etwa bis zur Mitte des Schienbeins. Er ist etwas länger als hoch, robust und wendig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=portuguese-podengo-pequeno).
+Pfiffig, neugierig und voller Lebensfreude bindet sich der Pequeno eng an seine Menschen und liebt gemeinsame Abenteuer, Wanderungen und [Agility](/de/hundesport/#agility). Anders als schwerere Urtyp-Jäger wie der [Norwegische Lundehund](/de/vergleich/norwegischer-lundehund-vs-podengo-portugues-klein/) passt er meist sogar in die Flugzeugkabine ([Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=portuguese-podengo-pequeno)), bewahrt sich aber eine **selbstbewusste Wachsamkeit** gegenüber Fremden und Geräuschen.
 
-### Fliegen mit einem Pequeno
+### Typische Herausforderungen
 
-Ein Pequeno hat eine gute Größe für Reisen in der Kabine und bleibt selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=portuguese-podengo-pequeno).
+- **Echter Jagdtrieb im Miniformat:** Eichhörnchen, Kaninchen, Vögel und Kleintiere wecken sofort die Jagdlust – ungesicherter Freilauf im Wildgebiet bleibt riskant.
+- **Buddel- und Kletterkünstler:** Gebaut für enge Kaninchenbaue und Felsen; selbst kleine Zaunlücken oder lockerer Boden werden rasch zur Ausbruchsstelle.
+- **Stimmfreudiger Melder:** Kündigt Schritte, Klingeln und vorbeigehende Hunde zuverlässig lautstark an – in Mietwohnungen früh ein Abbruchsignal aufbauen.
+- **Klug und etwas eigensinnig:** Lernt mit Leckerlis blitzschnell, langweilt sich aber bei eintönigem Drill und hinterfragt wackelige Regeln mit charmantem Schalk.
 
-### Pequeno, Chihuahua, Zwergdackel und Lundehund
+### Passt gut vs. passt eher nicht
 
-Der Pequeno ist [größer und schwerer als ein Chihuahua](/compare/portuguese-podengo-pequeno-vs-chihuahua/) und [größer als ein Zwergdackel](/compare/dachshund-miniature-vs-portuguese-podengo-pequeno/) ähnlichen Gewichts. Der [Norwegische Lundehund](/compare/norwegian-lundehund-vs-portuguese-podengo-pequeno/) ist größer und schwerer. Es gibt ihn mit zwei Fellarten: **glatt** (kurz und dicht) und **rau** (mit Bart).
+- **Passt hervorragend zu:** Aktiven Wohnungs- oder Hausbewohnern, Vielreisenden und Hundesport-Fans, die einen zähen, pflegeleichten Kleinhund mit echter Outdoor-Kondition suchen.
+- **Passt eher nicht zu:** Menschen, die einen trägen Schoßhund erwarten, Haushalten mit Kleintieren oder Ziervögeln sowie extrem lärmempfindlicher Nachbarschaft.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Pequenos sind lebhaft, neugierig, verspielt und anhänglich, ihrer Familie ergeben und Fremden gegenüber oft wachsam. Sie sind echte Jagdhunde mit starkem Jagdtrieb und lieben Graben und Jagen, brauchen also einen sicheren Garten, und in der Nähe von Kleintieren kann der Rückruf unzuverlässig sein. Sie brauchen tägliche Spaziergänge und Spiele und sind klug und lernen mit belohnungsbasiertem Training schnell. Sie können bellfreudig sein.
+Außergewöhnlich zäh und langlebig (**12–15 Jahre**). Achte bei Züchtern auf untersuchte Eltern für **Patellaluxation**, **Augenuntersuchungen (PRA)** und **Morbus Legg-Calvé-Perthes** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Beide Fellarten sind pflegeleicht und brauchen nur wöchentliches Bürsten. Die Rasse ist im Allgemeinen gesund und robust. Bekannte Probleme sind Patellaluxation und einige Augenerkrankungen. Pequenos werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard (Portuguese Podengo Pequeno); FCI-Standard Nr. 94 (Podengo Português); Clube Português de Canicultura.*
+*Quellen: FCI-Standard Nr. 94 (Podengo Português); AKC-Rassestandard (Portuguese Podengo Pequeno); Clube Português de Canicultura.*

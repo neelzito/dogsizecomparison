@@ -1,19 +1,23 @@
-The Estrela Mountain Dog (*Cão da Serra da Estrela*) is one of Portugal's oldest breeds, from the Serra da Estrela, the country's highest mountain range. Shepherds used it for centuries to protect flocks from wolves on the high pastures. It's still used as a livestock guardian, and Portuguese police have used it too. It comes with a long or a short coat.
+Centuries of guarding flocks against wolves in Portugal's highest mountain range forged the Estrela Mountain Dog (*Cão da Serra da Estrela*) into a serene, deeply devoted protector with the mind of an autonomous sentry. Standing alongside giants like the [Tibetan Mastiff](/compare/estrela-mountain-dog-vs-tibetan-mastiff/), it is calm and gentle with its own household—yet makes independent guarding decisions the moment a stranger approaches the gate.
 
-### What an Estrela's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 65–72 cm at the shoulder for males and 62–68 cm for females. Estrelas weigh about 35–60 kg (77–132 lb). An Estrela reaches roughly an adult's mid-thigh, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=estrela-mountain-dog)) and a large, secure property.
+Available in long- and short-coated varieties, the Estrela is quiet, observant and affectionate at home, often shadowing its people from a cool doorway rather than demanding constant petting. Unlike herding breeds that look to a handler for every cue, a livestock guardian scans the perimeter on its own terms, remaining naturally aloof and suspicious toward uninvited visitors while showing remarkable patience with familiar children.
 
-### Estrela vs Tibetan Mastiff
+### Common challenges to watch for
 
-The [Tibetan Mastiff](/compare/estrela-mountain-dog-vs-tibetan-mastiff/) is a little taller and heavier, with a heavier mane. Estrelas are usually fawn, wolf-grey or brindle, with a dark mask.
+- **Nocturnal patrolling & deep barking:** Instinctively ramps up vigilance after dusk, sounding off with a booming bark at wildlife, distant cars or passers-by.
+- **Independent judgement:** Ignores repetitive obedience drills and resists heavy-handed pressure; requires calm, respectful leadership and structured early socialisation.
+- **Serious territoriality:** An adult 35–60 kg guardian will physically block strangers if visitor routines are not taught consistently from puppyhood.
+- **Giant-breed costs & seasonal moults:** Heavy double coats blow out dramatically twice a year, and food plus vet bills run high (see the [dog cost calculator](/calculators/dog-cost/#breed=estrela-mountain-dog)).
 
-### Temperament
+### Best fit vs. poor fit
 
-Estrelas are loyal, calm and gentle with their family, but protective and wary of strangers. They're independent guardians and can be stubborn, so they need early socialisation, consistent training and an experienced owner. They often bark at night.
+- **Thrives with:** Experienced, grounded owners on rural or well-fenced large properties who respect livestock-guardian instincts and welcome a loyal, self-assured sentinel.
+- **Tough match for:** Flats, dense suburban streets with close neighbours, first-time owners or busy off-leash dog parks.
 
-### Care and health
+### Health watch-outs
 
-The coat sheds heavily once or twice a year and needs weekly brushing, more for long coats. Known health problems include hip and elbow dysplasia and bloat. Estrelas often live 10–14 years.
+Generally sturdy and long-lived for a giant breed (10–14 years). Prioritise breeder clearances for **hip and elbow dysplasia**, **dilated cardiomyopathy (DCM)** heart screening and **bloat (GDV)** awareness ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 173 (Cão da Serra da Estrela); AKC breed information; Clube Português de Canicultura.*
+*Sources: FCI standard No. 173 (Cão da Serra da Estrela); Clube Português de Canicultura; AKC breed information.*

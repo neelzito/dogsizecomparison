@@ -1,21 +1,23 @@
-Der Cavapoo (in Australien auch Cavoodle genannt) ist eine Kreuzung aus Cavalier King Charles Spaniel und Pudel, meist Zwerg- oder Toypudel. Zuerst gezüchtet wurde er in den 1990er-Jahren in Australien, und inzwischen gehört er in Australien, Großbritannien und darüber hinaus zu den beliebtesten kleinen Mischlingen. Er verbindet das liebe, anhängliche Wesen des Cavaliers mit der Intelligenz und dem oft wenig haarenden Fell des Pudels. Als Mischling hat er keinen offiziellen Standard.
+Aus der Verbindung des sanftmütigen [Cavalier King Charles Spaniels](/de/vergleich/cavalier-king-charles-spaniel-vs-cavapoo/) mit einem Zwerg- oder Toypudel entstanden, hat sich der Cavapoo (in Australien „Cavoodle“) an die Spitze vieler Familien- und Wohnungswunschlisten geschoben – als **liebevoller, kluger, kompakter Begleiter**, meist etwas ruhiger als der spritzigere [Cockapoo](/de/vergleich/cockapoo-vs-cavapoo/) und etwas robuster als der winzige [Maltipoo](/de/vergleich/cavapoo-vs-maltipoo/).
 
-### Wie groß wird ein Cavapoo?
+### Wesen & Verhalten im Alltag
 
-Wie groß ein Cavapoo wird, hängt vom Pudel-Elternteil ab. Die meisten messen etwa 23–36 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 4,5–11 kg. Cavapoos mit einem Toypudel als Elternteil liegen am unteren Ende, solche mit einem Zwergpudel am oberen. Welpen aus einem Wurf können sich trotzdem deutlich unterscheiden; frag also nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=cavapoo) als Orientierung.
+Cavapoos sind warmherzige, fröhliche und feinfühlige kleine Hunde, die **Kinder lieben, Gäste freundlich begrüßen und sich bestens mit anderen Hunden und Katzen verstehen**. Mit sanfter, belohnungsbasierter Erziehung lernen sie Tricks und Hausregeln spielerisch, genießen tägliche Spaziergänge und Apportierspiele und kuscheln sich danach glücklich auf den Schoß – damit zählen sie zu den zugänglichsten Kleinhunden für aufmerksame Ersthalter.
 
-Neben einem [Cavalier](/compare/cavalier-king-charles-spaniel-vs-cavapoo/) ist ein Cavapoo meist ähnlich groß oder etwas kleiner. Ein [Cockapoo](/compare/cockapoo-vs-cavapoo/) ist meist etwas größer und energiegeladener, ein [Maltipoo](/compare/cavapoo-vs-maltipoo/) meist kleiner.
+### Typische Herausforderungen
 
-### Was die Größe eines Cavapoos im Alltag bedeutet
+- **Hohes Risiko für Trennungsangst:** Zwei extrem anhängliche „Klettenrassen“ ergeben einen Hund, der bei langen 8+-Stunden-Arbeitstagen ohne Betreuung wirklich leidet – Alleinbleiben muss ab Woche eins kleinschrittig geübt werden.
+- **Variable Endgröße & regelmäßige Schur:** Je nach Toy- oder Zwergpudel-Elternteil schwankt das Gewicht von 4,5 bis 11 kg; gewellte oder lockige Felle haaren kaum, verfilzen hinter Ohren und am Geschirr aber rasch ohne **3× wöchentliches Bürsten plus Scheren alle 6–8 Wochen** ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=cavapoo)).
+- **Schlappohren & sensibler Magen:** Behaarte Ohren wöchentlich kontrollieren und auf wählerisches Fressen oder leichte Futterunverträglichkeiten achten.
+- **Unseriöse Mode-Vermehrung:** Hohe Nachfrage lockt Vermehrer – niemals ohne echte Eltern-Gesundheitszeugnisse kaufen.
 
-Ein Cavapoo hat eine bequeme Größe für Wohnung, Kleinwagen und Schoß und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=cavapoo). Er mag tägliche Spaziergänge und Spiel, braucht aber keine stundenlange Bewegung. Cavapoos sind sehr menschenbezogen und tun sich oft schwer, lange allein zu bleiben.
+### Passt gut vs. passt eher nicht
 
-### Darf ein Cavapoo in die Flugzeugkabine?
+- **Passt hervorragend zu:** Homeoffice-Haltern, Familien mit sanften Kindern, Wohnungen, Senioren und Ersthaltern (kleinere Cavapoos mit Toypudel-Elternteil passen oft in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=cavapoo)).
+- **Passt eher nicht zu:** Vollzeitpendlern ohne Tagesbetreuung oder Menschen ohne Lust auf regelmäßiges Bürsten und Salontermine.
 
-Kleinere Cavapoos oft schon. Viele Airlines begrenzen Hund und Tasche zusammen auf 8 kg, damit bleiben etwa 6,5 kg für den Hund. Ein Cavapoo mit Toypudel-Elternteil passt womöglich, größere nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=cavapoo).
+### Wichtige Herz- & DNA-Vorsorge
 
-### Fell und Gesundheit
+**Mischlingszucht schützt NICHT vor Cavalier-Herzerkrankungen:** Bestehe unbedingt auf einem aktuellen **Kardiologen-Befund (Herzauskultation/Ultraschall auf Mitralklappen-Endokardiose / MVD)** und **Syringomyelie (SM)**-Bewusstsein beim Cavalier-Elternteil sowie DNA-Tests beider Eltern auf **PRA-prcd**, **EFS / CCDE (Dry Eye Curly Coat)** und **Patellaluxation** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-Das Fell reicht von engen Locken bis zu lockeren Wellen. Es haart wenig, verheddert sich aber leicht, daher solltest du mehrmals pro Woche bürsten und alle 6–8 Wochen einen Schnitt einplanen. Die Hängeohren müssen regelmäßig gereinigt werden. Cavapoos können die Herzerkrankung des Cavaliers (Mitralklappenerkrankung) erben, außerdem Augenprobleme und Patellaluxation. Wähle einen Züchter, der beim Cavalier-Elternteil das Herz untersuchen lässt und bei beiden Elterntieren Augen und Gelenke prüft.
-
-*Quellen: Cavapoo Club UK; AKC-Rassestandards für Cavalier King Charles Spaniel und Pudel.*
+*Quellen: Cavapoo Club UK; veterinärmedizinische Vorsorgestandards für Cavalier & Pudel.*

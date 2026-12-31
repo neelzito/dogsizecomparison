@@ -1,19 +1,23 @@
-The Gordon Setter is Scotland's setter, named after the 4th Duke of Gordon, who bred black-and-tan setters at Gordon Castle in the 1820s. Black-and-tan setters were known in Scotland before then, but the Duke's kennel made them famous. Gordons were bred for stamina and a good nose rather than speed, to work the moors for grouse all day. It's the most heavily built of the setter breeds and a loyal, affectionate family dog for active homes.
+Bred in Scotland's heather moors to work grouse all day for a lone hunter rather than race across open fields, the black-and-tan Gordon Setter is the heaviest, most deliberate and most loyal of the setter family. While the [Irish Setter](/compare/gordon-setter-vs-irish-setter/) brings fiery exuberance and the [English Setter](/compare/english-setter-vs-gordon-setter/) offers gentle sociability with everyone, the Gordon is a devoted one-family gundog with genuine stamina and a watchful streak.
 
-### What a Gordon's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 24–27 in (61–68.5 cm) and 55–80 lb (25–36.5 kg) for males, and 23–26 in (58.5–66 cm) and 45–70 lb (20.5–32 kg) for females. A Gordon reaches roughly an adult's mid-thigh. It's sturdy, well-muscled and athletic. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=gordon-setter).
+Calm, dignified and deeply attached to its own people indoors once exercised, the Gordon Setter often acts politely reserved with strangers and alerts reliably to visitors—making it a stronger natural watchdog than its setter cousins. Outdoors, however, its engine is built for endurance: long hikes, trail running, fieldwork or [Mantrailing](/sports/#mantrailing) satisfy both its powerful nose and athletic 25–36 kg frame.
 
-### Gordon vs Irish and English Setter
+### Common challenges to watch for
 
-The [Irish Setter](/compare/gordon-setter-vs-irish-setter/) is a little taller and similar in weight, with a mahogany coat. The [English Setter](/compare/english-setter-vs-gordon-setter/) is a little taller and heavier on average, with a speckled belton coat. The Gordon is always black and tan, with a heavier build and head than the other setters.
+- **Slow 2–3 year maturity:** Stays boisterously adolescent far longer than casual buyers expect, needing patient structure while its brain catches up to its size.
+- **Wide-ranging bird drive:** Quarters far ahead on open moors and locks onto feathered game; rock-solid recall and whistle training require consistent daily investment.
+- **Strong-willed independence:** More self-directed and stubborn than a Labrador—responds well to respectful, reward-based partnership, poorly to harsh drills.
+- **Daily endurance & feathered coat:** Needs 90–120 minutes of vigorous daily exercise plus brushing several times a week to keep silky feathering tangle-free.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Gordons are loyal, affectionate and confident, devoted to their family and sometimes reserved with strangers. They make better watchdogs than other setters. They mature slowly and stay puppyish for a few years. They need at least one to two hours of exercise every day, ideally with free running in a safe area. They have a strong bird-hunting instinct, so recall needs a lot of work. They can be stubborn, so patient, consistent training works best.
+- **Thrives with:** Outdoorsy, active families, hikers, runners or gundog enthusiasts with fenced space who want a loyal, handsome endurance partner.
+- **Tough match for:** Sedentary households, compact city flats or buyers expecting quick, effortless off-leash recall from day one.
 
-### Coat and health
+### Health watch-outs
 
-The long, silky coat with feathering needs brushing a few times a week and regular trimming around the feet and ears. Known health problems include hip and elbow dysplasia, bloat, hypothyroidism, and progressive retinal atrophy (PRA) and cerebellar cortical degeneration (a nerve disease), both of which have DNA tests. Gordons often live 12–13 years.
+Confirm breeder clearances for **hip and elbow dysplasia**, **hypothyroidism**, **eye exams**, plus DNA tests for **rcd4-PRA** and **cerebellar ataxia (CCA)**, and learn early signs of **bloat (GDV)** ([Genetic Health Guide](/genetics-health/)). Lifespan averages 12–13 years.
 
-*Sources: AKC breed standard and breed history; FCI standard No. 6 (Gordon Setter); Gordon Setter Club of America.*
+*Sources: FCI standard No. 6 (Gordon Setter); AKC breed standard; Gordon Setter Club of America.*

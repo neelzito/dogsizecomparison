@@ -1,19 +1,23 @@
-The Grand Basset Griffon Vendéen (GBGV) is a French scent hound from the Vendée region, the bigger cousin of the Petit Basset Griffon Vendéen. Its name means "large, low, rough-coated dog from the Vendée". It was bred to hunt hares and rabbits in packs through thick brambles. It's cheerful, sociable and full of energy.
+Literally "large, low, rough-coated hound from the Vendée", the Grand Basset Griffon Vendéen (GBGV) was bred in western France to push through thorny scrub in musical packs on the scent of hare and rabbit. More carefree and pack-sociable than a serious tracking specialist like the [Bavarian Mountain Scent Hound](/compare/bavarian-mountain-scent-hound-vs-grand-basset-griffon-vendeen/), and sturdier in build than a [Podenco Orito Español](/compare/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/), it is a cheerful, shaggy extrovert ruled entirely by its nose.
 
-### What a GBGV's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 15.5–18 in (39.5–45.5 cm) at the shoulder, and GBGVs weigh about 18–20.5 kg (40–45 lb). A GBGV reaches just below an adult's knee. It's longer than tall and sturdy. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=grand-basset-griffon-vendeen). It's too heavy for an airline cabin.
+Upbeat, affectionate and remarkably easy-going with children and other dogs, the GBGV rarely holds a grudge or shows shyness. Its pack-hound heritage means it thrives on company and enjoys long country rambles, scent games and [Mantrailing](/sports/#mantrailing) where its extraordinary tracking talent shines. Once its nose and legs have had a proper outing, it settles warmly on the sofa with a comical, tousled charm.
 
-### GBGV vs PBGV and Bavarian
+### Common challenges to watch for
 
-The [Petit Basset Griffon Vendéen](/breeds/petit-basset-griffon-vendeen/) is smaller. The [Bavarian Mountain Scent Hound](/compare/bavarian-mountain-scent-hound-vs-grand-basset-griffon-vendeen/) is taller and heavier. The [Podenco Orito Español](/compare/grand-basset-griffon-vendeen-vs-podenco-orito-espanol/) is about the same size.
+- **Ears switch off when the nose switches on:** Follows a fresh rabbit trail straight over the horizon—secure fencing and long-line walks are essential outside enclosed areas.
+- **Resonant pack-hound voice:** Bred to give tongue while trailing; happily bays or howls when excited, alerted or left lonely.
+- **Independent, food-driven stubbornness:** Friendly rather than defiant, yet sees no reason to obey boring commands without high-value rewards and patience.
+- **Long-hours loneliness & ear care:** Pack-bred hounds dislike being left alone all day, and their long folded ears plus rough coat need weekly checks and brushing.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-GBGVs are friendly, outgoing and good with other dogs. They need plenty of exercise, and their nose leads them. They're vocal.
+- **Thrives with:** Good-humoured, active families (especially multi-dog homes) with fenced gardens who love country walks, nose work and an affectionate, sociable scenthound.
+- **Tough match for:** Noise-sensitive flats, off-leash perfectionists, full-time solo commuters or immaculate housekeepers.
 
-### Coat and health
+### Health watch-outs
 
-The rough coat needs weekly brushing. Known health problems include eye conditions and hip dysplasia. GBGVs often live 13–15 years.
+Generally sturdy and long-lived (13–15 years). Ask breeders for **eye clearances (POAG/glaucoma DNA & CERF/ECVO)**, **hip scoring**, **epilepsy history** and **ear infection** prevention ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 33 (Grand Basset Griffon Vendéen).*
+*Sources: FCI standard No. 33 (Grand Basset Griffon Vendéen); AKC breed standard; Grand Basset Griffon Vendéen Club of America.*

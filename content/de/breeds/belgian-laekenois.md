@@ -1,11 +1,23 @@
-Der Laekenois (gesprochen *Lakenoa*) ist die seltenste der vier Varietäten des Belgischen Schäferhundes und teilt Körperbau und Arbeitserbe mit dem [Malinois](/breeds/belgian-malinois/), dem [Tervueren](/breeds/belgian-tervuren/) und dem [Groenendael](/breeds/belgian-sheepdog-groenendael/). Benannt nach dem königlichen Schloss Laeken bei Brüssel, hütete er früher nicht nur Schafe, sondern bewachte auch zum Bleichen ausgelegtes Leinen auf den Feldern.
+Als seltenste der vier Belgischen Schäferhund-Varietäten entstand der Laekenois rund um das königliche Schloss Laeken bei Brüssel, wo er Schafe hütete und wertvolles Leinen auf den Bleichwiesen bewachte. Er teilt sich das athletische Fahrgestell und den messerscharfen Arbeitsmotor mit dem [Malinois](/de/vergleich/laekenois-vs-malinois/); sein raues, zerzaustes falbfarbenes Fell erinnert zwar optisch an den [Berger de Picardie](/de/vergleich/laekenois-vs-berger-de-picardie/), sein Trieb ist jedoch unverkennbar belgisch.
 
-### Schlanker, athletischer Hütehund
+### Wesen & Verhalten im Alltag
 
-Rüden messen **61–66 cm** an der Schulter und Hündinnen **56–61 cm**, bei einem typischen Gewicht von **24,9–29,5 kg**. Quadratisch gebaut und wendig statt schwerfällig, reicht er einem Erwachsenen etwa bis zur Mitte des Oberschenkels oder zur Hüfte und braucht meist eine XL-Box (etwa 107 cm); siehe [Hundebox-Rechner](/calculators/crate-size/#breed=belgian-laekenois).
+Tief loyal, blitzschnell im Kopf und von morgens bis abends leistungsbereit, lebt der Laekenois für die enge Zusammenarbeit mit seiner Bezugsperson. Er glänzt im [Obedience](/de/hundesport/#obedience), [Agility](/de/hundesport/#agility), Fährten-, Hüte- und Gebrauchshundesport. Seiner Familie gegenüber zeigt er sich anhänglich und schützend; Fremden begegnet er mit ernster, prüfender Distanz.
 
-### Rauhhaariges Fell und hoher Arbeitstrieb
+### Typische Herausforderungen
 
-Erkennbar ist der Laekenois sofort an seinem harten, zotteligen, falbfarbenen bis mahagonibraunen Rauhaar mit dunkler Maske an Fang und Rute. Das raue Fell haart mäßig und sollte eher gekämmt und leicht gezupft als geschoren werden. Wie der Malinois ist er eng an seine Bezugsperson gebunden, sehr wachsam und extrem arbeitsfreudig – am besten aufgehoben bei erfahrenen Haltern, die seine Energie täglich sinnvoll lenken.
+- **Malinois-Energie im Zottelfell:** Verlangt täglich strukturierte Kopf- und Körperarbeit (90+ Minuten) – Unterforderung kippt rasch in Unruhe, Schnappen oder Zerstörung.
+- **Ernsthafter Wach- und Schutztrieb:** Für Eigentums- und Herdenschutz gezüchtet; saubere, ruhige Umweltsozialisierung ist Pflicht, damit Wachsamkeit nicht in Reaktivität umschlägt.
+- **Sensibel, aber fordernd:** Lernt rasend schnell, verträgt ungerechte Härte schlecht, nutzt aber inkonsequente Regeln – besonders in der stürmischen Junghundzeit – sofort aus.
+- **Winziger Genpool:** Außerhalb von Belgien und den Niederlanden extrem selten – nervenstarke, gesunde Welpen verlangen Geduld und sorgfältige Züchterauswahl.
 
-*Quellen: AKC-Rassestandard; FCI-Standard Nr. 15 (Belgischer Schäferhund).*
+### Passt gut vs. passt eher nicht
+
+- **Passt hervorragend zu:** Erfahrenen Hundesportlern und Gebrauchshundehaltern, die einen eng geführten, belastbaren, rauhaarigen Belgischen Schäferhund täglich fordern wollen.
+- **Passt eher nicht zu:** Ersthaltern, gemütlichen Familien ohne Trainingsambitionen, Hundewiesen-Fans oder Käufern, die sich nur in die zottige Optik verlieben.
+
+### Gesundheit & Vorsorge
+
+Grundsätzlich zäh und langlebig (10–14 Jahre), doch wegen der kleinen Zuchtbasis ist strenge Vorsorge entscheidend: Prüfe **Hüft- und Ellenbogendysplasie (HD/ED)**, **Augenuntersuchungen (PRA/Katarakt)**, **Epilepsie-Freiheit** in der Linie und **Schilddrüse** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Das Rauhaar wird getrimmt, nicht geschoren.
+
+*Quellen: FCI-Standard Nr. 15 (Belgischer Schäferhund); AKC-Rassestandard; American Belgian Laekenois Association.*

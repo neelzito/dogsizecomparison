@@ -1,23 +1,23 @@
-Der Epagneul Breton stammt aus der Bretagne im Nordwesten Frankreichs, wo er seit Jahrhunderten eingesetzt wird, um Federwild und Waldschnepfen zu finden und vorzustehen. In den USA hieß er lange „Brittany Spaniel“; weil er Wild aber vorsteht, statt es wie ein Spaniel aufzuscheuchen, strich der AKC 1982 das „Spaniel“ aus seinem Namen, und dort heißt er seitdem „Brittany“. Jäger schätzen ihn für seine Nase und Vielseitigkeit, und die Rasse hat mehr AKC-Doppelchampions (in Ausstellung und Feldarbeit) hervorgebracht als jede andere.
+Aus der nordwestfranzösischen Bretagne stammend – und weltweit als vielseitigster kompakter Vorstehhund für die Vogeljagd geschätzt –, vereint der Epagneul Breton (Brittany) grenzenlose Feldausdauer, eine erstklassige Nase und ein erstaunlich sanftes, feinfühliges Herz in einem handlichen 14–18-kg-Format.
 
-### Was die Größe eines Bretons im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 44,5–52 cm Schulterhöhe. Bretons wiegen etwa 13,5–18 kg. Einem Erwachsenen reicht ein Breton etwa bis zum Knie. Er ist ein kompakter, hochbeiniger und sportlicher Jagdhund, der gut in die meisten Wohnungen und Autos passt, und der [Hundebox-Rechner](/calculators/crate-size/#breed=brittany) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Bretonen sind wache, fröhliche und sehr anhängliche Jagd- und Sporthunde, die **aktive Familien lieben, Gäste freundlich begrüßen und mit anderen Hunden meist bestens harmonieren**. Deutlich weicher und kooperativer als sture Laufhunde, reagieren sie fantastisch auf freundliches, belohnungsbasiertes Training – ob im [Agility](/de/hundesport/#agility), bei Nasenarbeit, Canicross oder auf der Jagd. Ähnlich groß wie der [Nova Scotia Duck Tolling Retriever](/de/vergleich/epagneul-breton-vs-nova-scotia-duck-tolling-retriever/), ist der Epagneul Breton leichter, hochbeiniger und noch ausdauernder auf Wildfährten.
 
-### Breton und Toller
+### Typische Herausforderungen
 
-Der [Nova Scotia Duck Tolling Retriever](/compare/brittany-vs-nova-scotia-duck-tolling-retriever/) ist etwa gleich groß, aber schwerer, mit üppigerem rotem Fell. Beide sind kompakte, energiegeladene Jagdhunde, die zu aktiven Familien passen.
+- **Unermüdliche Vorstehhund-Energie:** Dafür gezüchtet, den ganzen Tag durch schweres Gelände zu rennen – braucht täglich **90–120 Minuten echte Bewegung** plus Nasen-/Kopfarbeit, sonst wird er drinnen unruhig, laut und erfinderisch.
+- **Starker Vogel- und Wildtrieb:** Geht sofort auf Witterung und sucht weit aus – frühes Schleppleinentraining und ein eiserner Pfeifenrückruf sind unverzichtbar.
+- **Emotionale Weichheit & Anhänglichkeit:** Harsche Strenge schüchtert ihn sofort ein, und langes Alleinsein löst oft Trennungsstress aus.
+- **Pflegeleichtes Fell, matschiger Alltag:** Leicht befedertes Fell braucht nur wöchentliches Bürsten (einige kommen mit angeborener Stummelrute zur Welt), aber tägliche Outdoor-Touren bringen Matschpfoten mit.
 
-### Bewegung: jede Menge
+### Passt gut vs. passt eher nicht
 
-Bretons sind gezüchtet, um den ganzen Tag zu laufen und zu jagen. Sie brauchen täglich mindestens ein bis zwei Stunden intensive Bewegung, etwa Laufen, Apportieren, Jagen oder Hundesport, dazu Kopfarbeit. Ohne das können sie unruhig und zerstörerisch werden. Sie sind sensibel und arbeitswillig, daher funktioniert sanfte, belohnungsbasierte Erziehung am besten. Ihr Jagdtrieb ist stark, das Rückruftraining braucht also Zeit.
+- **Passt hervorragend zu:** Trail-Läufern, Wanderern, Jägern, sportlichen Familien und Hundesportfans auf der Suche nach einem handlichen, pflegeleichten, zutiefst kooperativen Laufpartner.
+- **Passt eher nicht zu:** Vollzeitpendlern in Stadtwohnungen, ruhigen Spaziergängern oder groben Trainingsmethoden.
 
-### Fell und Farben
+### Gesundheit & Vorsorge
 
-Das Fell des Bretons ist dicht, glatt oder wellig, mit leichter Befederung. Es braucht nur wöchentliches Bürsten. In den USA sind Orange-Weiß und Leber-Weiß die Standardfarben. Europäische Bretons können auch Schwarz-Weiß oder dreifarbig sein. Manche kommen mit angeborener kurzer Rute zur Welt oder ganz ohne.
+Epagneul Bretons sind insgesamt robust und langlebig (12–14 Jahre). Frage Züchter nach Eltern-Befunden für **Hüften (HD)**, **Augenuntersuchungen**, **Schilddrüse** und offener Familienhistorie zu **idiopathischer Epilepsie** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bretons sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie, Epilepsie und einige Augenerkrankungen. Sie werden oft 12–14 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 95 (Epagneul Breton); American Brittany Club.*
+*Quellen: FCI-Standard Nr. 95 (Épagneul Breton); AKC Rassestandard; American Brittany Club.*

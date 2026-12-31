@@ -1,23 +1,23 @@
-Der Tosa Inu ist ein großer japanischer Molosser aus der ehemaligen Provinz Tosa, heute Präfektur Kōchi, auf der Insel Shikoku. Entwickelt wurde er Ende des 19. Jahrhunderts aus Kreuzungen einheimischer japanischer Hunde mit westlichen Rassen wie Mastiff, Bulldogge, Deutscher Dogge und Bernhardiner, eigens für japanische Hundekämpfe. In Teilen Japans werden Tosas bis heute so eingesetzt. Außerhalb Japans ist die Rasse selten und vielerorts eingeschränkt.
+Ende des 19. Jahrhunderts auf der japanischen Insel Shikoku aus heimischen Kampfhunden sowie westlichen Mastiffs, Bulldoggen, Deutschen Doggen und Bernhardinern gezüchtet, entstand der Tosa Inu gezielt für stumme, ritualisierte Hundekämpfe im Sumo-Stil – und unterliegt heute weltweit strengsten Auflagen oder Haltungsverboten. Gegenüber anderen Schwergewichten wie [Boerboel](/de/vergleich/boerboel-vs-tosa-inu/) oder [Kaukasischem Owtscharka](/de/vergleich/kaukasischer-owtscharka-vs-tosa-inu/) agiert er auffallend lautlos, stoisch und kompromisslos.
 
-### Gesetze und Einschränkungen
+### Wesen & Verhalten im Alltag
 
-Der Tosa Inu ist in vielen Ländern verboten oder nur mit Auflagen erlaubt. In Großbritannien gehört er zu den vier nach dem Dangerous Dogs Act 1991 verbotenen Typen, und in vielen deutschen Bundesländern steht er auf der Liste gefährlicher Hunde. Viele andere Länder, Regionen und Städte verbieten ihn oder verlangen Sondergenehmigungen, Versicherungen oder Maulkörbe. Prüfe die aktuellen Gesetze an deinem Wohnort und an Orten, an die du reisen oder ziehen willst, bevor du überhaupt über einen nachdenkst.
+In einem ruhigen, klar strukturierten Umfeld zeigt sich ein gut sozialisierter Tosa Inu seiner eigenen Familie gegenüber erstaunlich sanft, würdevoll und extrem loyal – grundloses Kläffen liegt ihm fern. Draußen treffen jedoch 45–90 kg geballte Molosser-Kraft auf **ernsthaften Schutzinstinkt und ausgeprägte Intoleranz gegenüber fremden Hunden**.
 
-### Was die Größe eines Tosa im Alltag bedeutet
+### Typische Herausforderungen
 
-Tosas sind sehr unterschiedlich groß. Japanische Kampflinien können viel kleiner sein als westliche Ausstellungslinien. Die Werte auf dieser Seite umfassen etwa 55–82 cm Schulterhöhe und 45,5–90,5 kg. Einem Erwachsenen reicht ein Tosa etwa bis zur Mitte des Oberschenkels. Er ist massig und kraftvoll, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=tosa).
+- **DACH-Rasselisten & internationale Verbote:** In Deutschland gilt der Tosa Inu bundesweit als **Listenhund Kategorie 1** (Einfuhrverbot, strenge Wesenstest-, Maulkorb-, Leinen-, Sachkunde- und Haftpflichtauflagen); auch in vielen Schweizer Kantonen, Teilen Österreichs sowie unter dem **UK Dangerous Dogs Act 1991** ist er verboten oder stark reglementiert.
+- **Hohes Risiko für Artgenossen-Aggression:** Züchterisch auf lautloses Kämpfen ohne lange Drohgesten selektiert – Hundewiesen und unkontrollierte Begegnungen sind absolut tabu.
+- **Enorme körperliche Wucht:** Selbst ein ruhiger Satz eines Riesenmolossers erfordert perfekte Sicherung, ausbruchsichere Zäune und absolute Souveränität.
+- **Hohe laufende Kosten:** Riesenrassen-Futter, erhöhte Hundesteuer, Pflichtversicherungen und Tierarztkosten schlagen stark zu Buche ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=tosa)).
 
-### Tosa, Boerboel und Kaukasischer Owtscharka
+### Passt gut vs. passt eher nicht
 
-Der [Boerboel](/compare/boerboel-vs-tosa/) ist im Schnitt kleiner, meist aber schwerer. Der [Kaukasische Owtscharka](/compare/caucasian-shepherd-dog-vs-tosa/) ist im Schnitt etwas kleiner und leichter, mit dichtem Fell.
+- **Passt hervorragend zu:** Sehr erfahrenen Molosser-Spezialisten mit legaler Genehmigung, abgesichertem Privatgrundstück und lückenlosem Sicherheitsmanagement.
+- **Passt eher nicht zu:** Ersthaltern, Mehrhundehaushalten, Stadtwohnungen, Familien mit viel Besuch oder Regionen mit Halteverbot.
 
-### Wesen
+### Gesundheit & Vorsorge
 
-Ein gut gezüchteter, gut aufgezogener Tosa kann mit seiner Familie ruhig und still sein. Er wurde aber für Kampf und Bewachung gezüchtet und braucht daher sehr erfahrene Halter, umfassende Sozialisierung und eine sichere Führung. Viele vertragen andere Hunde nicht. Für Ersthundehalter ist er keine Rasse.
+Die Lebenserwartung liegt bei 10–12 Jahren. Achte strikt auf **Hüft- und Ellbogendysplasie (HD/ED)**, **Herzgesundheit (DCM)**, **Augenlid-Fehlstellungen** und konsequente **Magendrehungs-Prophylaxe (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Das kurze Fell braucht wenig Pflege. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Magendrehung und Herzprobleme. Tosas werden oft 10–12 Jahre alt.
-
-*Quellen: FCI-Standard Nr. 260 (Tosa); britischer Dangerous Dogs Act 1991; Rasseinformationen des AKC.*
+*Quellen: FCI-Standard Nr. 260 (Tosa); UK Dangerous Dogs Act 1991; AKC-Rasseinformationen.*

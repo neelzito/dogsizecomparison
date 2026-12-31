@@ -1,19 +1,23 @@
-Der Puggle ist eine Kreuzung aus Mops und Beagle. Züchter in den USA begannen in den 1980er-Jahren damit, und in den 2000er-Jahren wurde er zu einer der modischsten Designerkreuzungen. Die Idee war ein Hund mit längerer Nase als ein Mops, für leichteres Atmen, verbunden mit dem freundlichen Wesen des Beagles. Als Mischling hat der Puggle keinen offiziellen Standard, und Aussehen und Gesundheit schwanken.
+In den 1980er-Jahren in den USA als Kreuzung aus Mops und Beagle entstanden – mit dem Ziel, die kurze Mops-Schnauze zu verlängern und ein fröhliches Familienwesen zu bewahren –, besitzt der Puggle keinen FCI- oder AKC-Standard. Mit etwa 6,5–13,5 kg ist er deutlich unkomplizierter als energiegeladene Designerkreuzungen wie der [Pomsky](/de/vergleich/pomsky-vs-puggle/), doch die Nase des Beagles gibt im Alltag klar den Takt vor.
 
-### Wie groß wird ein Puggle?
+### Wesen & Verhalten im Alltag
 
-Die meisten Puggles messen etwa 25–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 6,5–13,5 kg. Neben einem [Pomsky](/compare/pomsky-vs-puggle/) ist ein Puggle etwa gleich groß und etwas leichter. Nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=puggle) als grobe Orientierung.
+Sonnig, verschmust und rundum gesellig schließen Puggles Kinder, Gäste und Artgenossen meist sofort ins Herz. Sie lieben Sofakuscheln ebenso wie ausgiebige Schnüffelrunden und begeistern sich für Nasenarbeit wie [Mantrailing](/de/hundesport/#mantrailing). Erwarte einen fröhlichen, verfressenen Clown – niemals einen Wachhund – mit **erstaunlicher Eigenständigkeit, sobald eine spannende Spur in der Luft liegt**.
 
-### Was die Größe eines Puggles im Alltag bedeutet
+### Typische Herausforderungen
 
-Ein Puggle passt in Wohnungen und Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=puggle). Leichtere Puggles passen womöglich unter eine 8-kg-Kabinengrenze, viele aber nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=puggle).
+- **Beagle-Nase & Durchzug in den Ohren:** Hat er eine Fährte aufgenommen, ist der Rückruf oft wie weggeblasen – Leine oder sicherer Zaun bleiben Pflicht.
+- **Grenzenloser Appetit:** Beide Elternrassen setzen extrem schnell Übergewicht an; konsequentes Abwiegen und sichere Mülleimer schützen Gelenke und Atmung.
+- **Stimmgewalt & Trennungsstress:** Viele Puggles erben das sonore Heulen des Beagles und bleiben ungern lange allein – in hellhörigen Wohnungen ein echtes Thema.
+- **Große Streuung im Wurf:** Schnauzenlänge, Temperament und Endgewicht schwanken stark; leichtere Exemplare passen teils in die Kabine ([Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=puggle)), schwerere nicht.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Puggles sind anhänglich, verspielt und gesellig, meist gut mit Kindern und anderen Hunden. Sie können die Nase, die Sturheit und den Jagdlaut des Beagles erben. Sie lieben Futter und nehmen leicht zu, achte also auf die Portionen. Sie brauchen tägliche Spaziergänge und Spiel.
+- **Passt hervorragend zu:** Geselligen Familien, bewegungsfreudigen Ersthaltern und humorvollen Menschen, die Gewicht, tägliche Bewegung und liebenswerten Dickkopf managen.
+- **Passt eher nicht zu:** Fans von entspanntem Freilauf, sehr ordnungsliebenden Haushalten (das kurze Fell haart dauerhaft) oder Vollzeit-Berufstätigen ohne Betreuung.
 
-### Atmung und Gesundheit
+### Gesundheit & Vorsorge
 
-Die Nase eines Puggles ist meist länger als die eines Mopses, manche haben aber trotzdem Atemprobleme, besonders bei Hitze. Weitere bekannte Probleme sind Augenerkrankungen, Patellaluxation, Hüftdysplasie und Allergien. Wähle einen Züchter, der beide Elterntiere untersuchen lässt. Puggles werden oft 10–15 Jahre alt.
+Eine längere Schnauze mildert, verhindert aber **nicht** automatisch Atemprobleme und Hitzeempfindlichkeit bei mopsbetonten Welpen. Achte auf Elterntests zu **Atmung/BOAS**, **Augen**, **Patellaluxation**, **Hüftdysplasie** und **Allergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung meist **10–15 Jahre**.
 
-*Quellen: AKC-Rassestandards für Mops und Beagle.*
+*Quellen: AKC-Rassestandards für Mops (Pug) und Beagle.*

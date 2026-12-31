@@ -1,19 +1,23 @@
-Der Podengo Galego ist der Podenco Galiciens im Nordwesten Spaniens. Man findet ihn vor allem in den Provinzen Pontevedra und Ourense, wo Jäger ihn einsetzen, um Kaninchen, Hasen und Füchse aus dichtem Stechginster und Heidekraut zu treiben. Wie alle iberischen Podencos hat er einen gemeinsamen Ursprung mit dem Podenco Ibicenco, dem Podenco Andaluz, dem Podengo Português und dem Pharaonenhund. Am nächsten verwandt ist er mit dem mittleren Podengo Português von jenseits der Grenze. Die galicische Regierung (Xunta de Galicia) erkennt ihn als einheimische Rasse mit offiziellem Standard an. Die FCI erkennt ihn nicht an.
+In den rauen Hügeln der galicischen Provinzen Pontevedra und Ourense gezüchtet, um Kaninchen, Hasen und Füchse aus dichtem Stechginster und Heidekraut zu treiben, ist der Podengo Galego ein wendiger, ursprünglicher iberischer Jagdhund mit offiziellem Standard der Xunta de Galicia (nicht FCI-anerkannt). Er teilt uralte Wurzeln mit dem [Cirneco dell'Etna](/de/vergleich/cirneco-dell-etna-vs-podengo-galego/) und verbindet leichte 10–15 kg mit zäher Ausdauer und großer Eigenständigkeit.
 
-### Was die Größe eines Podengo Galego im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der offizielle Standard nennt eine Schulterhöhe von 46–52 cm für Rüden und 42–46 cm für Hündinnen sowie ein Gewicht von 10–15 kg. Das ist ein leichter, mittelgroßer Hund, der einem Erwachsenen etwa bis zum Knie reicht. Er ist etwa so groß wie der mittlere [Podenco Andaluz](/breeds/podenco-andaluz-medium/), aber leichter gebaut. Für die meisten Flugzeugkabinen ist er zu schwer.
+Im Haus zeigt sich ein gut ausgelasteter Podengo Galego anhänglich, reinlich und eng an seine Menschen gebunden – am liebsten am sonnigsten Platz. Draußen schaltet er blitzschnell in den Jagdmodus und arbeitet mit Augen, Nase und feinstem Gehör zugleich. Anders als weichere Windhundtypen wie der [Silken Windsprite](/de/vergleich/podengo-galego-vs-silken-windsprite/) bleibt er **Fremden gegenüber misstrauisch** und meldet Besuch wachsam durch Bellen.
 
-### Podengo Galego, Podenco Andaluz und Podengo Português
+### Typische Herausforderungen
 
-Neben einem mittleren [Podenco Andaluz](/breeds/podenco-andaluz-medium/) liegt ein Podengo Galego in einem ähnlichen Größenbereich, ist aber meist leichter. Der mittlere [Podengo Português](/breeds/portuguese-podengo-medium/) ist sein engster Verwandter und ihm im Typ sehr ähnlich, mit einem etwas breiteren Größenbereich.
+- **Unzuverlässiger Freilauf:** Kaninchen, Katzen und Vögel lösen sofortigen Hetztrieb aus; im wildreichen Gelände sind Schleppleine oder sicher eingezäunte Ausläufe Pflicht.
+- **Sprungkraft & Ausbruchstalent:** Der federnde Körper überwindet niedrige Zäune mühelos – ein stabiler, mindestens 1,80 m hoher Zaun ohne Schlupflöcher ist ratsam.
+- **Ursprüngliche Eigenständigkeit:** Grober Druck zerstört das Vertrauen; kurze, motivierende Einheiten funktionieren deutlich besser als stures [Obedience](/de/hundesport/#obedience)-Drilltraining.
+- **Hoher Bewegungsdrang:** Braucht tägliche flotte Märsche plus gesichertes Rennen oder Nasenarbeit wie [Mantrailing](/de/hundesport/#mantrailing), sonst drohen Unruhe und Kläffen.
 
-### Leben mit einem Podengo Galego
+### Passt gut vs. passt eher nicht
 
-Podengos Galegos sind klug, lebhaft und unermüdlich und haben einen starken Jagdtrieb. Sie jagen mit Nase, Augen und Ohren, daher kann der Rückruf in der Nähe von Kaninchen, Katzen oder Vögeln unzuverlässig sein, und sie brauchen einen sicher eingezäunten Garten. Der Standard beschreibt sie als misstrauisch gegenüber Fremden und wachsam, deshalb melden sie oft, wenn jemand ans Haus kommt. Sie brauchen tägliche Spaziergänge und Gelegenheit zum Rennen.
+- **Passt hervorragend zu:** Aktiven Naturmenschen mit sicher eingezäuntem Garten, die einen pflegeleichten, athletischen und charakterstarken Urtyp-Jagdhund schätzen.
+- **Passt eher nicht zu:** Ersthaltern mit Wunsch nach unkompliziertem Freilauf, Haushalten mit Kleintieren oder Katzen sowie bewegungsarmen Stadthaushalten.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Fell ist halbkurz bis mittellang, kräftig und dicht, meist zimtfarben von Sand bis Rot, oft mit weißem Kragen, weißer Brust und weißen Pfoten. Es braucht kaum Pflege. Der Standard nennt keine Lebenserwartung, und rassespezifische Gesundheitsdaten gibt es kaum. Wie andere Podencos sind sie im Allgemeinen robust und werden oft 12–14 Jahre alt.
+Als robuste regionale Gebrauchspopulation erreicht der Podengo Galego oft **12–14 Jahre** bei wenigen bekannten Erbkrankheiten. Wegen der kleinen Zuchtbasis lohnt dennoch der Blick auf gesunde **Hüften**, **Kniescheiben** und **Augen** der Eltern ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: offizieller Rassestandard des Podengo Galego, Xunta de Galicia (Consellería do Medio Rural).*
+*Quellen: Offizieller Rassestandard des Podengo Galego, Xunta de Galicia (Consellería do Medio Rural).*

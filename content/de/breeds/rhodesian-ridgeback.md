@@ -1,23 +1,23 @@
-Der Rhodesian Ridgeback entstand im südlichen Afrika bei europäischen Siedlern, die ihre Hunde mit den halbwilden Hunden der Khoikhoi kreuzten, die einen Haarkamm auf dem Rücken trugen. Sie brauchten einen zähen, anpassungsfähigen Hund, der Höfe bewachte, mit Hitze und wenig Wasser zurechtkam und jagte. Im damaligen Rhodesien (heute Simbabwe) wurden Meuten dieser Hunde berühmt dafür eingesetzt, Löwen aufzuspüren und zu stellen, bis die Jäger kamen, was der Rasse den Spitznamen „afrikanischer Löwenhund“ einbrachte. Der erste Rassestandard wurde 1922 in Bulawayo geschrieben.
+Im südlichen Afrika aus den Jagdhunden europäischer Siedler und den gekämmten Jagdhunden der Khoikhoi gezüchtet, um abgelegene Farmen zu bewachen und Löwen bis zum Eintreffen der Jäger zu stellen, ist der Rhodesian Ridgeback ein kraftvoller, würdevoller und tief loyaler Lauf- und Wachhund – ausdauernd für lange Trails und drinnen überraschend ruhig und sauber.
 
-### Der Ridge
+### Wesen & Verhalten im Alltag
 
-Das Markenzeichen der Rasse ist der Ridge: ein Haarstreifen entlang des Rückens, der gegen die Wuchsrichtung des übrigen Fells wächst, mit zwei gleichen Wirbeln („Kronen“) am vorderen Ende. Er geht auf eine Genvariante zurück, und manche Ridgebacks kommen ohne ihn zur Welt. Dieselbe Variante hängt mit dem Dermoid-Sinus zusammen, einem röhrenförmigen Defekt unter der Haut entlang der Wirbelsäule, der sich entzünden kann. Züchter untersuchen die Welpen bei der Geburt darauf, und er lässt sich operativ entfernen. Einen Ridge trägt auch der kleinere [Thai Ridgeback](/de/rassen/thai-ridgeback/) aus Thailand.
+In der eigenen Familie sind Ridgebacks sehr anhänglich, leise (sie bellen kaum ohne echten Grund) und lieben sonnige Plätze auf dem Sofa. Fremden gegenüber bleiben sie **von Natur aus reserviert und wachsam**, ohne grundlos nervös zu wirken. Im Vergleich zum weicheren, extrem anlehnungsbedürftigen [Magyar Vizsla](/de/vergleich/magyar-vizsla-vs-rhodesian-ridgeback/) ist der Ridgeback deutlich schwerer, eigenständiger im Denken und wesentlich weniger daran interessiert, rein aus Gefallsucht endlose Gehorsamsübungen abzuspulen.
 
-### Was die Größe eines Ridgebacks im Alltag bedeutet
+### Typische Herausforderungen
 
-Der AKC-Standard nennt einen Größenbereich und ein Idealgewicht: Rüden messen etwa 64–69 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und sollten etwa 38,5 kg wiegen. Hündinnen messen etwa 61–66 cm und wiegen etwa 32 kg. Ridgebacks sind muskulös und sportlich. Sie brauchen einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=rhodesian-ridgeback).
+- **Eigenständiger Kopf & selektives Gehör:** Klug genug, jedes Kommando auf seinen Sinn zu hinterfragen – braucht ruhige, souveräne, absolut konsequente und positive Führung ab dem Welpenalter statt Härte oder Laissez-faire.
+- **Starker Jagdtrieb & enorme Kraft:** Bei 32–40+ kg reiner Muskelkraft, die auf ein flüchtendes Reh anspringt, sind tadellose Leinenführigkeit und vorausschauendes Management Pflicht.
+- **Wachinstinkt & Gleichgeschlechts-Selektivität:** Gründliche, gut begleitete Sozialisierung ist entscheidend, damit natürliche Distanz gegenüber Gästen oder fremden Hunden souverän bleibt.
+- **Legendäre Küchendiebe:** Groß, lautlos und extrem verfressen – unbeaufsichtigter Braten auf der Arbeitsplatte verschwindet spurlos.
 
-### Ridgeback und Magyar Vizsla
+### Passt gut vs. passt eher nicht
 
-Auf den ersten Blick kann ein Ridgeback wie ein großer [Magyar Vizsla](/compare/vizsla-vs-rhodesian-ridgeback/) aussehen, er ist aber größer und viel schwerer, mit dunklerem weizenfarbenem Fell und natürlich dem Ridge.
+- **Passt hervorragend zu:** Souveränen, aktiven Haltern, Läufern, Wanderern und [Mantrailing](/de/hundesport/#mantrailing)-Fans, die einen würdevollen, pflegeleichten, treuen Wach- und Laufhund schätzen.
+- **Passt eher nicht zu:** Unsicheren Ersthaltern mit Wunsch nach bedingungslosem „Will to please“, engen Innenstadtwohnungen oder überfüllten Hundewiesen voller distanzloser Hunde.
 
-### Wesen und Erziehung
+### Wichtige rassespezifische Vorsorge
 
-Ridgebacks sind treu, würdevoll und mit ihrer Familie anhänglich und Fremden gegenüber zurückhaltend. Sie sind eigenständig und intelligent und können stur sein, deshalb brauchen sie vom Welpenalter an konsequente, positive Erziehung. Sie brauchen täglich Bewegung und rennen gern, sind zu Hause aber meist ruhig. Ihr Jagdtrieb ist stark, und sie sind geschickt darin, Essen von der Küchenarbeitsplatte zu stehlen.
+Der charakteristische gegenläufige Haarkamm (*Ridge*) ist genetisch mit dem **Dermoid Sinus** verknüpft (einem hautröhrchenartigen Defekt entlang der Wirbelsäule, den seriöse Züchter direkt nach der Geburt abtasten). Prüfe außerdem Eltern-Befunde auf **Hüften (HD)**, **Ellbogen (ED)**, **JME** (Juvenile Myoklonische Epilepsie), **DM**, **Schilddrüse** und **EOAD** (früh einsetzende Taubheit) ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Das kurze Fell braucht kaum Pflege. Neben dem Dermoid-Sinus sind Hüft- und Ellbogendysplasie, Schilddrüsenunterfunktion und degenerative Myelopathie, eine Rückenmarkserkrankung, bekannt. Ridgebacks werden oft 10–12 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 146 (Rhodesian Ridgeback); Salmon Hillbertz et al., Nature Genetics (2007) zum Ridge und zum Dermoid-Sinus.*
+*Quellen: FCI-Standard Nr. 146; AKC Rassestandard; Salmon Hillbertz et al., Nature Genetics (2007).*

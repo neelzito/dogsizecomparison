@@ -1,19 +1,23 @@
-The White Swiss Shepherd Dog (*Berger Blanc Suisse*) descends from white German Shepherd Dogs. White coats appeared in early German Shepherd lines, but from the 1930s German breeders excluded white dogs from the breed. In North America, however, white Shepherds stayed popular and were bred as "American-Canadian White Shepherds". In the 1970s, some were imported to Switzerland, where breeders developed them into a separate breed. It was fully recognised by the FCI in 2011, with Switzerland as its country of origin. Today it's a gentle, intelligent and versatile family and working dog.
+Descending from white German Shepherd lines preserved in North America and refined in Switzerland into its own FCI breed—with a **straighter back and noticeably softer, gentler, less hard-edged temperament** than many working [German Shepherd Dogs](/compare/german-shepherd-dog-vs-white-swiss-shepherd-dog/)—the snow-white White Swiss Shepherd (*Berger Blanc Suisse*) is one of the most versatile, family-friendly large shepherd breeds alive.
 
-### What a White Swiss Shepherd's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 60–66 cm at the shoulder and about 30–40 kg for males, and 55–61 cm and about 25–35 kg for females. A White Swiss Shepherd reaches roughly an adult's mid-thigh. It's well-muscled and elegant, a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=white-swiss-shepherd-dog).
+White Swiss Shepherds are deeply affectionate, eager-to-please, empathetic dogs that **adore their family, thrive with children and generally get along nicely with other dogs**. Alert enough to announce visitors without sharp aggression, they shine in [Obedience](/sports/#obedience), [Agility](/sports/#agility), tracking, therapy work and active family hikes—offering much of the German Shepherd's beauty and brains in a softer, more biddable package than shaggy French herders like the [Briard](/compare/briard-vs-white-swiss-shepherd-dog/).
 
-### White Swiss Shepherd vs German Shepherd
+### Common challenges to watch for
 
-The White Swiss Shepherd is [about the same size as a German Shepherd](/compare/german-shepherd-dog-vs-white-swiss-shepherd-dog/), but it's always pure white, and its back is straighter rather than sloping. Most White Swiss Shepherds are also a little softer and calmer in temperament than working-line German Shepherds. The French [Briard](/compare/briard-vs-white-swiss-shepherd-dog/) is a similar size, with a long, shaggy coat.
+- **High emotional sensitivity & shyness risk:** Softness is a double-edged sword—harsh corrections break trust fast, and some lines lean anxious or sound-sensitive around fireworks, crowds or strangers without confident, positive puppy socialisation.
+- **Strong velcro attachment:** Deeply people-oriented; dislikes kennel life or long 8+ hour solo workdays.
+- **Daily mental & physical work:** Still an athletic shepherd needing 90 minutes of daily walks, training or scentwork to stay calm and confident.
+- **Blizzards of white fur:** Both stock-coated and long-coated varieties shed massive amounts of white hair year-round—brush 2–3× a week and accept white clothing accents.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-White Swiss Shepherds are friendly, affectionate and eager to please, devoted to their family and usually good with children and other dogs. They're alert but not aggressive, and sometimes reserved with strangers. They're intelligent and easy to train, and they do well in obedience, agility, tracking and as therapy dogs. They need daily exercise and mental work, and they don't like being left alone for long.
+- **Thrives with:** Active families, gentle committed first-time shepherd owners, hikers and dog-sport or therapy-dog volunteers wanting a softer, affectionate white shepherd.
+- **Tough match for:** Harsh military-style trainers, dark-wardrobe neat freaks hating white fur, sedentary homes or full-time commuters away all day.
 
-### Coat and health
+### Critical DNA & health watch-outs
 
-White Swiss Shepherds come with a medium-length (stock) coat or a long coat. Both have a dense undercoat that sheds heavily, especially seasonally, so expect white hair everywhere and brush several times a week. Known health problems include hip and elbow dysplasia, degenerative myelopathy and the MDR1 drug sensitivity, for which DNA tests exist. White Swiss Shepherds often live 12–14 years.
+Always verify parent DNA clearances for **MDR1** drug sensitivity (vital before routine wormers/anaesthesia!) and **DM (Degenerative Myelopathy)**, alongside **hips (HD)**, **elbows (ED)**, **spine/LTV**, **eye exams** and **sensitive stomach** management ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 347 (Berger Blanc Suisse); Swiss Kennel Club (SKG); United Kennel Club breed standard.*
+*Sources: FCI standard 347 (Berger Blanc Suisse); Swiss Kennel Club (SKG); UKC breed standard.*

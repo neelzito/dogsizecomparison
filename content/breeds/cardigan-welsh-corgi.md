@@ -1,24 +1,23 @@
-The Cardigan Welsh Corgi is the older of the two Welsh corgi breeds, from Cardiganshire in west Wales. Its ancestors are thought to have arrived with Celtic peoples who settled in Wales centuries ago. Farmers used Cardigans to drive cattle by nipping at their heels and to guard the farm. The Cardigan and the Pembroke were shown as one breed until 1934, when The Kennel Club separated them. The Cardigan is less well known than its royal cousin, but it's a steady, loyal and clever dog.
+The older of the two Welsh corgis—driving stubborn cattle across western Wales by nipping heels and standing guard over farms for centuries—the long-tailed Cardigan Welsh Corgi is heavier-boned, slightly calmer and more reserved than its famous royal cousin, the [Pembroke Welsh Corgi](/compare/pembroke-welsh-corgi-vs-cardigan-welsh-corgi/).
 
-### What a Cardigan's size means at home
+### Personality & everyday behaviour
 
-A Cardigan stands about 27–32 cm at the shoulder, around mid-shin on an adult, but it is long and solidly built: males weigh about 13.5–17 kg (30–38 lb) and females 11.5–15.5 kg (25–34 lb). That's heavy enough to put it in the medium size class on this site, even though it's short. It usually needs a 30″ (76 cm) crate because of its long body. See the [crate size calculator](/calculators/crate-size/#breed=cardigan-welsh-corgi). A Cardigan is too heavy for an airline cabin.
+Cardigans are steady, deeply loyal, dryly funny herding dogs that love their family and settle more calmly indoors than the buzzier Pembroke—while remaining **naturally cautious and watchful around strangers**. They are big working dogs in a low-slung 12–17 kg frame, excelling in herding, rally, nosework and obedience when motivated with upbeat positive training and food rewards.
 
-### Cardigan vs Pembroke
+### Common challenges to watch for
 
-The [Pembroke Welsh Corgi](/compare/pembroke-welsh-corgi-vs-cardigan-welsh-corgi/) is a little smaller and lighter. The easiest way to tell them apart:
+- **Herding nipping & stubborn independence:** Still a genuine cattle drover—running kids, cyclists and ankles can trigger instinctive heel-nipping without early redirection, and Cardigans think independently enough to test inconsistent rules.
+- **Big watchdog bark:** Boasts a surprisingly deep, resonant voice for doorbells and garden noises.
+- **Long back + short legs (IVDD risk):** Dwarfism (*chondrodysplasia*) leaves the long spine vulnerable—keep them lean, install ramps for sofas/cars and support chest and rear when lifting.
+- **Relentless double-coat shedding:** Weatherproof coat sheds heavily year-round and blows massive clumps twice a year.
 
-- **Tail:** the Cardigan has a long, fox-like tail. The Pembroke's is naturally short or traditionally docked.
-- **Ears:** the Cardigan's are larger and more rounded at the tips.
-- **Colours:** Cardigans come in more colours, including blue merle and brindle. Pembrokes are mostly red, sable, fawn or tricolour.
-- **Build:** the Cardigan is heavier-boned, with slightly bowed front legs.
+### Best fit vs. poor fit
 
-### Short legs, long back
+- **Thrives with:** Active families, apartments (with elevator/ground access) or houses, and humorous owners wanting a steadier, slightly less frantic corgi with a gorgeous fox tail.
+- **Tough match for:** Walk-up stairs, pristine fur-free homes, silent-neighbour flats or owners who forget a Corgi is a real working cattle herder.
 
-Like the Pembroke and the Dachshund, the Cardigan's short legs come from a form of dwarfism (chondrodysplasia), and its long back can be prone to disc problems. Keep your Cardigan lean, use ramps instead of letting it jump off high furniture, and support its back when lifting.
+### Health & Merle watch-outs
 
-### Temperament and care
+Check breeders for parent **PRA-rcd3** and **DM (Degenerative Myelopathy)** DNA tests, **hips (HD)**, **eye exams** and **IVDD** awareness ([Genetic Health Guide](/genetics-health/)). Unlike Pembrokes, Cardigans carry the **merle** gene—never cross two blue merles ([Coat Colour & Merle Calculator](/coat-genetics/)).
 
-Cardigans are calmer and more reserved than many Pembrokes. They're loyal and affectionate with their family, often wary of strangers, and make good watchdogs. They're true herders, so they need daily walks, games and training, and they may nip at heels. The double coat sheds heavily, especially in spring and autumn. Known health problems include degenerative myelopathy, a spinal cord disease (a DNA test exists), and progressive retinal atrophy (PRA). Cardigans often live 12–15 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Cardigan Welsh Corgi Club of America.*
+*Sources: FCI standard 38; AKC & The Kennel Club breed standards; CWCCA.*

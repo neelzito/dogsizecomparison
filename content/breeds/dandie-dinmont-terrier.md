@@ -1,19 +1,23 @@
-The Dandie Dinmont Terrier comes from the Scottish Borders, where it hunted otters, badgers and foxes. It's the only dog breed named after a fictional character: Dandie Dinmont, a farmer in Sir Walter Scott's novel *Guy Mannering* (1815), who kept a pack of these terriers. With its long, low body, large domed head and silky topknot, it looks unlike any other terrier. It's now rare, and The Kennel Club lists it as a vulnerable native breed.
+Forged along the rugged Scottish Borders to tackle otters, badgers and foxes—and the only dog breed named after a fictional character, the farmer Dandie Dinmont in Sir Walter Scott's 1815 novel *Guy Mannering*—the Dandie Dinmont Terrier hides real working steel beneath its domed head, silky topknot and soulful eyes. Gentler and calmer than a [Scottish Terrier](/compare/dandie-dinmont-terrier-vs-scottish-terrier/) and lighter than a [Skye Terrier](/compare/dandie-dinmont-terrier-vs-skye-terrier/), it is now one of Britain's rarest vulnerable native breeds.
 
-### What a Dandie's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 8–11 in (20.5–28 cm) at the shoulder and 18–24 lb (8–11 kg). A Dandie reaches around mid-shin on an adult. It's long, low and sturdy, much longer than it is tall. Because of its length, the [crate size calculator](/calculators/crate-size/#breed=dandie-dinmont-terrier) suggests a 36″ (91 cm) crate for an average adult. Most Dandies are over the cabin limit for dog and carrier.
+Dignified, affectionate and quietly comical, the Dandie lacks the frantic, yappy edge of many small terriers. Indoors it settles happily beside its people like a wise old soul; outdoors its deep, surprisingly booming bark and keen nose come alive on brisk daily walks, scent games and garden patrols.
 
-### Dandie vs Scottish and Skye Terrier
+### Common challenges to watch for
 
-The [Scottish Terrier](/compare/dandie-dinmont-terrier-vs-scottish-terrier/) is about the same height and weight but has a long, narrow head and a harsh black coat. The [Skye Terrier](/compare/dandie-dinmont-terrier-vs-skye-terrier/) is about the same height but heavier, with a long, flowing coat. The Dandie comes in "pepper" (grey) or "mustard" (fawn).
+- **Dignified terrier independence:** Polite yet firmly opinionated—it responds to warm, respectful, treat-based training and simply shuts down if nagged or bullied.
+- **Strong small-animal prey drive:** Centuries of otter and vermin hunting linger; pet rodents, rabbits and unfamiliar neighbourhood cats can trigger fast pursuit.
+- **Specialised pepper-or-mustard coat care:** Its crisp-and-soft double coat requires regular combing and periodic hand-stripping to keep texture and colour healthy (clipping softens and fades the coat).
+- **Surprisingly deep watchdog voice:** Rarely neurotic, yet greets unexpected visitors with the resonant bark of a dog three times its 8–11 kg size.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Dandies are calm, dignified and affectionate, gentler than most terriers but still independent and brave. They need daily walks and play. They can be stubborn, so patient training works best.
+- **Thrives with:** Calm families, singles or seniors—in city flats or country cottages—who want a low-key, loyal, wonderfully eccentric terrier with manageable daily exercise needs.
+- **Tough match for:** Homes with free-roaming small pets, owners unwilling to learn hand-stripping/grooming upkeep or impatient buyers (long breeder waitlists are normal).
 
-### Coat and health
+### Health watch-outs
 
-The coat is a mix of soft and harsh hair, with a silky topknot. It needs regular brushing and hand-stripping. Like other long-backed breeds, Dandies can be prone to disc problems (IVDD), so keep them lean and discourage jumping. Glaucoma is also known. Dandies often live 12–15 years.
+Because of its long, curved weasel-like back, protect against **intervertebral disc disease (IVDD)** by keeping weight lean and avoiding furniture jumps. Also check parent **glaucoma / eye screening** and **Cushing's disease** awareness ([Genetic Health Guide](/genetics-health/)). Lifespan averages 12–15 years.
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard and vulnerable native breeds list.*
+*Sources: FCI standard 168; AKC & The Kennel Club breed standards (Vulnerable Native Breeds list).*

@@ -12,7 +12,7 @@
  */
 const L = require("./site/lib");
 const { place } = L;
-const { fs, path, ROOT, esc, avg, round, list, pct, aName, H, W, H1, W1, FT, cm, inch, kg, lb, life, BREEDS, BY_ID, N, TRAIT_KEYS, TRAIT_INFO,
+const { fs, path, ROOT, esc, avg, round, list, pct, aName, H, W, H1, W1, FT, cm, inch, kg, lb, life, BREEDS, BY_ID, N, TRAIT_KEYS, TRAIT_INFO, BEHAV_KEYS, BEHAV_INFO,
   SIZES, SIZE_INFO, GROUPS, groupUrl, groupLabel, sizeUrl, sizeWord, COUNTRIES, countryUrl, cabin, CABIN, CABIN_MAX_DOG,
   share, nearest, bodyLandmark, bodyUnits, MALE, FEMALE, COLORS, scene, markdown, frontMatter, crumbs, page,
   breedCard, breedGrid, toolLink, spanH, spanW, faqBlock, slug, growthRows } = L;
@@ -186,15 +186,22 @@ function comparePhotos(A, B) {
   return `<div class="cmp-photos">${fig(A)}${fig(B)}</div>`;
 }
 
-// "At a glance" ratings on breed pages, with concrete exercise, cost and honest trade-offs.
+// "At a glance" ratings on breed pages: behaviour & temperament first, then lifestyle, exercise, cost & honest trade-offs.
 function traitsCard(b) {
   const t = b.traits;
+  const bh = b.behav;
   const r = L.breedReality(b, "en");
-  const rows = TRAIT_KEYS.map((k) => `<li><span class="tr-k">${TRAIT_INFO[k].label}</span><span class="tr-v"><span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= t[k] ? ' class="on"' : ""}></i>`).join("")}</span>${TRAIT_INFO[k].vals[t[k] - 1]}</span></li>`).join("");
+  const dotsRow = (lbl, val, txt) => `<li><span class="tr-k">${lbl}</span><span class="tr-v"><span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= val ? ' class="on"' : ""}></i>`).join("")}</span>${txt}</span></li>`;
+  const behavRows = BEHAV_KEYS.map((k) => dotsRow(BEHAV_INFO[k].label, bh[k], BEHAV_INFO[k].vals[bh[k] - 1])).join("");
+  const lifeRows = TRAIT_KEYS.map((k) => dotsRow(TRAIT_INFO[k].label, t[k], TRAIT_INFO[k].vals[t[k] - 1])).join("");
   const extraRows = `<li><span class="tr-k">Daily exercise</span><span class="tr-v">${r.exercise}</span></li><li><span class="tr-k">Est. monthly cost</span><span class="tr-v"><a href="/calculators/dog-cost/#breed=${b.id}">${r.cost}</a></span></li>`;
   const tradeHtml = r.tradeoffs.length ? `<ul class="tradeoff-list">${r.tradeoffs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
-  return `<div class="card traits"><h2>${esc(b.name)} at a glance</h2><ul class="trait-list">${rows}${extraRows}</ul>${tradeHtml}
-  <p class="muted small">General tendencies for the breed; individual dogs vary.</p>
+  return `<div class="card traits"><h2>${esc(b.name)}: behaviour &amp; lifestyle</h2>
+  <p class="behav-subhead" style="margin-top:0;padding-top:0;border-top:0;">Temperament &amp; behaviour</p>
+  <ul class="trait-list">${behavRows}</ul>
+  <p class="behav-subhead">Home, care &amp; daily life</p>
+  <ul class="trait-list">${lifeRows}${extraRows}</ul>${tradeHtml}
+  <p class="muted small">General breed tendencies; individual dogs vary.</p>
   <p><a href="/breed-finder/?size=${b.size.toLowerCase()}&amp;energy=${t.energy}">Find breeds like this in the breed finder →</a></p></div>`;
 }
 
@@ -281,8 +288,8 @@ function breedPage(b) {
 
   const body = `${cr.html}
 <header class="page-head">
-  <h1>${esc(b.name)} size compared to a human</h1>
-  <p class="lede">${esc(b.name)}: ${b.size === "Toy" && b.group === "Toy" ? "toy dog" : `${sizeWord(b)} ${esc(b.group === "Designer / Mixed" ? "designer" : b.group.toLowerCase())} dog`} from ${esc(place(b.origin))}. ${b.aliases.length ? `Also known as ${esc(L.list(b.aliases))}. ` : ""}Height, weight and how it compares, drawn to scale.</p>
+  <h1>${esc(b.name)}: temperament, size &amp; daily life</h1>
+  <p class="lede">${esc(b.name)}: ${b.size === "Toy" && b.group === "Toy" ? "toy dog" : `${sizeWord(b)} ${esc(b.group === "Designer / Mixed" ? "designer" : b.group.toLowerCase())} dog`} from ${esc(place(b.origin))}. ${b.aliases.length ? `Also known as ${esc(L.list(b.aliases))}. ` : ""}Behaviour, daily reality, height and weight drawn to scale.</p>
 </header>
 <section class="card">
   ${scene(dogs, { title: `${b.name} drawn to scale next to a 175 cm person and a ${ref.name}` })}
@@ -290,15 +297,16 @@ function breedPage(b) {
   <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">Compare the ${esc(b.name)} with other breeds →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
-<nav class="page-toc" aria-label="On this page"><a href="#size">Size</a><a href="#vs-human">vs Human</a>${sp ? `<a href="#speed">Speed</a>` : ""}${b.sameSexes ? "" : `<a href="#male-vs-female">Male vs Female</a>`}<a href="#growth-chart">Growth chart</a>${handWritten ? `<a href="#about">About &amp; care</a>` : ""}<a href="#similar">Similar breeds</a><a href="#faq">FAQ</a></nav>
+<nav class="page-toc" aria-label="On this page">${handWritten ? `<a href="#about">Temperament &amp; living with one</a>` : ""}<a href="#size">Size &amp; vs human</a>${sp ? `<a href="#speed">Speed</a>` : ""}${b.sameSexes ? "" : `<a href="#male-vs-female">Male vs Female</a>`}<a href="#growth-chart">Growth chart</a><a href="#similar">Similar breeds</a><a href="#faq">FAQ</a></nav>
 <div class="cols">
 <article class="prose">
   ${conservationBanner(b.id, false)}
   ${photoFigure(b)}
-  <h2 id="size">How big is ${aName(b)}?</h2>
-  <p>${esc(breedIntro(b))}</p>${lookalikeLink(b.id, "en")}
+  ${handWritten ? `<h2 id="about">Temperament &amp; living with ${aName(b)}</h2>${handWritten}` : ""}
+  ${lookalikeLink(b.id, "en")}
   ${pairs.length ? `<p class="inline-links">Head to head: ${pairs.slice(0, 4).map((p) => `<a href="${p.url}">${esc(p.a.name)} vs ${esc(p.b.name)}</a>`).join(" · ")}</p>` : ""}
-  <h2 id="vs-human">${esc(b.name)} compared to a human</h2>
+  <h2 id="size">How big is ${aName(b)}?</h2>
+  <p>${esc(breedIntro(b))}</p>
   <p>${esc(humanText(b))}</p>
   <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${b.size === "Large" || b.size === "Giant" ? `\n  <p class="inline-links">See also: <a href="/articles/longest-living-large-dog-breeds/">longest-living large dog breeds</a></p>` : c !== "no" ? `\n  <p class="inline-links">Air travel: <a href="/articles/flying-with-a-dog-in-the-cabin/">flying with a dog in the cabin</a></p>` : ""}${sp ? `\n  ${sp.section}` : ""}
   ${b.sameSexes ? "" : `<h2 id="male-vs-female">Male vs female ${esc(b.name)}</h2><p>${esc(sexText(b))}</p>${sexTable}`}
@@ -307,7 +315,6 @@ function breedPage(b) {
   ${growthTable(b)}
   <p class="muted small">Estimated from typical growth curves for ${b.size.toLowerCase()} breeds and the breed-standard adult weight; individual puppies vary. Enter your puppy's age and weight in the <a href="/calculators/puppy-weight/#breed=${b.id}">${esc(b.name)} puppy weight calculator</a> for a personal estimate.</p>
   ${srcLine ? `<p class="src-note">${esc(srcLine)}</p>` : ""}
-  ${handWritten ? `<h2 id="about">About the ${esc(b.name)}</h2>${handWritten}` : ""}
   ${L.shareChartCard(og, `${b.name} size chart drawn to scale next to ${aName(ref)}`, "en")}
 </article>
 <aside class="side">
@@ -327,8 +334,8 @@ ${L.discover(url, false, b.id, cu)}
 <aside class="disclaimer" role="note">Sizes are breed-standard ranges for adult dogs; individual dogs, working lines and dogs from different countries can be bigger or smaller. Airline notes are a general guide only. Check with your airline and your vet. <a href="/about/#disclaimer">Disclaimer</a>.</aside>`;
   emit(url, page({
     url, current: "/breeds/",
-    title: `${b.name} Size, Weight & Traits: Height vs Human`,
-    description: `How big is ${aName(b)}? ${H1(avg(b.m.h))} tall, ${W1(avg(b.m.w))} avg—see height vs human, growth chart & lifespan.`,
+    title: `${b.name}: Temperament, Size & Living With One`,
+    description: `${b.name} behaviour, temperament & size: ${H1(avg(b.m.h))} tall, ${W1(avg(b.m.w))} avg—barking, prey drive, guarding, exercise, cost & to-scale human chart.`,
     body, ld: [cr.ld, fq.ld, photoLd(b)].filter(Boolean), ogImage: og, ogAlt: `${b.name} drawn to scale next to a ${ref.name}`,
   }), 0.7);
 }
@@ -391,11 +398,16 @@ function comparePage(p) {
     ${row("Airplane cabin", cabinLbl(A), cabinLbl(B))}${spA || spB ? row("Sprint speed", spFmt(spA, A), spFmt(spB, B)) : ""}</tbody></table></div>`;
   const dots = (v) => `<span class="dots" aria-hidden="true">${[1, 2, 3].map((i) => `<i${i <= v ? ' class="on"' : ""}></i>`).join("")}</span>`;
   const traitCell = (b, k) => `<span class="tr-cell">${dots(b.traits[k])}<span>${TRAIT_INFO[k].vals[b.traits[k] - 1]}</span></span>`;
+  const behavCell = (b, k) => `<span class="tr-cell">${dots(b.behav[k])}<span>${BEHAV_INFO[k].vals[b.behav[k] - 1]}</span></span>`;
+  const diffRow = (lbl, a, b, diff) => `<tr${diff ? ' class="is-diff"' : ""}><td>${lbl}</td><td>${a}</td><td>${b}</td></tr>`;
   const rA = L.breedReality(A, "en"), rB = L.breedReality(B, "en");
-  const traitsTable = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th>Trait</th><th><a href="${A.url}">${esc(A.name)}</a></th><th><a href="${B.url}">${esc(B.name)}</a></th></tr></thead><tbody>
-    ${TRAIT_KEYS.map((k) => row(TRAIT_INFO[k].label, traitCell(A, k), traitCell(B, k))).join("")}
-    ${row("Daily exercise", rA.exercise, rB.exercise)}
-    ${row("Est. monthly cost", `<a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">${rA.cost}</a>`, `<a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">${rB.cost}</a>`)}</tbody></table></div>
+  const traitsTable = `<div class="table-scroll"><table class="data-table cmp-table"><thead><tr><th>Behaviour &amp; lifestyle</th><th><a href="${A.url}">${esc(A.name)}</a></th><th><a href="${B.url}">${esc(B.name)}</a></th></tr></thead><tbody>
+    <tr class="cmp-sec-row"><th colspan="3">Temperament &amp; behaviour (highlighted rows differ)</th></tr>
+    ${BEHAV_KEYS.map((k) => diffRow(BEHAV_INFO[k].label, behavCell(A, k), behavCell(B, k), A.behav[k] !== B.behav[k])).join("")}
+    <tr class="cmp-sec-row"><th colspan="3">Home, care &amp; daily life</th></tr>
+    ${TRAIT_KEYS.map((k) => diffRow(TRAIT_INFO[k].label, traitCell(A, k), traitCell(B, k), A.traits[k] !== B.traits[k])).join("")}
+    ${diffRow("Daily exercise", rA.exercise, rB.exercise, rA.exercise !== rB.exercise)}
+    ${diffRow("Est. monthly cost", `<a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">${rA.cost}</a>`, `<a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">${rB.cost}</a>`, false)}</tbody></table></div>
     <p class="muted small">General breed tendencies; individual dogs vary. <a href="/calculators/dog-cost/#breed=${A.id}&amp;breed2=${B.id}">Compare full lifetime costs →</a> · <a href="/breed-finder/">Filter all breeds →</a></p>`;
   const hA = avg(A.m.h), hB = avg(B.m.h);
   const bigger = hA >= hB ? A : B, smaller = bigger === A ? B : A;
@@ -875,8 +887,9 @@ function finderPage() {
   const lvl = ["Low", "Moderate", "High"];
   const card = (b) => {
     const t = b.traits;
+    const bh = b.behav;
     const search = [b.name, ...b.aliases].map(slug).join(" ");
-    const attrs = ` data-id="${b.id}" data-search="${esc(search)}" data-size="${b.size.toLowerCase()}" data-group="${groupSlugOf(b.group)}" data-h="${round(b.hAvg, 1)}" data-w="${round(b.wAvg, 1)}" data-life="${round(b.lifeAvg, 1)}" data-cabin="${cabin(b)}" ${TRAIT_KEYS.map((k) => `data-${k}="${t[k]}"`).join(" ")}`;
+    const attrs = ` data-id="${b.id}" data-search="${esc(search)}" data-size="${b.size.toLowerCase()}" data-group="${groupSlugOf(b.group)}" data-h="${round(b.hAvg, 1)}" data-w="${round(b.wAvg, 1)}" data-life="${round(b.lifeAvg, 1)}" data-cabin="${cabin(b)}" ${TRAIT_KEYS.map((k) => `data-${k}="${t[k]}"`).join(" ")} ${BEHAV_KEYS.map((k) => `data-${k}="${bh[k]}"`).join(" ")}`;
     const kidsTxt = t.kids === 3 ? " · great w/ kids" : t.kids === 2 ? " · good w/ kids" : "";
     const aptTxt = t.apt === 3 ? " · apt OK" : "";
     return `<div class="fcard"${attrs}>${breedCard(b, { extra: `${b.size} · ${lvl[t.energy - 1].toLowerCase()} energy · ${["low", "mod", "high"][t.shed - 1]} shed${kidsTxt}${aptTxt}` })}<button type="button" class="fcard-pick" data-pick="${b.id}" aria-pressed="false" title="Add to comparison shortlist" aria-label="Select ${esc(b.name)} to compare">+</button></div>`;
@@ -903,6 +916,10 @@ function finderPage() {
   ${sel("kids", "With children", [["", "Any"], ["3", "Great with kids"], ["2", "Good or great"]])}
   ${sel("novice", "First-time owners", [["", "Any"], ["3", "Great for beginners"], ["2", "OK or great"]])}
   ${sel("apt", "Apartment living", [["", "Any"], ["3", "Good in apartments"], ["2", "Possible or good"]])}
+  ${sel("bark", "Barking / vocalness", [["", "Any"], ["1", "Quiet only"], ["2", "Quiet or moderate"]])}
+  ${sel("prey", "Prey & chase drive", [["", "Any"], ["1", "Low only (easier off-leash)"], ["2", "Low or moderate"]])}
+  ${sel("dogs", "With other dogs", [["", "Any"], ["3", "Very social"], ["2", "Moderate or social"]])}
+  ${sel("alone", "Alone-time tolerance", [["", "Any"], ["3", "Independent"], ["2", "Moderate or independent"]])}
   <label class="chk"><input type="checkbox" name="cabin"> <span>Can fly in the cabin (8 kg limit)</span></label>
   <label class="ff"><span class="ff-k">Group</span><select name="group"><option value="">All groups</option>${GROUPS.map((g) => `<option value="${groupSlugOf(g)}">${esc(g === "Designer / Mixed" ? "Designer & mixed" : g)}</option>`).join("")}</select></label>
   <label class="ff"><span class="ff-k">Sort by</span><select name="sort"><option value="name">Name</option><option value="h-desc">Tallest first</option><option value="h-asc">Smallest first</option><option value="w-desc">Heaviest first</option><option value="w-asc">Lightest first</option><option value="life-desc">Longest-living first</option></select></label>
@@ -1229,12 +1246,13 @@ const noindexUrls = new Set();
 // Write compact trait & speed lookup for the comparison tool before versioning assets.
 {
   const traits = Object.fromEntries(BREEDS.map((b) => [b.id, TRAIT_KEYS.map((k) => b.traits[k])]));
+  const behav = Object.fromEntries(BREEDS.map((b) => [b.id, BEHAV_KEYS.map((k) => b.behav[k])]));
   const speed = {};
   for (const b of BREEDS) {
     const sp = SPEED.forBreed(b);
     if (sp) speed[b.id] = [sp.top10Mph, sp.topMph, sp.rank, sp.of, sp.n];
   }
-  fs.writeFileSync(path.join(ROOT, "js/breed-extras.js"), `// Generated by tools/build_site.js — breed traits and Fast CAT speeds for js/app.js.\nwindow.BREED_TRAITS=${JSON.stringify(traits)};\nwindow.BREED_SPEED=${JSON.stringify(speed)};\n`);
+  fs.writeFileSync(path.join(ROOT, "js/breed-extras.js"), `// Generated by tools/build_site.js — breed traits, behaviour & Fast CAT speeds for js/app.js and js/quiz.js.\nwindow.BREED_TRAITS=${JSON.stringify(traits)};\nwindow.BREED_BEHAV=${JSON.stringify(behav)};\nwindow.BREED_SPEED=${JSON.stringify(speed)};\n`);
 }
 
 require("./site/de/tool").writeI18n(); // before pages, so their ?v= hash is current

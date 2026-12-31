@@ -1,27 +1,23 @@
-The Maltese is one of the oldest toy breeds, a small white companion dog that has been kept around the Mediterranean for more than two thousand years. Ancient Greek and Roman writers described little white dogs from the region, and Maltese-type dogs appear on Greek pottery. The breed is named after Malta, although some historians think the name refers to the Croatian island of Mljet or a town in Sicily. Kept by noblewomen and royalty for centuries, the Maltese is gentle, playful and devoted to its people.
+Treasured across the Mediterranean for more than two millennia as a pure lap and palace companion, the Maltese is tiny, sparkling white, low-shedding and deeply devoted—yet far livelier and cheekier than a porcelain figurine.
 
-### What a Maltese's size means at home
+### Personality & everyday behaviour
 
-A Maltese stands about 18–23 cm at the shoulder, around ankle height on an adult. The AKC calls for under 7 lb (3.2 kg), and most weigh 2–3 kg. It fits into any home, including small flats, and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=maltese). Its small size means it can be hurt by falls or rough handling, so teach children to sit down to hold it.
+Maltese are gentle, playful, perceptive little dogs that thrive on closeness and love performing tricks for praise and treats. They adapt seamlessly to small apartments, have virtually no prey drive, and are affectionate with their family. While generally friendly, they are **more alert and quicker to bark at hallway noises** than the calmer [Shih Tzu](/compare/shih-tzu-vs-maltese/), and tiny size can make them cautious around rough, loud children or giant unfamiliar dogs.
 
-### Flying with a Maltese
+### Common challenges to watch for
 
-A Maltese is one of the easiest dogs to take in an airline cabin. Even with a carrier, it is far under the 8 kg (17.6 lb) limit many airlines set. Check your airline's carrier rules with the [airline cabin check](/calculators/airline-cabin/#breed=maltese).
+- **Separation anxiety risk:** Bred for thousands of years to live in human laps; Maltese strongly dislike long daily stretches home alone.
+- **High-maintenance silky coat & tear staining:** Hair grows continuously with very little shedding, meaning **daily combing** or a **professional trim every 6–8 weeks** plus gentle daily eye-wiping to limit reddish tear stains.
+- **Tricky house-training & fragility:** Tiny 2–3 kg frame means small bladders, reluctance in cold rain, and genuine fracture risk from sofa leaps.
+- **Alert barking:** Needs calm desensitisation to doorbells and corridor footsteps in flats.
 
-### Maltese vs Bichon, Shih Tzu and Yorkie
+### Best fit vs. poor fit
 
-The Maltese is often confused with other small white or long-coated dogs:
+- **Thrives with:** Apartment dwellers, remote workers, seniors and attentive owners wanting a featherweight, low-shedding, easily portable ([airline-cabin friendly](/calculators/airline-cabin/#breed=maltese)) shadow companion.
+- **Tough match for:** Households with rambunctious toddlers, full-time commuters away 8+ hours daily, or owners avoiding frequent grooming.
 
-- The [Bichon Frise](/compare/bichon-frise-vs-maltese/) is taller and heavier, with a curly coat.
-- The [Shih Tzu](/compare/shih-tzu-vs-maltese/) is sturdier, with a flatter face.
-- The [Yorkshire Terrier](/compare/yorkshire-terrier-vs-maltese/) is about the same size but has a blue-and-tan coat and a terrier's temperament.
+### Health watch-outs
 
-### Coat care
+Common watch-outs include dental disease (tiny jaws crowd teeth quickly), patellar luxation, tracheal collapse (walk strictly on a harness!), hypoglycaemia in puppies, portosystemic liver shunts and White Dog Shaker Syndrome. Compare with the slightly sturdier, curlier [Bichon Frise](/compare/bichon-frise-vs-maltese/).
 
-The Maltese has a single coat of long, straight, silky white hair and no undercoat. It sheds very little, but a full coat needs daily brushing to prevent mats. Most pet owners choose a short "puppy cut". Tear staining (reddish-brown marks under the eyes) is common, and gentle daily cleaning helps.
-
-### Health
-
-Like many toy breeds, the Maltese is prone to dental disease because its teeth are crowded. Daily tooth brushing and regular dental checks make a big difference. Loose kneecaps (luxating patella) and a weak windpipe (tracheal collapse) also occur, so use a harness rather than a collar. Maltese are long-lived, typically 12–15 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 65 (Maltese).*
+*Sources: FCI standard 65; AKC & The Kennel Club breed standards.*

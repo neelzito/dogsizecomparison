@@ -1,23 +1,23 @@
-The Shiba Inu is the smallest of Japan's six native spitz breeds, an ancient hunting dog used to flush birds and small game in the mountains. It was declared a natural monument of Japan in 1936. During and after the Second World War, bombing, food shortages and a distemper epidemic nearly wiped it out. The modern breed was rebuilt from the few surviving bloodlines. Today it is the most popular dog breed in Japan and well known worldwide, partly thanks to internet fame as the "Doge".
+One of Japan's ancient native spitz breeds, originally bred to flush small game and birds through dense mountain brush, the Shiba Inu is often described as "a cat in a dog's body". Clean, quiet indoors, dignified and fiercely independent, it rewards owners who admire self-reliance—and thoroughly frustrates anyone expecting Retriever-style eagerness to please.
 
-### What a Shiba's size means at home
+### Personality & everyday behaviour
 
-A male Shiba stands about 37–42 cm at the shoulder, just below an adult's knee, and weighs around 10.5 kg (23 lb). Females are about 35–40 cm and 7.5–8 kg (17 lb). It is compact, muscular and fox-like, a good size for flats and city life as long as it gets daily exercise. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=shiba-inu). A Shiba is too heavy for most airline cabins.
+Shibas are fastidiously clean (often grooming their own paws and house-training remarkably fast), **quiet around the house** and comfortable with moderate alone time—making them one of the few breeds that genuinely cope well with calm independence. They are loyal to their inner circle yet **aloof with strangers** and frequently **selective or intolerant with unfamiliar dogs** (especially pushy same-sex dogs).
 
-### Shiba vs Akita
+### Common challenges to watch for
 
-The [Akita Inu](/compare/shiba-inu-vs-akita-inu-japanese/) looks like a much larger Shiba: it is about 25 cm taller and roughly three times as heavy. Both share the curled tail, pricked ears and independent nature of the Japanese spitz breeds. The Shiba is about the same height as a [Boston Terrier](/compare/boston-terrier-vs-shiba-inu/), but a very different kind of dog.
+- **Unreliable off-leash recall & high prey drive:** A Shiba off-leash near squirrels, cats or roads is a major flight risk; treat leashes and secure fences as non-negotiable.
+- **Extreme independence in training:** Brilliant, yet refuses boring drills unless there's clear value in it for them—harsh corrections permanently damage trust.
+- **The "Shiba scream":** Normally quiet, yet nail trims, vet exams or restraint can trigger an astonishingly loud, theatrical shriek unless cooperative handling is practised early.
+- **Heavy seasonal coat blow & resource guarding:** Sheds massive tufts twice a year and can guard high-value chews or toys if not taught calm trade-ups early.
 
-### Temperament: independent and proud
+### Best fit vs. poor fit
 
-Shibas are clean, quiet indoors and loyal, but they're famously independent, more like a cat than a Labrador. They don't always come when called, and their strong prey drive means many can't be trusted off the lead. They're also escape artists. Shibas can be reserved with strangers and possessive of food or toys, so early socialisation and patient, reward-based training matter. When they're unhappy, some produce a loud, high-pitched "Shiba scream".
+- **Thrives with:** Calm, patient, respectful owners (often apartment dwellers or cat-lovers) who appreciate a clean, quiet, independent companion with dry humour.
+- **Tough match for:** First-time owners wanting a cuddly, off-leash, dog-park social butterfly or effortless obedience star.
 
-### Coat and care
+### Health watch-outs
 
-The Shiba's double coat sheds heavily, especially when it "blows" its undercoat once or twice a year. Expect clouds of fur, and brush daily during those weeks. The coat comes in red, black and tan, and sesame, all with cream markings (*urajiro*).
+Generally sturdy and long-lived (often 13–16 years), with primary screening for patellar luxation, hip dysplasia, allergies and eye conditions (glaucoma, cataracts). Compare with its much larger Japanese cousin, the [Japanese Akita Inu](/compare/shiba-inu-vs-akita-inu-japanese/).
 
-### Health
-
-Shibas are generally healthy and long-lived, often 13–16 years. Known problems include allergies, loose kneecaps, eye diseases such as glaucoma, and GM1 gangliosidosis, a rare inherited nerve disease for which a DNA test exists.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 257 (Shiba); Nihon Ken Hozonkai (NIPPO).*
+*Sources: FCI standard 257; Nippo, AKC & The Kennel Club standards.*

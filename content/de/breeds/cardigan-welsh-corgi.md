@@ -1,24 +1,23 @@
-Der Welsh Corgi Cardigan ist die ältere der beiden walisischen Corgi-Rassen und stammt aus Cardiganshire im Westen von Wales. Seine Vorfahren kamen vermutlich mit keltischen Völkern, die sich vor Jahrhunderten in Wales niederließen. Bauern setzten Cardigans ein, um Rinder durch Zwicken in die Fersen zu treiben und den Hof zu bewachen. Cardigan und Pembroke wurden bis 1934 als eine Rasse ausgestellt, dann trennte der Kennel Club sie. Der Cardigan ist weniger bekannt als sein königlicher Vetter, aber ein ausgeglichener, treuer und kluger Hund.
+Als die ältere der beiden walisischen Corgi-Rassen – über Jahrhunderte im Westen von Wales dafür eingesetzt, eigensinnige Rinder per Fersenzwicken zu treiben und Höfe zu bewachen – ist der langrutige Welsh Corgi Cardigan kräftiger gebaut, etwas gesetzter und reservierter als sein berühmter königlicher Vetter, der [Welsh Corgi Pembroke](/de/vergleich/welsh-corgi-pembroke-vs-welsh-corgi-cardigan/).
 
-### Was die Größe eines Cardigans im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Cardigan misst etwa 27–32 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber lang und kräftig gebaut: Rüden wiegen etwa 13,5–17 kg, Hündinnen 11,5–15,5 kg. Das reicht trotz seiner geringen Höhe für die mittlere Größenklasse auf dieser Website. Wegen seines langen Körpers braucht er meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=cardigan-welsh-corgi). Für die Flugzeugkabine ist ein Cardigan zu schwer.
+Cardigans sind nervenstarke, tief loyale Hütehunde mit trockenem Humor, die ihre Familie lieben und im Haus oft etwas gelassener ruhen als der quirligere Pembroke – **Fremden gegenüber bleiben sie dabei natürlich vorsichtig und wachsam**. Sie sind echte große Arbeitshunde im tiefgelegten 12–17-kg-Format und glänzen beim Hüten, Rally Obedience und in der Nasenarbeit, wenn man sie humorvoll und mit guten Belohnungen motiviert.
 
-### Cardigan und Pembroke
+### Typische Herausforderungen
 
-Der [Welsh Corgi Pembroke](/compare/pembroke-welsh-corgi-vs-cardigan-welsh-corgi/) ist etwas kleiner und leichter. So unterscheidest du sie am einfachsten:
+- **Hütetrieb & eigenständiger Kopf:** Bleibt ein echter Rindertreiber – rennende Kinder, Radfahrer und Knöchel lösen ohne frühe Umlenkung Fersenzwicken aus, und inkonsequente Regeln hinterfragt er souverän.
+- **Kräftige Wachhund-Stimme:** Verfügt über ein erstaunlich tiefes, volles Bellen bei Klingel- und Gartengeräuschen.
+- **Langer Rücken + kurze Beine (Bandscheibenrisiko):** Die rassetypische Kurzbeinigkeit (*Chondrodysplasie*) macht den langen Rücken empfindlich – schlank halten, Rampen an Sofa und Auto nutzen und beim Hochheben Brust und Hinterhand stützen.
+- **Dauerhaftes Haaren:** Das wetterfeste Doppelfell haart ganzjährig stark und wirft zweimal jährlich gewaltige Büschel ab.
 
-- **Rute:** Der Cardigan hat eine lange, fuchsähnliche Rute. Die des Pembroke ist von Natur aus kurz oder wurde traditionell kupiert.
-- **Ohren:** Die des Cardigans sind größer und an den Spitzen runder.
-- **Farben:** Cardigans gibt es in mehr Farben, darunter Blue Merle und gestromt. Pembrokes sind meist rot, zobelfarben, falb oder dreifarbig.
-- **Körperbau:** Der Cardigan ist schwerer in den Knochen, mit leicht gebogenen Vorderbeinen.
+### Passt gut vs. passt eher nicht
 
-### Kurze Beine, langer Rücken
+- **Passt hervorragend zu:** Aktiven Familien, Wohnungen (mit Aufzug oder Erdgeschoss) oder Häusern und humorvollen Haltern, die einen etwas ruhigeren Corgi mit markanter Fuchsrute schätzen.
+- **Passt eher nicht zu:** Treppenhaus-Etagenwohnungen, haarfreien Wohnzimmern, extrem lärmempfindlichen Nachbarn oder Menschen, die einen Corgi für einen reinen Schoßhund halten.
 
-Wie beim Pembroke und beim Dackel gehen die kurzen Beine des Cardigans auf eine Form von Zwergwuchs (Chondrodysplasie) zurück, und sein langer Rücken kann zu Bandscheibenproblemen neigen. Halte deinen Cardigan schlank, nutze Rampen, statt ihn von hohen Möbeln springen zu lassen, und stütze beim Hochheben seinen Rücken.
+### Gesundheit & Merle-Vorsorge
 
-### Wesen und Pflege
+Achte auf Eltern-DNA-Tests für **PRA-rcd3** und **DM (Degenerative Myelopathie)**, **Hüften (HD)**, **Augenuntersuchungen** sowie **IVDD**-Rückenprophylaxe ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Anders als Pembrokes tragen Cardigans das **Merle**-Gen – niemals zwei Blue-Merle-Hunde verpaaren ([Fellfarben- & Merle-Rechner](/de/fellfarben-genetik/)).
 
-Cardigans sind ruhiger und zurückhaltender als viele Pembrokes. Mit ihrer Familie sind sie treu und anhänglich, Fremden gegenüber oft misstrauisch und gute Wachhunde. Sie sind echte Treibhunde, brauchen daher tägliche Spaziergänge, Spiele und Training und zwicken womöglich in die Fersen. Das Doppelfell haart stark, besonders im Frühjahr und Herbst. Bekannte Gesundheitsprobleme sind die degenerative Myelopathie, eine Rückenmarkserkrankung (es gibt einen DNA-Test), und progressive Retinaatrophie (PRA). Cardigans werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Cardigan Welsh Corgi Club of America.*
+*Quellen: FCI-Standard Nr. 38; AKC & The Kennel Club Rassestandards; CWCCA.*

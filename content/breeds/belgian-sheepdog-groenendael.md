@@ -1,19 +1,23 @@
-The Groenendael is the long-haired black variety of the Belgian Shepherd. It was developed in the 1890s by Nicholas Rose, a breeder who lived at the Château de Groenendael near Brussels and bred from a pair of black long-haired herding dogs. Groenendaels served as messenger and ambulance dogs in the First World War and later as police dogs. In the US, the AKC calls the breed the Belgian Sheepdog. It's an elegant, intelligent and very attached companion.
+The dramatic, all-black, long-haired variety of the Belgian Shepherd (called simply the Belgian Sheepdog by the AKC)—sharing its core DNA with the fawn [Tervuren](/compare/belgian-sheepdog-groenendael-vs-belgian-tervuren/) and short-coated [Malinois](/compare/belgian-malinois-vs-belgian-sheepdog-groenendael/) ([Belgian Shepherd Types Explained](/articles/belgian-shepherd-types/))—the Groenendael is **a sleek, intensely devoted, lightning-fast working dog** that mirrors its owner's every emotion.
 
-### One breed or four?
+### Personality & everyday behaviour
 
-The FCI treats the Belgian Shepherd as one breed with four coat varieties: the Groenendael (long, black), the [Tervuren](/compare/belgian-sheepdog-groenendael-vs-belgian-tervuren/) (long, fawn to mahogany), the [Malinois](/compare/belgian-malinois-vs-belgian-sheepdog-groenendael/) (short, fawn) and the Laekenois (rough). The AKC treats the Groenendael, Tervuren and Malinois as separate breeds. All are about the same size and build.
+Groenendaels are extraordinarily intelligent, observant, deeply handler-attached shepherds that love learning complex skills and shine in [Agility](/sports/#agility), [Obedience](/sports/#obedience), tracking, search-and-rescue and herding. Most lines run slightly softer and a notch less extreme than hard-edged working Malinois, yet they still carry serious watchdog alertness, **natural reserve around strangers** and nonstop mental drive.
 
-### What a Groenendael's size means at home
+### Common challenges to watch for
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males and 22–24 in (56–61 cm) for females. Groenendaels weigh about 25–34 kg (55–75 lb) for males and 20.5–27 kg (45–60 lb) for females. A Groenendael reaches roughly an adult's mid-thigh, and its long coat makes it look bigger. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=belgian-sheepdog-groenendael).
+- **High daily work requirement:** Casual neighbourhood strolls won't cut it—without 90+ minutes of real physical exercise plus structured mental work, pent-up drive spills into pacing, spinning, whining or barking.
+- **High emotional sensitivity & shyness risk:** Harsh voices shatter confidence fast, while under-socialisation can tip natural stranger caution into nervous reactivity; calm, positive exposure from puppyhood is crucial.
+- **Motion chasing & herding drive:** Bikes, joggers, cars and running kids trigger instant herding focus without solid impulse training.
+- **Heavy black double coat:** Flowing black mane needs brushing 2× a week and blows dramatic piles of undercoat twice a year.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Groenendaels are intelligent, alert and very loyal, often deeply attached to their family and watchful with strangers. They're sensitive and respond best to gentle, consistent training. They need plenty of daily exercise and mental work, and they excel at herding, obedience, agility and tracking. Without enough to do, they can become anxious or destructive. They're generally a little less intense than working-line Malinois.
+- **Thrives with:** Active dog-sport handlers, hikers, runners and committed, calm owners wanting an elegant, razor-sharp, fiercely devoted shadow.
+- **Tough match for:** Casual first-time owners, sedentary routines, harsh obedience styles or full-time commuters away 8+ hours.
 
-### Coat and health
+### Health watch-outs
 
-The long, black double coat sheds heavily, especially seasonally, and needs brushing a couple of times a week. Groenendaels are generally healthy. Known problems include hip and elbow dysplasia, epilepsy, eye diseases and hypothyroidism. They often live 12–14 years.
+Agile and long-lived (often 12–14 years); verify parent **hips (HD)**, **elbows (ED)**, annual **eye exams**, **thyroid** and transparent family history regarding **idiopathic epilepsy** and **gastric carcinoma** (stomach cancer has elevated prevalence in long-haired Belgian Shepherds) ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard (Belgian Sheepdog) and breed history; FCI standard No. 15 (Chien de Berger Belge); Belgian Sheepdog Club of America.*
+*Sources: FCI standard 15 (Chien de Berger Belge); AKC & Belgian Sheepdog Club of America.*

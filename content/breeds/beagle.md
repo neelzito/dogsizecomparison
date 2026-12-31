@@ -1,19 +1,23 @@
-The Beagle is a small English scent hound, bred to hunt rabbits and hares in packs, with hunters following on foot. Hounds of this kind have been kept in England for centuries, and the modern Beagle took shape in the 19th century. Everything about it suits pack work: a superb nose, stamina, a cheerful, sociable nature with other dogs, and a loud, musical bay that lets hunters know where the pack is. Those traits make it a friendly family dog, but also one that follows its nose first.
+Bred for centuries in England to hunt hares in cheerful, loud packs, the Beagle is essentially a nose with four sturdy legs attached. Its merry, gentle disposition makes it one of the friendliest medium-small dogs around—provided you understand that once a fascinating scent hits the nose, the ears temporarily switch off.
 
-### Two sizes in the US
+### Personality & everyday behaviour
 
-The AKC divides Beagles into two varieties by height at the shoulder: **13 inches (33 cm) and under**, and **over 13 up to 15 inches (38 cm)**. The UK and FCI standards give one range of 33–40 cm. This page shows the AKC range of 33–38 cm. At that size a Beagle reaches just below an adult's knee. That makes it a manageable mid-sized dog for flats and family cars. It usually needs a 30″ (76 cm) crate. See the [crate size calculator](/calculators/crate-size/#breed=beagle).
+Beagles are famously upbeat, forgiving and **wonderful with children and other dogs**, having been bred to live peacefully in large kennels. They carry almost no guarding or aggression instinct toward people. Outdoors, however, they transform into focused scent hounds capable of tracking a trail for miles without looking back.
 
-### Heavier than it looks
+### Common challenges to watch for
 
-Beagles weigh about 9–14 kg (20–30 lb), more than many dogs of similar height, because they are solidly built with a deep chest. That's too heavy for most airline cabins, where dog and carrier together are often limited to 8 kg (17.6 lb). They are also famously food-motivated and expert at stealing it, so overweight Beagles are very common. Measure meals, count treats, and keep bins and kitchen counters out of reach.
+- **Off-leash wandering & selective recall:** If a Beagle catches a rabbit or deer scent, recall reliably vanishes—a long line or fenced area is essential on walks.
+- **Baying, howling & separation stress:** Pack hounds hate being left alone and can produce an impressively loud, carrying bay/howl when bored, lonely or excited.
+- **Relentless food obsession:** Will counter-surf, raid bins and swallow dropped food on walks unless managed; prone to obesity if overfed.
+- **Independent training style:** Clever and food-motivated, yet far less interested in pleasing for its own sake than a Poodle or Retriever—keep training upbeat, short and tasty.
 
-### The nose rules
+### Best fit vs. poor fit
 
-A Beagle on a scent can forget everything else, including its name. Many Beagles can't be trusted off the lead in open areas, and a secure garden fence is a must: they dig and squeeze through gaps. They also bay and howl, which neighbours may not love, especially if the dog is left alone. Beagles do best with company, whether that's people at home or another dog, plus daily walks long enough to let them sniff.
+- **Thrives with:** Active families, multi-dog homes, patient trainers who enjoy scent games or [Mantrailing](/sports/#mantrailing), and households where the dog rarely sits alone all day.
+- **Tough match for:** Noise-sensitive apartment neighbours, owners insisting on reliable off-leash woodland walks, or busy full-time commuters leaving a solo dog for 8+ hours.
 
-### Beagle vs Basset Hound and Harrier
+### Weight & health watch-outs
 
-The Beagle is the smallest of the English pack hounds. The [Basset Hound](/compare/beagle-vs-basset-hound/) is shorter but much heavier and longer, and the [Harrier](/compare/beagle-vs-harrier/) looks like a larger Beagle. All three share the same nose and sociable pack temperament.
+Weight control is vital for a Beagle's back and joints ([Vitals & Calorie Calculator](/calculators/vitals-calories/)). Watch for ear infections (long floppy ears trap moisture), epilepsy, hypothyroidism and **IVDD** disc issues ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard; The Kennel Club breed standard; FCI standard No. 161 (Beagle).*
+*Sources: FCI standard 161; The Kennel Club & AKC breed standards.*

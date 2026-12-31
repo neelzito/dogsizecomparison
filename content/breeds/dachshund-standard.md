@@ -1,26 +1,23 @@
-The Dachshund was bred in Germany to hunt badgers. Its German name means "badger dog". Its long body, short legs, deep chest and loud bark all have a purpose: to follow a badger or fox underground, hold it in its den and let the hunter know where it is. The breed comes in three coats (smooth, wire-haired and long-haired) and several sizes, and in Germany Dachshunds are still used for tracking wounded game.
+Forget the lapdog stereotype: the Standard Dachshund ("badger dog") was bred in Germany to go underground alone into dark burrows and confront fierce badgers without waiting for human permission. That fearless, independent hunter still lives inside every long-backed, short-legged sausage dog today.
 
-### Standard, miniature or rabbit?
+### Personality & everyday behaviour
 
-How a Dachshund is sized depends on the kennel club:
+Dachshunds are bold, witty, deeply loyal characters that bond intensely with their favourite people and love burrowing under blankets. Their booming, deep-chested bark sounds like a dog three times their weight, making them **keen watchdogs** that announce every delivery or hallway footstep. Coat type subtly colours temperament too: **wirehaired** lines often have a feisty terrier spark, **longhaired** lines tend to be a shade softer, and **smooth** coats sit right in the middle.
 
-- **AKC (US):** two sizes by weight. Standard Dachshunds weigh 16–32 lb (7.3–14.5 kg); miniatures 11 lb (5 kg) or less.
-- **FCI (Europe):** three sizes by **chest circumference**, measured once the dog is at least 15 months old. Standard Dachshunds measure over 35 cm around the chest, miniatures 30–35 cm, and the smallest, the rabbit Dachshund (*Kaninchenteckel*), up to 30 cm. The idea is that a dog's chest size decides which burrow it can fit into.
+### Common challenges to watch for
 
-So a "standard" Dachshund in the US and in Germany isn't measured the same way. This page shows the AKC standard size; the [Miniature Dachshund](/breeds/dachshund-miniature/) has its own page.
+- **Stubbornness & house-training:** Bred to make independent decisions underground, Dachshunds are notorious for selective hearing and taking extra patience to housebreak—especially in wet weather!
+- **High prey drive & digging:** Squirrels, mice, rabbits and backyard flowerbeds trigger instant pursuit or excavation.
+- **Vocal alert barking:** Quick to bark at windows, doorbells and unfamiliar dogs; needs calm redirection in apartments.
+- **Back & spine protection:** Long backs + chondrodystrophy (`CDDY`) mean jumping on and off sofas/beds or racing down stairs carries real spinal injury risk.
 
-### What a Dachshund's size means at home
+### Best fit vs. poor fit
 
-A standard Dachshund is only about 20–23 cm tall at the shoulder, reaching about mid-shin on an adult, but it is much longer than it is tall. Allow for that length when choosing a bed or crate: a 30″ (76 cm) crate usually fits, as the [crate size calculator](/calculators/crate-size/#breed=dachshund-standard) shows. It's a good size for a flat, but a standard Dachshund is too heavy for most airline cabins. A miniature often fits the cabin.
+- **Thrives with:** Owners who love big-dog character in a compact body, enjoy patient positive training and scent games ([Mantrailing](/sports/#mantrailing)), and will protect their dog's spine with ramps and harnesses.
+- **Tough match for:** Noise-sensitive flats with thin walls, rough young toddlers (spinal fragility + bold temperament), or owners wanting effortless off-leash obedience.
 
-### Protect the back
+### Spine, health & coat genetics watch-outs
 
-That long back comes with a known risk: intervertebral disc disease (IVDD), where a disc in the spine bulges or bursts and presses on the spinal cord. Dachshunds are the breed most often affected, and about one in four shows signs of back problems during its life. You can lower the risk:
+Dachshunds have the highest breed risk of **IVDD** (Intervertebral Disc Disease)—keep yours strictly lean ([BCS 4–5](/calculators/vitals-calories/)), use ramps instead of sofa leaps, and walk on a harness. Never breed two dapple (merle) Dachshunds together due to **Double-Merle** deafness/blindness risk ([Coat Colour & Merle Calculator](/coat-genetics/) · [Genetic Health Guide](/genetics-health/)).
 
-- Keep your dog lean, because extra weight strains the spine.
-- Use ramps or steps instead of letting it jump on and off the sofa or bed, and carry it on stairs where you can.
-- Give it regular, moderate exercise to keep the back muscles strong.
-
-If your Dachshund suddenly cries out, refuses to move, wobbles on its back legs or drags them, see a vet straight away.
-
-*Sources: AKC breed standard; FCI standard No. 148 (Dachshund); Dachshund Breed Council (UK) health information.*
+*Sources: FCI standard 148 (DTK Germany); AKC breed standard.*

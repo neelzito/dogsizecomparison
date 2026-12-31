@@ -1,15 +1,23 @@
-The Silken Windhound is a young American breed. Francie Stull began developing it in Kentucky in the 1980s, crossing Borzois with smaller sighthounds and lurchers. The aim was a dog with the Borzoi's looks and gentle nature in a size that's easier to live with. The International Silken Windhound Society was founded in 1999, and the United Kennel Club recognised the breed in 2011. Silkens are still rare, but they have a devoted following among lure coursing and racing enthusiasts.
+Developed in Kentucky in the 1980s by Francie Stull from Borzois and smaller sighthounds to capture the Borzoi's flowing elegance in a manageable 10–25 kg size—and recognised by the UKC in 2011—the Silken Windhound is a **gentle, unusually biddable miniature-Borzoi sighthound** closely related in appeal to the [Silken Windsprite](/compare/silken-windsprite-vs-silken-windhound/) yet markedly softer and more handler-focused than primitive hunters like the [Podenco Valenciano](/compare/podenco-valenciano-vs-silken-windhound/).
 
-### What a Silken Windhound's size means at home
+### Personality & everyday behaviour
 
-The breed standard allows 18½–23½ in (47–59.5 cm) at the shoulder for both sexes, roughly an adult's knee to mid-thigh. Males usually weigh about 15–25 kg (33–55 lb) and females about 10–20 kg (22–44 lb), though the standard itself sets no weight. That puts a Silken at about the height of a [Whippet](/breeds/whippet/), but with a long, silky coat that makes it look like a [Borzoi](/breeds/borzoi/) in miniature. A big male Borzoi stands about 25 cm taller and weighs more than twice as much.
+Affectionate, sociable and peacefully quiet indoors, Silkens curl effortlessly onto sofas and get along warmly with children and other dogs. Unlike many aloof sighthounds, they genuinely enjoy gentle, reward-based training—shining in lure coursing, oval racing, [Agility](/sports/#agility) and therapy work while still unleashing exhilarating [sighthound sprint speed](/speed/) in safe enclosures.
 
-### Temperament and exercise
+### Common challenges to watch for
 
-Silkens are affectionate, gentle and sociable, usually friendly with people and other dogs, and calm indoors. They're more biddable than many sighthounds and respond well to kind, reward-based training. They still have a strong urge to chase and can sprint very fast, so most owners only let them run off the lead in safe, enclosed areas. Daily walks plus regular chances to gallop keep them happy.
+- **Hardwired sight-chase:** Despite sweeter biddability than many hounds, a bolting hare, squirrel or loose cat can override recall instantly—only run off-lead in securely fenced spaces.
+- **Emotional sensitivity:** Harsh corrections, shouting or chaotic households make a Silken shut down; they blossom exclusively under calm, positive guidance.
+- **Regular sprint outlet needed:** Leisurely pavement walks alone don't satisfy a sighthound—they need weekly opportunities to stretch out in a full, safe gallop.
+- **Feathered coat tangles:** Almost undercoat-free and far easier than it looks, yet silk feathering behind the ears, elbows and breeches mats if weekly brushing is skipped.
 
-### Coat and health
+### Best fit vs. poor fit
 
-The coat is long and silky but has little undercoat, so it's easier to keep than it looks: a brush once or twice a week usually prevents tangles. Silkens are generally healthy and long-lived, often reaching 14 years or more. Many carry the MDR1 gene mutation, which makes them sensitive to some common drugs such as ivermectin, so ask your breeder about testing and tell your vet. Like other sighthounds, they can also be sensitive to some anaesthetics.
+- **Thrives with:** Kind, gentle owners (including first-timers) seeking a clean, quiet, long-lived (14+ yr) indoor companion with regular access to fenced running fields or lure coursing.
+- **Tough match for:** People expecting bulletproof off-lead woodland recall, rough-housing households, or owners wanting a protective guard dog.
 
-*Sources: UKC breed standard; International Silken Windhound Society breed standard and history.*
+### Critical health watch-outs
+
+Generally very healthy and long-lived (14+ years), yet many lines carry the **MDR1 drug-sensitivity mutation** (making ivermectin and certain routine drugs toxic) and **CEA (Collie Eye Anomaly)**—always demand parent DNA tests and remind your vet of sighthound anaesthetic protocols ([Genetic Health Guide](/genetics-health/)).
+
+*Sources: UKC breed standard; International Silken Windhound Society (ISWS).*

@@ -1,19 +1,23 @@
-The Irish Wolfhound is the tallest dog breed on this site. Giant hounds were prized in ancient Ireland for hunting wolves, deer and boar, and for war, and were given as gifts to kings across Europe. When the last wolves in Ireland were killed in the late 18th century, the breed almost died out. In the 19th century, Captain George Augustus Graham, a Scottish army officer, rebuilt it from the few remaining dogs, crossed with Scottish Deerhounds, Great Danes and other breeds. Its old motto sums up its nature: "gentle when stroked, fierce when provoked".
+The [tallest dog breed on Earth](/articles/tallest-dog-breeds/)—originally prized by ancient Irish kings for hunting wolves and elk and later rescued from extinction in the 19th century—the Irish Wolfhound lives up to its centuries-old motto: **"gentle when stroked, fierce when provoked"**, though in modern homes it is almost purely gentle, quiet and noble.
 
-### What a Wolfhound's size means at home
+### Personality & everyday behaviour
 
-The AKC standard sets minimums of 32 in (81 cm) and 120 lb (54.5 kg) for males, and 30 in (76 cm) and 105 lb (47.5 kg) for females, and calls for great size. Most males stand about 81–90 cm at the shoulder, roughly an adult's hip, and their head is easily level with a kitchen worktop. Standing on its hind legs, a Wolfhound is taller than most people. An average male is too tall for standard crates, as the [crate size calculator](/calculators/crate-size/#breed=irish-wolfhound) shows, so it needs an extra-large giant crate or a custom-built one. It also needs a van-sized vehicle and a lot of floor space. A wagging Wolfhound tail clears coffee tables.
+Despite standing hip-high at the shoulder and towering above adults on its hind legs, the Irish Wolfhound is famously **calm, quiet, sweet-natured and deeply sensitive**. They are patient with children, polite with other dogs and far too friendly to make reliable guard dogs—usually greeting visitors with a slow tail wag (that effortlessly sweeps coffee tables clean). Compared with the heavier [Great Dane](/compare/great-dane-vs-irish-wolfhound/) and lighter [Scottish Deerhound](/compare/irish-wolfhound-vs-scottish-deerhound/), the Wolfhound pairs towering height with an understated, soulful sighthound temperament.
 
-### Wolfhound vs Great Dane and Scottish Deerhound
+### Common challenges to watch for
 
-The Wolfhound is [taller than the Great Dane](/compare/great-dane-vs-irish-wolfhound/) on average, but the Dane is usually heavier. The [Scottish Deerhound](/compare/irish-wolfhound-vs-scottish-deerhound/) looks like a lighter, slimmer Wolfhound: a little shorter and much lighter. All three are gentle, quiet giants.
+- **Heartbreakingly short lifespan:** One of the shortest-lived breeds at **6–8 years** on average—choosing breeders who actively prioritise longevity and heart health is crucial.
+- **Sighthound chase reflex at 60+ kg:** Generally calm indoors, yet retains an explosive instinct to chase bolting deer or hares; walk on-lead near roads and livestock and give safe fenced room to stretch its legs.
+- **Extreme spatial, joint & budget realities:** Needs a van-sized vehicle, giant-sized beds, strict joint protection during rapid puppy growth, and giant-breed vet/food budgets ([Dog Cost Calculator](/calculators/dog-cost/#breed=irish-wolfhound)).
+- **Sensitive soft nature:** Shuts down under harsh voices—keep training gentle, brief and respectful.
 
-### Temperament and care
+### Best fit vs. poor fit
 
-Wolfhounds are calm, friendly and dignified, and usually good with children and other dogs. They're too friendly to make good guard dogs. Like all sighthounds, they love to run and can chase, so they need a secure area. The wiry, rough coat needs only weekly brushing and occasional hand-stripping.
+- **Thrives with:** Quiet, spacious rural or suburban homes with large vehicles, soft-spoken owners and families prepared financially and emotionally for a brief, unforgettable gentle giant.
+- **Tough match for:** Small flats or compact cars, people wanting a sharp watchdog or owners unable to cope with giant-breed veterinary costs and shorter lifespans.
 
-### Growth and a short life
+### Critical health watch-outs
 
-Wolfhound puppies grow extremely fast, often gaining several kilos a month. Feed a giant-breed puppy food, keep them lean and avoid forced exercise or jumping until their growth plates close. Sadly, the Wolfhound has one of the shortest life spans of any breed, usually only 6–8 years. Heart disease (dilated cardiomyopathy), bone cancer and bloat are the main health risks. Ask breeders about heart screening and how long the parents' relatives lived.
+Always verify parent **annual cardiac screening (DCM / atrial fibrillation)**, **liver shunt (portosystemic shunt) puppy testing** before rehoming, **elbow/hip checks** and family history for **osteosarcoma** and **pneumonia**; monitor deep-chested **GDV (bloat)** closely ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 160 (Irish Wolfhound); Irish Wolfhound Club of America.*
+*Sources: FCI standard 160; AKC breed standard; Irish Wolfhound Club of America.*

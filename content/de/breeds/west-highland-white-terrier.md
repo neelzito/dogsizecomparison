@@ -1,23 +1,23 @@
-Der West Highland White Terrier stammt aus den westlichen Highlands Schottlands, wo kleine, robuste Terrier zwischen den Felsen Füchse, Dachse und Raubzeug jagten. Einer bekannten Geschichte nach begann Colonel Edward Malcolm aus Poltalloch im 19. Jahrhundert weiße Terrier zu züchten, nachdem einer seiner rötlichen Terrier versehentlich für einen Fuchs gehalten und erschossen worden war. Ob die Geschichte stimmt oder nicht: Aus den weißen „Poltalloch-Terriern“ wurde der Westie, Anfang des 20. Jahrhunderts anerkannt. Heute ist er ein selbstbewusster, fröhlicher und eigenständiger Begleiter.
+In den westlichen Highlands Schottlands für die Jagd auf Fuchs, Dachs und Ratten zwischen Geröllhalden gezüchtet – und gezielt reinweiß selektiert, damit Jäger ihn nicht mit einem Fuchs verwechselten –, ist der West Highland White Terrier („Westie“) ein mutiges, fröhliches und erstaunlich robustes kleines Energiebündel mit echtem Terrier-Selbstbewusstsein.
 
-### Was die Größe eines Westies im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Westie misst etwa 28 cm (Rüden) bzw. 25 cm (Hündinnen) an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 7–9 kg. Er ist kompakt und robust, mit tiefer Brust und kurzen Beinen. Er passt in Wohnungen und kleine Häuser und mag Spaziergänge und Spiel. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=west-highland-white-terrier). Mit Tasche sind die meisten erwachsenen Westies zu schwer für die Kabine, da viele Airlines Hund und Tasche auf 8 kg begrenzen.
+Westies sind aufgeweckte, freundliche und neugierige Hunde, die **ihre Familie lieben, mit älteren rücksichtsvollen Kindern bestens klarkommen und das Selbstbewusstsein eines großen Hundes im handlichen Körper tragen**. Anders als stark klammernde Begleithunde bleiben sie **angenehm eigenständig** – sie schmusen gern, brechen aber nicht sofort in Panik aus, wenn man den Raum verlässt. Im Vergleich zu seinen schottischen Verwandten ist der Westie etwas kräftiger als der zottelige [Cairn Terrier](/de/vergleich/west-highland-white-terrier-vs-cairn-terrier/) und spürbar offener gegenüber Fremden als der reservierte [Scottish Terrier](/de/vergleich/west-highland-white-terrier-vs-scottish-terrier/).
 
-### Westie, Cairn und Scottie
+### Typische Herausforderungen
 
-Diese drei schottischen Terrier sind eng verwandt und ähnlich groß. Der [Cairn Terrier](/compare/west-highland-white-terrier-vs-cairn-terrier/) ist etwas leichter, mit zotteligerem Fell in Sand-, Grau- oder gestromten Tönen. Der [Scottish Terrier](/compare/west-highland-white-terrier-vs-scottish-terrier/) ist schwerer, mit langem Kopf, Bart und meist schwarzem Fell.
+- **Terrier-Sturkopf & selektiver Rückruf:** Eigenständiger Jäger, der jedes Kommando abwägt – Training gelingt kurz, humorvoll und belohnungsbasiert, und bei Kaninchen oder Eichhörnchen bleibt die Leine Sicherheit.
+- **Buddeln, Jagen & Meldebellen:** Für Bauarbeit und Revierkontrolle gezüchtet; ein ausbruchsicherer Zaun und Suchspiele lenken den Eifer in gute Bahnen.
+- **Kleintier-Jagdtrieb:** Nager, Kaninchen und flüchtende fremde Katzen lösen blitzschnellen Jagdtrieb aus.
+- **Trimm- und Pflegeaufwand:** Das harsche, kaum haarende Doppelfell braucht regelmäßiges Bürsten plus **Handtrimmen oder Scheren alle 6–8 Wochen** ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=west-highland-white-terrier)).
 
-### Fellpflege
+### Passt gut vs. passt eher nicht
 
-Das Doppelfell des Westies hat ein harsches Deckhaar und eine weiche Unterwolle. Es haart wenig, braucht aber mehrmals pro Woche Bürsten und regelmäßiges Trimmen. Ausstellungshunde werden getrimmt, damit das Fell harsch und weiß bleibt. Familien-Westies werden oft geschoren, wodurch das Fell weicher wird. Einen Westie wirklich weiß zu halten, kostet Mühe, rechne also mit etwas hellbrauner Verfärbung um Maul und Pfoten.
+- **Passt hervorragend zu:** Wohnung oder Haus, aktiven Ersthaltern mit Humor, Familien mit größeren Kindern und Menschen, die einen robusten, selbstsicheren kleinen Hund mit guter Alleinbleib-Toleranz suchen.
+- **Passt eher nicht zu:** Haushalten mit freilaufenden Kleintieren, extrem lärmempfindlichen Nachbarn oder Erwartungen an weichen Kadavergehorsam.
 
-### Wesen
+### Wichtige Haut- & Gesundheitsvorsorge
 
-Westies sind freundlich, neugierig und selbstsicher, mit echtem Terrier-Temperament. Sie graben, jagen und bellen Eindringlinge gern an und können stur sein. Mit geduldiger, belohnungsbasierter Erziehung kommen sie gut zurecht. Mit Menschen verstehen sich die meisten gut, Kleintiere können aber ihren Jagdtrieb wecken.
+Westies zeigen auffällig häufig **atopische Dermatitis** (chronische allergische Hautentzündungen – Pfoten, Ohren und Bauch trocken halten und Futter-/Umwelttrigger beobachten) sowie im Alter **idiopathische Lungenfibrose („Westie-Lunge“)**, außerdem **CMO** (Kieferknochen-Erkrankung), **Patellaluxation** und **Legg-Calvé-Perthes** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Hautprobleme sind das bekannteste Gesundheitsthema beim Westie. Allergische Hauterkrankungen (atopische Dermatitis) sind häufig und zeigen sich oft durch Juckreiz, Lecken und gerötete Haut. Außerdem neigen Westies im Alter zu einer Lungenerkrankung (Lungenfibrose, manchmal „Westie-Lunge“ genannt) und zu einigen Gelenkproblemen. Sie werden oft 13–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; FCI-Standard Nr. 85 (West Highland White Terrier).*
+*Quellen: FCI-Standard Nr. 85; AKC & The Kennel Club Rassestandards.*

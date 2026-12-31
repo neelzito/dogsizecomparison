@@ -1,19 +1,23 @@
-Der Spanische Mastiff (*Mastín Español*) gehört zu den größten Hunderassen der Welt. Jahrhundertelang schützte er die riesigen Herden von Merinoschafen, die zwischen Sommer- und Winterweiden Hunderte Kilometer quer durch Spanien zogen, vor Wölfen und Bären. Ein Mastín bewachte etwa hundert Schafe, und jeder Hund trug traditionell ein Stachelhalsband. Heute ist er Spaniens Nationalhund und wird noch als Herdenschutzhund und als ruhiger Familienwächter gehalten.
+Als Spaniens Nationalhund (*Mastín Español*) begleitete der Spanische Mastiff jahrhundertelang gewaltige Merinoschaf-Herden über Hunderte Kilometer – geschützt durch eiserne Stachelhalsbänder, um Wölfe und Bären völlig eigenständig abzuwehren. Bis heute bleibt er ein kolossaler, würdevoller Herdenschutzhund, hinter dessen Ruhe enorme Schutzbereitschaft liegt.
 
-### Was die Größe eines Spanischen Mastiffs im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard nennt Mindestgrößen von 77 cm für Rüden und 72 cm für Hündinnen, und viele Hunde sind größer. Spanische Mastiffs wiegen typischerweise etwa 63,5–90,5 kg, manche Rüden mehr. Einem Erwachsenen reicht ein Spanischer Mastiff etwa bis zur Hüfte. Er ist massig, mit breitem Kopf, loser Haut und schweren Knochen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=spanish-mastiff)) und ein großes, sicheres Grundstück.
+Gelassen, erhaben und gegenüber der eigenen Familie sowie Schutzbefohlenen tief gutmütig, bewegt sich der Mastín ökonomisch und entspannt, bis echte Gefahr droht. Im Vergleich zum schwereren, kurznasigeren [English Mastiff](/de/vergleich/mastiff-vs-spanischer-mastiff/) bewahrt er sich mehr urwüchsige Robustheit und den ausgeprägten Drang, sein Revier selbstständig zu kontrollieren.
 
-### Spanischer Mastiff und Mastiff
+### Typische Herausforderungen
 
-Der [Mastiff](/compare/mastiff-english-vs-spanish-mastiff/) ist etwa gleich groß und meist etwas schwerer, mit kürzerem Fell und flacherem Gesicht. Der Pyrenäen-Mastiff ist ein naher Verwandter aus Nordspanien, meist weiß mit Platten.
+- **Eigenständiger Schutztrieb & Fremdenskepsis:** Auf unabhängige Gefahrenbewertung gezüchtet – Besucher müssen stets souverän hereingeführt werden, und ein hoher, stabiler Zaun ist unverzichtbar.
+- **Nächtliches Wächterbellen:** Wird in der Dämmerung wachsam und meldet Wild oder ferne Geräusche mit tiefem, weit hörbarem Bass – in dichter Nachbarschaft problematisch.
+- **Unabhängigkeit & langsame Reife:** Erst mit 2–3 Jahren erwachsen; verweigert stumpfen Gehorsamsdrill und verlangt ruhige, konsequente Führung auf Augenhöhe.
+- **Kosten & Logistik im Riesenformat:** Futter, Medikamente und Tierarztkosten für 65–90+ kg fallen erheblich ins Gewicht (siehe [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=spanish-mastiff)).
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-Spanische Mastiffs sind ruhig, edel und ihrer Familie ergeben, aber von Natur aus beschützend und Fremden gegenüber misstrauisch. Sie sind eigenständig, gezüchtet, um ohne Kommandos zu wachen, deshalb braucht die Erziehung Geduld. Sie brauchen frühe Sozialisierung, erfahrene Halter und viel Platz. Nachts bellen sie oft. In einigen deutschen Bundesländern gilt der Mastín Español als Listenhund.
+- **Passt hervorragend zu:** Erfahrenen Herdenschutz- oder Riesenrassen-Haltern auf weitläufigen, sicher eingezäunten Landgrundstücken.
+- **Passt eher nicht zu:** Engen Wohnsiedlungen, Stadtwohnungen, Ersthaltern oder dem Wunsch nach bedingungslosem Freilauf und fremdenfreundlichem Verhalten.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das mittellange Doppelfell haart saisonal. Welpen wachsen sehr schnell, füttere also ein Welpenfutter für sehr große Rassen und schütze ihre Gelenke. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Magendrehung und Lidprobleme. Spanische Mastiffs werden oft 10–12 Jahre alt.
+Langsames Wachstum mit angepasster Riesenrassen-Fütterung schont die Gelenke. Prüfe **Hüft- und Ellbogendysplasie (HD/ED)** sowie **Augenlider** (Entropium/Ektropium) der Eltern und kenne die Notfallzeichen einer **Magendrehung (GDV)** bei 10–12 Jahren Lebenserwartung ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 91 (Mastín Español); Real Sociedad Canina de España (RSCE); Rasseinformationen des AKC.*
+*Quellen: FCI-Standard Nr. 91 (Mastín Español); Real Sociedad Canina de España (RSCE); AKC.*

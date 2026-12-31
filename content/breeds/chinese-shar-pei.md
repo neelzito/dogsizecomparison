@@ -1,23 +1,23 @@
-The Chinese Shar-Pei is an ancient breed from southern China, used for centuries as a farm guardian, hunter and, sadly, fighting dog. Its name means "sand skin", after its short, harsh coat. Under Communist rule in the mid-20th century, dog keeping was discouraged, and the Shar-Pei almost died out. In 1978 Guinness listed it as the world's rarest breed. A Hong Kong breeder's appeal to American dog lovers in the 1970s saved it, and the breed became very popular in the US. Its deep wrinkles, hippo-like muzzle and blue-black tongue make it unmistakable.
+Bred in southern China for centuries as a tough farm guardian and hunter—and famously rescued from near-extinction in the 1970s—the "sand-skinned", blue-tongued Chinese Shar-Pei is calm, spotless and intensely devoted to its family, yet far more serious and guarding-minded than its plush, wrinkled puppy photos suggest.
 
-### What a Shar-Pei's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18–20 in (45.5–51 cm) at the shoulder and 45–60 lb (20.5–27 kg). A Shar-Pei reaches roughly an adult's knee. It's compact, square and solid, with a broad head. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chinese-shar-pei). As a short-nosed breed, it isn't accepted in the hold by some airlines, and it's far too heavy for the cabin.
+Inside their own household, adult Shar-Peis are quiet, dignified, remarkably clean (almost effortlessly housetrained) and content with moderate daily walks. With strangers, however, they remain **naturally reserved, watchful and protective**, mirroring the independent, cat-like composure of their fellow ancient Chinese breed, the [Chow Chow](/compare/chinese-shar-pei-vs-chow-chow/).
 
-### Shar-Pei vs Chow Chow
+### Common challenges to watch for
 
-The [Chow Chow](/compare/chinese-shar-pei-vs-chow-chow/), another ancient Chinese breed, is about the same height and a little heavier, with a thick mane instead of wrinkles. Both have a blue-black tongue and a dignified, independent temperament.
+- **Guarding instinct & dog intolerance:** Many adult Shar-Peis are wary of unfamiliar visitors and selective or assertive toward strange dogs—early, calm, structured socialisation is non-negotiable.
+- **Stubborn independence:** Intelligent and fast to grasp house rules, yet disinterested in repetitive obedience drills—needs calm, confident, fair leadership without harshness.
+- **Wrinkle, ear & skin maintenance:** Narrow ear canals and skin folds trap moisture and yeast—keep folds dry, clean gently and **avoid breeders pushing extreme heavy wrinkling**.
+- **Brachycephalic heat & flight limits:** Moderately short muzzle makes summer heat harder to handle and triggers airline hold restrictions.
 
-### Wrinkles and skin
+### Best fit vs. poor fit
 
-Puppies are covered in wrinkles. Adults keep them mainly on the head, neck and shoulders. The folds need regular checking and gentle cleaning to prevent skin infections. Some Shar-Peis have the very short "horse coat", others the slightly longer "brush coat". Both shed seasonally.
+- **Thrives with:** Calm, confident adult households or experienced owners wanting a clean, low-barking, low-shedding, moderately active loyal guardian.
+- **Tough match for:** First-time owners wanting an effortless social butterfly, dog-park regulars, rough young toddlers or people skipping thorough breeder health screening.
 
-### Temperament
+### Critical breed-specific health watch-outs
 
-Shar-Peis are loyal, calm and devoted to their family, but reserved or suspicious with strangers. They can be independent and stubborn, and some don't get on with other dogs. Early socialisation and consistent, calm training are important. They need only moderate exercise and are usually clean and easy to house-train.
+Always ask breeders about **Familial Shar-Pei Fever (FSF / SPAID)** DNA risk testing (recurrent fevers and swollen hocks that can trigger fatal kidney **amyloidosis**), **eyelid entropion** (select moderate-wrinkle lines so puppies don't need repeated eye surgery), **POAG** glaucoma DNA, **hips/elbows** and **hypothyroidism** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-The breed has several important health problems. Familial Shar-Pei fever causes recurring fevers and swollen hocks and can lead to kidney disease (amyloidosis). Eyelid problems (entropion) are common, and many puppies need surgery. Skin and ear infections, hypothyroidism and hip dysplasia are also known. Choose a breeder who selects for less extreme wrinkling and healthy eyes. Shar-Peis often live 8–12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 309 (Shar Pei); Chinese Shar-Pei Club of America.*
+*Sources: FCI standard 309; AKC breed standard; Chinese Shar-Pei Club of America.*

@@ -1,23 +1,23 @@
-The Maneto is a rare short-legged Podenco from Andalusia in southern Spain, especially the provinces of Cádiz and Málaga. Hunters used it to hunt rabbits in thick scrub and bramble, where its low build let it push through dense undergrowth that taller dogs couldn't get into. It's closely related to the Podenco Andaluz, with the same large upright ears and keen senses, but on much shorter legs. The Spanish kennel club (RSCE) recognises it as a separate breed, standard No. 408. The FCI does not recognise it.
+A rare short-legged Podenco from Andalusia's Cádiz and Málaga provinces—recognised by Spain's RSCE (standard No. 408) though not the FCI—the Maneto was bred to push through dense bramble and scrub to flush rabbits where taller hounds cannot follow. Compact yet long-bodied and athletic, it pairs the low clearance of a [Standard Dachshund](/compare/maneto-vs-dachshund-standard/) with the lively scent-driven stamina of a [Beagle](/compare/beagle-vs-maneto/).
 
-### What a Maneto's size means at home
+### Personality & everyday behaviour
 
-The RSCE standard gives a height of 30–35 cm at the shoulder for both sexes and a weight of about 10 kg (± 1.5 kg). A Maneto reaches around mid-shin on an adult, but it's long-bodied and solid. Its weight puts it in the medium size class on this site, even though it's short. Because of its long body and very large upright ears, the [crate size calculator](/calculators/crate-size/#breed=maneto) suggests a 42″ (107 cm) crate. Measure your own dog to be sure. A Maneto is too heavy for most airline cabins.
+Affectionate, bright and deeply attached to its family, a Maneto brings classic Podenco charm indoors—curling tightly into soft blankets and following its favourite humans from room to room. Outside, those huge upright ears and keen nose switch instantly into hunting mode. Many Manetos outside Spain arrive via rescue organisations, where their sensitive, quick-thinking nature flourishes with patience, [Mantrailing](/sports/#mantrailing) and daily scent games.
 
-### Maneto vs Dachshund, Beagle and Podenco Andaluz
+### Common challenges to watch for
 
-Next to a [Standard Dachshund](/compare/maneto-vs-dachshund-standard/), a Maneto is taller and similar in weight, with upright ears and a podenco head. A [Beagle](/compare/beagle-vs-maneto/) is about the same height and weight. The smallest size of the [Podenco Andaluz](/breeds/podenco-andaluz-small/) is a little taller and leggier.
+- **Relentless small-prey drive:** Rabbits, cats, birds and rodents vanish recall in a heartbeat; expect long-line walks in open countryside rather than carefree off-leash roaming.
+- **Escape-artist agility:** Despite short legs, Manetos sprint fast, squeeze under gaps and dig under fences—garden boundaries must be genuinely secure.
+- **Sensitive rescue history:** Many Spanish shelter Manetos start wary of strangers, loud voices or sudden movements and need gentle, pressure-free confidence building.
+- **Back & weight vulnerability:** Its elongated spine demands keeping the dog lean and limiting repetitive stair pounding or high sofa leaps.
 
-### Living with a Maneto
+### Best fit vs. poor fit
 
-Manetos are lively, affectionate and very attached to their family. Like all Podencos, they have a strong hunting instinct, so recall can be unreliable near rabbits, cats or birds, and they need a secure garden. They're energetic, curious and clever, and they need daily walks and play. Their short legs don't stop them running fast. Like other short-legged breeds, they should be kept lean to protect the back.
+- **Thrives with:** Patient, outdoorsy adopters and nosework fans with securely fenced gardens who appreciate primitive hunting breeds and gentle training.
+- **Tough match for:** Households with free-roaming cats or small pets, owners expecting effortless off-leash recall or noisy, chaotic homes.
 
-### Rare and often rescued
+### Health watch-outs
 
-The Maneto is rare, even in Spain, and few are seen outside Andalusia. Some end up in Spanish shelters, and rescue groups occasionally rehome Manetos and Maneto mixes abroad. If you adopt one, ask about its size, health and how it gets on with other animals.
-
-### Care and health
-
-The short coat, usually fawn or cinnamon with white markings, needs very little grooming. Little breed-specific health data exists. Manetos are generally hardy and often live 12–14 years.
+Formal breed health statistics are scarce, yet Manetos are generally hardy (12–14 years). Watch **spine/IVDD health** through lean weight, and ensure Spanish rescues are tested for **Mediterranean diseases** such as leishmaniasis ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: RSCE breed standard No. 408 (Maneto); Real Sociedad Canina de España.*

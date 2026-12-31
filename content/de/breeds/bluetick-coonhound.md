@@ -1,19 +1,23 @@
-Der Bluetick Coonhound entstand im Süden der USA, vor allem in Louisiana und Tennessee, aus Kreuzungen von English Foxhounds und französischen Laufhunden wie dem Grand Bleu de Gascogne. Er ist ein Laufhund, der auch alten Fährten noch lange folgen kann, nachdem der Waschbär vorbeigekommen ist, und er stellt seine Beute mit lautem, dröhnendem Jagdlaut auf dem Baum. Seinen Namen hat er von seinem dunkelblauen, getüpfelten Fell („ticked“). Ein Bluetick namens Smokey ist das Maskottchen der University of Tennessee.
+In Louisiana und Tennessee aus English Foxhounds und dem französischen Grand Bleu de Gascogne gezüchtet, um stundenalte Waschbärfährten durch Sümpfe zu halten, ist der Bluetick Coonhound ein ausdauernder **Spür- und Laufhund für kalte Fährten**. Schwerer und methodischer als der [Treeing Walker Coonhound](/de/vergleich/bluetick-coonhound-vs-treeing-walker-coonhound/), vereint er im Haus sanfte Gemütlichkeit mit unbeirrbarer Jagdpassion im Freien.
 
-### Was die Größe eines Blueticks im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 56–68,5 cm Schulterhöhe für Rüden und 53,5–63,5 cm für Hündinnen. Rüden wiegen etwa 25–36,5 kg, Hündinnen 20,5–29,5 kg. Einem Erwachsenen reicht ein Bluetick etwa bis zur Mitte des Oberschenkels. Er ist sportlich und muskulös. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bluetick-coonhound).
+Zuhause zeigt sich ein ausgelasteter Bluetick freundlich, verschmust und angenehm unaufgeregt – am liebsten dicht bei seiner Familie. Sobald die Haustür aufgeht, übernimmt jedoch die Nase das Kommando. Da er selbstständig vor dem Jäger arbeitet, blüht er beim [Mantrailing](/de/hundesport/#mantrailing), in der Fährtenarbeit und auf langen Wandertouren auf und verfolgt jede spannende Spur mit enormer Beharrlichkeit.
 
-### Bluetick und Treeing Walker
+### Typische Herausforderungen
 
-Der [Treeing Walker Coonhound](/compare/bluetick-coonhound-vs-treeing-walker-coonhound/) ist etwa gleich groß, aber etwas leichter und schneller und meist dreifarbig. Der Bluetick ist schwerer gebaut und jagt langsamer und gründlicher.
+- **Weit tragender Spurlaut:** Sein tiefer, dröhnender Bay-Laut sollte meilenweit hörbar sein – bei Eichhörnchen, Wild oder Reizen am Zaun wird es laut.
+- **Kaum sicherer Freilauf:** Hängt die Nase einmal auf einer Fährte, schalten die Ohren ab; verlässlicher Rückruf bleibt ohne Schleppleine selten.
+- **Hoher Bewegungsbedarf:** Braucht täglich mindestens 90 Minuten Auslauf plus Nasenarbeit – gelangweilte Hounds buddeln, klauen Futter und heulen.
+- **Eigenständiger Dickkopf:** Arbeitet motiviert über Futter und positive Bestärkung, lehnt aber Drill und monotones [Obedience](/de/hundesport/#obedience) ab.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Blueticks sind zu Hause freundlich, treu und entspannt und auf einer Fährte sehr entschlossen. Sie brauchen täglich viel Bewegung, am besten lange Spaziergänge oder Läufe, bei denen sie ihre Nase einsetzen können. Ihr Jagdtrieb ist stark, daher ist der Rückruf oft unzuverlässig. Sie sind lautfreudig, mit lautem, klingendem Jagdlaut.
+- **Passt hervorragend zu:** Aktiven, naturverbundenen Haltern mit sicher eingezäuntem Grundstück, Freude an Nasenarbeit und entspannten Nachbarn.
+- **Passt eher nicht zu:** Hellhörigen Mietwohnungen, Fans von entspanntem Stadtpark-Freilauf oder Einsteigern, die sofortigen Gehorsam erwarten.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, glänzende Fell braucht nur wöchentliches Bürsten, die langen Ohren aber regelmäßige Reinigung. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenprobleme und Magendrehung. Blueticks werden oft 11–12 Jahre alt.
+Grundsätzlich robust (11–12 Jahre Lebenserwartung). Achte dennoch auf **Hüft-Befunde (HD)**, **Augenuntersuchungen**, regelmäßige Pflege der langen Schlappohren sowie **Magendrehungs-Vorsorge** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des United Kennel Club; University of Tennessee.*
+*Quellen: AKC-Rassestandard; United Kennel Club (UKC); University of Tennessee.*

@@ -1,19 +1,23 @@
-The Nova Scotia Duck Tolling Retriever, or "Toller", was developed in the 19th century in Yarmouth County, Nova Scotia, in eastern Canada. It has an unusual hunting technique called "tolling": the dog plays and frolics along the shoreline, which makes curious ducks swim closer, within range of the hidden hunter. The dog then retrieves the shot birds from the water. The behaviour is thought to copy the way foxes lure waterfowl. The Toller is the smallest of the retrievers and the provincial dog of Nova Scotia.
+Bred in Nova Scotia to dance and play along the shoreline—luring curious ducks into range ("tolling") before plunging into icy water to retrieve them—the Nova Scotia Duck Tolling Retriever ("Toller") is the smallest of the retrievers, yet packs **more working focus and Border-Collie-like drive than many Golden Retriever fans expect**.
 
-### What a Toller's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18–21 in (45.5–53.5 cm) for males and 17–20 in (43–51 cm) for females, and about 16–22.5 kg (35–50 lb). A Toller reaches roughly an adult's knee. It's compact, muscular and agile. The [crate size calculator](/calculators/crate-size/#breed=nova-scotia-duck-tolling-retriever) suggests a 42″ (107 cm) crate for an average adult, and a smaller Toller may fit a 36″ crate. It's too heavy for an airline cabin.
+Tollers are razor-sharp, fiercely devoted, athletic partners that adore their family and dominate [Agility](/sports/#agility), [Obedience](/sports/#obedience), dock diving and dummy trials. Unlike universally extroverted Goldens or Labs, Tollers are **often politely aloof with strangers**, intensely focused on their handler and surprisingly emotionally sensitive. Roughly the height of a [Brittany](/compare/brittany-vs-nova-scotia-duck-tolling-retriever/) and slightly more compact than an [English Springer Spaniel](/compare/english-springer-spaniel-vs-nova-scotia-duck-tolling-retriever/), they are serious medium sporting athletes.
 
-### Toller vs Golden Retriever, Brittany and Springer
+### Common challenges to watch for
 
-People often mistake a Toller for a small Golden Retriever. It's much smaller, with a redder coat and usually white markings on the chest, feet and tail tip. The [Brittany](/compare/brittany-vs-nova-scotia-duck-tolling-retriever/) is about the same height but lighter. The [English Springer Spaniel](/compare/english-springer-spaniel-vs-nova-scotia-duck-tolling-retriever/) is a little bigger.
+- **The legendary "Toller scream":** High excitement at dog sports, the beach or the sight of a dummy unleashes an ear-splitting, high-pitched shriek—completely normal for the breed, shocking to neighbours!
+- **Real working drive, not a miniature Golden:** Needs 90+ minutes of daily running, swimming, retrieving and brain work; bored Tollers become anxious, vocal and destructive.
+- **Emotional sensitivity & stranger reserve:** Harsh corrections damage confidence fast; early calm socialisation prevents shyness around new people.
+- **Heavy seasonal shedding:** Dense water-repellent red double coat blows heavily twice a year and needs brushing 2–3× a week.
 
-### Energy and the "Toller scream"
+### Best fit vs. poor fit
 
-Tollers are intelligent, energetic and playful, with a strong desire to retrieve. They need plenty of exercise every day, ideally with swimming and fetch, plus mental work. They excel at agility, obedience and dock diving. When excited, many make a high-pitched shriek known as the "Toller scream". They're affectionate with their family, sometimes reserved with strangers, and can be sensitive.
+- **Thrives with:** Active dog-sport handlers, hikers, swimmers and dummy-work fans wanting a compact, brilliant, handler-focused retriever.
+- **Tough match for:** Casual first-time owners expecting an easygoing "mini Golden", sedentary homes or thin-walled flats sensitive to high-pitched excitement screams.
 
-### Coat and health
+### Critical autoimmune & DNA watch-outs
 
-The medium-length, water-repellent double coat sheds heavily, especially seasonally, and needs brushing a few times a week. Known health problems include Addison's disease, autoimmune conditions, eye diseases such as progressive retinal atrophy (PRA), hip dysplasia and cleft palate. DNA tests exist for some of these. Tollers often live 12–14 years.
+Tollers have elevated risk of immune-mediated disorders (**Addison's disease**, **SRMA / steroid-responsive meningitis-arteritis** and immune-mediated polyarthritis). Always verify parent DNA tests for **PRA-prcd**, **CEA**, **JADD** (Juvenile Addison's), **DE (Degenerative Encephalopathy)**, **CP1/CLPS (cleft palate)** and **hips (HD)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; Canadian Kennel Club; FCI standard No. 312 (Nova Scotia Duck Tolling Retriever).*
+*Sources: FCI standard 312; AKC & Canadian Kennel Club breed standards.*

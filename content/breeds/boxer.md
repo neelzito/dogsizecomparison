@@ -1,19 +1,23 @@
-The Boxer was developed in Munich, Germany, in the 1890s from the *Bullenbeisser* ("bull-biter"), a sturdy hunting dog used to hold boar, bear and deer until the hunters arrived. Breeders crossed it with English bulldog-type dogs and created a strong, athletic dog that was easier to live with. The first Boxer club was founded in Munich in 1895. Boxers served as messenger and guard dogs in both world wars, and soldiers who brought them home helped make the breed popular in the US and UK. Today the Boxer is known as a playful, clownish family dog that stays puppyish for years.
+Developed in 19th-century Germany from Bullenbeisser hunting dogs and English Bulldogs, the Boxer is the perennial Peter Pan of the working group: muscular, athletic, goofy, deeply affectionate with family and famously enthusiastic well into middle age.
 
-### What a Boxer's size means at home
+### Personality & everyday behaviour
 
-A male Boxer stands about 58–64 cm at the shoulder, roughly mid-thigh on an adult, and weighs about 30–36 kg (65–80 lb). Females are a little smaller. It has a short coat but a big, muscular body and a lot of bounce: Boxers jump up to greet people and can knock over small children without meaning to. Plan on a large car boot and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=boxer). It is far too heavy for an airline cabin, and as a short-nosed breed, some airlines don't accept it in the hold either.
+Boxers greet their people with full-body "kidney-bean" wiggles and playful paw-boxing, and are **renowned for their patient, clownish warmth with children**. Unlike aloof or sharp guardians, most Boxers stay upbeat and friendly once visitors are welcomed inside, yet they remain alert and protective if they sense a real threat. They are intensely people-oriented and thrive on playful, upbeat training rather than grim repetition.
 
-### Boxer vs Labrador
+### Common challenges to watch for
 
-The two are [close in size](/compare/boxer-vs-labrador-retriever/), but they're built differently. A Boxer is squarer and leaner, with a deep chest, a tucked-up belly and a shorter back. The Labrador is longer and heavier in the body. The Boxer's short coat needs very little grooming but offers little protection against cold.
+- **Bouncy, slow-maturing adolescence:** Many Boxers act like hyperactive 30 kg springs until age 3—jumping up, pulling on the leash and bowling over toddlers by sheer enthusiasm if impulse control isn't trained early.
+- **Heat & cold sensitivity:** Short muzzle (mild-to-moderate brachycephaly) makes Boxers overheat quickly in summer heat, while their sleek single coat shivers in winter cold.
+- **Velcro attachment:** Strongly family-attached; prone to whining or chewing if left alone for long stretches without exercise.
+- **Drool & dog-play roughness:** Loves physical wrestling play that shyer dogs can find overwhelming.
 
-### Heat, exercise and training
+### Best fit vs. poor fit
 
-The Boxer's short muzzle makes it less able to cool down than long-nosed breeds. Exercise it in the cooler part of the day in summer, and watch for heavy panting. Boxers have lots of energy and need daily runs and games, and they're happiest with company: they don't like being left alone for long. Early, consistent and positive training helps channel all that enthusiasm. Boxers are clever but can be stubborn, and they get bored by repetition.
+- **Thrives with:** Active, humorous families who enjoy energetic outdoor walks, playful training, dog sports and a deeply loyal, short-coated clown.
+- **Tough match for:** Calm low-energy households, extreme heat/cold outdoor living, or owners who dislike boisterous physical greeting energy.
 
-### Health
+### Heart & cancer screening watch-outs
 
-Boxers grow quickly and usually reach adult height at about 12–18 months but often don't mature mentally until 2–3 years. Heart disease is a known concern: Boxer cardiomyopathy (ARVC) can cause irregular heartbeats and fainting. Breeders can screen their dogs with heart tests, including a 24-hour ECG (Holter). Cancer is also more common in Boxers than in many breeds. Life expectancy is around 10–12 years.
+Boxers carry elevated risks of **ARVC ("Boxer Cardiomyopathy")**, aortic stenosis, **Degenerative Myelopathy (DM)** and certain cancers (mast cell tumours, lymphoma). Look for breeders running annual cardiac Holter/echo screening, hip X-rays and DM DNA tests ([Genetic Health Guide](/genetics-health/)). White Boxers carry a higher rate of congenital deafness (BAER hearing testing is standard). Compare with the [Labrador Retriever](/compare/boxer-vs-labrador-retriever/).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 144 (Deutscher Boxer); The Kennel Club breed standard.*
+*Sources: FCI standard 144 (BK Germany); AKC & The Kennel Club breed standards.*

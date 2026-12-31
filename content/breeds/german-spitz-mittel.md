@@ -1,19 +1,23 @@
-The German Spitz is one of Europe's oldest dog types, kept for centuries as a farm and house watchdog in Germany. The FCI recognises it as one breed in five sizes: the Wolfspitz (or Keeshond), the Giant Spitz, the Medium Spitz (*Mittelspitz*), the Miniature Spitz (*Kleinspitz*) and the Toy Spitz (the Pomeranian). This page shows the Medium Spitz, a lively, alert and devoted companion.
+For centuries, the German Spitz (*Deutscher Spitz*) was the quintessential central-European farm and household watchdog—alert, incorruptible and famously tied to its own patch of ground rather than wandering off after wildlife. Sitting right in the middle of the FCI's five Spitz sizes, the Medium Spitz (*Mittelspitz*) is slightly livelier and more vocal than the closely related [Japanese Spitz](/compare/german-spitz-mittel-vs-japanese-spitz/) and far more athletic than a [French Bulldog](/compare/french-bulldog-vs-german-spitz-mittel/).
 
-### What a Medium German Spitz's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 30–38 cm at the shoulder, with weight in proportion. Most weigh about 7–11.5 kg (15–25 lb). A Medium Spitz reaches just below an adult's knee. Its thick, stand-off coat makes it look round and fluffy. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=german-spitz-mittel). Most are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+Bright, cheerful and intensely devoted to its family, the Mittelspitz thrives on being involved in everyday routines and learns quickly—shining in trick training, obedience and [Agility](/sports/#agility). Because it was bred to stay close to home rather than hunt, it typically has a **much lower prey drive** than terriers or sighthounds, making off-leash walks far easier once recall is established. With strangers it stays politely sceptical without being aggressive.
 
-### German Spitz sizes and relatives
+### Common challenges to watch for
 
-The Keeshond (Wolfspitz) is much bigger, and the Pomeranian (Toy Spitz) much smaller. The [Japanese Spitz](/compare/german-spitz-mittel-vs-japanese-spitz/), which descends from white German Spitz dogs, is about the same height and a little lighter, always white. Next to a [French Bulldog](/compare/french-bulldog-vs-german-spitz-mittel/), the Medium Spitz is a little taller and lighter.
+- **Hair-trigger watchdog barking:** Bred to sound the alarm at every unfamiliar noise, knock or delivery; teaching a calm "quiet" cue from puppyhood is non-negotiable.
+- **Strong attachment & Velcro streak:** Hates being shut away in a kennel or left alone for long shifts; needs gradual alone-time training.
+- **Sceptical with strangers:** May retreat or bark at pushy visitors if rushed—let the dog approach new people on its own terms.
+- **Stand-off double coat & travel limits:** Sheds heavily during seasonal moults (brush twice weekly; never clip short), and at 7–11.5 kg most adults exceed strict airline cabin limits (check the [airline cabin calculator](/calculators/airline-cabin/#breed=german-spitz-mittel)).
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Medium Spitzes are cheerful, alert and very attached to their family, and natural watchdogs that bark at anything new. They can be wary of strangers. They need daily walks and play, and they're clever and fairly easy to train. They don't like being left alone.
+- **Thrives with:** Active singles, couples or families—including committed first-time owners—who want a clever, long-lived (13–15 yr), low-prey-drive companion that stays close on walks.
+- **Tough match for:** Thin-walled flats with strict silence rules, full-time commuters or owners expecting an instantly outgoing greeter.
 
-### Coat and health
+### Health watch-outs
 
-The double coat sheds heavily once or twice a year and needs brushing a couple of times a week. Don't shave it. German Spitzes are generally healthy. Known problems include loose kneecaps and eye conditions. They often live 13–15 years.
+One of Europe's healthiest small-to-medium breeds. Verify breeder clearances for **patellar luxation (loose kneecaps)**, **PRA and hereditary eye exams** and **dental care** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: FCI standard No. 97 (German Spitz); Verein für Deutsche Spitze; AKC breed information.*

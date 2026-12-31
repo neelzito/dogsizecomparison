@@ -1,19 +1,23 @@
-The Skye Terrier comes from the Isle of Skye in the Scottish Hebrides, where it hunted foxes, otters and badgers among the rocks. Its long, low body and long, flowing coat make it one of the most distinctive terriers. It was very fashionable in Victorian times, when Queen Victoria kept Skyes. Greyfriars Bobby, the famous Edinburgh dog who is said to have guarded his master's grave for 14 years, is often described as a Skye Terrier. The breed is now rare, and The Kennel Club lists it as vulnerable.
+Bred on the windswept Isle of Skye in the Scottish Hebrides to bolt foxes, otters and badgers from rocky cairns, the Skye Terrier is a study in quiet gravity: a long, heavy-boned earth-dog draped in a sweeping coat, famous for Greyfriars Bobby's legendary devotion—and far more dignified and selective than most terriers.
 
-### What a Skye's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 10 in (25.5 cm) at the shoulder for males and 9.5 in (24 cm) for females, and the dog should be twice as long as it is tall. Skyes are heavy for their height: the figures on this page show about 16–20.5 kg (35–45 lb) for males and 11–14 kg for females, putting them in the medium size class on this site. A Skye reaches around mid-shin on an adult. Because of its length, the [crate size calculator](/calculators/crate-size/#breed=skye-terrier) suggests a 30″ (76 cm) crate.
+Now listed as a vulnerable native breed by The Kennel Club, the Skye is deeply loyal, often forming an intense bond with one primary person while staying polite yet unmistakably aloof with strangers. Indoors it settles calmly beside you; outdoors it moves with surprising power and persistence. Compared with the [Dandie Dinmont Terrier](/compare/dandie-dinmont-terrier-vs-skye-terrier/), it is noticeably heavier-boned, longer-coated and more solemn in outlook.
 
-### Skye vs Dandie Dinmont and Scottish Terrier
+### Common challenges to watch for
 
-The [Dandie Dinmont](/compare/dandie-dinmont-terrier-vs-skye-terrier/) is about the same height but much lighter, with a topknot and a shorter coat. The Scottish Terrier is about the same height and much lighter.
+- **Stubborn, independent streak:** Bred to make split-second decisions underground—harsh handling triggers permanent stonewalling; earn cooperation with fairness and food rewards.
+- **Reserved & dog-selective nature:** Rarely a social butterfly; early, positive socialisation prevents suspicion of strangers or same-sex dog clashes.
+- **Fragile puppy growth plates:** Excessive stairs, jumping or forced running before 12–15 months can permanently deform the front legs.
+- **Long double coat:** Sweeps up twigs and mud and demands brushing several times a week to keep mats out of the undercoat.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Skyes are loyal, brave and often devoted to one person, and reserved with strangers. They need daily walks and play. Like all long-backed dogs, they should be kept lean and discouraged from jumping.
+- **Thrives with:** Calm, patient households seeking a deeply devoted, dignified companion without frantic terrier hyperactivity.
+- **Tough match for:** Busy dog-park regulars, rough-and-tumble young children or owners wanting instant off-lead obedience and stranger friendliness.
 
-### Coat and health
+### Health watch-outs
 
-The long, straight coat needs brushing several times a week. Known health problems include back problems and, in puppies, damage to the growth plates of the front legs from too much exercise or jumping. Skyes often live 12–14 years.
+Prioritise breeders who avoid **premature growth-plate closure** in the forelegs and screen for **back/IVDD vulnerability** (keep this long-backed breed strictly lean, use ramps and limit jumping), plus **autoimmune and cancer lines** over its 12–14-year lifespan ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard and vulnerable native breeds list.*
+*Sources: FCI standard No. 75; The Kennel Club vulnerable native breeds list; AKC.*

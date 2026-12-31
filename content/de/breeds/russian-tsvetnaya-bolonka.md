@@ -1,11 +1,23 @@
-Die Bolonka Zwetna ist ein kleiner Begleithund, der in den 1950er-Jahren in Leningrad (heute St. Petersburg) aus Kreuzungen von Bichons, Toypudeln, Shih Tzu, Pekingesen und Bolognesern entstand. Anders als der reinweiße [Bolognese](/breeds/bolognese/) bedeutet ihr Name wörtlich „russisches farbiges Schoßhündchen“: Züchter wollten einen winzigen, farbigen Wohnungshund in Schwarz, Braun, Grau, Rot oder Creme.
+In den 1950er-Jahren im damaligen Leningrad (St. Petersburg) aus Bichons, Toypudeln, Shih Tzu und Pekinesen als bunter Wohnungshund gezüchtet – der Name bedeutet wörtlich „russisches farbiges Schoßhündchen“ –, ist der Bolonka Zwetna ein **sonniger, anpassungsfähiger Menschenfreund**, eng verwandt mit dem rein weißen [Bologneser](/de/vergleich/bologneser-vs-bolonka-zwetna/), aber berühmt für seine große [Fellfarbenvielfalt](/de/fellfarben-genetik/).
 
-### Kompakte Größe für die Wohnung
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard nennt eine Schulterhöhe von **28 cm** (der russische bzw. FCI-nahe Standard liegt teils bis 26 cm) und ein Gewicht von **2,7–4,1 kg** für Rüden und Hündinnen. Damit reicht der Hund einem Erwachsenen etwa bis zum Knöchel und bleibt samt Tasche deutlich unter der 8-kg-Kabinengrenze europäischer Airlines. Meist passt eine kleine Box der Größe XS oder S; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=russian-tsvetnaya-bolonka).
+Fröhlich, lernwillig und tief an seine Menschen gebunden, wurde der Bolonka Zwetna exakt für das enge Zusammenleben in der Wohnung geschaffen. Mit nur 2,7–4,1 kg passt er mühelos in kleine Stadtwohnungen, genießt tägliche Spaziergänge samt Kopfspielen und besteht spielend jeden [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=russian-tsvetnaya-bolonka). Anders als viele Kleinsthunde gilt er meist als ausgeglichen, freundlich und wenig kläffig.
 
-### Fell und Wesen
+### Typische Herausforderungen
 
-Das lange, wellige bis leicht gelockte Fell mit dichter Unterwolle haart sehr wenig, verfilzt aber hinter den Ohren, am Bauch und in den Achseln schnell, wenn es nicht alle paar Tage gebürstet wird. Bolonkas sind fröhlich, anhänglich und leicht zu erziehen, ohne übermäßig zu kläffen, und passen gut zu Anfängern und in Stadtwohnungen. Sie suchen engen Anschluss an ihre Menschen und bleiben ungern lange allein.
+- **Verfilzungsgefahr unter den Locken:** Das kaum haarende, gewellte Fell besitzt dichte Unterwolle – ohne Bürsten alle 2–3 Tage bilden sich schmerzhafte Filzplatten hinter den Ohren, an Achseln und Bauch.
+- **Schlecht fürs lange Alleinbleiben:** Als reiner Begleithund gezüchtet, reagiert er auf lange Bürotage allein oft mit Trennungsstress und Jaulen.
+- **Geduld bei der Stubenreinheit:** Winzige Blasen und Abneigung gegen nasses Wetter fordern konsequentes, liebevolles Training.
+- **Verwöhn-Falle:** Der Teddy-Charme verleitet zu fehlenden Regeln – klare, freundliche Grenzen verhindern Unsicherheit und „Kleinhund-Allüren“.
 
-*Quellen: AKC-Rassestandard; RKF-Rassestandard (Bolonka Zwetna).*
+### Passt gut vs. passt eher nicht
+
+- **Passt hervorragend zu:** Hundeanfängern, Familien mit rücksichtsvollen Kindern, Senioren und Stadtwohnungs-Haltern mit Zeit für regelmäßige Fellpflege und enge Gemeinschaft.
+- **Passt eher nicht zu:** Berufstätigen mit über 8 Stunden täglicher Abwesenheit, Pflege-Muffeln oder sehr wilden Kleinkindern.
+
+### Gesundheit & Vorsorge
+
+Mit oft 13–16 Jahren sehr langlebig; dennoch sollten Elterntiere auf **Patellaluxation**, **Augenerkrankungen (PRA/Katarakt)**, **Morbus Legg-Calvé-Perthes** sowie regelmäßige **Zahnkontrollen** geprüft sein ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: AKC-Rassestandard; RKF- / VDH-Standard (Bolonka Zwetna).*

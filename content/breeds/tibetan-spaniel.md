@@ -1,19 +1,23 @@
-The Tibetan Spaniel isn't really a spaniel. It's an ancient companion dog from the monasteries of Tibet, where it sat on the walls as a lookout and was known as a "little lion". It was given as a gift rather than sold. It reached Britain in the early 20th century. It's small, alert and confident, with a silky coat and a plumed tail curled over its back.
+Despite its name, the Tibetan Spaniel is no sporting gundog at all: for centuries, Tibetan monks prized these "little lions" as monastery wall sentries—alert lookouts tasked with spotting approaching strangers and alerting the larger mastiffs below. Compared with fellow compact watchdogs like the [Volpino Italiano](/compare/tibetan-spaniel-vs-volpino-italiano/), the Tibbie is quieter, more feline in temperament and far less frenetic, yet every bit as opinionated.
 
-### What a Tibbie's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 10 in (25.5 cm) at the shoulder, and Tibbies weigh about 4–7 kg (9–15 lb). A Tibbie reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tibetan-spaniel). Lighter Tibbies may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=tibetan-spaniel).
+At home, a Tibetan Spaniel claims the highest sofa back or sunny windowsill so it can calmly survey the street. It is deeply affectionate, witty and sensitive with its own household, while remaining **politely aloof and slow to trust outsiders**. Daily brisk walks and playful puzzle games satisfy its energy well, and lighter 4–7 kg adults often qualify for cabin travel ([airline cabin calculator](/calculators/airline-cabin/#breed=tibetan-spaniel)).
 
-### Tibetan Spaniel vs Volpino and Pekingese
+### Common challenges to watch for
 
-The [Volpino Italiano](/compare/tibetan-spaniel-vs-volpino-italiano/) is a little taller and heavier. The Pekingese has a much flatter face and a heavier coat.
+- **Cat-like independence:** Learns cues quickly, then pauses to decide whether complying is worthwhile—patient, upbeat reward training beats stern nagging every time.
+- **Alert sentinel barking:** Bred to announce visitors from high vantage points; without calm boundary training, hallway footsteps and delivery drivers trigger regular commentary.
+- **Unreliable off-lead recall:** Curious and self-reliant enough to wander after an interesting scent or rustle; secure enclosures and long lines keep them safe.
+- **Silky double-coat upkeep:** Feathering behind the ears, tail and trousers mats easily unless brushed thoroughly two or three times a week.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Tibbies are affectionate, clever and independent, devoted to their family and reserved with strangers. They like high places to watch from. They need daily walks and play.
+- **Thrives with:** Calm households, seniors, apartment dwellers or families with gentle older children seeking an observant, affectionate, slightly quirky companion.
+- **Tough match for:** Owners expecting instant [Obedience](/sports/#obedience) precision, boisterous toddlers or households wanting an outgoing greeter for every stranger.
 
-### Coat and health
+### Health watch-outs
 
-The silky double coat needs brushing a couple of times a week. Known health problems include progressive retinal atrophy (PRA) and loose kneecaps. Tibbies often live 12–15 years.
+Long-lived (12–15 years) and fairly hardy, yet breeders must screen for **PRA (Progressive Retinal Atrophy—PRA3 DNA test)**, **patellar luxation**, **portosystemic liver shunt (PSS)** and **eye irritation** from their slightly prominent eyes ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 231 (Tibetan Spaniel).*
+*Sources: FCI standard No. 231 (Tibetan Spaniel); AKC breed standard and breed history.*

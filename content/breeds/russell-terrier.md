@@ -1,19 +1,23 @@
-The Russell Terrier is the AKC's name for the short-legged Russell-type terrier, which much of the world, including the FCI and The Kennel Club, calls the Jack Russell Terrier. It descends from the fox-hunting terriers of the Reverend John Russell in 19th-century Devon, and was refined in Australia as a smaller, slightly longer-bodied type. The AKC recognised it in 2012.
+Descending from Reverend John Russell's 19th-century Devon fox-hunting terriers and refined in Australia into a compact, short-legged earthdog—recognised by the AKC as the Russell Terrier and by the FCI as the [Jack Russell Terrier](/compare/jack-russell-terrier-vs-russell-terrier/)—this 4–7 kg firecracker packs a **working hunter's courage and engine** into a cabin-sized frame.
 
-### What a Russell Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 10–12 in (25.5–30.5 cm) at the shoulder, and Russell Terriers weigh about 4–7 kg (9–15 lb). One reaches around mid-shin on an adult. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=russell-terrier). Lighter dogs fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=russell-terrier).
+Fearless, whip-smart and endlessly upbeat, the Russell Terrier approaches life at full throttle. With engaged owners they are hilarious, affectionate partners who thrive in [Agility](/sports/#agility), earthdog trials, trick training and long trail hikes. Despite their small footprint—lighter individuals can even travel inside the plane via our [airline cabin check](/calculators/airline-cabin/#breed=russell-terrier)—they are never low-energy lapdogs.
 
-### Russell Terrier vs Jack Russell and Parson Russell
+### Common challenges to watch for
 
-The [Jack Russell Terrier](/compare/jack-russell-terrier-vs-russell-terrier/) (FCI) is essentially the same dog. The Parson Russell Terrier is the taller, square type.
+- **Relentless prey & digging drive:** Built to bolt foxes underground, they will excavate lawns, squeeze under fences and chase cats, rabbits or squirrels on sight.
+- **Big-dog bravado:** Completely oblivious to their size, many Russells challenge far larger dogs without hesitation if early socialisation is sloppy.
+- **Boredom turns loud and destructive:** Skip mental work and daily exercise, and they quickly invent nuisance barking, chewing and furniture shredding.
+- **Sharp, independent mind:** They learn cues in minutes yet test weak boundaries relentlessly—firm, upbeat, reward-based consistency beats harshness every time.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Russell Terriers are bold, energetic and clever, real working terriers. They need a lot of exercise, love to dig and chase, and need a secure garden. Bored Russells can be noisy and destructive.
+- **Thrives with:** Active, humorous, consistent owners who want a portable sport and hiking teammate and secure their garden against escape artists.
+- **Tough match for:** Buyers wanting a quiet decorative toy dog, homes with free-roaming small pets, or owners seeking effortless off-lead obedience.
 
-### Coat and health
+### Health watch-outs
 
-The smooth, broken or rough coat needs weekly brushing. Known health problems include lens luxation, deafness and loose kneecaps. Russell Terriers often live 12–14 years.
+Hardy and long-lived (12–14 years), Russells still require parent DNA and clinical checks for **Primary Lens Luxation (PLL)**, **Late-Onset Ataxia (LOA/SCA)**, **patellar luxation** and **congenital deafness (BAER)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 345 (Jack Russell Terrier).*
+*Sources: AKC breed standard; FCI standard No. 345 (Jack Russell Terrier).*

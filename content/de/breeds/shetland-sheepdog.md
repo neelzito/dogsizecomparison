@@ -1,19 +1,23 @@
-Der Shetland Sheepdog, kurz „Sheltie“, stammt von den Shetlandinseln nördlich des schottischen Festlands, wo kleine, robuste Tiere die Regel waren, vom Shetlandpony bis zu kleinen Schafen. Bauern auf den Inseln hielten mit kleinen Hütehunden Schafe und Ponys von den Feldern fern. Anfang des 20. Jahrhunderts kreuzten Züchter diese Hunde mit Langhaarcollies und anderen Rassen, was dem Sheltie sein collieähnliches Aussehen gab. Obwohl er wie ein Langhaarcollie im Kleinformat aussieht, ist er eine eigene Rasse mit eigener Geschichte. Heute ist er ein sanfter, kluger und sensibler Begleiter und ein Star im Agility und in der Unterordnung.
+Auf den windumtosten schottischen Shetlandinseln gezüchtet, um kleine Schafe zu hüten und Vögel sowie Ponys aus den Hausgärten fernzuhalten, wirkt der Shetland Sheepdog („Sheltie“) auf den ersten Blick wie ein Miniatur-[Langhaar-Collie](/de/vergleich/shetland-sheepdog-vs-collie-langhaar/) – bringt aber spürbar mehr Tempo, Wachsamkeit und bellfreudigen Arbeitsfunken mit.
 
-### Was die Größe eines Shelties im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 33–40,5 cm Schulterhöhe, einem Erwachsenen also bis knapp unter das Knie. Die meisten wiegen etwa 7–11,5 kg. Sein dichtes Fell lässt ihn größer wirken, als er ist. Er passt in Wohnungen und Häuser und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=shetland-sheepdog). Mit Tasche sind die meisten Shelties zu schwer für die Kabine.
+Shelties sind außergewöhnlich klug, tief loyal und nehmen jede Stimmung und kleinste Bewegung ihrer Menschen wahr. Im kleinen [Agility](/de/hundesport/#agility)- und [Obedience](/de/hundesport/#obedience)-Sport dominieren sie regelmäßig, weil sie Signale fast spielerisch verinnerlichen. Anders als rundum kontaktfreudige Spaniel sind Shelties **Fremden gegenüber oft zurückhaltend oder vorsichtig** und **sehr mitteilungsbedürftig**: Türklingel, Radfahrer und Gartenvögel werden mit hellem, eifrigem Bellen kommentiert.
 
-### Sheltie und Langhaarcollie
+### Typische Herausforderungen
 
-Der [Langhaarcollie](/compare/shetland-sheepdog-vs-rough-collie/) ist viel größer: etwa 20–25 cm höher und ungefähr dreimal so schwer. Der Sheltie ist kompakter, oft energiegeladener und bellt schneller. Beide haben dasselbe lange Doppelfell und kommen in Zobel, dreifarbig und Blue Merle vor.
+- **Hohe Bellfreude:** Eine der stimmfreudigsten Hütehunderassen – ruhiges Abbruch- und Entspannungstraining ab Tag eins ist besonders in Mehrfamilienhäusern unverzichtbar.
+- **Große Sensibilität & Vorsicht:** Laute Konflikte, ruppige Kinder oder harsche Korrekturen verunsichern einen Sheltie sofort; geduldiger, positiver Vertrauensaufbau zahlt sich enorm aus.
+- **Bewegungsreiz & Hütetrieb:** Vorbeisprintende Jogger, Autos oder rennende Kinder lösen schnell Bellen und Umkreisen aus.
+- **Üppiges Doppelfell:** Kragen, Hosen und feines Fell hinter den Ohren müssen wöchentlich gründlich gebürstet werden; zweimal jährlich folgt ein kräftiger Fellwechsel.
 
-### Wesen und Erziehung
+### Passt gut vs. passt eher nicht
 
-Shelties sind sehr intelligent, arbeitswillig und gehören zu den am leichtesten zu erziehenden Rassen. Sie sind ihrer Familie ergeben und Fremden gegenüber oft zurückhaltend. Viele bellen gern, was sie früher als Alarmanlage auf dem Hof nützlich machte. Sie sind sensibel und sprechen am besten auf sanfte, belohnungsbasierte Erziehung an. Sie brauchen täglich Bewegung und Kopfarbeit und lieben Hundesport.
+- **Passt hervorragend zu:** Ruhigen, aufmerksamen Haltern, Hundesport-Fans (Agility, Rally Obedience, Tricks) und harmonischen Haushalten, die einen hochintelligenten, kompakten Begleiter suchen.
+- **Passt eher nicht zu:** Hellhörigen Wohnungen mit geringer Belltoleranz, sehr lauten Haushalten mit ruppigen Kleinkindern oder Menschen, die einen forschen Draufgänger gegenüber Fremden wünschen.
 
-### Fell und Gesundheit
+### Wichtige DNA-Vorsorge
 
-Das lange Doppelfell des Shelties haart viel, besonders saisonal. Es muss mehrmals pro Woche gebürstet werden, mit besonderem Augenmerk hinter den Ohren und an der „Hose“, wo es verfilzt. Wie Collies tragen viele Shelties die MDR1-Genvariante, die sie empfindlich gegenüber manchen gängigen Medikamenten macht, ein DNA-Test lohnt sich also. Auch Collie Eye Anomaly, Hüftdysplasie, Schilddrüsenunterfunktion und Dermatomyositis (eine Haut- und Muskelerkrankung) kommen vor. Shelties werden oft 12–14 Jahre alt.
+Shelties gehören zu den wichtigsten Rassen für DNA-Tests auf **MDR1**-Arzneimittelunverträglichkeit, **CEA** (Collie Eye Anomaly), **vWD3**, **DMS** (Dermatomyositis) sowie Hüft- und Augenbefunde ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Niemals zwei Merle-Shelties verpaaren (**Doppel-Merle**-Risiko für Taubheit/Blindheit – siehe [Fellfarben- & Merle-Rechner](/de/fellfarben-genetik/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; American Shetland Sheepdog Association; Veterinary Clinical Pharmacology Lab der Washington State University (MDR1).*
+*Quellen: FCI-Standard Nr. 88; The Kennel Club & AKC Rassestandards.*

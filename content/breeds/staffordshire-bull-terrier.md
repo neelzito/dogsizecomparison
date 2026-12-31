@@ -1,23 +1,23 @@
-The Staffordshire Bull Terrier comes from the Black Country around Staffordshire in the English Midlands. In the 19th century, bulldogs were crossed with terriers to create a fast, strong and tenacious dog for the cruel blood sports of the time, including dog fighting, which continued illegally after bull-baiting was banned in 1835. Breed enthusiasts later turned it into a show dog and companion, and it was recognised by The Kennel Club in 1935. Today the "Staffie" is known in the UK as one of the most affectionate family dogs: people-loving, playful and very loyal.
+Originating in England's Black Country and transformed over the past century into one of Britain's most beloved family companions, the Staffordshire Bull Terrier ("Staffie") combines a compact, ultra-muscular frame with an extraordinary love of people—famously called **"totally reliable" with humans** in its Kennel Club standard.
 
-### What a Staffie's size means at home
+### Personality & everyday behaviour
 
-A Staffie stands about 36–41 cm at the shoulder, just below an adult's knee, but it is heavily muscled for its height: males weigh about 13–17 kg (28–37 lb), females about 11–15.5 kg (24–34 lb). It suits most homes, including flats, as long as it gets daily exercise and company. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=staffordshire-bull-terrier). Staffies are strong pullers, so lead training and a well-fitting harness help.
+Well-raised Staffies are exuberant, goofy, cuddle-obsessed companions that **adore children, greet guests with full-body wags and want nothing more than to sit directly on your lap**. They are smart, athletic, eager to learn with cheerful positive rewards, and need almost zero coat grooming. They are distinctly smaller and lighter than both the [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-staffordshire-bull-terrier/) and American Staffordshire Terrier ([Pit Bull-Type Dogs Compared](/articles/pit-bull-type-dogs/)).
 
-### Staffie vs American Pit Bull Terrier
+### Common challenges to watch for
 
-People often confuse the two, but the [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-staffordshire-bull-terrier/) is clearly taller and heavier. The American Staffordshire Terrier is also bigger than the Staffie. In the UK, Staffordshire Bull Terriers are a legal, recognised breed and are not covered by the Dangerous Dogs Act, which bans the pit bull type. Rules differ in other countries and regions, so check local laws if you plan to move or travel with your dog.
+- **Same-sex dog reactivity & prey drive:** Human friendliness does **not** automatically extend to unfamiliar dogs—many adult Staffies are selective or intolerant with pushy or same-sex dogs and chase small prey, so manage introductions thoughtfully and skip chaotic dog parks.
+- **Power-chewing & leash pulling:** Astonishing strength for a 13–17 kg dog; invest in ultra-tough chew toys, a sturdy Y-harness and loose-leash training early.
+- **Velcro attachment & cold sensitivity:** Strongly family-bonded (can stress if left alone all day) and chills fast in winter without a jacket.
+- **Local breed legislation:** Legal and non-restricted in the UK, yet restricted or regulated in several countries, German states, apartments and airlines—always verify local rules before acquiring or travelling.
 
-### Temperament
+### Best fit vs. poor fit
 
-A well-raised Staffie is famously good with people, including children, and the breed standard describes it as "totally reliable" with people. With other dogs it can be less tolerant, especially dogs of the same sex, so early socialisation and supervision matter. Staffies are clever, energetic and sometimes stubborn. Reward-based training works best.
+- **Thrives with:** Active families, affectionate owners (including adopters—many great assessed Staffies await homes in UK/EU rescues) who want a loyal, wash-and-wear, deeply human-focused companion.
+- **Tough match for:** Unsupervised off-leash dog-park fans, homes with free-roaming small pets, or regions/landlords enforcing breed bans.
 
-### Rescue Staffies
+### Health watch-outs
 
-Staffies are among the most common breeds in UK rescue centres, often through no fault of their own. If you're thinking of a Staffie, adoption is a great option. Many rescue Staffies have already been assessed with children, cats and other dogs.
+Staffies are generally tough and long-lived (12–15 years), but **always verify parent DNA tests for L-2-HGA** (metabolic brain disorder) and **HC (Hereditary Cataracts)**, plus **hips (HD)**, **patella**, **PHPV eye exams** and **skin allergies** ([Genetic Health Guide](/genetics-health/)).
 
-### Care and health
-
-The short, smooth coat needs very little grooming. Staffies feel the cold, so a coat helps in winter. Health issues include hip dysplasia, skin allergies and some inherited eye and metabolic diseases. DNA tests exist for L-2-HGA, a metabolic disease, and hereditary cataracts, so ask breeders for the parents' results. Staffies often live 12–15 years.
-
-*Sources: The Kennel Club breed standard and breed information; AKC breed standard; Staffordshire Bull Terrier Breed Council of Great Britain.*
+*Sources: FCI standard 76; The Kennel Club & AKC breed standards; SBT Breed Council of Great Britain.*

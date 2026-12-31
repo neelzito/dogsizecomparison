@@ -1,27 +1,23 @@
-Der Jack Russell Terrier ist nach Reverend John „Jack“ Russell benannt, einem jagdbegeisterten Pfarrer in Devon im 19. Jahrhundert, der kleine, weiße, zähe Terrier züchtete, die mit den Foxhounds mithalten und Füchse aus dem Bau sprengen konnten. Durch das weiße Fell ließen sich die Hunde leicht vom Fuchs unterscheiden. Mit der Zeit teilten sich die Russell-Terrier in mehrere Rassen auf, und heute kann der Name je nach Land leicht unterschiedliche Hunde meinen.
+Im 19. Jahrhundert vom englischen Pfarrer John Russell gezüchtet, um neben Jagdhunden mitzulaufen und Füchse mutig aus unterirdischen Bauen zu treiben, packt der Jack Russell Terrier die Ausdauer, den Mut und den Tatendrang eines 30-kg-Arbeitshundes in einen federnden 6–7-kg-Körper. Witzig, blitzgescheit und furchtlos – niemals wegen der Größe mit einem gemütlichen Schoßhund verwechseln!
 
-### Jack Russell, Parson Russell oder Russell Terrier?
+### Wesen & Verhalten im Alltag
 
-- **Jack Russell Terrier (FCI, The Kennel Club):** der kürzerbeinige Typ, 25–30 cm Schulterhöhe und etwa 5–6 kg, etwas länger als hoch. Diese Seite zeigt diesen Typ.
-- **[Parson Russell Terrier](/compare/jack-russell-terrier-vs-parson-russell-terrier/):** der größere, quadratisch gebaute Typ, etwa 33–36 cm, näher an den ursprünglichen Jagdhunden.
-- **[Russell Terrier](/compare/jack-russell-terrier-vs-russell-terrier/) (AKC):** der amerikanische Name für den kurzbeinigen Typ, etwa 25–30 cm.
+Ein Jack Russell ist jederzeit einsatzbereit: Wandern, Buddeln, Tricks lernen, [Agility](/de/hundesport/#agility), [Flyball](/de/hundesport/#flyball) und den Garten im Blick behalten. Gegenüber seiner Familie ist er enorm loyal und unterhaltsam, behält aber einen **mutigen, eigenständigen Terrier-Kopf** – meinungsstark und gegenüber **fremden Hunden nicht selten kernig oder wählerisch**.
 
-Im Alltag wird „Jack Russell“ oft für jeden kleinen, überwiegend weißen Arbeitsterrier verwendet, die Größen von Familienhunden schwanken also stark.
+### Typische Herausforderungen
 
-### Was die Größe eines Jack Russells im Alltag bedeutet
+- **Unbändiger Jagd- & Buddeltrieb:** Mäuse, Ratten, Eichhörnchen, Kaninchen und fremde Katzen lösen sofortigen Tunnelblick aus – sicherer Zaun (auch gegen Untergraben!) und Schleppleine sind Gold wert.
+- **Großer Motor im kleinen Körper:** Braucht täglich 90+ Minuten echte Bewegung und Kopfarbeit – gelangweilt zerlegt er Kissen, gräbt Krater und bellt ausdauernd.
+- **Wachsamer Beller:** Meldet Geräusche, Besuch und Wildtiere blitzschnell; Ruhe-Signale früh üben.
+- **Sprungkraft:** Überspringt aus dem Stand überraschend hohe Zäune und Tische.
 
-Ein Jack Russell reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins und wiegt etwa 5–6 kg. Er passt in eine Wohnung oder einen Kleinwagen und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=jack-russell-terrier). Lass dich von der Größe aber nicht täuschen: Er ist ein energiegeladener Arbeitsterrier, der jeden Tag viel Bewegung und geistige Beschäftigung braucht.
+### Passt gut vs. passt eher nicht
 
-### Fliegen mit einem Jack Russell
+- **Passt gut zu:** Sportlichen, aktiven Menschen, die Wandern, Hundesport oder Landleben lieben und ein kompaktes, kerniges Energiebündel suchen (viele passen sogar in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=jack-russell-terrier)).
+- **Schwierig für:** Ruhige Wohnungen mit wenig Auslauf, Haushalte mit Kleintieren/fremden Katzen oder Menschen, die einen sanften, bedingungslos gehorsamen Hund erwarten.
 
-Der Jack Russell ist eine der wenigen aktiven Terrierrassen, die meist in die Flugzeugkabine passen. Mit einer leichten Tasche bleibt er unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=jack-russell-terrier).
+### Gesundheit & Verwechslungsgefahr
 
-### Leben mit einem Jack Russell
+Zählt zu den robustesten, langlebigsten Rassen (oft 13–16+ Jahre); wichtige Zuchtuntersuchungen sind Primäre Linsenluxation (**PLL**), Ataxie (**SCA/LOA**), Patellaluxation und Hörtests bei stark weißem Fell. Alle Unterschiede zwischen den drei Russell-Typen erklärt unser [Ratgeber Jack Russell vs. Parson Russell Terrier](/de/ratgeber/jack-russell-vs-parson-russell-terrier/).
 
-Jack Russells sind klug, furchtlos und voller Energie. Sie graben, jagen und erkunden gern und können Ausbruchskünstler sein, deshalb ist ein sicher eingezäunter Garten Pflicht. Ihr Jagdtrieb ist stark, Kleintiere sind also womöglich nicht sicher, und in der Nähe von Eichhörnchen oder Kaninchen kann der Rückruf unzuverlässig sein. Ein gelangweilter Jack Russell kann laut und zerstörerisch werden. Mit genug Bewegung, Training und Spielen ist er ein aufgeweckter, witziger und anhänglicher Begleiter.
-
-### Gesundheit
-
-Jack Russells sind im Allgemeinen robust und langlebig, oft 13–16 Jahre. Bekannte Probleme sind Patellaluxation, Linsenluxation (eine verlagerte Augenlinse), Taubheit und die spät einsetzende Ataxie, eine Nervenerkrankung. Für einige davon gibt es DNA-Tests, frag Züchter also nach den Ergebnissen.
-
-*Quellen: FCI-Standard Nr. 345 (Jack Russell Terrier); Rassestandard des Kennel Club; AKC-Rassestandards (Russell Terrier, Parson Russell Terrier).*
+*Quellen: FCI-Standard 345; VDH & The Kennel Club.*

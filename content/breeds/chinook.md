@@ -1,19 +1,23 @@
-The Chinook was developed in New Hampshire in the 1910s by Arthur Walden, who crossed a large mastiff-type farm dog with Greenland sled dogs to produce a strong, friendly sled dog. Walden's lead dog, Chinook, gave the breed its name. Chinooks took part in Admiral Byrd's Antarctic expedition in 1928. The breed later became very rare, but it was saved by dedicated breeders. It's the state dog of New Hampshire, and the AKC recognised it in 2013.
+Created in 1910s New Hampshire by polar explorer Arthur Walden—who crossed a powerful mastiff-type farm dog with Greenland sled dogs to produce freight-pulling stamina for Admiral Byrd's 1928 Antarctic expedition—the Chinook is New Hampshire's rare state dog. Far softer and more dog-social than a [Japanese Akita](/compare/akita-inu-japanese-vs-chinook/) and calmer indoors than a bouncy [Boxer](/compare/boxer-vs-chinook/), this tawny, dark-masked athlete is arguably the most family-biddable sled dog ever bred.
 
-### What a Chinook's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males and 22–24 in (56–61 cm) for females, with weights of about 25–41 kg (55–90 lb) for males and 22.5–29.5 kg (50–65 lb) for females. A Chinook reaches roughly an adult's mid-thigh. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chinook).
+Gentle, dignified and deeply attached to its people, the Chinook trades typical northern-breed aloofness for genuine warmth with children and other dogs. Unlike Huskies bred strictly to sprint ahead regardless of commands, Chinooks were shaped to work closely in harness alongside their musher—making them enthusiastic, trainable partners for hiking, bikejoring, skijoring, [Obedience](/sports/#obedience) and [Agility](/sports/#agility).
 
-### Chinook vs Akita and Boxer
+### Common challenges to watch for
 
-The [Japanese Akita](/compare/akita-inu-japanese-vs-chinook/) and the [Boxer](/compare/boxer-vs-chinook/) are about the same size. The Chinook is always tawny, from honey to reddish-gold, with dark ears and muzzle.
+- **Genuine endurance & pulling power:** Built to haul heavy sleds for miles; needs 60–90+ minutes of brisk daily exercise and early loose-lead training so a 30–40 kg adult doesn't tow you down icy pavements.
+- **Emotional sensitivity & shyness:** Soft-natured and sometimes reserved with unfamiliar people—requires upbeat, extensive puppy socialisation and gentle reward-based training.
+- **Scarcity & breeder waitlists:** One of the rarest AKC breeds; finding an ethical, health-tested litter often takes 1–2+ years of patience.
+- **Heavy seasonal coat blow:** Its dense tawny double coat sheds lightly most of the year, then explodes in thick tufts twice annually.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Chinooks are gentle, friendly and calm, very good with children and other dogs. They need plenty of exercise and enjoy pulling sports and hiking. They're intelligent and eager to please, but sensitive.
+- **Thrives with:** Active, outdoorsy families, hikers and pulling-sport enthusiasts who want a gentle, reliable, non-quarrelsome large adventure companion.
+- **Tough match for:** Impatient buyers unwilling to wait for reputable breeders, sedentary flats or anyone wanting a fierce guard dog.
 
-### Care and health
+### Health watch-outs
 
-The double coat sheds seasonally. Known health problems include hip dysplasia, seizures and allergies. Chinooks often live 12–15 years.
+Impressively long-lived for a large working dog (12–15 yr), though a tiny gene pool makes health screening vital: verify parent **hips (HD)**, **eye exams**, **skin/food allergies**, **cryptorchidism** and family history for **Chinook seizures (epilepsy)** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: AKC breed standard and breed history; Chinook Club of America.*

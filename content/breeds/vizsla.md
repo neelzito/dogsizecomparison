@@ -1,26 +1,23 @@
-The Vizsla, also called the Magyar Vizsla or Hungarian Pointer, is Hungary's national pointing dog. Its ancestors were hunting dogs of the Magyar tribes who settled in the Carpathian Basin over a thousand years ago. Later, Hungarian nobles refined it into an all-round gundog that points, flushes and retrieves birds and hares, on land and in water. The breed nearly vanished after the World Wars, but Hungarian emigrants took dogs abroad and helped save it. Today the Vizsla is admired for its golden-rust coat, elegance and gentle, devoted nature.
+Bred by Hungarian nobility for centuries to hunt closely alongside a hunter on foot across open plains—pointing and retrieving upland birds—the Vizsla is the textbook definition of a **"velcro dog"**: sleek, tender-hearted, extraordinarily athletic and physically glued to its owner's side indoors and out.
 
-### What a Vizsla's size means at home
+### Personality & everyday behaviour
 
-A male Vizsla stands about 56–61 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 25–27 kg (55–60 lb). Females stand about 53–59 cm and weigh 20–25 kg. It is lean and athletic, lighter than it looks for its height. It usually needs a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=vizsla)) and a home with space and access to open countryside.
+Vizslas are gentle, affectionate, eager-to-please sporting dogs that **generally love children, welcome friendly guests and get along happily with other dogs**. Compared with the slightly heavier, more aloof [Weimaraner](/compare/weimaraner-vs-vizsla/) or driven [German Shorthaired Pointer](/compare/german-shorthaired-pointer-vs-vizsla/), the Vizsla is often emotionally softer—melting under harsh corrections and blossoming under upbeat, positive training.
 
-### The "Velcro dog"
+### Common challenges to watch for
 
-Vizslas are known as "Velcro dogs" because they love to be physically close to their people, following them from room to room and leaning against their legs. They don't do well left alone for long hours and can become anxious or destructive. If you work away from home all day, a Vizsla may not be the right choice.
+- **Severe separation sensitivity:** A Vizsla wants skin-to-skin contact on the sofa and struggles deeply with long workdays alone—separation anxiety is one of the top reasons Vizslas end up in rescue.
+- **Serious daily running needs:** A brisk leashed stroll around the block barely warms them up; they thrive on 90+ minutes of active off-leash running, hiking, [Canicross](/sports/#canicross) or scentwork.
+- **High bird/wildlife prey drive & slow maturity:** Stay exuberant, mouthy, bouncy teenagers until age 2–3, and chase birds/hares with instant laser focus unless recall is carefully built.
+- **Cold sensitivity:** Short, sleek single coat lacks undercoat—needs a coat in cold rain or snow.
 
-### Vizsla vs Weimaraner, GSP and Rhodesian Ridgeback
+### Best fit vs. poor fit
 
-- The [Weimaraner](/compare/weimaraner-vs-vizsla/) is bigger and heavier, with a grey coat.
-- The [German Shorthaired Pointer](/compare/german-shorthaired-pointer-vs-vizsla/) is a little taller and heavier, usually liver and white.
-- The [Rhodesian Ridgeback](/compare/vizsla-vs-rhodesian-ridgeback/) is taller and much heavier, with its typical ridge of hair along the back.
-- The [Wirehaired Vizsla](/compare/vizsla-vs-wirehaired-vizsla/) is a separate breed with the same colour but a wiry coat and beard.
+- **Thrives with:** Runners, hikers, remote-working active families and positive trainers who want a warm, clean, minimal-odour athletic shadow-dog.
+- **Tough match for:** Full-time commuters leaving a dog alone 8+ hours, low-energy households or owners using harsh training methods.
 
-### Exercise and care
+### Health watch-outs
 
-A Vizsla needs a lot of exercise: at least an hour or two a day of running, swimming or retrieving, plus mental work. It's an excellent partner for runners and cyclists once fully grown. The short coat needs very little grooming and has little odour, but offers little protection against cold, so a coat helps in winter.
+Generally healthy and long-lived for a sporting breed (12–15 years); check breeders for parent hip X-rays (**HD**), eyes, thyroid, sebaceous adenitis and epilepsy history.
 
-### Health
-
-Vizslas are generally healthy. Known problems include hip and elbow dysplasia, epilepsy, allergies and some eye conditions, so ask breeders about health tests. They often live 12–14 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 57 (Magyar Rövidszőrű Vizsla); The Kennel Club breed standard.*
+*Sources: FCI standard 57 (Magyar Vizsla); AKC & The Kennel Club standards.*

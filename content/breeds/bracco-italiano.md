@@ -1,19 +1,23 @@
-The Bracco Italiano is an ancient Italian pointing dog. Dogs like it appear in Renaissance paintings and frescoes, and it was kept by noble families such as the Medici and the Gonzaga for hunting birds with nets and, later, with guns. It nearly died out by the end of the 19th century, but Italian enthusiasts revived it. With its long ears, loose lips and gentle expression, it looks like a cross between a pointer and a hound. The AKC recognised it in 2022.
+Painted in Renaissance frescoes and prized by the Medici and Gonzaga courts for hunting upland birds with nets and later guns, the Bracco Italiano is one of Europe's oldest continental pointers. Sharing noble Italian gundog roots with the wire-coated [Spinone Italiano](/compare/bracco-italiano-vs-spinone-italiano/), this short-coated, long-eared athlete blends soulful softness at home with relentless ground-covering stamina in the field.
 
-### What a Bracco's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 58–67 cm at the shoulder for males and 55–62 cm for females. The figures on this page, about 53.5–68.5 cm and 25–41 kg (55–90 lb), cover both sexes. A Bracco reaches roughly an adult's mid-thigh. It's solid, muscular and square. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bracco-italiano).
+Unlike jittery, high-strung pointers, the Bracco Italiano works at an effortless, extended trot and carries a remarkably calm, affectionate temperament indoors. Deeply bonded to its family and typically gentle with children and other dogs, it thrives on partnership—excelling in field pointing, [Mantrailing](/sports/#mantrailing), tracking and steady trail runs where its nose stays engaged.
 
-### Bracco vs Spinone
+### Common challenges to watch for
 
-The [Spinone Italiano](/compare/bracco-italiano-vs-spinone-italiano/), the other Italian pointer, is a little taller and heavier on average, with a wiry coat. The Bracco is short-coated, in white and orange or white and chestnut.
+- **Genuine endurance workload:** Needs 90+ minutes daily of brisk running, off-lead scent exploration or structured nosework—short pavement loops leave a 30–40 kg gundog restless.
+- **Emotionally soft & sensitive:** Harsh voices or heavy-handed corrections cause a Bracco to shut down completely; it responds best to calm, patient, reward-based training.
+- **Drool & flapping ears:** Loose flews leave slobber trails after drinking or excitement, and long, heavy ears trap moisture and need weekly cleaning.
+- **Strong bird & scent focus:** Methodical rather than frantic, yet still a true hunting pointer that requires solid recall work around game.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Braccos are gentle, affectionate and sociable, great with children and other dogs. They hunt at a fast, high-headed trot. They need daily exercise and space to run, and they're sensitive, so gentle training works best. Expect some drool.
+- **Thrives with:** Outdoorsy families, upland hunters, trail runners and scent-sport owners who enjoy a gentle, goofy, affectionate giant-hearted pointer.
+- **Tough match for:** Spotless-house neat freaks bothered by drool, low-activity flats or impatient, heavy-handed trainers.
 
-### Care and health
+### Health watch-outs
 
-The short coat needs little grooming, but the long ears need regular cleaning. Known health problems include hip and elbow dysplasia, bloat and kidney disease. Braccos often live 10–14 years.
+Generally sturdy (10–14 yr), though buyers should screen parents carefully for **hips and elbows (HD/ED)**, **eye/eyelid issues (entropion/ectropion)**, **renal disease (juvenile/hereditary nephropathy)** and **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: FCI standard No. 202 (Bracco Italiano); AKC breed standard; Bracco Italiano Club of America.*

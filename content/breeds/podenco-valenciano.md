@@ -1,23 +1,23 @@
-The Podenco Valenciano, known locally as the Xarnego Valenciano, is a hunting dog from the Valencia region of eastern Spain. For generations, hunters there used it to hunt rabbits, often in packs, in the dry hills and scrub. Like the other Spanish Podencos, it uses scent, sight and hearing together, and it has the classic lean build and large upright ears of the Mediterranean warren hounds. The Spanish kennel club (RSCE) recognised it as an ethnic group in 2013. It is not recognised by the FCI.
+Known locally across eastern Spain as the *Xarnego Valenciano*—recognised by Spain's RSCE as an ethnic group in 2013 (not FCI-recognised)—the Podenco Valenciano was honed for generations to flush rabbits in packs across Valencia's arid hills and thorny scrub. Behind its lean 18–20 kg frame (in smooth or wiry red/fawn coats) sits a **quiet, tender-hearted housemate** built for nonstop outdoor pursuit.
 
-### What a Podenco Valenciano's size means at home
+### Personality & everyday behaviour
 
-The RSCE standard gives heights of 55–61 cm at the shoulder for males and 50–57 cm for females, and weights of about 20 kg for males and 18 kg for females, varying by up to 4 kg with the hunting season. A Podenco Valenciano reaches roughly an adult's mid-thigh. It's lean and athletic, light for its height, so its weight puts it in the medium size class on this site. Because of its height and big ears, the [crate size calculator](/calculators/crate-size/#breed=podenco-valenciano) suggests a 48″ (122 cm) crate for an average male.
+Matching the [Podenco Canario](/compare/podenco-canario-vs-podenco-valenciano/) in height yet slightly lighter—slimmer than a [large Podenco Andaluz](/compare/podenco-valenciano-vs-podenco-andaluz-large/) and far more nose-driven than a silky sighthound like the [Silken Windhound](/compare/podenco-valenciano-vs-silken-windhound/)—the Valenciano hunts with sight, scent and hearing at once. Pack-bred to cooperate, it gets on brilliantly with other dogs, loves [Mantrailing](/sports/#mantrailing) or enclosed sprints, and curls up silently indoors.
 
-### Valenciano vs Podenco Canario and Podenco Andaluz
+### Common challenges to watch for
 
-The [Podenco Canario](/compare/podenco-canario-vs-podenco-valenciano/) is about the same height and a little heavier. The [Podenco Andaluz (Large)](/compare/podenco-valenciano-vs-podenco-andaluz-large/) is a little taller and heavier. The Valenciano's coat is usually red or fawn, often with white, and can be smooth or wiry.
+- **All-senses hunting passion:** Rabbits, cats and birds override training instantly—off-lead recall is rarely dependable outside securely fenced fields.
+- **High-leaping escape artist:** Built for rocky scrub; clears 1.8 m fences with startling ease and requires secure yard boundaries plus a three-point safety harness.
+- **Post-season shelter sensitivity:** Many Valencianos reach European adopters via Spanish rescues—expect initial wariness around strangers and a strict need for calm, positive guidance.
+- **Chills easily in northern winters:** Fine-boned with minimal body fat; smooth-coated individuals especially need warm winter coats and plush indoor beds.
 
-### Living with a Podenco Valenciano
+### Best fit vs. poor fit
 
-Podencos are affectionate, gentle and sensitive with their families, and they usually get on well with other dogs because they're bred to hunt in packs. Their hunting instinct is very strong, so recall is often unreliable wherever there are rabbits, cats or birds. A long line and a securely fenced area with high fences are essential. They need daily exercise and a chance to run, but are usually calm at home.
+- **Thrives with:** Gentle, active adopters (especially multi-dog households) with high fencing or secure run areas who enjoy long-line hikes, scent games and peaceful sofa evenings.
+- **Tough match for:** Homes with free-roaming cats or small pets, harsh trainers or owners expecting off-lead trail freedom.
 
-### Adoption
+### Health watch-outs
 
-Many Podencos, including Valencianos and Podenco mixes, end up in Spanish shelters, often after the hunting season. Rescue organisations rehome them across Europe. Ask the rescue about each dog's size, temperament and behaviour with cats.
-
-### Care and health
-
-The coat needs little grooming. Podencos feel the cold, so a coat helps in winter. Little breed-specific health data exists. Podencos are generally hardy and often live 12–14 years.
+Formal breed health data remain limited, though Valencianos are hardy working hounds often living 12–14 years. For rescues from Spain, **mandatory Mediterranean vector-borne disease screening** (**Leishmaniasis**, **Ehrlichiosis**, **Anaplasmosis**, **heartworm**) is essential, alongside noting potential **sighthound-like anaesthetic sensitivity** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: RSCE breed standard (Xarnego Valenciano); Real Sociedad Canina de España.*

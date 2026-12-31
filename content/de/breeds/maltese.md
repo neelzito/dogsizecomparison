@@ -1,27 +1,23 @@
-Der Malteser ist eine der ältesten Zwerghunderassen, ein kleiner weißer Gesellschaftshund, der seit mehr als zweitausend Jahren rund ums Mittelmeer gehalten wird. Antike griechische und römische Autoren beschrieben kleine weiße Hunde aus der Region, und Hunde vom Malteser-Typ erscheinen auf griechischer Keramik. Benannt ist die Rasse nach Malta, auch wenn manche Historiker meinen, der Name beziehe sich auf die kroatische Insel Mljet oder eine Stadt auf Sizilien. Jahrhundertelang von Adelsdamen und Königshäusern gehalten, ist der Malteser sanft, verspielt und seinen Menschen ergeben.
+Seit über zweitausend Jahren im Mittelmeerraum als reiner Schoß- und Gesellschaftshund geschätzt, ist der Malteser federleicht, schneeweiß, kaum haarend und tief anhänglich – dabei deutlich aufgeweckter und verschmitzter als eine Porzellanfigur.
 
-### Was die Größe eines Maltesers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Malteser misst etwa 18–23 cm an der Schulter und reicht einem Erwachsenen etwa bis zum Knöchel. Der AKC verlangt unter 3,2 kg, und die meisten wiegen 2–3 kg. Er passt in jedes Zuhause, auch in kleine Wohnungen, und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=maltese). Wegen seiner geringen Größe kann er sich bei Stürzen oder grobem Umgang verletzen; bring Kindern also bei, sich zum Halten hinzusetzen.
+Malteser sind zarte, verspielte, feinfühlige kleine Hunde, die engen Körperkontakt lieben und begeistert kleine Tricks lernen. Sie passen perfekt in jede Stadtwohnung, haben praktisch keinen Jagdtrieb und hängen mit ganzem Herzen an ihren Bezugspersonen. Gegenüber Geräuschen im Flur sind sie **wachsamer und bellfreudiger** als der ruhigere [Shih Tzu](/de/vergleich/shih-tzu-vs-malteser/), und ihre winzige Größe macht sie bei sehr stürmischen Kindern oder riesigen Hunden verständlicherweise vorsichtig.
 
-### Fliegen mit einem Malteser
+### Typische Herausforderungen
 
-Ein Malteser gehört zu den Hunden, die sich am leichtesten in die Flugzeugkabine mitnehmen lassen. Selbst mit Tasche liegt er weit unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenregeln deiner Airline mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=maltese).
+- **Trennungsstress:** Jahrtausendelang für ständige Menschennähe gezüchtet – lange einsame Arbeitstage fallen Maltesern sehr schwer.
+- **Aufwendige Seidenfell- & Augenpflege:** Ohne Unterwolle verliert er kaum Haare, verfilzt aber ohne **tägliches Kämmen** oder **Hundefriseur alle 6–8 Wochen** schnell; tägliches sanftes Säubern um die Augen mindert rötliche Tränenflecken.
+- **Zerbrechlichkeit & Stubenreinheit:** Bei 2–3 kg sind hohe Sofa-Sprünge ein echtes Bruchrisiko, und winzige Blasen brauchen geduldige Routinen.
+- **Meldebellen:** Klingel- und Treppenhausgeräusche früh entspannt trainieren.
 
-### Malteser, Bichon, Shih Tzu und Yorkie
+### Passt gut vs. passt eher nicht
 
-Der Malteser wird oft mit anderen kleinen weißen oder langhaarigen Hunden verwechselt:
-
-- Der [Bichon Frisé](/compare/bichon-frise-vs-maltese/) ist größer und schwerer, mit lockigem Fell.
-- Der [Shih Tzu](/compare/shih-tzu-vs-maltese/) ist robuster, mit flacherem Gesicht.
-- Der [Yorkshire Terrier](/compare/yorkshire-terrier-vs-maltese/) ist etwa gleich groß, hat aber blau-lohfarbenes Fell und Terrier-Temperament.
-
-### Fellpflege
-
-Der Malteser hat langes, glattes, seidig weißes Haar ohne Unterwolle. Es haart sehr wenig, ein volles Haarkleid muss aber täglich gebürstet werden, damit es nicht verfilzt. Die meisten Halter wählen einen kurzen „Welpenschnitt“. Tränenspuren (rotbraune Verfärbungen unter den Augen) sind häufig, behutsames tägliches Reinigen hilft.
+- **Passt gut zu:** Wohnungshaushalten, Homeoffice-Menschen und Senioren, die einen zarten, kaum haarenden, problemlos [kabinentauglichen](/de/rechner/flugzeugkabine/#breed=maltese) Begleiter suchen.
+- **Schwierig für:** Haushalte mit stürmischen Kleinkindern, Vollzeit-Abwesenheit von 8+ Stunden oder Menschen, die regelmäßige Pflege meiden.
 
 ### Gesundheit
 
-Wie viele Zwerghunde neigt der Malteser zu Zahnerkrankungen, weil seine Zähne eng stehen. Tägliches Zähneputzen und regelmäßige Zahnkontrollen machen einen großen Unterschied. Auch Patellaluxation und eine schwache Luftröhre (Trachealkollaps) kommen vor, nutze also lieber ein Geschirr als ein Halsband. Malteser werden alt, typischerweise 12–15 Jahre.
+Typische Themen sind Zahnstein (enge Kiefer), Patellaluxation, Trachealkollaps (immer Geschirr statt Halsband!), Unterzuckerung bei winzigen Welpen, Lebershunt und das White-Dog-Shaker-Syndrom. Vergleiche mit dem etwas robusteren, gelockten [Bichon Frisé](/de/vergleich/bichon-frise-vs-malteser/).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; FCI-Standard Nr. 65 (Malteser).*
+*Quellen: FCI-Standard 65; VDH, AKC & The Kennel Club.*

@@ -1,19 +1,23 @@
-The Belgian Tervuren takes its name from the village of Tervuren near Brussels, where an early breeder, M. F. Corbeel, kept some of the foundation dogs in the late 19th century. It is one of four varieties of Belgian Shepherd, along with the Malinois, the Groenendael and the Laekenois, which differ mainly in coat. The Tervuren has a long, rich coat in fawn to mahogany with a black overlay and a black mask. Like the other Belgian Shepherds, it's an intelligent, sensitive and very capable working dog.
+One of the four coat varieties of the Belgian Shepherd—distinguished by its rich mahogany-fawn long coat with black overlay and mask, alongside the black long-haired [Groenendael](/compare/belgian-sheepdog-groenendael-vs-belgian-tervuren/) and short-coated Malinois ([Belgian Shepherd Types Explained](/articles/belgian-shepherd-types/))—the Belgian Tervuren is a breathtaking, razor-sharp, high-drive athlete that needs a real job every single day.
 
-### One breed or four?
+### Personality & everyday behaviour
 
-The FCI treats the Belgian Shepherd as one breed with four coat varieties. The AKC and some other clubs treat the Tervuren as a separate breed. Either way, the Tervuren is the long-haired fawn variety, the [Groenendael](/compare/belgian-sheepdog-groenendael-vs-belgian-tervuren/) the long-haired black one, and the Malinois the short-haired one. All are about the same size.
+Tervurens are extraordinarily bright, intensely handler-focused and deeply devoted to their family—often shadowing one primary owner from room to room—while staying **alert, reserved and naturally watchful with strangers**. Many show-line Tervurens run slightly softer and a notch calmer than extreme working-line Malinois, yet they still dominate [Agility](/sports/#agility), [Obedience](/sports/#obedience), tracking, search-and-rescue and herding with effortless grace.
 
-### What a Tervuren's size means at home
+### Common challenges to watch for
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder for males and 22–24 in (56–61 cm) for females. Tervurens weigh about 25–34 kg (55–75 lb) for males and 20.5–27 kg (45–60 lb) for females. A Tervuren reaches roughly an adult's mid-thigh. It's elegant, square and athletic, and its coat makes it look bigger. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=belgian-tervuren).
+- **Serious daily mental & physical work:** Casual neighbourhood strolls will not touch a Tervuren's drive; without structured training, sport or scentwork, pent-up energy turns into frantic pacing, spinning, barking or destruction.
+- **High emotional sensitivity & reactivity:** Absorbs owner stress instantly—harsh corrections fracture trust, while inadequate early socialisation can tip natural wariness into fear-based reactivity toward strangers or unfamiliar dogs.
+- **Motion chasing & herding drive:** Joggers, bikes, cars and wildlife trigger instant chase without solid impulse control.
+- **Heavy double coat:** Thick fawn ruff and feathering need thorough brushing 2–3× a week and blow massive seasonal undercoat.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Tervurens are intelligent, alert and devoted to their family, often bonding closely with one person. They're watchful with strangers. They're slightly less intense than many Malinois, but they still need a lot of daily exercise and mental work. They excel at herding, obedience, agility and tracking. They're sensitive, so they respond best to gentle, consistent, reward-based training. Without enough to do, they can become anxious or destructive.
+- **Thrives with:** Committed dog-sport handlers, active experienced owners and runners wanting an elegant, lightning-fast, intensely devoted working partner.
+- **Tough match for:** Casual first-time owners, sedentary families, busy commuters away 8+ hours or harsh, loud training styles.
 
-### Coat and health
+### Health watch-outs
 
-The long double coat sheds heavily, especially seasonally, and needs brushing a few times a week. Tervurens are generally healthy. Known problems include hip and elbow dysplasia, epilepsy, eye diseases and hypothyroidism. They often live 12–14 years.
+Tervurens are generally long-lived and agile (12–14 years). Prioritise breeders testing parents for **hips (HD)**, **elbows (ED)**, annual **eye exams**, **thyroid** and transparent family history regarding **idiopathic epilepsy** and **gastric carcinoma** (stomach cancer has elevated prevalence in long-haired Belgian Shepherds) ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 15 (Chien de Berger Belge); American Belgian Tervuren Club.*
+*Sources: FCI standard 15 (Chien de Berger Belge); AKC breed standard; American Belgian Tervuren Club.*

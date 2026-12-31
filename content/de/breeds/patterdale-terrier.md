@@ -1,19 +1,23 @@
-Der Patterdale Terrier ist ein Arbeitsterrier aus dem Lake District im Nordwesten Englands, benannt nach dem Dorf Patterdale am Ullswater. Bauern und Jäger züchteten ihn im 20. Jahrhundert, um Füchse im felsigen Bergland zu stellen, wo er unter der Erde arbeiten und sich gegen wehrhaftes Wild behaupten musste. Er wird auf Arbeitsleistung statt auf Aussehen gezüchtet, und weder der Kennel Club noch die FCI erkennen ihn an. Rasseclubs wie der Patterdale Terrier Club of America und der UKC führen eigene Standards.
+In den felsigen Hügeln rund um Patterdale im englischen Lake District rein auf Arbeitsleistung im Fuchsbau selektiert, wurde der Patterdale Terrier nie für den Showring gezähmt – weder FCI noch Kennel Club erkennen ihn an. In kompakten 5–6,5 kg steckt **einer der triebstärksten Gebrauchsterrier überhaupt**, deutlich härter und kompromissloser als sein Verwandter, der [Border Terrier](/de/vergleich/border-terrier-vs-patterdale-terrier/).
 
-### Was die Größe eines Patterdales im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Patterdales messen typischerweise etwa 25,5–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 5–6,5 kg. Ihre schmale Brust erlaubt ihnen, sich in Fuchsbaue zu zwängen. Ein Patterdale braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=patterdale-terrier). Unter die Gewichtsgrenze für die Kabine passt er; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=patterdale-terrier).
+Furchtlos, blitzschnell und unermüdlich bindet sich der Patterdale eng und liebevoll an klare, aktive Bezugspersonen. Sein pflegeleichtes Glatt-, Rau- oder Broken-Fell in Schwarz, Rot oder Schokolade macht jedes Wetter mit. Anspruchsvolle Aufgaben wie [Agility](/de/hundesport/#agility), Nasenarbeit oder lange Bergtouren lenken seine Energie in echte Partnerschaft – und sein geringes Gewicht passt problemlos in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=patterdale-terrier).
 
-### Patterdale und Border Terrier
+### Typische Herausforderungen
 
-Der [Border Terrier](/compare/border-terrier-vs-patterdale-terrier/) ist etwas größer und schwerer und meist ruhiger. Patterdales sind oft schwarz, rot oder schokoladenbraun, mit glattem, gebrochenem oder rauem Fell.
+- **Kompromissloser Jagd- und Tötungstrieb:** Auf eigenständige Raubwildarbeit gezüchtet – Katzen, Kaninchen, Geflügel und Nager sind hochgefährdet, Freilauf im Wildgebiet fast nie sicher.
+- **Unverträglichkeit mit Artgenossen:** Scheut keinen Konflikt, auch nicht mit viel größeren Hunden; überfüllte Hundewiesen sind fehl am Platz.
+- **Enorme Beiß- & Zerstörungskraft bei Unterforderung:** Ein gelangweilter Patterdale zerlegt Spielzeug, Körbe und Türen in Rekordzeit.
+- **Ausbruchsicherer Garten Pflicht:** Gräbt, klettert und quetscht sich durch kleinste Lücken – normale Gartenzäune halten ihn selten auf.
 
-### Ein Arbeitsterrier
+### Passt gut vs. passt eher nicht
 
-Patterdales sind intensiv, energiegeladen und furchtlos, mit sehr starkem Jagdtrieb. Sie brauchen viel Bewegung und Kopfarbeit und einen sehr sicheren Garten. Mit anderen Hunden können sie raufen, und mit Kleintieren sind sie meist nicht sicher. Bei aktiven, erfahrenen Haltern sind sie treu und anhänglich.
+- **Passt hervorragend zu:** Sehr aktiven, hunde- oder terriererfahrenen Haltern mit klarer Führung, die kompromisslosen Arbeitstrieb schätzen und sinnvoll auslasten können.
+- **Passt eher nicht zu:** Ersthaltern, Haushalten mit Katzen oder Kleintieren, entspannten Hundewiesen-Spaziergängern oder ruhigen Familien.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Fell ist pflegeleicht. Patterdales sind im Allgemeinen robust. Bekannte Probleme sind Augenerkrankungen und Hautallergien. Sie werden oft 13–15 Jahre alt.
+Durch konsequente Leistungszucht meist ausgesprochen robust und langlebig (13–15 Jahre). Da einheitliche FCI-Zuchtbücher fehlen, frage Züchter gezielt nach **Augenerkrankungen** (Linsenluxation, Glaukom, Katarakt), **Patellaluxation** und **Hautallergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: Rassestandard des Patterdale Terrier Club of America; United Kennel Club.*
+*Quellen: Patterdale Terrier Club of America Rassestandard; United Kennel Club (UKC).*

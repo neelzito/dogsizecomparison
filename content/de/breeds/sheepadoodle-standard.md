@@ -1,25 +1,23 @@
-Der Sheepadoodle ist eine Kreuzung aus Bobtail (Old English Sheepdog) und Pudel. Solche Kreuzungen gibt es seit Jahrzehnten, doch beliebt wurde der Sheepadoodle in den 2010er-Jahren, vor allem in Nordamerika, im Zuge des allgemeinen „Doodle“-Trends. Viele mögen seinen flauschigen schwarz-weißen Look, sein freundliches Wesen und sein oft wenig haarendes Fell. Als Mischling hat er keinen offiziellen Standard, Größe und Fell sind daher unterschiedlich.
+Als Kreuzung aus fröhlichem, eigenwilligem Bobtail (Old English Sheepdog) und sportlichem, hochintelligentem Großpudel ist der Sheepadoodle (27–36 kg) ein **temperamentvoller, extrem menschenbezogener Familienclown**, oft lebhafter und verspielter als der schwerere [Bernedoodle](/de/vergleich/bernedoodle-vs-sheepadoodle/) und ähnlich kontaktfreudig wie ein [Goldendoodle](/de/vergleich/goldendoodle-vs-sheepadoodle/).
 
-### Wie groß wird ein Sheepadoodle?
+### Wesen & Verhalten im Alltag
 
-Die Größe hängt vor allem vom Pudel-Elternteil ab:
+Herzlich, lernbegierig und tief sozial blüht ein gut aufgezogener Sheepadoodle mitten im Familientrubel auf. Er begreift neue Aufgaben blitzschnell, begeistert sich für Wanderungen, Schwimmen und Apportieren und bewahrt sich seine ungestüme, witzige Junghund-Art oft bis ins dritte Lebensjahr.
 
-- **Standard-Sheepadoodle** (Großpudel als Elternteil): etwa 53–69 cm Schulterhöhe und 27–36 kg bei Rüden
-- **Mini-Sheepadoodle:** etwa 38–50 cm
-- **Toy- oder Micro-Sheepadoodle:** noch kleiner
+### Typische Herausforderungen
 
-Das sind informelle Bezeichnungen der Züchter. Diese Seite zeigt den Standard-Sheepadoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Er ist im Schnitt etwas kleiner und leichter als ein [Bernedoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) und etwas größer und schwerer als ein [Goldendoodle](/compare/goldendoodle-standard-vs-sheepadoodle-standard/). Frag Züchter nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=sheepadoodle-standard) als grobe Orientierung.
+- **Extremer Fellpflege-Aufwand & Farbwechsel:** Das wenig haarende, wellige Fell verfilzt hautnah, wenn es nicht 3–4 Mal wöchentlich gründlich bis auf die Haut gebürstet und alle 6–8 Wochen geschoren wird – zudem [vergrauen schwarz-weiße Welpen oft mit dem Alter](/de/fellfarben-genetik/). Wirklich allergiefrei ist kein Hund.
+- **Hütetrieb & stürmische Jugend:** Das Bobtail-Erbe zeigt sich häufig im Zwicken in Fersen rennender Kinder oder grobem Spiel, wenn es nicht früh sauber umgelenkt wird.
+- **Mischlings-Varianz & laufende Kosten:** Ohne Rassestandard schwanken Größe, Fell und Temperament deutlich; Futter und regelmäßiger Hundefriseur summieren sich spürbar – prüfe den [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=sheepadoodle-standard).
+- **Wenig Toleranz fürs Alleinbleiben:** Zwei stark menschenbezogene Ausgangsrassen bedeuten: Lange einsame Arbeitstage führen rasch zu Stress, Bellen und Zerstörung.
 
-### Was die Größe eines Sheepadoodles im Alltag bedeutet
+### Passt gut vs. passt eher nicht
 
-Ein Standard-Sheepadoodle ist ein großer, flauschiger Hund, der einen großen Kofferraum und Platz im Haus braucht. Der [Hundebox-Rechner](/calculators/crate-size/#breed=sheepadoodle-standard) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 122 cm Länge (48 Zoll). Er braucht täglich Bewegung und ist für die Flugzeugkabine zu schwer.
+- **Passt hervorragend zu:** Aktiven, präsenten Familien mit Platz, Lust auf 60–90 Minuten tägliche Beschäftigung sowie Zeit und Budget für konsequente Fellpflege.
+- **Passt eher nicht zu:** Pflege-Muffeln, Allergikern mit Hoffnung auf Garantie oder Berufstätigen mit ganztägiger Abwesenheit.
 
-### Fellpflege
+### Gesundheit & Vorsorge
 
-Das Fell von Sheepadoodles ist meist wellig oder lockig und haart wenig, verfilzt aber leicht, besonders hinter den Ohren, unter den Beinen und an der Brust. Plane mehrmals pro Woche Bürsten bis auf die Haut und alle 6–8 Wochen einen Termin beim Hundefriseur ein. Welpen, die schwarz-weiß zur Welt kommen, hellen als Erwachsene oft zu Grau-Weiß auf. Kein Hund ist wirklich hypoallergen.
-
-### Wesen und Gesundheit
-
-Sheepadoodles sind meist freundlich, verspielt und klug und gut mit Kindern, auch wenn sich der Hütetrieb des Bobtails als sanftes Anstupsen zeigen kann. Sie brauchen tägliche Spaziergänge und Spiel und bleiben ungern lange allein. Sie können Probleme beider Elternrassen erben, darunter Hüftdysplasie, Augenkrankheiten und die MDR1-Medikamentenempfindlichkeit der Hütehunderassen; wähle also einen Züchter, der beide Elterntiere untersuchen lässt. Sheepadoodles werden oft 12–15 Jahre alt.
+Bei 12–15 Jahren Lebenserwartung sollten beide Eltern auf **Hüftdysplasie (HD)**, **MDR1-Arzneimittelunverträglichkeit** (Hütehund-Erbe), **Augenerkrankungen (PRA/Katarakt)**, **Morbus Addison** und **Magendrehung** geprüft bzw. bedacht werden ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: AKC-Rassestandards für Old English Sheepdog und Pudel.*

@@ -145,10 +145,53 @@ const COMPARE_EXTRA = {
       src: "Nach den FCI-Rassestandards 181, 191 und 327. Andere Zuchtverbände weichen im Detail ab.",
     },
   },
+  "border-collie|australian-shepherd": {
+    key: "collie",
+    en: {
+      h2: "Beyond size: how daily life, looks & health actually differ",
+      intro: "On paper both breeds score identically on energy and exercise, and both share the same British rural herding ancestry—yet living with a Border Collie feels very different from living with an Australian Shepherd.",
+      points: [
+        ["Working style & voice", "Border Collies are silent sheep specialists ('strong eye', low stalking crouch). Australian Shepherds were bred on US ranches for cattle and property—working more upright ('loose eye'), barking more readily and sometimes nipping heels."],
+        ["Guarding & strangers", "Border Collies focus intently on their handler and are often aloof with unfamiliar dogs, with little guarding instinct. Aussies carry a clear territorial/protective streak and are more reserved with visitors."],
+        ["Everyday challenges", "Border Collies are more prone to noise sensitivity and visual fixation (cars, shadows, light spots) when over-aroused; Aussies more often test owners with barking, guarding and herding running kids. Both need calm rest ('off-switch') trained early."],
+        ["Quick visual clues", "Border Collies have erect or half-erect ears, a long low tail (never a natural bobtail) and almost any coat colour. Aussies have folded triangular ears, a heavier build, possible natural bobtail and only 4 allowed base colours (black, red, blue merle, red merle)."],
+        ["Health & DNA screening", "MDR1 drug sensitivity is far more prevalent in Australian Shepherds than in Border Collies, while CEA (Collie Eye Anomaly), epilepsy and Border Collie Collapse are major Border Collie checks. Both require HD/ED hip & elbow X-rays and strict avoidance of merle × merle (Double-Merle) matings."],
+      ],
+      size: (r) => `<strong>Size overlap:</strong> males average ${r}, so build and ear shape separate the full-size breeds better than height alone.`,
+      caveat: "Working-line Border Collies vary widely in appearance, and crosses between these breeds are common.",
+      links: [
+        ["Full visual & temperament guide (with merle & red drawings) →", "/articles/australian-shepherd-vs-border-collie/"],
+        ["Coat Colour & Double-Merle Calculator", "/coat-genetics/"],
+        ["Genetic Health & DNA Panels (MDR1, CEA)", "/genetics-health/"],
+        ["Breed Genetic Family Tree", "/lineage/"],
+      ],
+      src: "Based on FCI standards 297 (Border Collie), 342 (Australian Shepherd) and 367 (Miniature American Shepherd), plus Parker et al. (2017).",
+    },
+    de: {
+      h2: "Mehr als die Größe: Unterschiede in Alltag, Optik & Gesundheit",
+      intro: "Bei Energie und Auslauf wirken beide auf dem Papier fast identisch und teilen genetisch dieselbe britische Hütehund-Linie – im Alltag zieht mit dem Border Collie aber ein ganz anderer Typ Hund ein als mit dem Australian Shepherd.",
+      points: [
+        ["Hütestil & Stimme", "Der Border Collie ist ein leiser Schaf-Spezialist („starkes Auge“, geducktes Anschleichen). Der Australian Shepherd entstand auf US-Ranches für Rinder und Hof – er arbeitet aufrechter („loses Auge“), bellt schneller und neigt eher zum Fersenkneifen."],
+        ["Wachtrieb & Fremde", "Border Collies sind stark menschenbezogen und verzichten oft auf fremde Hunde, bewachen aber selten gezielt. Aussies bringen einen deutlichen Schutz- und Wachtrieb mit und begegnen Besuch oft reservierter."],
+        ["Typische Alltagsthemen", "Border Collies zeigen bei Überreizung häufiger Geräuschangst und zwanghaftes Fixieren (Autos, Schatten, Lichtpunkte); beim Aussie stehen eher Bellen, Revierdenken und das Hüten laufender Kinder im Vordergrund. Beide müssen früh lernen, ruhig abzuschalten."],
+        ["Schnelle Erkennungsmerkmale", "Border Collies haben Steh- oder Halbstehohren, immer eine lange tiefe Rute (nie Natural Bobtail) und fast jede Fellfarbe. Aussies haben Kippohren, kräftigeren Bau, teils Natural Bobtail und nur 4 erlaubte Grundfarben (Schwarz, Rot, Blue Merle, Red Merle)."],
+        ["Gesundheit & Gentests", "Der MDR1-Defekt ist beim Aussie deutlich häufiger als beim Border Collie; beim Border Collie stehen CEA, Epilepsie und Border-Collie-Kollaps stärker im Fokus. Bei beiden gehören HD-/ED-Röntgen und der strikte Ausschluss von Merle × Merle (Doppel-Merle, § 11b TierSchG) dazu."],
+      ],
+      size: (r) => `<strong>Größenvergleich:</strong> Rüden messen ${r} – Körperbau und Ohren trennen die großen Rassen klarer als die Schulterhöhe allein.`,
+      caveat: "Arbeits-Border-Collies sehen sehr unterschiedlich aus, und Kreuzungen zwischen beiden Rassen sind häufig.",
+      links: [
+        ["Ausführlicher Vergleich mit Merle- & Rot-Zeichnungen →", "/de/ratgeber/australian-shepherd-oder-border-collie/"],
+        ["Fellfarben-Genetik & Merle-Rechner", "/de/fellfarben-genetik/"],
+        ["Gentests & Erbkrankheiten (MDR1, CEA)", "/de/erbkrankheiten/"],
+        ["Stammbaum der Hunderassen", "/de/stammbaum/"],
+      ],
+      src: "Nach den FCI-Standards 297 (Border Collie), 342 (Australian Shepherd) und 367 (Miniature American Shepherd) sowie Parker et al. (2017).",
+    },
+  },
 };
 
 function compareExtra(A, B, { lang, nameOf, urlOf }) {
-  const x = COMPARE_EXTRA[`${A.id}|${B.id}`];
+  const x = COMPARE_EXTRA[`${A.id}|${B.id}`] || COMPARE_EXTRA[`${B.id}|${A.id}`];
   if (!x) return "";
   const t = x[lang];
   const de = lang === "de";
@@ -158,12 +201,14 @@ function compareExtra(A, B, { lang, nameOf, urlOf }) {
     const b = ALL_BY_ID[id];
     return `${range(b.m.h)} cm ${de ? "und" : "and"} ${range(b.m.w)} kg (${esc(nameOf(b))})`;
   }).join(", ");
+  const linksHtml = t.links ? `<div class="cta-row" style="margin:12px 0;">${t.links.map(([lbl, href], i) => `<a class="${i === 0 ? "btn-primary" : "btn-ghost"}" href="${href}">${esc(lbl)}</a>`).join("")}</div>` : "";
   return `\n<section class="prose">
   <h2>${esc(t.h2)}</h2>
   <p>${esc(t.intro)}</p>
   ${blocks[`${x.key}_heads`]}
   <ul>${t.points.map(([k, v]) => `<li><strong>${k}:</strong> ${esc(v)}</li>`).join("")}<li>${t.size(sizes)}</li></ul>
   <p>${esc(t.caveat)}</p>
+  ${linksHtml}
   <p class="muted small">${esc(t.src)}</p>
 </section>
 <section class="card">${blocks[`${x.key}_scene`]}</section>`;

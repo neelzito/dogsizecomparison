@@ -1,27 +1,23 @@
-The Dalmatian is named after Dalmatia, the coastal region of today's Croatia, which the FCI lists as its country of origin, although its early history is uncertain. The breed found its true calling in Georgian and Victorian England as a carriage dog. Dalmatians ran alongside horse-drawn coaches to guard the horses and travellers, and they were known for their stamina. In the US they became the mascots of fire stations, running ahead of horse-drawn fire engines to clear the way. The spotted coat, made famous by *101 Dalmatians*, is unique among dog breeds.
+Long before cartoons made it famous, the Dalmatian was bred to trot 30–50 kilometres a day beside horse-drawn carriages and guard the horses and coach against highwaymen and stray dogs. That carriage-dog heritage explains everything about living with a Dalmatian today: extraordinary running endurance, sharp alertness and a far more sensitive, complex personality than pop culture suggests.
 
-### What a Dalmatian's size means at home
+### Personality & everyday behaviour
 
-A Dalmatian stands about 48–61 cm at the shoulder, around an adult's knee or a bit higher, and weighs about 20–32 kg (45–70 lb). It is muscular, athletic and built for endurance. It usually needs a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=dalmatian)) and plenty of exercise. Dalmatians are too heavy for an airline cabin.
+Dalmatians are loyal, witty, deeply people-oriented dogs that love being part of the action (and are famous for their wide "Dalmatian smile" greeting). They have **endless trotting stamina**, making them natural partners for runners, cyclists and riders. Unlike universally social retrievers ([Labrador Retriever](/compare/dalmatian-vs-labrador-retriever/)), many Dalmatians are **reserved with strangers and selective with unfamiliar dogs**—needing calm, thorough puppy socialisation.
 
-### Dalmatian vs Labrador
+### Common challenges to watch for
 
-Next to a [Labrador](/compare/dalmatian-vs-labrador-retriever/), the Dalmatian is usually a little shorter and clearly lighter, with a narrower chest and a longer stride. It also has a lot more running stamina.
+- **Relentless short-hair shedding:** Those crisp white-and-black needles weave themselves permanently into carpets, car seats and dark clothing every single day of the year.
+- **High endurance & mental drive:** Built to run beside horses for hours; under-exercised Dalmatians become hyperactive, anxious or destructive.
+- **Sensitive & strong-willed:** Clever yet quick to remember unfair treatment—responds well to upbeat, consistent positive training and poorly to harshness.
+- **Velcro bond:** Strongly attached to their family and dislike being left alone for long stretches.
 
-### Spots and puppies
+### Best fit vs. poor fit
 
-Dalmatian puppies are born pure white, and their spots appear over the first few weeks. Spots are usually black or liver (brown). Dalmatians shed a surprising amount for a short-coated dog, all year round.
+- **Thrives with:** Active runners, hikers, equestrians and committed owners who appreciate a sleek, clean, loyal endurance dog and invest in early socialisation.
+- **Tough match for:** Households expecting an effortless Disney family pet, low-energy lifestyles or people frustrated by constant white dog hairs.
 
-### Deafness
+### Critical hearing & urinary stone watch-outs
 
-Deafness is linked to the gene that produces the white coat. Studies have found that roughly 18–30% of Dalmatians are deaf in one or both ears. Responsible breeders have every puppy's hearing tested with a BAER test before it goes to a new home. Dogs deaf in one ear usually live a normal life, but fully deaf dogs need special training and care.
+Because of the extreme piebald white spotting gene, **congenital deafness** occurs in a significant share of Dalmatian puppies—always insist on **BAER hearing test certificates**. Almost all purebred Dalmatians also carry **HUU (Hyperuricosuria)**, causing painful urate bladder stones ([Genetic Health Guide](/genetics-health/))—feed a **low-purine diet** and float meals in plenty of water (or ask about LUA low-uric-acid lines).
 
-### Urinary stones and diet
-
-Nearly all Dalmatians carry a gene variant that makes them excrete high levels of uric acid in their urine, which can form painful urinary stones, especially in males. A diet that isn't too high in purines and plenty of fresh water help prevent them. Some breeders produce "low uric acid" (LUA) Dalmatians, from a 1970s outcross to a Pointer, which don't carry the variant.
-
-### Temperament
-
-Dalmatians are friendly, playful and energetic, with a lot of stamina. They need at least an hour or two of exercise a day and enjoy running, cycling alongside an owner or canicross. Without enough exercise, they can become restless. They often live 11–13 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 153 (Dalmatian); The Kennel Club breed standard; Dalmatian Club of America health information.*
+*Sources: FCI standard 153; AKC & The Kennel Club standards.*

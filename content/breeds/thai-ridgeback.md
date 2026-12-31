@@ -1,19 +1,23 @@
-The Thai Ridgeback is an ancient breed from Thailand, especially the east of the country, where it was used for hunting, guarding and pulling carts. Like the Rhodesian Ridgeback, it has a ridge of hair growing in the opposite direction along its back. It developed in relative isolation, with little outside influence, and it remains rare outside Thailand.
+Developed in relative isolation across eastern Thailand as an all-purpose pariah hunter, homestead guardian and cart escort, the Thai Ridgeback is a true primitive breed—not an easy-going family hound with a stylish reverse hair stripe. Even next to hardy working dogs like the [Plott Hound](/compare/plott-hound-vs-thai-ridgeback/), the Thai Ridgeback is far more cat-like, aloof and self-directed, answering to partnership rather than blind obedience.
 
-### What a Thai Ridgeback's size means at home
+### Personality & everyday behaviour
 
-The breed standard calls for about 56–61 cm at the shoulder for males and 51–56 cm for females. The figures on this page show about 16–34 kg (35–75 lb). A Thai Ridgeback reaches roughly an adult's knee. It's muscular and agile, and its average weight puts it in the large size class on this site. The [crate size calculator](/calculators/crate-size/#breed=thai-ridgeback) suggests a 42″ (107 cm) crate.
+Inside its own home, a well-raised Thai Ridgeback is clean, quiet, remarkably agile and deeply devoted to a tight inner circle. With strangers, however, it stays **naturally suspicious, watchful and slow to warm up**. Its velvety, ultra-short coat needs minimal grooming, yet its athletic build can launch effortlessly onto walls or sprint at impressive bursts ([dog speed guide](/speed/)).
 
-### Thai vs Rhodesian Ridgeback and Plott
+### Common challenges to watch for
 
-The [Rhodesian Ridgeback](/breeds/rhodesian-ridgeback/) is taller and heavier. The [Plott Hound](/compare/plott-hound-vs-thai-ridgeback/) is about the same size.
+- **Primitive independence & stubbornness:** Sees little point in repetitive drills; harsh corrections destroy trust instantly, while fair, reward-driven, short sessions earn respect.
+- **Intense prey & guarding instincts:** Hunts snakes, rodents and small animals by sight and scent, and defends its territory seriously if left unguided.
+- **Elite climbing & jumping ability:** Standard garden fences rarely contain a motivated Thai Ridgeback; secure 1.8 m+ containment and long-line walks are essential.
+- **Same-sex dog tension:** Often selective or intolerant toward unfamiliar dogs—calm, controlled early socialisation matters far more than chaotic dog parks.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Thai Ridgebacks are independent, loyal and protective, devoted to their family but wary of strangers. They have a strong prey drive and can climb and jump. They need an experienced owner, early socialisation and daily exercise.
+- **Thrives with:** Experienced, calm, patient owners who appreciate primitive breeds, respect canine autonomy and have a securely fenced property.
+- **Tough match for:** First-time dog buyers, social café/dog-park lifestyles, multi-pet homes with cats or anyone expecting Golden Retriever eagerness.
 
-### Care and health
+### Health watch-outs
 
-The short coat needs little grooming. Like the Rhodesian, Thai Ridgebacks can be born with dermoid sinus, a defect under the skin along the spine. Thai Ridgebacks often live 14–15 years.
+Often living 14–15 years, the breed is largely robust, yet shares the **ridge-linked neural defect dermoid sinus**—puppies must be carefully palpated along the spine by a knowledgeable breeder. Also check **hip dysplasia (HD)** and **coat/skin allergies** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed information; FCI standard No. 338 (Thai Ridgeback Dog).*
+*Sources: FCI standard No. 338 (Thai Ridgeback Dog); AKC breed information.*

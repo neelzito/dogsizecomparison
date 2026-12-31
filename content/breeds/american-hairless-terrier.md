@@ -1,11 +1,23 @@
-The American Hairless Terrier originated in Louisiana in 1972 when a single hairless puppy was born in a litter of [Rat Terriers](/breeds/rat-terrier/). Breeders Edwin and Willie Scott established a distinct, healthy hairless line without the dental and skin issues linked to dominant hairless mutations in breeds like the [Chinese Crested](/breeds/chinese-crested/)—and a coated variety also exists.
+Born in Louisiana in 1972 from a single hairless puppy in a Rat Terrier litter—and bred by Edwin and Willie Scott via a recessive gene that avoids the dental abnormalities seen in dominant hairless breeds—the **American Hairless Terrier** (which also has a coated variety) keeps genuine farm-ratter energy without shedding hair. Lighter on its feet and noticeably more eager to please than a traditional [Welsh Terrier](/compare/american-hairless-terrier-vs-welsh-terrier/), it blends sharp terrier spark with affectionate lap-dog warmth.
 
-### Light, athletic terrier size
+### Personality & everyday behaviour
 
-Standing **30.5–40.5 cm (12–16 in)** at the shoulder and weighing **5.4–12.7 kg (12–28 lb)**, the American Hairless Terrier is muscular, balanced and quick on its feet. Lighter individuals around 5.5–6.5 kg can fit under an 8 kg airline cabin rule, though heavier dogs are too large for an under-seat carrier. A 24″ or 30″ crate works well for most adults; see the [crate size calculator](/calculators/crate-size/#breed=american-hairless-terrier).
+Curious, upbeat and fast-learning, this 5.4–12.7 kg terrier loves interactive play, blanket burrowing and dog sports like [Agility](/sports/#agility) or barn hunt. With family it is playful and cuddly; around new noises it stays **alert and vocal**. Lighter 5.5–6.5 kg individuals often qualify under [airline cabin weight limits](/calculators/airline-cabin/#breed=american-hairless-terrier).
 
-### Skin care instead of shedding
+### Common challenges to watch for
 
-With no coat to shed, the hairless variety is popular with people managing mild dog allergies (though dander and saliva allergens remain). In place of brushing, they need sunscreen in strong sun, sweaters in cold weather and occasional gentle bathing to keep skin clear. They are cheerful, curious, easy to train and make lively apartment dogs provided they get daily walks and play.
+- **Year-round skin care instead of brushing:** Bare skin needs dog-safe sunscreen in summer, warm jumpers in cold weather, and gentle bathing to prevent clogged pores or rashes.
+- **Not truly "allergy-proof":** Zero shedding helps many mild allergy sufferers, yet saliva and skin-dander allergens still exist—always spend time with adults first.
+- **Classic terrier prey & digging drive:** Mice, squirrels and pet rodents trigger fierce pursuit, and gardens invite enthusiastic excavation.
+- **Alert watchdog barking & sensitivity:** Quick to announce visitors and easily bored without daily walks and brain games.
 
-*Sources: AKC breed standard; UKC breed standard (American Hairless Terrier).*
+### Best fit vs. poor fit
+
+- **Thrives with:** Active flat or house dwellers—including mild allergy sufferers—who enjoy playful training, indoor snuggles and attentive skin care.
+- **Tough match for:** Outdoor-only kennel setups, households with free-roaming small pets, or owners wanting zero-maintenance weatherproofing.
+
+### Health watch-outs
+
+Long-lived (14–16 years) and generally healthy. Ask breeders for **PLL (Primary Lens Luxation)** DNA clearance, **patellar luxation**, **Legg-Calvé-Perthes**, **cardiac** checks and advice on hairless coat genetics ([Coat Genetics Guide](/coat-genetics/), [Genetic Health Guide](/genetics-health/)).
+
+*Sources: AKC breed standard; UKC American Hairless Terrier breed standard.*

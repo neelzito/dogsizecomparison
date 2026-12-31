@@ -1,19 +1,23 @@
-Der Portugiesische Wasserhund (*Cão de Água Português*) arbeitete jahrhundertelang mit Fischern an der Küste Portugals, vor allem an der Algarve. Er trieb Fische in die Netze, holte verlorenes Gerät und zerrissene Netze aus dem Wasser und überbrachte Nachrichten zwischen Booten und Ufer. Als die Fischerei im 20. Jahrhundert modern wurde, starb die Rasse fast aus. Der portugiesische Reeder Vasco Bensaude half ab den 1930er-Jahren, sie zu retten. Weltberühmt wurde sie, als die Familie Obama zwei Portugiesische Wasserhunde, Bo und Sunny, ins Weiße Haus brachte.
+Jahrhundertelang an Portugals Algarveküste im Einsatz, um Fische in Netze zu treiben, verlorenes Fanggerät zu bergen und Nachrichten zwischen Booten zu schwimmen – und später durch die Familie Obama im Weißen Haus weltberühmt geworden –, ist der Portugiesische Wasserhund (*Cão de Água Português*) **kein gemütlicher Sofahund im Lockenlook**, sondern ein muskulöser, unermüdlicher Wasserathlet mit scharfem Arbeitskopf.
 
-### Was die Größe eines Portugiesischen Wasserhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 51–58,5 cm Schulterhöhe und 19–27 kg für Rüden sowie 43–53,5 cm und 16–22,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zum Knie. Er ist ein kräftiger, muskulöser, sportlicher Hund. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=portuguese-water-dog). Für die Flugzeugkabine ist er zu schwer.
+Portugiesische Wasserhunde sind aufgeweckte, verschmuste, witzige und stark menschenbezogene Arbeitshunde, die aktive Familien lieben, freundliche Gäste herzlich begrüßen und beim Schwimmen, in der Wasserarbeit, im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience) und in der Nasenarbeit glänzen. Ihr einschichtiges Locken- oder Wellenfell haart kaum – traditionell im **Löwenschnitt** oder praktischen **Retriever-Schnitt** getragen (doch kein Hund ist wirklich allergiefrei).
 
-### Löwenschur oder Retrieverschur
+### Typische Herausforderungen
 
-Der Portugiesische Wasserhund hat ein lockiges oder welliges Fell ohne Unterwolle, das sehr wenig haart, deshalb ist er bei Menschen beliebt, die keine Hundehaare mögen. Bei der traditionellen **Löwenschur** werden Hinterhand und Fang geschoren und der Rest lang gelassen, ein Stil aus der Zeit, als die Rasse arbeitete. Die **Retrieverschur** ist ein gleichmäßig kurzer Schnitt am ganzen Körper. So oder so muss das Fell mehrmals pro Woche gebürstet und alle 6–8 Wochen geschoren werden. Kein Hund ist wirklich hypoallergen.
+- **Hohe Arbeitsenergie & Schnappfreude bei Langeweile:** Braucht täglich 90+ Minuten echte Bewegung, Schwimmen oder Kopfarbeit; unterforderte Hunde schnappen spielerisch nach Ärmeln, klauen von Arbeitsplatten, bellen und zerlegen Kissen.
+- **Hohes Pflegebudget:** Die kaum haarenden Locken verfilzen ohne **3× wöchentliches Bürsten plus Scheren alle 6–8 Wochen** sehr schnell ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=portuguese-water-dog)).
+- **Starke Menschenbindung:** Tief familienbezogen und unglücklich bei ganztägigem Alleinsein.
+- **Kluger Dickkopf:** Begeistert bei der Sache, durchschaut inkonsequente Regeln aber sofort – klares, positives Training ab dem Welpenalter zahlt sich riesig aus.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Portugiesische Wasserhunde sind intelligent, energiegeladen und anhänglich, und sie lieben Wasser. Sie brauchen täglich viel Bewegung und Kopfarbeit und glänzen beim Schwimmen, bei der Wasserarbeit, im Agility und in der Unterordnung. Sie sind arbeitswillig und meist leicht zu erziehen, gelangweilt können sie aber knabbern, laut oder zerstörerisch werden. Sie sind sehr menschenbezogen und bleiben ungern allein.
+- **Passt hervorragend zu:** Aktiven, wasserbegeisterten Outdoor-Familien, Wanderern und Hundesportfans auf der Suche nach einem sportlichen, kaum haarenden Arbeitspartner.
+- **Passt eher nicht zu:** Bequemen Sofahaushalten, Vollzeitpendlern mit 8+ Stunden Abwesenheit oder Menschen ohne Salonbudget.
 
-### Gesundheit
+### Wichtige DNA- & Gesundheitsvorsorge
 
-Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenkrankheiten wie progressive Retinaatrophie (PRA), Morbus Addison und die GM1-Gangliosidose, eine tödliche erbliche Nervenerkrankung, für die es einen DNA-Test gibt. Verantwortungsvolle Züchter testen darauf. Portugiesische Wasserhunde werden oft 11–13 Jahre alt.
+Seriöse Züchter weisen zwingend Eltern-DNA-Tests für **GM1-Gangliosidose** (tödliche Nervenkrankheit), **JDCM (Juvenile Dilatative Kardiomyopathie)**, **PRA-prcd** und **Improper Coat** vor, plus **Hüften (HD)**, **Augenuntersuchungen** und offene Linienhistorie zu **Morbus Addison** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 37 (Cão de Água Português); Portuguese Water Dog Club of America.*
+*Quellen: FCI-Standard Nr. 37 (Cão de Água Português); AKC & The Kennel Club Rassestandards; PWDCA.*

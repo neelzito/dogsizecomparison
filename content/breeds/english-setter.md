@@ -1,23 +1,23 @@
-The English Setter is one of the oldest gundog breeds. Setting spaniels were used in England as early as the 14th century to find birds and then crouch ("set") so that hunters could throw nets over the birds. The modern breed was shaped in the 19th century by Edward Laverack and, later, R. L. Purcell Llewellin, whose names are still used for two types: the heavier **Laverack** show type and the lighter, faster **Llewellin** field type. The English Setter is known for its gentle nature and its speckled "belton" coat.
+Tracing back to 14th-century English bird-netting dogs and shaped into the heavier **Laverack** show type and lighter, faster **Llewellin** field type, the speckled "belton" English Setter is famous as **"the gentleman of the gundog world"**—sweet-tempered, soulful, gentle indoors and effortlessly graceful across open fields.
 
-### What an English Setter's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 25 in (63.5 cm) for males and 24 in (61 cm) for females, and the figures on this page cover about 63.5–68.5 cm and 29.5–36.5 kg (65–80 lb) for males, and 58.5–63.5 cm and 20.5–25 kg (45–55 lb) for females. An English Setter reaches roughly an adult's mid-thigh. It's elegant, athletic and long-legged. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=english-setter).
+English Setters are mild-mannered, affectionate, soft-hearted dogs that **adore children, welcome strangers warmly and get along peacefully with other dogs**. Compared with the heavier, calmer-guarding [Gordon Setter](/compare/english-setter-vs-gordon-setter/) and the wilder, goofier Irish Setter, show-line English Setters are often **the mellowest, easiest-living setter indoors**—curling quietly on the sofa once their daily outdoor run is done (field-bred Llewellins, however, carry serious all-day hunting fuel!).
 
-### English vs Irish and Gordon Setter
+### Common challenges to watch for
 
-The Irish Setter is a little taller, with a solid mahogany coat. The [Gordon Setter](/compare/english-setter-vs-gordon-setter/) from Scotland is a little shorter and lighter on average, with a black-and-tan coat and a heavier build.
+- **Wide-ranging bird & scent distraction:** The moment their nose catches upland bird scent, ears switch off—building a reliable whistle recall takes patient, high-value training from puppyhood.
+- **Emotional softness & velcro need:** Melts under harsh yelling or strict drilling, and dislikes being isolated for full 8+ hour workdays.
+- **Line split (Laverack vs. Llewellin):** Make sure you pick the right line—a field-trial Llewellin needs 2 hours of vigorous running daily, whereas bench lines thrive on an hour+ of brisk walks and off-leash play.
+- **Silky feathering & mud:** Long white speckled feathering traps burrs and mud—brush 2–3× a week and trim paws/ears tidily.
 
-### Belton colours
+### Best fit vs. poor fit
 
-The English Setter's coat is white with small coloured flecks, called "belton" after a village in Northumberland. Colours include blue belton (black flecks), orange belton, lemon belton, liver belton, and tricolour (blue belton with tan markings). Puppies are born mostly white, and their flecks develop over the first months.
+- **Thrives with:** Active families with children, gentle first-time gundog owners (especially bench lines) and hikers wanting a sweet, affectionate, non-guarding medium-large companion.
+- **Tough match for:** Harsh trainers, commuters away all day, neat freaks hating muddy white feathering or owners expecting crisp military obedience.
 
-### Temperament and exercise
+### Critical hearing & health watch-outs
 
-English Setters are gentle, friendly and affectionate, usually excellent with children and other dogs. They're mellower than many gundogs, especially show lines, but they still need daily exercise and like to run. Field-bred Setters have much more energy. They can be stubborn and easily distracted by scents and birds, so recall needs work. They're sensitive and respond best to gentle training.
+Because puppies are born mostly white before their belton speckles appear, congenital deafness is elevated in English Setters—**always ask breeders for puppy BAER hearing tests**. Also verify parent **hips (HD)**, **elbows (ED)**, **thyroid** (high breed prevalence of hypothyroidism) and **PRA / eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The long, silky coat with feathering needs brushing a few times a week and regular trimming of the feet and ears. Deafness is more common in English Setters than in most breeds, so ask breeders about BAER hearing tests. Hip and elbow dysplasia, hypothyroidism and allergies also occur. English Setters often live about 12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 2 (English Setter); The Kennel Club breed standard.*
+*Sources: FCI standard 2; The Kennel Club & AKC breed standards.*

@@ -1,19 +1,23 @@
-Der Sloughi ist ein uralter Windhund aus Nordafrika, vor allem aus Marokko, Algerien, Tunesien und Libyen. Berber und Beduinen jagen mit ihm seit Jahrhunderten Gazellen, Hasen und Schakale und lassen ihn ihre Lager bewachen. Er ist kurzhaarig und elegant, mit melancholischem Ausdruck. Anders als der Saluki hat er keine Befederung, und er ist seiner Familie still und tief verbunden.
+Über Jahrhunderte von Berbern und Beduinen in Nordafrika zur Hetzjagd auf Gazellen, Hasen und Schakale sowie zum Bewachen der Lager gezüchtet, ist der Sloughi ein stolzer, kurzhaariger Windhund mit tiefer Familientreue, katzenhafter Eleganz und ernstem Blick.
 
-### Was die Größe eines Sloughis im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 66–73,5 cm Schulterhöhe für Rüden und 61–68,5 cm für Hündinnen. Sloughis wiegen etwa 18–29,5 kg. Einem Erwachsenen reicht ein Sloughi etwa bis zur Mitte des Oberschenkels. Für seine Größe ist er sehr schlank, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=sloughi) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Mit seinem ruhigen, fast melancholischen Ausdruck hängt der Sloughi innig an seinen Bezugspersonen, bleibt Fremden gegenüber jedoch kühl und distanziert. Im Haus ist er bemerkenswert sauber, still und liebt weiche Liegeplätze; draußen entfesselt er im freien Galopp enorme Schnelligkeit. Anders als der befranste [Saluki](/de/vergleich/saluki-vs-sloughi/) oder der langhaarige [Afghanische Windhund](/de/vergleich/afghanischer-windhund-vs-sloughi/) ist sein kurzes Fell extrem pflegeleicht, sein Wesen zugleich etwas wachsamer.
 
-### Sloughi, Saluki und Afghanischer Windhund
+### Typische Herausforderungen
 
-Der [Saluki](/compare/saluki-vs-sloughi/) ist etwas kleiner und etwa gleich schwer, oft mit befederten Ohren und Rute. Der [Afghanische Windhund](/compare/afghan-hound-vs-sloughi/) ist etwa gleich groß, mit langem, seidigem Fell.
+- **Ausgeprägter Sichtjagdtrieb:** Jede Bewegung am Horizont löst sofortige Hetzbereitschaft aus – sicherer Freilauf gelingt nur auf hoch eingezäunten Windhundwiesen.
+- **Fremden gegenüber reserviert:** Misstraut aufdringlichen Besuchern von Natur aus; ruhige, frühe Sozialisierung schafft Gelassenheit statt erzwungener Kontaktfreude.
+- **Hohe Sensibilität & wenig Lust auf Drill:** Scharfe Korrekturen zerstören das Vertrauen nachhaltig, eintönige Wiederholungen langweilen – kurz, fair und feinfühlig trainieren.
+- **Kälteempfindlich:** Dünne Haut und kaum Körperfett machen Wintermäntel und gut gepolsterte Liegeflächen zwingend nötig.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Sloughis sind sanft, sensibel und treu, sehr an ihre Familie gebunden und Fremden gegenüber zurückhaltend. Sie brauchen regelmäßig Gelegenheit, auf einem großen, sicheren Gelände zu rennen, und haben einen starken Hetztrieb. Im Haus sind sie still und ruhig, und Kälte mögen sie nicht.
+- **Passt hervorragend zu:** Ruhigen, windhunderfahrenen Menschen mit Zugang zu sicheren Auslaufflächen, die feinsinnige Treue ohne ständige Fremdenbegeisterung schätzen.
+- **Passt eher nicht zu:** Lauten, hektischen Haushalten, ungesicherten Waldspaziergängen ohne Leine oder Erwartungen an stets besucherfreundliches Verhalten.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell braucht kaum Pflege. Wie andere Windhunde können Sloughis empfindlich auf manche Narkosemittel reagieren. Progressive Retinaatrophie (PRA) kommt vor, und es gibt einen DNA-Test dafür. Sloughis werden oft 10–15 Jahre alt.
+Sloughis werden oft 10–15 Jahre alt. Wichtig sind ein DNA-Test auf **PRA (Progressive Retinaatrophie)** sowie ein Tierarzt, der **Windhund-Narkoseempfindlichkeit** und rassetypische Blutwerte kennt ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 188 (Sloughi); American Sloughi Association.*
+*Quellen: FCI-Standard Nr. 188 (Sloughi); AKC & American Sloughi Association.*

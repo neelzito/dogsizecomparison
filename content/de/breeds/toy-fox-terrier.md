@@ -1,19 +1,23 @@
-Der Toy Fox Terrier entstand Anfang des 20. Jahrhunderts in den USA aus Kreuzungen kleiner Glatthaar-Foxterrier mit Zwerghunderassen wie Chihuahua, Italienischem Windspiel und Manchester Terrier. Das Ergebnis war ein winziger Terrier, der seinen Rattenfängerinstinkt und seine Energie behielt. Er war auf Farmen und später im Zirkus beliebt. Der AKC erkannte ihn 2003 an.
+Im Amerika des frühen 20. Jahrhunderts aus kleinen Glatthaar-Foxterriern, Chihuahuas, Italienischen Windspielen und Manchester Terriern gezüchtet – erst als mutiger Hof-Rattenfänger, später als gefeierter Zirkuskünstler –, verpackt der Toy Fox Terrier („TFT“) echtes **Arbeitsterrier-Feuer, Tempo und pflegeleichtes Glatthaar** in ein winziges 2–4-kg-Taschenformat.
 
-### Was die Größe eines Toy Fox Terriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 21,5–29 cm Schulterhöhe, und Toy Fox Terrier wiegen etwa 2–4 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=toy-fox-terrier). Für Reisen in der Kabine ist er ideal; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=toy-fox-terrier).
+Toy Fox Terrier sind hellwache, witzige und tief loyale kleine Athleten, die Tricks in Windeseile lernen, Ballspiele lieben und sich danach zufrieden unter die Bettdecke kuscheln. Sie sind ihrer Familie innig ergeben und deutlich kühner als klassische Schoßhunde, während ihr glattes Kurzhaarfell fast keine Pflege braucht. Ähnlich groß wie der [Papillon](/de/vergleich/papillon-vs-toy-fox-terrier/), tauscht der TFT lange Schmetterlingsohren gegen straffes Terrier-Temperament und klaren Rattenfänger-Fokus.
 
-### Toy Fox Terrier, Papillon und Rat Terrier
+### Typische Herausforderungen
 
-Der [Papillon](/compare/papillon-vs-toy-fox-terrier/) ist etwa gleich groß, aber langhaarig. Der Rat Terrier ist ein größerer Verwandter.
+- **Echter Kleintier-Jagdtrieb & großer Mut:** Bleibt bei Hamstern, Mäusen, Eichhörnchen und Vögeln ein blitzschneller Jäger – und mutig genug, sich im Freilauf mit Riesenhunden anzulegen.
+- **Hohe Energie & Meldebellen:** Deutlich spritziger als ein ruhiger Handtaschenhund; braucht täglich Spiel, Spaziergänge und Kopfarbeit, sonst kommentiert er jedes Treppenhausgeräusch.
+- **Zarter 2–4-kg-Körper & Kälteempfindlichkeit:** Feine Knochen sind empfindlich bei ruppigen Kleinkindern oder hohen Sprüngen, und das dünne Einzelfell braucht im Winter einen Pullover.
+- **Zahnpflege & Stubenreinheit:** Enger kleiner Kiefer erfordert regelmäßiges Zähneputzen, und Regenwetter prüft die Welpen-Geduld.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Toy Fox Terrier sind lebhaft, klug und anhänglich, mit großem Terrier-Temperament. Sie brauchen tägliches Spiel und Spaziergänge und lernen Tricks schnell. Sie frieren leicht.
+- **Passt hervorragend zu:** Aktiven Stadtwohnungen, humorvollen Haltern mit Spaß an Tricktraining oder Mini-Agility und Reisenden (erfüllt mühelos die [Kabinen-Gewichtsgrenzen](/de/rechner/flugzeugkabine/#breed=toy-fox-terrier)).
+- **Passt eher nicht zu:** Haushalten mit freilaufenden Kleintieren, stürmischen Kleinkindern oder extrem geräuschempfindlichen Nachbarn.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, glatte Fell braucht kaum Pflege. Bekannte Gesundheitsprobleme sind Patellaluxation und die Legg-Calvé-Perthes-Krankheit. Toy Fox Terrier werden oft 13–15 Jahre alt.
+Langlebig (oft 13–15 Jahre); achte auf Eltern-DNA-Tests für **PLL (Primäre Linsenluxation)** und **CHG (Angeborene Schilddrüsenunterfunktion mit Kropf)** sowie **Patellaluxation**, **Legg-Calvé-Perthes** und **Augenuntersuchungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des United Kennel Club.*
+*Quellen: AKC & UKC Rassestandards; American Toy Fox Terrier Club.*

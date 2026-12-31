@@ -1,23 +1,23 @@
-The Japanese Chin is an ancient toy breed that was kept for centuries by Japanese nobility as a lapdog and gift. Its ancestors probably came to Japan from China or Korea. The breed reached Europe and America in the 19th century, after Japan opened to the West, and Queen Alexandra of Britain was a famous owner. With its large eyes, feathered coat and graceful movement, the Chin is often described as cat-like: it climbs, perches on furniture, washes its face with its paws and sometimes spins in circles when excited (the "Chin spin").
+Prized for centuries by Japanese nobility purely as a refined palace companion, the Japanese Chin is one of the most distinctly cat-like dogs on earth. Compared with livelier toy breeds like the [Papillon](/compare/japanese-chin-vs-papillon/) or bold [Brussels Griffon](/compare/brussels-griffon-vs-japanese-chin/), the Chin trades frantic energy for quiet, dignified charm.
 
-### What a Chin's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 8–11 in (20.5–28 cm) at the shoulder. Chins weigh about 3–5 kg (7–11 lb). A Chin reaches around mid-shin on an adult. It's light, square and fine-boned. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=japanese-chin).
+Light, graceful and fastidiously clean at 3–5 kg, Chins love perching high on sofa backs, grooming their own faces with their paws and performing joyful bursts of spinning—the famous "Chin spin"—when excited. They bond deeply with their chosen people, stay politely aloof with strangers and rarely bark, making them effortless apartment and travel companions (verify airline rules with the [airline cabin check](/calculators/airline-cabin/#breed=japanese-chin), though flat-faced restrictions apply in cargo holds).
 
-### Flying with a Chin
+### Common challenges to watch for
 
-A Chin is a good size for cabin travel, staying well under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=japanese-chin). Because of its flat face, many airlines won't accept it in the hold anyway.
+- **Brachycephalic heat & breathing limits:** Its short muzzle overheats easily in warm or humid weather; brisk midday hikes and intense summer exertion are off the table.
+- **Extreme emotional sensitivity:** Harsh voices or heavy-handed corrections make a Chin shut down—gentle, patient encouragement is essential.
+- **Fragile build & prominent eyes:** Large, dark eyes scratch easily on brush or rough play, and fine bones make roughhousing with toddlers risky.
+- **Independent, selective obedience:** Clean and clever, yet never robotic—house-training and recall require cheerful consistency rather than drill.
 
-### Chin vs Papillon, Brussels Griffon and Silky Terrier
+### Best fit vs. poor fit
 
-The [Papillon](/compare/japanese-chin-vs-papillon/) is about the same size but has a longer muzzle and butterfly ears. The [Brussels Griffon](/compare/brussels-griffon-vs-japanese-chin/) and the [Affenpinscher](/compare/affenpinscher-vs-japanese-chin/) are similar in size, with wiry coats and monkey-like faces. The [Silky Terrier](/compare/japanese-chin-vs-silky-terrier/) is about the same height, with a terrier temperament.
+- **Thrives with:** Calm households, city apartments, retirees or work-from-home owners seeking a quiet, affectionate, low-exercise lap companion (10–12 yr lifespan).
+- **Tough match for:** Boisterous families with very young children, hot outdoor sports enthusiasts or owners wanting a rugged trail dog.
 
-### Temperament
+### Health watch-outs
 
-Chins are affectionate, gentle and dignified, devoted to their family and often reserved with strangers. They're quiet, rarely bark, and are happy with short walks and indoor play. They're sensitive and don't respond well to harsh handling. They suit calm homes, and they're great companions for older people.
+Verify breeder screening for **patellar luxation**, **heart murmurs (mitral valve disease)**, **cataracts** and a DNA test for **GM2 gangliosidosis**, alongside careful **breathing and eye** evaluation ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The long, silky single coat sheds moderately and needs brushing a couple of times a week. As a flat-faced breed, the Chin is sensitive to heat and can have breathing problems. Its large eyes are easily injured. Known health problems also include loose kneecaps, heart murmurs, cataracts and GM2 gangliosidosis, a rare inherited nerve disease for which a DNA test exists. Chins often live 10–12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 206 (Japanese Chin); Japanese Chin Club of America.*
+*Sources: FCI standard No. 206; AKC breed standard; Japanese Chin Club of America.*

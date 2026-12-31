@@ -1,23 +1,23 @@
-Der Dogo Argentino wurde in den 1920er-Jahren in Córdoba, Argentinien, von Dr. Antonio Nores Martínez gezüchtet. Er wollte einen mutigen, sportlichen Hund, der in der Meute Großwild wie Wildschwein und Puma jagen und zugleich die Familie bewachen konnte. Er kreuzte den alten Kampfhund von Córdoba mit Rassen wie Deutscher Dogge, Boxer, Bullterrier, Pointer und Pyrenäenberghund. Das Ergebnis war ein kraftvoller, ganz weißer Hund mit großer Ausdauer. Die FCI erkannte ihn 1973 an, der AKC 2020.
+In den 1920er-Jahren in Córdoba (Argentinien) von Dr. Antonio Nores Martínez aus dem alten Córdoba-Kampfhund sowie Dogge, Boxer, Pointer, Bullterrier und Pyrenäenberghund für die Meutejagd auf Wildschweine und Pumas sowie den Hofschutz gezüchtet, ist der Dogo Argentino ein kompromissloser Großwildjäger. Auf Augenhöhe mit der Urkraft eines [Cane Corso](/de/vergleich/cane-corso-vs-dogo-argentino/) – und meilenweit entfernt von der Sanftmut eines [Berner Sennenhundes](/de/vergleich/berner-sennenhund-vs-dogo-argentino/) – gehört dieser 40+ kg schwere weiße Athlet ausschließlich in sehr erfahrene Hände.
 
-### Was die Größe eines Dogos im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 61–67,5 cm Schulterhöhe für Rüden und 61–65 cm für Hündinnen. Dogos wiegen etwa 36,5–45,5 kg. Einem Erwachsenen reicht ein Dogo etwa bis zur Mitte des Oberschenkels. Er ist muskulös, sportlich und sehr kräftig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dogo-argentino).
+In seiner eigenen Familie zeigt sich ein sauber gezogener und souverän geführter Dogo Argentino tief loyal, verschmust, nervenstark und oft überraschend verspielt. Draußen sprüht er vor geballter Kraft und Ausdauer – er braucht klare, strukturierte Aufgaben wie [Mantrailing](/de/hundesport/#mantrailing), Zugarbeit oder präzises [Obedience](/de/hundesport/#obedience) an der Seite einer ruhigen, konsequenten Führungsperson.
 
-### Dogo und Cane Corso
+### Typische Herausforderungen
 
-Der [Cane Corso](/compare/cane-corso-vs-dogo-argentino/) ist etwas größer und schwerer, mit kurzem, dunklem Fell. Der Dogo ist immer weiß, manchmal mit einem dunklen Fleck am Kopf.
+- **DACH-Rasselisten & strenge Auflagen:** In mehreren deutschen Bundesländern (u. a. Bayern, Baden-Württemberg, NRW, Hamburg), Teilen Österreichs (z. B. Wien, Niederösterreich, Vorarlberg) und vielen Schweizer Kantonen als **Listenhund** eingestuft – rechne mit Halteerlaubnis, Wesenstest, Sachkundenachweis, Leinen-/Maulkorbpflicht, hoher Steuer oder sogar Halte- und Einfuhrverboten (vorab lokal prüfen!).
+- **Massiver Jagdtrieb & Artgenossen-Reibung:** Auf das Stellen von Großwild selektiert, reagieren viele Erwachsene unverträglich auf fremde oder gleichgeschlechtliche Hunde und unberechenbar auf Katzen und Wild.
+- **Enorme Körperkraft:** 40–45 kg reine Muskelmasse sprengen jede halbherzige Leinenführung – saubere Impulskontrolle ab Welpenalter ist unverzichtbar.
+- **Ernsthafter Schutztrieb:** Bewacht Familie und Grundstück selbstbewusst; fehlende Konsequenz macht ihn schnell zum Sicherheitsrisiko.
 
-### Gesetze und Einschränkungen
+### Passt gut vs. passt eher nicht
 
-Der Dogo Argentino ist in einer Reihe von Ländern verboten oder nur mit Auflagen erlaubt. In Großbritannien etwa gehört er zu den nach dem Dangerous Dogs Act 1991 verbotenen Typen, und in mehreren deutschen Bundesländern steht er auf der Liste der Listenhunde. Andernorts brauchen Halter eine Erlaubnis, eine Versicherung oder einen Maulkorb in der Öffentlichkeit. Die Regeln ändern sich, prüfe also die aktuellen Gesetze an deinem Wohnort und an Orten, an die du reisen oder ziehen willst, bevor du einen aufnimmst.
+- **Passt hervorragend zu:** Sehr erfahrenen, körperlich fitten Molosser-Kennern mit ausbruchsicherem Grundstück, geklärter Rechtslage und Freude an täglicher, konsequenter Führung.
+- **Passt eher nicht zu:** Ersthaltern, Hundewiesen-Fans, Mietwohnungen, Haushalten mit Kleintieren oder Käufern, die ein Prestige-Objekt suchen.
 
-### Wesen
+### Gesundheit & Vorsorge
 
-Ein gut gezüchteter Dogo ist treu, mit seiner Familie anhänglich und oft verspielt. Er wurde aber für die Großwildjagd und zum Bewachen gezüchtet, hat also einen starken Jagdtrieb und kann beschützend und unverträglich gegenüber anderen Hunden sein. Er braucht erfahrene Halter, umfassende frühe Sozialisierung und konsequente Erziehung, dazu täglich viel Bewegung und Kopfarbeit. Für Ersthundehalter ist er keine gute Wahl.
+Wegen des reinweißen Fells ist **angeborene Taubheit** ein zentrales Risiko – kaufe ausschließlich Welpen mit dokumentiertem **BAER-/Audiometrie-Hörtest** ([Fellfarben-Genetik](/de/fellfarben-genetik/), [Erbkrankheiten-Guide](/de/erbkrankheiten/)). Prüfe zudem **Hüftdysplasie (HD)**, **Schilddrüse**, **Hautallergien** und schütze Nase wie Ohren vor **Sonnenbrand**. Lebenserwartung 9–14 Jahre.
 
-### Pflege und Gesundheit
-
-Das kurze weiße Fell braucht kaum Pflege, weiße Hunde bekommen aber leicht Sonnenbrand, schütze also Nase und Ohren vor starker Sonne. Taubheit auf einem oder beiden Ohren ist wie bei anderen weißen Rassen häufig; frag Züchter, ob die Welpen per BAER-Test hörgetestet wurden. Auch Hüftdysplasie, Hautallergien und Schilddrüsenunterfunktion kommen vor. Dogos werden oft 9–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 292 (Dogo Argentino); britischer Dangerous Dogs Act 1991.*
+*Quellen: FCI-Standard Nr. 292; AKC-Rassestandard; länderspezifische Hundeverordnungen (DACH).*

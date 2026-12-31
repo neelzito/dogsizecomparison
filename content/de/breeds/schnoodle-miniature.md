@@ -1,19 +1,23 @@
-Der Schnoodle ist eine Kreuzung aus Schnauzer und Pudel. In den USA wurde er in den 1980er- und 90er-Jahren beliebt. Der häufigste Typ ist der Zwerg-Schnoodle aus Zwergschnauzer und Zwerg- oder Toypudel. Beide Elternrassen haben wenig haarendes Fell, deshalb haaren die meisten Schnoodles kaum. Als Mischling hat er keinen offiziellen Standard.
+Als Kreuzung aus kernigem Zwergschnauzer und blitzgescheitem Zwerg- oder Toypudel – seit den 1980er-Jahren vor allem in den USA populär – vereint der Zwerg-Schnoodle einen **lebhaften, wenig haarenden 5–9-kg-Begleiter** mit deutlich mehr Wachsamkeit und Terrier-Temperament als ein sanfterer Mix wie der [Cavachon](/de/vergleich/cavachon-vs-zwerg-schnoodle/).
 
-### Wie groß wird ein Zwerg-Schnoodle?
+### Wesen & Verhalten im Alltag
 
-Die meisten Zwerg-Schnoodles messen etwa 28–38 cm an der Schulter, reichen einem Erwachsenen also bis knapp unter das Knie, und wiegen etwa 5–9 kg. Riesen- und Standard-Schnoodles aus größeren Schnauzern und Großpudeln sind viel größer, Toy-Schnoodles kleiner. Neben einem [Cavachon](/compare/cavachon-vs-schnoodle-miniature/) ist ein Zwerg-Schnoodle etwa gleich groß. Nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=schnoodle-miniature) als grobe Orientierung.
+Klug, anhänglich und immer für gemeinsame Unternehmungen zu haben, bindet sich der Zwerg-Schnoodle eng an seine Menschen und fühlt sich in Wohnungen wie Häusern wohl. Er blüht bei täglichen Spaziergängen, Suchspielen und [Agility](/de/hundesport/#agility) auf – oft mit der Lernfreude des Pudels und dem frechen Selbstbewusstsein des Schnauzers. Leichtere Exemplare bestehen teils den [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=schnoodle-miniature).
 
-### Was die Größe eines Schnoodles im Alltag bedeutet
+### Typische Herausforderungen
 
-Ein Zwerg-Schnoodle passt in Wohnungen und Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=schnoodle-miniature). Leichtere Hunde passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=schnoodle-miniature).
+- **Unvorhersehbare Mischlings-Lotterie:** Ohne offiziellen Rassestandard schwanken Größe, Fellstruktur (drahtig bis lockig) und Charakter selbst innerhalb eines Wurfs stark – wirklich „allergikerfreundlich“ ist kein Hund garantiert.
+- **Bellfreudiger Wächter:** Vom Zwergschnauzer erbt er oft eine ausgeprägte Meldefreude an Tür und Fenster, die frühzeitig gelenkt werden muss.
+- **Aufwendige Fellpflege:** Wenig Haarausfall heißt hohe Verfilzungsgefahr – mehrmals wöchentliches Bürsten und alle 6–8 Wochen professionelles Schneiden sind Pflicht.
+- **Cleverer Eigensinn & Jagdlust:** Schnell lernend, aber mitunter schnauzertypisch stur, prüft er inkonsequente Regeln und jagt gern Eichhörnchen oder Katzen hinterher.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Schnoodles sind klug, lebhaft und anhänglich und oft gute Wachhunde. Sie brauchen tägliche Spaziergänge, Spiel und geistige Beschäftigung. Sie lernen schnell, können aber stur sein.
+- **Passt hervorragend zu:** Aktiven Familien, Paaren oder engagierten Ersthaltern, die Freude an Erziehung, Bewegung und regelmäßiger Fellpflege haben.
+- **Passt eher nicht zu:** Menschen mit Wunsch nach garantierter Fell- und Größenplanung, absolut leiser Wohnungshaltung oder minimalem Pflegeaufwand.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Fell kann drahtig wie beim Schnauzer oder weich und lockig wie beim Pudel sein. Es haart wenig, braucht aber regelmäßiges Bürsten und alle 6–8 Wochen einen Schnitt. Schnoodles können die Neigung des Zwergschnauzers zu erhöhten Blutfettwerten und Bauchspeicheldrüsenentzündung erben, außerdem Augenprobleme und Patellaluxation. Sie werden oft 12–15 Jahre alt.
+Bei 12–15 Jahren Lebenserwartung sollten beide Elterntiere auf **Augenerkrankungen (PRA/Katarakt)** und **Patellaluxation** getestet sein; zudem neigt die Schnauzer-Seite zu **Pankreatitis, erhöhten Blutfetten** (keine fetten Essensreste!) und **Harnsteinen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: AKC-Rassestandards für Zwergschnauzer und Pudel.*

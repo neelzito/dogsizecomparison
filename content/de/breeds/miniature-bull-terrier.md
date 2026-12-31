@@ -1,19 +1,23 @@
-Der Miniatur-Bullterrier ist die kleine Ausgabe des Bullterriers. Kleine Bullterrier wurden schon im 19. Jahrhundert neben der Standardgröße gezüchtet, als eigene Rasse aber erst später anerkannt: 1939 vom Kennel Club und 1991 vom AKC. Er hat denselben Eierkopf, denselben muskulösen Körperbau und dieselbe clowneske Persönlichkeit wie sein großer Vetter, in einem Körper, der leichter in moderne Wohnungen passt.
+Seit dem 19. Jahrhundert neben dem größeren Bullterrier gezüchtet und 1939 vom Kennel Club sowie 1991 vom AKC eigenständig anerkannt, verpackt der Miniatur-Bullterrier den typischen eiförmigen Kopf, massive Muskelkraft und furchtlose Lebensfreude in ein handlicheres Format. Gewichtsmäßig ähnelt er einem [Sealyham Terrier](/de/vergleich/miniatur-bullterrier-vs-sealyham-terrier/) oder [Tschechischen Terrier](/de/vergleich/tschechischer-terrier-vs-miniatur-bullterrier/), liefert aber deutlich mehr rohe Urkraft und Clown-Temperament.
 
-### Was die Größe eines Miniatur-Bullterriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 25,5–35,5 cm Schulterhöhe, mit einem Gewicht im Verhältnis zur Größe. Die meisten wiegen etwa 8–12,5 kg. Einem Erwachsenen reicht ein Mini Bull etwa bis zur Mitte des Schienbeins, er ist aber muskulös und massiv, schwer genug für die mittlere Größenklasse auf dieser Website. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=miniature-bull-terrier). Mit Tasche sind die meisten Mini Bulls zu schwer für die 8-kg-Kabinengrenze.
+Oft liebevoll als „Kleinkind im Muskelanzug“ beschrieben, ist der Miniatur-Bullterrier urkomisch, extrem verschmust und wie Kletten an seine Menschen gebunden. Er liebt rasante Spielrunden, kräftige Auslastung und glänzt bei passender Motivation sogar im [Agility](/de/hundesport/#agility) oder [Obedience](/de/hundesport/#obedience). Zuhause sucht er maximalen Körperkontakt und möchte immer mittendrin sein.
 
-### Miniatur- und Standard-Bullterrier
+### Typische Herausforderungen
 
-Der [Bullterrier](/breeds/bull-terrier/) hat keine Größengrenzen und ist viel größer, typischerweise etwa 53–56 cm und doppelt so schwer oder mehr. Der Mini hat dieselbe Form und dasselbe Wesen, nur kleiner. Neben einem [Sealyham Terrier](/compare/miniature-bull-terrier-vs-sealyham-terrier/) ist ein Mini Bull etwas größer und ähnlich schwer.
+- **Dickschädelige Willensstärke:** Eigenständig und körperlich unerschrocken ignoriert er halbherzige Kommandos – kurze, humorvolle, glasklar konsequente Einheiten wirken am besten.
+- **Unverträglichkeit & Jagdtrieb:** Viele Vertreter reagieren im Erwachsenenalter wählerisch auf fremde oder gleichgeschlechtliche Hunde und jagen Kleintiere – volle Hundewiesen sind selten ideal.
+- **Neigung zu Zwangshandlungen:** Bei Stress oder Unterforderung drohen zwanghaftes Rutejagen, Kreiseln oder Schattenfixieren – niemals Laserpointer einsetzen!
+- **Ungern allein:** Braucht viel engen Menschenkontakt; Langeweile führt bei dieser Kraftpaket-Statur schnell zu zerlegten Möbeln.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Miniatur-Bullterrier sind verspielt, witzig und anhänglich und sehr an ihre Menschen gebunden. Sie haben viel Energie und brauchen täglich Bewegung und Spiel. Sie können stur sein und sich mit anderen Hunden womöglich nicht verstehen, deshalb sind frühe Sozialisierung und konsequente, belohnungsbasierte Erziehung wichtig. Manche entwickeln zwanghafte Verhaltensweisen wie Schwanzjagen. Lange allein bleiben sie ungern.
+- **Passt hervorragend zu:** Humorvollen, souveränen und aktiven Menschen, die einen anhänglichen Power-Clown mit liebevoller Konsequenz führen möchten.
+- **Passt eher nicht zu:** Ersthaltern mit Wunsch nach mühelosem Gehorsam, Haushalten mit Kleintieren oder Vollzeit-Abwesenden.
 
-### Fell und Gesundheit
+### Wichtige Gesundheits-Vorsorge
 
-Das kurze, glatte Fell braucht kaum Pflege. Weiße Mini Bulls bekommen leicht Sonnenbrand und sind häufiger taub, frag Züchter also, ob die Welpen per BAER-Test hörgetestet wurden. Die primäre Linsenluxation (eine verlagerte Augenlinse) ist in der Rasse häufig; dafür gibt es einen DNA-Test. Auch Nierenerkrankungen und Herzleiden kommen vor. Mini Bulls werden oft 11–13 Jahre alt.
+Kaufe niemals ohne lückenlose Zuchtnachweise: **Primäre Linsenluxation (PLL)** per DNA, **BAER-Hörtest** (Taubheit und Sonnenbrand besonders bei weißen Hunden), **Nieren-** und **Herzuntersuchungen** sowie **LAD (Letale Akrodermatitis)**-DNA-Test (Lebenserwartung 11–13 Jahre; [Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; FCI-Standard Nr. 359 (Miniature Bull Terrier).*
+*Quellen: FCI-Standard Nr. 359 (Miniature Bull Terrier); AKC; The Kennel Club.*

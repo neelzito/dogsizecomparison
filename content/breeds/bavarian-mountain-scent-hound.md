@@ -1,19 +1,23 @@
-The Bavarian Mountain Scent Hound (*Bayerischer Gebirgsschweisshund*) was developed in Bavaria in the late 19th century by crossing the heavy Hanoverian Scent Hound with lighter mountain hounds. Its specialty is blood tracking: following the trail of wounded deer and other game, sometimes many hours old, through steep mountain terrain, so hunters can find the animal. It's still mainly a working dog, kept by hunters and gamekeepers.
+Created in late-19th-century Bavaria by crossing the heavy Hanoverian Scent Hound with agile Alpine mountain hounds, the Bavarian Mountain Scent Hound (*Bayerischer Gebirgsschweißhund*) is a pure specialist: tracking cold blood trails of wounded deer across steep terrain hours—or even days—after the shot. Far sleeker and more intense than easy-going scenthounds like the [Basset Hound](/compare/basset-hound-vs-bavarian-mountain-scent-hound/) or [Grand Basset Griffon Vendéen](/compare/bavarian-mountain-scent-hound-vs-grand-basset-griffon-vendeen/), this is still overwhelmingly a serious working dog for hunters and foresters.
 
-### What a Bavarian's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 47–52 cm at the shoulder for males and 44–48 cm for females, and Bavarians weigh about 17–30 kg (37–66 lb). A Bavarian reaches roughly an adult's knee. It's lean, light and agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bavarian-mountain-scent-hound).
+Calm, steady and deeply bonded to its primary handler, the Bavarian is a quiet, dignified presence indoors when its nose is genuinely worked. Unlike more independent Nordic hunters such as the [Norwegian Elkhound](/compare/bavarian-mountain-scent-hound-vs-norwegian-elkhound/), it thrives on close one-on-one partnership with its handler—showing intense focus on a trail and polite reserve toward strangers.
 
-### Bavarian vs Basset, GBGV and Elkhound
+### Common challenges to watch for
 
-A [Basset Hound](/compare/basset-hound-vs-bavarian-mountain-scent-hound/) is much shorter and about the same weight. The [Grand Basset Griffon Vendéen](/compare/bavarian-mountain-scent-hound-vs-grand-basset-griffon-vendeen/) is shorter and lighter. The [Norwegian Elkhound](/compare/bavarian-mountain-scent-hound-vs-norwegian-elkhound/) is a little taller and heavier.
+- **Extreme tracking obsession:** Bred to follow cold wildlife scent relentlessly; casual neighbourhood walks never satisfy its brain, and boredom breeds restlessness, pacing or destructive chewing.
+- **Strictly working-focused breeding:** Reputable clubs in Germany and Central Europe place puppies almost exclusively with active hunters, foresters or certified search-and-rescue/[Mantrailing](/sports/#mantrailing) handlers.
+- **Sensitive one-person loyalty:** Bonds tightly to its handler and can be standoffish with unfamiliar people; harsh training shuts down its confidence.
+- **Unforgiving off-lead temptation:** Will pursue wounded or fleeing game with fearless stamina—never reliable off-lead in wildlife country without professional hunting control.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Bavarians are calm, loyal and devoted to their handler, often reserved with strangers. They need a lot of exercise and nose work. Without it, they become restless. Many breeders sell puppies only to hunters.
+- **Thrives with:** Professional foresters, active hunters needing a dedicated tracking partner, or experienced search-and-rescue and serious mantrailing handlers with daily access to forests.
+- **Tough match for:** Urban pet homes, first-time owners attracted by its soulful brown eyes, or families expecting a relaxed park companion.
 
-### Care and health
+### Health watch-outs
 
-The short coat needs little grooming. Bavarians are generally healthy. Known problems include hip dysplasia. They often live 12–15 years.
+Thanks to strict working-club breeding standards, Bavarians are generally tough and long-lived (12–15 years). Check parent screening for **hip dysplasia (HD)**, **elbow dysplasia**, **epilepsy**, **eye conditions** and **ear infections** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 217 (Bayerischer Gebirgsschweisshund); Klub für Bayerische Gebirgsschweisshunde.*
+*Sources: FCI standard No. 217 (Bayerischer Gebirgsschweißhund); Klub für Bayerische Gebirgsschweißhunde.*

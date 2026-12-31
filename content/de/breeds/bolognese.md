@@ -1,19 +1,23 @@
-Der Bologneser ist ein kleiner weißer italienischer Gesellschaftshund aus der Bichon-Familie, benannt nach der Stadt Bologna. In der Renaissance war er ein Liebling des italienischen Adels, und die Familie Medici verschenkte Bologneser an andere Fürstenhöfe. Anders als das lockige Fell des Bichon Frisé besteht sein Fell aus lockeren, flauschigen Locken. Er ist ein ruhiger, ergebener und stiller Begleiter.
+Schon in der Renaissance vom italienischen Adel geschätzt und von den Medici als kostbares Geschenk an europäische Höfe vergeben, wurde der Bologneser für eine einzige Aufgabe gezüchtet: als ruhiger, innig ergebener Gesellschaftshund. Gelassener als ein Bichon Frisé und in seiner kompakten Begleithund-Art eng verwandt mit [Malteser](/de/vergleich/bologneser-vs-malteser/) und [Bolonka Zwetna](/de/vergleich/bologneser-vs-bolonka-zwetna/), bevorzugt er sanfte Nähe statt hektischer Dauer-Action.
 
-### Was die Größe eines Bolognesers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt etwa 27–30 cm Schulterhöhe für Rüden und 25–28 cm für Hündinnen, und Bologneser wiegen etwa 2,5–4,5 kg. Einem Erwachsenen reicht ein Bologneser etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bolognese). Unter die Kabinengrenze passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=bolognese).
+Anders als ein gleich großer, quirliger [Zwergpinscher](/de/vergleich/bologneser-vs-zwergpinscher/) wirkt der Bologneser deutlich ruhiger, feinfühliger und beobachtender. Er genießt gemütliche Spaziergänge, kleine Suchspiele und entspannte Stunden dicht bei seinen Menschen. Fremden gegenüber bleibt er anfangs oft höflich zurückhaltend, taut aber bei ruhiger Ansprache freundlich auf.
 
-### Bologneser, Bichon, Malteser und Havaneser
+### Typische Herausforderungen
 
-Der Bologneser ist eng mit Bichon Frisé, Malteser und Havaneser verwandt. Meist ist er etwas kleiner und ruhiger als der Bichon. Neben einem [Zwergpinscher](/compare/bolognese-vs-miniature-pinscher/) ist er etwa gleich groß, mit völlig anderem Fell und Wesen.
+- **Ausgeprägte Trennungsangst:** Als reiner Begleithund leidet der Bologneser stark unter langen Tagen allein – Alleinbleiben muss kleinschrittig geübt werden und sollte kurz bleiben.
+- **Filzanfällige weiße Flocken:** Er haart kaum, doch sein wattiges, locker gelocktes Fell verfilzt an Ohren, Achseln und Halsband rasch ohne mehrmaliges Bürsten pro Woche.
+- **Sensible Zurückhaltung:** Ohne ruhige, positive Welpen-Sozialisierung kann die feine Natur in Unsicherheit bei Lärm, Fremden oder stürmischen Kindern kippen.
+- **Stubenreinheit mit Geduld:** Kleine Blase plus feine Seele verlangen freundliche Routine statt Strenge.
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-Bologneser sind sanft, ruhig und sehr an ihre Menschen gebunden, oft zurückhaltender als der Bichon. Sie brauchen kurze tägliche Spaziergänge und Spiel. Fremden gegenüber können sie scheu sein, und viele bleiben ungern allein.
+- **Passt hervorragend zu:** Homeoffice-Haltern, Senioren, ruhigen Stadtwohnungen und Reisenden (passt locker in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=bolognese)), die einen treuen Schatten suchen.
+- **Passt eher nicht zu:** Vollzeit-Abwesenheit außer Haus, sehr trubeligen Kleinkind-Haushalten oder Pflege-Muffeln.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das flauschige weiße Fell haart sehr wenig, verfilzt aber leicht und muss daher mehrmals pro Woche gebürstet werden. Bologneser sind im Allgemeinen gesund. Bekannte Probleme sind Patellaluxation, Zahnprobleme und Augenerkrankungen. Sie werden oft 12–14 Jahre alt.
+Robuste, langlebige Kleinhunderasse (12–14 Jahre). Achte dennoch auf **Patellaluxation (PL)**, **Augenuntersuchungen** und konsequente **Zahnpflege** gegen Zahnstein ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 196 (Bologneser); Rasseinformationen des AKC; Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 196 (Bologneser); AKC; The Kennel Club.*

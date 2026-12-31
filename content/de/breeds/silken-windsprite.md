@@ -1,17 +1,23 @@
-Der Silken Windsprite ist ein kleiner, langhaariger Windhund. Walter A. Wheeler Jr. begann um 1958 in den USA mit der Zucht. Sein Ziel waren die kleinen befederten Windhunde, die auf alten Gemälden zu sehen sind. Er beschrieb seine Hunde als reinrassige [Whippets](/de/rassen/whippet/) mit Langhaar-Gen, weshalb sie als Longhaired Whippets oder Langhaarwhippets bekannt wurden. Moderne DNA-Tests zeigen, dass die Rasse auf Whippet, [Sheltie](/de/rassen/shetland-sheepdog/) und [Barsoi](/de/rassen/barsoi/) zurückgeht. 2001 kam der erste Hund nach Deutschland, 2014 erkannte der VDH die Rasse national an. Von der FCI ist sie nicht anerkannt. In den USA und Kanada heißt sie seit 2017 kurz „Windsprite“.
+Ab 1958 in den USA von Walter A. Wheeler Jr. nach dem Vorbild seidiger Windhunde alter Gemälde gezüchtet – genetisch hervorgegangen aus [Whippet](/de/vergleich/silken-windsprite-vs-whippet/), Shetland Sheepdog und Barsoi –, vereint der Silken Windsprite eine seltene Kombination: Windhund-Eleganz und häusliche Ruhe mit deutlich mehr Kooperationsbereitschaft und Menschenbezug als klassische Hetzhunde.
 
-### Was die Größe eines Silken Windsprites im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der VDH-Standard nennt als Idealgröße 47–55 cm Widerristhöhe für Rüden und 44–53 cm für Hündinnen und betont, dass harmonische Proportionen wichtiger sind als die genaue Zahl. Ein Gewicht gibt er nicht vor; die meisten Hunde wiegen ungefähr 9–16 kg. Damit ist er etwa so groß wie ein Whippet.
+Seit 2014 vom VDH national anerkannt (ohne FCI-Standard) und in Nordamerika „Windsprite“ genannt, ist dieser sanfte, bellarme Begleiter eng an seine Menschen gebunden. Drinnen schläft er entspannt auf dem Sofa, draußen blüht er bei freien Sprints, [Agility](/de/hundesport/#agility), Dogdancing oder Coursing auf. Gegenüber dem größeren [Silken Windhound](/de/vergleich/silken-windsprite-vs-silken-windhound/) bleibt er kompakter und leichter.
 
-Leicht zu verwechseln ist er mit dem [Silken Windhound](/de/rassen/silken-windhound/), einer eigenen amerikanischen Rasse mit eigenem Standard. Der Windhound kann mit bis zu 59,5 cm etwas größer werden und ist meist schwerer.
+### Typische Herausforderungen
 
-### Wesen und Bewegung
+- **Unterschiedlich starker Jagdtrieb:** Viele Windsprites sind leichter abrufbar als reine Whippets, doch einzelne Hunde setzen Wild dennoch kompromisslos nach – Freilauf stets zuerst im eingezäunten Gelände testen.
+- **Hohe Sensibilität:** Harte Korrekturen oder laute, hektische Haushalte verunsichern die feinfühlige Rasse schnell; ruhiges, positives Training ist entscheidend.
+- **Starkes Nähebedürfnis:** Als ausgesprochener Menschenhund verträgt er langes Alleinbleiben ohne kleinschrittigen Aufbau schlecht.
+- **Seidiges Fell:** Die Befederung an Ohren, Läufen und Hosen sollte alle paar Tage durchgekämmt werden, damit nichts verfilzt.
 
-Windsprites sind freundliche, sanfte Hunde, die sich eng an ihre Menschen binden und wenig bellen. Sie haben Freude an Agility, Dogdancing und zum Teil am Coursing und liegen danach gern auf dem Sofa. Laut Rasseclub haben viele weniger Jagdtrieb als typische Windhunde. Das ist aber von Hund zu Hund verschieden, also übe den Rückruf zuerst auf sicher eingezäuntem Gelände.
+### Passt gut vs. passt eher nicht
 
-### Fell und Gesundheit
+- **Passt hervorragend zu:** Einfühlsamen, aktiven Haltern, die einen ruhigen, reinlichen Windhund für Sport, Wanderungen und enge Familienbindung suchen.
+- **Passt eher nicht zu:** Strengen Ausbildern, Vollzeit-Alleinbleiben oder der Erwartung auf garantierten Freilauf in wildreichen Wäldern.
 
-Das seidige, mittellange Fell gibt es in allen Farben; es muss alle paar Tage gebürstet werden. In der Rasse sind zwei Erbkrankheiten bekannt: der MDR1-Gendefekt, der Hunde empfindlich gegenüber einigen gängigen Medikamenten wie Ivermectin macht, und die Collie-Augen-Anomalie (CEA). Frag den Züchter nach Testergebnissen für beides und informiere deinen Tierarzt über den MDR1-Status.
+### Gesundheit & Vorsorge
 
-*Quellen: VDH-Rassestandard Nr. 997; Rassegeschichte und Gesundheitsseiten des Silken Windsprite Club e.V.*
+Durch das Sheltie-Erbe sind genetische Zuchtnachweise für den **MDR1-Gendefekt** (Arzneimittelunverträglichkeit – immer beim Tierarzt angeben) und **Collie Eye Anomaly (CEA)** unverzichtbar ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: VDH-Rassestandard Nr. 997; Silken Windsprite Club e.V.*

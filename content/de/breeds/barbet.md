@@ -1,11 +1,23 @@
-Der Barbet (Französischer Wasserhund) ist eine alte französische Jagdhundrasse, benannt nach ihrem ausgeprägten Bart (*barbe*). Früher spürte er Wasservögel in kalten Sümpfen auf und apportierte sie; er gilt als Vorfahre mehrerer moderner Wasser- und Lockenhunde, darunter des [Großpudels](/breeds/standard-poodle/) und des [Briards](/breeds/briard/).
+Als uralter französischer Wasserhund – benannt nach seinem zottigen Bart (*barbe*) – wurde der Barbet gezüchtet, um aus eisigen Sümpfen Wasserwild hochzumachen und weich zu apportieren. Deutlich seltener als seine Nachfahren, die Pudel, und meist ausgeglichener als hochtourige Vorstehhunde wie [Irish Red and White Setter](/de/vergleich/barbet-vs-irish-red-and-white-setter/) oder [Kleiner Münsterländer](/de/vergleich/barbet-vs-kleiner-muensterlaender/), ist er ein fröhlicher, menschenbezogener Jagdbegleiter im dichten Lockenfell.
 
-### Mittelgroßer bis großer Wasserhund
+### Wesen & Verhalten im Alltag
 
-Erwachsene Hunde erreichen **48,5–62 cm** Schulterhöhe und wiegen **15,9–29,5 kg**, liegen also größenmäßig ähnlich wie ein mittelgroßer Retriever oder der [Spanische Wasserhund](/breeds/spanish-water-dog/). Die meisten Barbets brauchen eine L- oder XL-Box; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=barbet).
+Gesellig, humorvoll und eng an seine Familie gebunden, glänzt der Barbet beim Schwimmen, Wandern, Apportieren und im [Obedience](/de/hundesport/#obedience). Anders als kernigere Vorstehhunde wie der [Griffon Korthals](/de/vergleich/barbet-vs-griffon-korthals/) schaltet der Barbet nach ausreichender Bewegung drinnen angenehm ab, begrüßt Besuch freundlich und harmoniert in der Regel gut mit Kindern und Artgenossen.
 
-### Gelocktes, wenig haarendes Fell
+### Typische Herausforderungen
 
-Das dichte, wollige, lockige Fell schützt in kaltem Wasser und haart sehr wenig, hinterlässt also kaum Haare in der Wohnung. Dafür braucht es mehrmals pro Woche gründliches Kämmen bis auf die Haut – besonders nach dem Schwimmen oder matschigen Spaziergängen – oder regelmäßiges Kürzen, damit es nicht verfilzt. Barbets sind fröhliche, gesellige und wasserbegeisterte Hunde für aktive Haushalte mit viel Bewegung im Freien.
+- **Pflegeintensives Lockenfell:** Haart kaum, verfilzt aber bis auf die Haut – besonders nach Matsch und Schwimmen. Mehrmals wöchentliches Durchkämmen und regelmäßiges Scheren gehören fest dazu (Pflegekosten im [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=barbet) einplanen).
+- **Starke Menschenbindung:** Für enge Teamarbeit gezüchtet; stundenlanges tägliches Alleinsein fördert schnell Trennungsstress.
+- **Unwiderstehlicher Wasser- & Matschmagnet:** Jeder Teich, Bach und Graben wird begeistert angesteuert – Handtücher gehören zur Grundausstattung.
+- **Stürmische Junghundphase:** Reift gemütlich; überschwängliches Anspringen und Jagdinteresse an Wasservögeln brauchen geduldiges Impulskontrolltraining.
 
-*Quellen: AKC-Rassestandard; FCI-Standard Nr. 105 (Barbet).*
+### Passt gut vs. passt eher nicht
+
+- **Passt hervorragend zu:** Aktiven Familien oder Paaren, die Natur, Wasser und regelmäßige Fellpflege schätzen – und einen warmherzigen, wenig haarenden Familien- und Apportierhund suchen.
+- **Passt eher nicht zu:** Ordnungsfanatikern ohne Toleranz für nasse Pfoten, Vollzeit-Abwesenden oder Haltern, die ein pflegeleichtes Kurzhaarfell erwarten.
+
+### Gesundheit & Vorsorge
+
+Da die Rasse aus einem kleinen Genpool wiederaufgebaut wurde, achte auf verantwortungsvolle Zuchtplanung sowie Befunde zu **Hüft- und Ellenbogendysplasie (HD/ED)**, **PRA (Augen)**, **Epilepsie** und wiederkehrenden **Ohrenentzündungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: FCI-Standard Nr. 105 (Barbet); AKC-Rassestandard; Barbet Club of America.*

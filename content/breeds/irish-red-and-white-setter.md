@@ -1,19 +1,23 @@
-The Irish Red and White Setter is the older of the two Irish setters. In the 18th century, Irish setters were usually red and white. In the 19th century, the solid red Irish Setter became fashionable, and the Red and White nearly vanished. In the 1920s, a few breeders revived it, and The Kennel Club recognised it again in the 1980s. It's a working gundog with a pearly white coat and red patches.
+Predating the solid-mahogany Irish Setter by decades—and nearly lost once show fashion turned red—the Irish Red and White Setter is Ireland's original working bird dog, restored for practical field performance rather than glamour. Leaner and faster-ranging than a water specialist like the [Barbet](/compare/barbet-vs-irish-red-and-white-setter/) and slightly softer-natured than a rugged [Wirehaired Pointing Griffon](/compare/irish-red-and-white-setter-vs-wirehaired-pointing-griffon/), it pairs joyful family warmth with unmistakable working-gundog drive.
 
-### What a Red and White Setter's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 24.5–26 in (62–66 cm) at the shoulder for males and 22.5–24 in (57–61 cm) for females. The figures on this page show about 19–27 kg (42–60 lb) for males and 16–22.5 kg for females. A Red and White Setter reaches roughly an adult's mid-thigh. It's lean and athletic, so its weight puts it in the medium size class on this site. It usually needs a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=irish-red-and-white-setter).
+Affectionate, bright and eager to please, the Red and White is typically a touch steadier and more biddable than its flashy solid-red cousin—yet still brings serious endurance once its paws hit grass. Indoors, properly exercised adults turn into sweet, gentle companions happy with children and other dogs. Outdoors, they live to quarter open terrain, work wind scents and shine in field trials, canicross or [Mantrailing](/sports/#mantrailing).
 
-### Red and White vs Irish Setter
+### Common challenges to watch for
 
-The [Irish Setter](/breeds/irish-setter/) is taller and clearly heavier, with a solid mahogany coat. The [Wirehaired Pointing Griffon](/compare/irish-red-and-white-setter-vs-wirehaired-pointing-griffon/) is shorter and heavier, with a wiry coat.
+- **Serious daily mileage:** Needs 90–120 minutes of brisk exercise—ideally structured running or scent work—or pent-up energy turns into frantic pacing and counter-surfing.
+- **Strong upland bird drive:** Free-ranging instinct means reliable recall around pheasants, ducks and open fields takes steady, patient whistle training.
+- **Slow emotional maturity:** Stays exuberantly bouncy well past its second birthday; responds wonderfully to upbeat, reward-based training and poorly to harsh corrections.
+- **Company-loving nature:** Bonds tightly to its household and can develop separation anxiety if routinely left alone for full shifts.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Red and White Setters are friendly, affectionate and energetic, generally a little calmer and more biddable than the Irish Setter. They need at least an hour or two of exercise a day, ideally including free running. Recall needs work because of their bird instinct.
+- **Thrives with:** Active country families, runners, hunters or gundog-sport handlers who enjoy daily outdoor adventures and a biddable, affectionate setter.
+- **Tough match for:** Sedentary lifestyles, small urban flats without daily off-leash/field access or commuters away all day.
 
-### Coat and health
+### Health watch-outs
 
-The silky, feathered coat needs brushing a couple of times a week. Known health problems include hip dysplasia, canine leukocyte adhesion deficiency (CLAD) and von Willebrand's disease, both of which have DNA tests. Red and White Setters often live 11–15 years.
+Because the breed was revived from a tiny foundation, DNA screening is non-negotiable. Confirm parent clearances for **CLAD (Canine Leukocyte Adhesion Deficiency)**, **von Willebrand's disease (vWD)**, **rcd1/rcd4-PRA**, **hip dysplasia** and **posterior polar cataracts** ([Genetic Health Guide](/genetics-health/)). Lifespan averages 11–15 years.
 
-*Sources: AKC breed standard and breed history; FCI standard No. 330 (Irish Red and White Setter); Irish Red and White Setter Association.*
+*Sources: FCI standard No. 330 (Irish Red and White Setter); AKC breed standard; Irish Red and White Setter Association.*

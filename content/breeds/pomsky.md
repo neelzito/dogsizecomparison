@@ -1,23 +1,23 @@
-The Pomsky is a cross between a Pomeranian and a Siberian Husky, one of the newest designer crosses. It became an internet sensation in the early 2010s, when photos of "mini Husky" puppies went viral, and the first deliberate litters were bred around that time. Because of the huge size difference between the parents, first-generation Pomskies are usually produced by artificial insemination, with a Husky mother. As a crossbreed, the Pomsky has no official standard, and its size and look vary a lot.
+Created in the early 2010s as a designer cross between a Pomeranian and a Siberian Husky—typically via artificial insemination with a Husky dam due to the dramatic size gap—the Pomsky has no FCI or AKC standard. Sitting between a [Pomeranian](/compare/pomsky-vs-pomeranian/) and a [Siberian Husky](/compare/pomsky-vs-siberian-husky/) at roughly 7–14 kg, it packages northern-breed energy and spitz attitude into a deceptive plush-toy wrapper.
 
-### How big does a Pomsky get?
+### Personality & everyday behaviour
 
-Most Pomskies stand about 25–38 cm at the shoulder, around mid-shin on an adult, and weigh about 7–14 kg (15–30 lb). First-generation Pomskies (50% of each parent) tend to be bigger. Multigeneration Pomskies, bred Pomsky to Pomsky, are often more predictable. Ads for "teacup" or "toy" Pomskies usually overpromise. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=pomsky) as a rough guide.
+Bright, playful and deeply social, Pomskies love active family life, puzzle games and fast-paced sports like [Agility](/sports/#agility). Because every litter reshuffles two distinct gene pools, one dog may lean toward a bold, cuddly lap-spitz while its sibling inherits full sled-dog independence, high prey drive and dramatic vocal "talking"—far more intense than an easygoing cross like the [Puggle](/compare/pomsky-vs-puggle/).
 
-### Pomsky vs Pomeranian and Husky
+### Common challenges to watch for
 
-A Pomsky is [much bigger than a Pomeranian](/compare/pomsky-vs-pomeranian/), roughly four to five times the weight, and [much smaller than a Siberian Husky](/compare/pomsky-vs-siberian-husky/). Its look, a fluffy coat with Husky-like markings and often blue eyes, is what makes it popular, but not every puppy looks like a "mini Husky".
+- **Unpredictable size, coat & drive:** Even multigeneration litters vary widely; "teacup" or guaranteed blue-eyed mini-Husky marketing often overpromises.
+- **Double vocal streak:** Combines the Husky's howling and chatter with the Pomeranian's alert barking—thin apartment walls are a real friction point.
+- **Escape artist & selective recall:** Husky ancestry means digging, door-dashing and chasing small wildlife; never trust off-lead recall without proofed training.
+- **Heavy seasonal coat blowout:** The dense double coat sheds profusely twice a year and needs brushing several times weekly to prevent mats.
 
-### What a Pomsky's size means at home
+### Best fit vs. poor fit
 
-A Pomsky suits flats and houses and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=pomsky). Most are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+- **Thrives with:** Active, patient owners who want a clever, vocal, fluffy companion and budget for training, grooming and daily exercise.
+- **Tough match for:** Buyers choosing purely for viral aesthetics, noise-sensitive flats, or anyone expecting a calm, low-shedding lapdog (most exceed the 8 kg cabin limit—check our [Airline Cabin Calculator](/calculators/airline-cabin/#breed=pomsky)).
 
-### Temperament and care
+### Health watch-outs
 
-Pomskies are usually lively, clever and affectionate, but they can inherit the Husky's independence, escape skills and vocal "talking", and the Pomeranian's tendency to bark. They need daily exercise and mental stimulation, and consistent training. The thick double coat sheds heavily, especially once or twice a year, and needs brushing several times a week.
+Can inherit issues from both parent breeds. Demand documented parent screening for **patellar luxation**, **hip dysplasia (HD)**, **eye diseases (PRA, cataracts)**, **collapsing trachea** and **dental crowding**, plus ethical breeding practices ([Genetic Health Guide](/genetics-health/)). Lifespan is typically **13–15 years**.
 
-### Health
-
-Pomskies can inherit problems from both parents, including loose kneecaps, eye diseases, dental problems and hip dysplasia. Choose a breeder who health-tests both parents, treats them well, and is open about how litters are produced. Pomskies often live 13–15 years.
-
-*Sources: AKC breed standards for the Pomeranian and the Siberian Husky; Pomsky breeder associations.*
+*Sources: AKC breed standards for Pomeranian and Siberian Husky; Pomsky breed club guidelines.*

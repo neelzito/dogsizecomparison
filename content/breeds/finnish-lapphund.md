@@ -1,19 +1,23 @@
-The Finnish Lapphund comes from Lapland, in the far north of Finland, Sweden and Norway, where the Sámi people used it for centuries to herd reindeer. It's a hardy spitz-type dog with a thick coat that protects it in Arctic winters. After the Second World War, when snowmobiles began to replace herding dogs, Finnish breeders worked to preserve it. Today it's one of the most popular breeds in Finland: friendly, calm and good-natured.
+Bred for centuries by the Sámi people to herd reindeer across Arctic Lapland, the Finnish Lapphund (*Suomenlapinkoira*) is a warm-hearted Nordic spitz that trades sharp-edged herding intensity for easy-going sociability. Compared with a driven, hard-headed herder like the [Australian Cattle Dog](/compare/australian-cattle-dog-vs-finnish-lapphund/), the "Lappie" is far softer, friendlier with strangers and much easier to live with as a family companion.
 
-### What a Lappie's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18–21 in (46–52 cm) at the shoulder for males and 16–19 in (41–47 cm) for females. Lappies weigh about 15–24 kg (33–53 lb). A Lappie reaches roughly an adult's knee, and its thick coat makes it look bigger. The [crate size calculator](/calculators/crate-size/#breed=finnish-lapphund) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
+Cheerful, perceptive and notably gentle with children and other dogs, Finnish Lapphunds are Finland's quintessential all-round family dog. They bring an eager, upbeat energy to hiking, rallying or [Agility](/sports/#agility), yet switch off comfortably at home once exercised. Because they were bred to use their voice to move reindeer rather than nip heels, they communicate readily and stay tuned in to their people without the neurotic edge of some modern herding lines.
 
-### Lapphund vs Australian Cattle Dog
+### Common challenges to watch for
 
-The [Australian Cattle Dog](/compare/australian-cattle-dog-vs-finnish-lapphund/), another herder, is about the same size but short-coated. The Swedish Lapphund is a close relative, usually black.
+- **Built-in vocal alarm:** Barking was literally their herding tool; without early "quiet" cues, they happily announce deliveries, squirrels and hallway footsteps.
+- **Independent spitz streak:** Clever and willing, yet they dislike dull repetition—training works best in short, varied, reward-rich sessions.
+- **Heavy double-coat moulting:** Sheds dramatically once or twice a year, requiring thorough weekly brushing (more during coat blows) and never shaving.
+- **Heat intolerance:** Built for sub-zero winters, Lappies wilt quickly in humid summer heat and need shaded, early-morning exercise.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Lappies are friendly, gentle and calm, usually good with children and other dogs. They still have a herding instinct and can be vocal. They need daily exercise and enjoy herding, agility and long walks, especially in cold weather. They're eager to please and fairly easy to train.
+- **Thrives with:** Active families, outdoor walkers and even committed first-time owners in temperate or cool climates who enjoy a friendly, expressive companion.
+- **Tough match for:** Noise-sensitive apartment buildings, hot tropical climates or spotless-carpet neat freaks.
 
-### Coat and health
+### Health watch-outs
 
-The long, thick double coat sheds heavily, especially once or twice a year, and needs brushing at least weekly, more during moults. Lappies struggle in hot weather. Known health problems include progressive retinal atrophy (PRA), for which a DNA test exists, hip dysplasia and cataracts. Lappies often live 12–15 years.
+A robust, long-lived breed (12–15 years), though buyers should always confirm DNA clearances for **prcd-PRA** (blindness) and **Pompe disease (GSD II)**, plus **hip scoring** and annual **eye exams for cataracts** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 189 (Suomenlapinkoira); Finnish Lapphund Club of America.*
+*Sources: FCI standard No. 189 (Suomenlapinkoira); AKC breed standard; Finnish Lapphund Club of America.*

@@ -25,6 +25,7 @@
   const BREEDS = window.BREED_ROWS.map((r) => {
     const id = slug(r[0]);
     const tr = window.BREED_TRAITS[id] || [2, 2, 2, 2, 2, 2];
+    const bh = (window.BREED_BEHAV && window.BREED_BEHAV[id]) || [2, 2, 2, 2, 2, 2];
     const m = { h: [r[4], r[5]], w: [r[8], r[9]] };
     const f = { h: [r[6], r[7]], w: [r[10], r[11]] };
     const hAvg = (avg(m.h) + avg(f.h)) / 2;
@@ -44,6 +45,7 @@
       lifeAvg,
       size: sizeOf(wAvg),
       traits: { energy: tr[0], shed: tr[1], groom: tr[2], kids: tr[3], novice: tr[4], apt: tr[5] },
+      behav: { bark: bh[0], prey: bh[1], guard: bh[2], dogs: bh[3], train: bh[4], alone: bh[5] },
       url: DE ? `/de/rassen/${SLUGS_DE[id] || id}/` : `/breeds/${id}/`,
     };
     b.cabin = cabinOf(b);
@@ -218,6 +220,26 @@
         { v: "3", label: DE ? "Aufwendige Pflege / Hundefriseur ist okay" : "Regular brushing or salon trims are fine", desc: DE ? "Auch Langhaar-, Locken- oder Rauhhaar-Rassen" : "Open to curly, corded, or long coats" },
       ],
     },
+    {
+      id: "bark",
+      q: DE ? "Wie wichtig ist dir ein ruhiger Hund (wenig Bellen)?" : "How important is a quiet dog (low barking)?",
+      sub: DE ? "Wach- und Laufhunde melden gern lautstark; in hellhörigen Wohnungen ist das oft entscheidend." : "Watchdogs, terriers and scenthounds tend to be vocal—a major factor in apartments or close neighbours.",
+      opts: [
+        { v: "1", label: DE ? "Möglichst ruhig / wenig Bellen" : "Quiet — low barking is important", desc: DE ? "Z. B. Cavalier, Greyhound, Französische Bulldogge" : "E.g. Cavalier, Greyhound, French Bulldog" },
+        { v: "2", label: DE ? "Gelegentliches Melden ist okay" : "Occasional alert barking is fine", desc: DE ? "Typisches Mittelmaß der meisten Rassen" : "Average vocalness for most breeds" },
+        { v: "3", label: DE ? "Bellfreudige Rassen stören mich nicht" : "Vocal breeds don't bother me", desc: DE ? "Auch Wach-, Hüte- oder Jagdhunde mit Stimme" : "Open to vocal watchdogs, huskies or hounds" },
+      ],
+    },
+    {
+      id: "alone",
+      q: DE ? "Wie oft muss der Hund stundenweise allein bleiben?" : "How much alone time will your dog face on typical days?",
+      sub: DE ? "Sehr anhängliche „Klettenhunde“ leiden oft unter Trennungsstress; eigenständigere Rassen stecken Pausen leichter weg." : "Velcro breeds struggle with long stretches alone; more independent breeds cope better (still needing gradual training).",
+      opts: [
+        { v: "1", label: DE ? "Fast nie allein (Homeoffice / Familie)" : "Rarely alone (work from home / family)", desc: DE ? "Auch stark menschenbezogene Rassen passen" : "Even close-bonding velcro breeds fit well" },
+        { v: "2", label: DE ? "Ein paar Stunden pro Tag" : "A few hours a day", desc: DE ? "Ausgewogene Bindung bevorzugt" : "Prefers moderate independence" },
+        { v: "3", label: DE ? "Regelmäßig halbtags allein" : "Regular half-day stretches alone", desc: DE ? "Eigenständigere Rassen bekommen einen klaren Bonus" : "Strongly favours more independent breeds" },
+      ],
+    },
   ];
 
   const SIZE_ORDER = ["toy", "small", "medium", "large", "giant"];
@@ -236,9 +258,21 @@
   }
 
   function mainTradeoff(b) {
-    const t = b.traits;
+    const t = b.traits, bh = b.behav;
+    if (bh.guard === 3 && bh.bark === 3) {
+      return DE ? "Wachsam und bellfreudig – meldet Besuch deutlich und schützt das Revier." : "Vocal and protective — alerts loudly to visitors and guards home/yard.";
+    }
+    if (bh.prey === 3 && bh.train === 1) {
+      return DE ? "Starker Jagd- & Hetztrieb bei hoher Eigenständigkeit – Rückruf im Freilauf oft schwierig." : "Strong prey drive & independent mind — unreliable off-leash around wildlife or cats.";
+    }
     if (t.shed === 1 && t.groom === 3) {
       return DE ? "Haart wenig, braucht aber alle 6–8 Wochen den Hundefriseur." : "Low shedding, but needs professional grooming every 6–8 weeks.";
+    }
+    if (bh.alone === 1 && t.energy === 3) {
+      return DE ? "Sehr menschenbezogen mit hohem Bewegungsdrang – tut sich allein schwer." : "Close-bonding, high-drive dog — struggles with long hours alone.";
+    }
+    if (bh.dogs === 1) {
+      return DE ? "Gegenüber fremden Hunden oft wählerisch – kein klassischer Hundewiesen-Typ." : "Often selective with unfamiliar dogs — not a natural dog-park socialite.";
     }
     if ((b.size === "toy" || b.size === "small") && t.energy === 3) {
       return DE ? "Kompakt, aber sehr energiegeladen – braucht 90+ Min. Bewegung/Tag." : "Small frame, big engine — needs 90+ min/day of exercise despite its size.";
@@ -277,6 +311,8 @@
       if (id === "novice" && t.novice < +v) return false;
       if (id === "shed" && t.shed > +v) return false;
       if (id === "groom" && t.groom > +v) return false;
+      if (id === "bark" && b.behav.bark > +v) return false;
+      if (id === "alone" && b.behav.alone < +v) return false;
       if (id === "cabin") {
         if (v === "yes" && b.cabin !== "yes") return false;
         if (v === "some" && b.cabin === "no") return false;
@@ -332,6 +368,22 @@
       const target = +ans.novice;
       if (t.novice >= target) pts += 12;
       else if (target - t.novice === 1) pts += 5;
+    }
+
+    // 5b. Barking / quietness (12 pts)
+    if (ans.bark) {
+      maxPts += 12;
+      const target = +ans.bark;
+      if (b.behav.bark <= target) pts += 12;
+      else if (b.behav.bark - target === 1) pts += 5;
+    }
+
+    // 5c. Alone-time tolerance (12 pts)
+    if (ans.alone) {
+      maxPts += 12;
+      const target = +ans.alone;
+      if (b.behav.alone >= target) pts += 12;
+      else if (target - b.behav.alone === 1) pts += 5;
     }
 
     // 6. Shedding (8 pts)

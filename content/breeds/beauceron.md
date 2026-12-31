@@ -1,19 +1,23 @@
-The Beauceron (*Berger de Beauce*) is France's largest herding dog, from the plains around Paris. For centuries it herded and guarded flocks of sheep and cattle, and it later served the French army as a messenger and guard dog in both World Wars. In France it's nicknamed "bas-rouge" (red stockings) after the tan markings on its legs. One of its unusual features is double dewclaws on the hind legs, which the breed standard requires.
+France's largest herding dog—nicknamed *Bas-Rouge* ("red stockings") for its rich tan legs and sporting required double rear dewclaws—the Beauceron (*Berger de Beauce*) is often mistaken by passers-by for a Doberman or Rottweiler mix, yet is **a centuries-old, ultra-athletic, slow-maturing French sheepdog and estate guardian** built for serious experienced hands.
 
-### What a Beauceron's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 25.5–27.5 in (65–70 cm) at the shoulder for males and 24–26.5 in (61–67.5 cm) for females. Beaucerons typically weigh about 32–50 kg (70–110 lb). A Beauceron reaches roughly an adult's mid-thigh. It's powerful, muscular and athletic. It needs a large vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=beauceron) suggests a 54″ (137 cm) crate for an average male.
+With its own trusted handler and household, a well-trained Beauceron is fiercely loyal, bold, sensitive to tone and tireless in partnership—excelling in herding, [Obedience](/sports/#obedience), tracking, IGP protection sports and endurance hiking. Compared with its bearded, heavier-set cousin the [Bouvier des Flandres](/compare/beauceron-vs-bouvier-des-flandres/), the Beauceron is faster, sleeker, wash-and-wear short-coated and carries a sharper, higher-drive shepherd spark alongside **natural reserve and guarding vigilance around strangers**.
 
-### Beauceron vs Bouvier and Doberman
+### Common challenges to watch for
 
-The [Bouvier des Flandres](/compare/beauceron-vs-bouvier-des-flandres/) is about the same size but shaggy-coated. With its black-and-tan coat, a Beauceron is often mistaken for a Doberman or a Rottweiler mix, but it's an older breed with a heavier, longer coat and a herding background.
+- **Very slow 3-year maturity & adolescent testing:** Stays goofy, huge (35–50 kg) and boundary-pushing until age 3—requires rock-solid, calm, fair, experienced leadership from puppyhood rather than harsh force or permissive softness.
+- **Serious daily working drive:** Needs **90–120 minutes daily** of vigorous running plus real mental training; bored Beaucerons become noisy, mouthy, territorial and destructive.
+- **Herding nipping, guarding & same-sex selectivity:** Naturally watchful of guests, may herd running kids or pets and can be assertive toward strange dogs without careful early socialisation.
+- **Heavy seasonal shedding:** Easy weekly brushing, yet dense double coat blows heavily twice a year.
 
-### Temperament and training
+### Best fit vs. poor fit
 
-Beaucerons are intelligent, confident and loyal, devoted to their family and protective of their home. They're wary of strangers and can be strong-willed, especially as adolescents, so they need early socialisation and consistent, confident training. They mature slowly, often not until 3 years old. They need a lot of daily exercise and mental work, and they excel at herding, obedience, tracking and protection sports. They're best with experienced, active owners.
+- **Thrives with:** Experienced working-dog or dog-sport handlers, runners and active rural/suburban homes wanting an imposing, wash-and-wear, deeply devoted French shepherd.
+- **Tough match for:** First-time dog owners, sedentary households, busy dog-park lifestyles or anyone impatient with slow adolescent maturity.
 
-### Coat and health
+### Health & Merle watch-outs
 
-The short, dense double coat sheds seasonally and needs only weekly brushing. Beaucerons come in black and tan, or harlequin (grey, black and tan). Known health problems include hip dysplasia, bloat (as in other deep-chested breeds) and eye conditions. Beaucerons often live 10–12 years.
+Verify breeders screen parents for **hips (HD)**, **elbows (ED)**, **cardiac echo (DCM)** and **eye exams**, and stay vigilant for deep-chested **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)). Note that **harlequin** Beaucerons carry the **merle** gene—never cross two harlequins ([Coat Colour & Merle Calculator](/coat-genetics/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 44 (Berger de Beauce); American Beauceron Club.*
+*Sources: FCI standard 44 (Berger de Beauce); AKC & American Beauceron Club.*

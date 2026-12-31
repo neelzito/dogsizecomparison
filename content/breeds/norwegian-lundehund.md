@@ -1,19 +1,23 @@
-The Norwegian Lundehund is one of the most unusual dog breeds in the world. It was bred on the remote islands of northern Norway to hunt puffins (*lunde*) on steep cliffs and in narrow rock crevices. To do that, it developed six toes on each foot, extremely flexible shoulders that let its front legs stretch out to the side, a neck that bends backwards until the head touches the spine, and ears that fold shut. When puffin hunting was banned, the breed almost died out, and it was rebuilt from just a handful of dogs.
+Bred on remote northern Norwegian islands to scale sheer cliffs and extract puffins (*lunde*) from narrow rock crevices, the Norwegian Lundehund is anatomically unique: six toes per foot, hyper-flexible shoulders that splay sideways, a neck that bends backward to the spine and ears that fold shut. Roughly as tall as a [Beagle](/compare/beagle-vs-norwegian-lundehund/) yet far lighter—closer to a [Portuguese Podengo Pequeno](/compare/norwegian-lundehund-vs-portuguese-podengo-pequeno/) and often light enough for our [airline cabin check](/calculators/airline-cabin/#breed=norwegian-lundehund)—it behaves more like a nimble, eccentric cliff-cat than a conventional pet.
 
-### What a Lundehund's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 13–15 in (33–38 cm) at the shoulder for males and 12–14 in (30.5–35.5 cm) for females, with weights of about 6.5–8 kg (15–18 lb) for males and 5.5–7 kg for females. A Lundehund reaches just below an adult's knee. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=norwegian-lundehund). A light Lundehund may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=norwegian-lundehund).
+Alert, playful and sharply observant, Lundehunds bond warmly with quiet, patient owners and love climbing, sniffing and exploring. They can enjoy lighthearted [Agility](/sports/#agility) or scent games on their own terms, yet never lose their primitive, self-directed streak. Expect quirky habits—including hiding treats or toys in sofa cushions and perching on the highest backrest in the room.
 
-### Lundehund vs Beagle and Podengo Pequeno
+### Common challenges to watch for
 
-The Lundehund is about [the same height as a Beagle](/compare/beagle-vs-norwegian-lundehund/) but much lighter. The [Portuguese Podengo Pequeno](/compare/norwegian-lundehund-vs-portuguese-podengo-pequeno/) is smaller.
+- **Notoriously hard to house-train:** Many Lundehunds take months—or lifelong careful management—to stay reliably clean indoors, especially in wet or cold weather.
+- **Primitive skittishness & stranger wariness:** Often reserved or easily startled by unfamiliar people, noisy crowds or abrupt handling.
+- **Agile escape artist:** Six-toed traction and rubber-jointed flexibility let it scale fences, squeeze through tiny gaps and slip loose collars—use a secure harness.
+- **Independent, selective listener:** Ignores harshness completely and responds only to gentle, patient, food-motivated cooperation.
 
-### Temperament
+### Best fit vs. poor fit
 
-Lundehunds are alert, playful and independent. They can be hard to house-train and are often reserved with strangers. They need daily exercise and like to climb and explore.
+- **Thrives with:** Dedicated, calm rare-breed enthusiasts willing to manage strict diets, quirky house-training and primitive spitz independence.
+- **Tough match for:** First-time owners, busy households with toddlers or anyone wanting an easy-to-train companion.
 
-### Health
+### Critical health watch-outs
 
-The small founding population means the breed is prone to "Lundehund syndrome", a group of digestive disorders that affect how food is absorbed. A careful diet and regular vet checks are important. Lundehunds often live 12–15 years.
+Rebuilt from just a handful of survivors after puffin hunting ended, the breed suffers extreme inbreeding and **Lundehund syndrome**—a serious, chronic gastrointestinal malabsorption disorder requiring a strict low-fat diet and lifelong vet monitoring. Seek breeders participating in official Nordic outcross health programmes (lifespan 12–15 years; [Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 265 (Norsk Lundehund); Norwegian Lundehund Club of America.*
+*Sources: FCI standard No. 265 (Norsk Lundehund); AKC; Norwegian Lundehund Club of America.*

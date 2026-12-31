@@ -1,23 +1,23 @@
-Der Irish Soft Coated Wheaten Terrier ist ein irischer Hofhund mit jahrhundertealter Geschichte. Arme Bauern hielten ihn als Allrounder: Er jagte Ratten und Dachse, bewachte den Hof und half sogar beim Viehhüten. Der Irish Kennel Club erkannte ihn 1937 an. Sein auffälligstes Merkmal ist das weiche, seidige, weizenfarbene Fell, ungewöhnlich unter Terriern, die meist harsches Fell haben. Heute ist der Wheaten ein fröhlicher, anhänglicher Familienhund.
+Über Jahrhunderte auf kleinen irischen Bauernhöfen als vielseitiger Rattenfänger, Hofwächter und gelegentlicher Treibhund gehalten, sticht der Irish Soft Coated Wheaten Terrier sowohl durch seine weichen weizenblonden Locken als auch durch sein Wesen hervor – er gilt als **einer der freundlichsten, fröhlichsten und menschenbezogensten Terrier überhaupt**.
 
-### Was die Größe eines Wheatens im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 45,5–48,5 cm Schulterhöhe und 16–18 kg für Rüden sowie 43–45,5 cm und 13,5–16 kg für Hündinnen. Einem Erwachsenen reicht ein Wheaten etwa bis zum Knie. Er ist quadratisch, mittelgroß und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=soft-coated-wheaten-terrier). Für die Flugzeugkabine ist er zu schwer.
+Wheatens sind überschwängliche, verschmuste Gute-Laune-Hunde, die **Kinder lieben, Gäste begeistert begrüßen und mit anderen Hunden meist deutlich verträglicher sind als schärfere Terrierrassen**. Ihr Markenzeichen ist das legendäre **„Wheaten Greetin'“** – ein federnder Freudensprung aus dem Stand zur Begrüßung jedes Besuchers. Verglichen mit seinem blaugrauen irischen Vetter, dem schärferen [Kerry Blue Terrier](/de/vergleich/kerry-blue-terrier-vs-irish-soft-coated-wheaten-terrier/), ist der Wheaten spürbar weicher, alberner und unkomplizierter im Familienalltag.
 
-### Wheaten und Kerry Blue
+### Typische Herausforderungen
 
-Der [Kerry Blue Terrier](/compare/kerry-blue-terrier-vs-soft-coated-wheaten-terrier/), ein weiterer irischer Terrier, ist etwa gleich groß, sein weiches, welliges Fell ist aber blaugrau. Vermutlich haben beide gemeinsame Vorfahren mit dem Irish Terrier.
+- **Stürmisches Anspringen & späte Reife:** Das fröhliche „Wheaten Greetin'“ mit 15–18 kg wirft kleine Kinder oder Großeltern leicht um, wenn ruhige Begrüßung mit allen vier Pfoten am Boden nicht ab dem Welpenalter konsequent geübt wird.
+- **Hoher Fellpflege-Aufwand:** Die kaum haarenden Seidenlocken (Welpen kommen dunkel-mahagonibraun zur Welt und hellen über 2 Jahre zu Weizenblond auf!) verfilzen ohne **gründliches Kämmen 3× pro Woche plus Schneiden alle 6–8 Wochen** rasch ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=soft-coated-wheaten-terrier)).
+- **Terrier-Jagdtrieb & fröhlicher Eigensinn:** Bleibt bei Eichhörnchen, Kaninchen und fremden Katzen ein irischer Hofjäger und braucht konsequentes, humorvolles Training.
+- **Enges Familienbedürfnis:** Möchte mitten im Alltag dabei sein und leidet bei langem Alleinsein.
 
-### Das Fell und der Farbwechsel
+### Passt gut vs. passt eher nicht
 
-Wheaten-Welpen kommen dunkel zur Welt, rotbraun oder mahagonifarben, und ihr Fell hellt sich in etwa den ersten zwei Jahren zu Weizenfarben auf. Das erwachsene Fell ist weich und leicht gewellt und haart sehr wenig. Es verfilzt aber leicht, muss also mehrmals pro Woche bis auf die Haut gebürstet und alle 6–8 Wochen geschnitten werden.
+- **Passt hervorragend zu:** Aktiven Familien, allergiebewussten Haushalten mit Lust auf regelmäßige Pflege und gut gelaunten Haltern auf der Suche nach einem mittelgroßen, menschenverliebten Terrier.
+- **Passt eher nicht zu:** Menschen ohne Pflege- oder Salonbudget, sehr zierlichen Kleinkindern oder Haushalten mit langen Arbeitstagen außer Haus.
 
-### Wesen
+### Wichtige rassespezifische Gesundheitsvorsorge
 
-Wheatens sind freundlich, verspielt und voller Energie und bekannt für ihre überschwängliche Begrüßung, das „Wheaten Greetin'“, bei dem sie oft hochspringen. Sie sind meist gut mit Kindern und anderen Hunden, haben aber den Terrier-Drang, Kleintieren nachzujagen. Sie sind klug, können aber stur sein, das Training sollte also konsequent sein und Spaß machen. Sie brauchen täglich Bewegung und wollen am Familienleben teilhaben.
+Achte zwingend auf Züchter mit Eltern-DNA-Test auf **PLN (Protein-Verlust-Nephropathie)** sowie offene Familienhistorie zu **PLE (Protein-Verlust-Enteropathie)**, **Morbus Addison**, **Nierendysplasie** und **Hüften (HD)** – diese Nieren- und Darmerkrankungen sind die wichtigsten Vorsorgethemen der Rasse ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Die Rasse neigt zu zwei Erkrankungen mit Eiweißverlust: der Protein-Verlust-Nephropathie (PLN), die die Nieren betrifft, und der Protein-Verlust-Enteropathie (PLE), die den Darm betrifft. Ein DNA-Test kann Hunde mit PLN-Risiko erkennen, und regelmäßige Untersuchungen werden empfohlen. Auch Morbus Addison, Nierendysplasie und Hüftdysplasie kommen vor. Wheatens werden oft 12–14 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Gesundheitsinformationen des Soft Coated Wheaten Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 40; AKC & The Kennel Club Rassestandards; SCWTCA Gesundheitsinformationen.*

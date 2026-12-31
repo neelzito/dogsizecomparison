@@ -1,19 +1,23 @@
-Die Französische Bulldogge ist ein kleiner, muskulöser Begleithund mit Fledermausohren, flachem Gesicht und großer Persönlichkeit. Ihre Geschichte beginnt in England: Im 19. Jahrhundert nahmen Spitzenklöppler aus Nottingham kleine „Toy“-Bulldoggen mit, als sie zum Arbeiten nach Nordfrankreich zogen. In Frankreich wurden die kleinen Bulldoggen in Paris modern, bekamen ihre aufrechten Fledermausohren und kehrten später als Französische Bulldogge nach England und Amerika zurück. Heute ist sie enorm beliebt. 2022 wurde sie in den USA zur meistregistrierten Rasse und überholte den Labrador Retriever.
+Im 19. Jahrhundert in Frankreich aus kleinen englischen Bulldoggen als geselliger Stadthund gezüchtet, wurde die Französische Bulldogge für genau eine Rolle geformt: ein kompakter, humorvoller und bellarmer Begleiter für die Wohnung. Genau das erklärt ihre enorme Beliebtheit – zugleich bringt ihre extreme Kopfform ernste gesundheitliche Grenzen mit sich, die man vor dem Kauf ehrlich kennen sollte.
 
-### Was die Größe einer Französischen Bulldogge im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Eine Frenchie ist klein, aber für ihre Größe schwer. Mit etwa 30 cm Schulterhöhe reicht sie einem Erwachsenen etwa bis zur Mitte des Schienbeins, wiegt aber 8–12,5 kg, etwa so viel wie ein [Shiba Inu](/breeds/shiba-inu/), der fast 10 cm größer ist. Durch diesen kompakten Körperbau ist sie ein guter Wohnungs- und Stadthund: Sie braucht keinen großen Garten und passt aufs Sofa oder in einen Kleinwagen. Eine Box von etwa 61 cm Länge (24 Zoll) passt meist. Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=french-bulldog).
+„Frenchies“ sind anhängliche, witzige „Schattenhunde“, die am liebsten direkt auf deinen Füßen oder neben dir auf dem Sofa liegen. Anders als viele kleine Terrier sind sie **erstaunlich ruhig und bellen selten** im Treppenhaus. Sie brauchen keinen Marathon, sondern mehrere entspannte Spaziergänge und viel Nähe. Im Training zeigen sie neben Charme oft einen charmanten Dickkopf, und manche Rüden reagieren gegenüber fremden Hunden etwas ruppig.
 
-### Darf eine Französische Bulldogge in die Flugzeugkabine?
+### Typische Herausforderungen
 
-In Europa meist nicht. Die meisten europäischen Airlines, die Hunde in der Kabine erlauben, begrenzen Hund und Tasche zusammen auf 8 kg, und eine erwachsene Frenchie allein ist meist schwerer. Manche US-Airlines haben keine Gewichtsgrenze, solange die Tasche unter den Sitz passt. Auch der Frachtraum ist ein Problem: Wegen ihrer kurzen Nase nehmen viele Airlines Französische Bulldoggen und andere kurznasige (brachyzephale) Rassen dort gar nicht mit. Prüfe vor der Buchung die Regeln deiner Airline und lies unseren [Ratgeber zum Fliegen mit Hund in der Kabine](/articles/flying-with-a-dog-in-the-cabin/).
+- **Hitze- & Belastungsempfindlichkeit:** Durch die stark verkürzte Schnauze (Brachycephalie) überhitzen Frenchies im Sommer lebensgefährlich schnell – Spaziergänge früh morgens/spät abends legen, niemals am Fahrrad laufen lassen.
+- **Alleinbleiben:** Sehr eng an Menschen gebunden; lange Tage allein fallen vielen schwer.
+- **Schnarchen & Atemgeräusche:** Deutliches Röcheln oder erschwertes Atmen in Ruhe ist kein „niedliches Rassemerkmal“, sondern ein tierärztliches Warnsignal (BOAS).
+- **Hohe Tierarztkosten:** Atemwege, Rücken, Hautfalten und Allergien treiben Versicherungs- und Behandlungskosten oft deutlich höher als bei anderen Kleinhunden.
 
-### Atmung, Hitze und Bewegung
+### Passt gut vs. passt eher nicht
 
-Das flache Gesicht, das Frenchies so anziehend macht, verkürzt auch ihre Atemwege. Viele Französische Bulldoggen können sich schlecht abkühlen, überhitzen bei warmem Wetter schnell und schnarchen. Sie mögen kurze Spaziergänge und Spiel, doch lange Läufe und heiße Tage sind nichts für sie. Wenn du einen Welpen aussuchst, achte auf Elterntiere mit offenen Nasenlöchern, die leise atmen, und frag den Züchter nach Atemtests. Manche Zuchtverbände bieten inzwischen eine Atemuntersuchung für brachyzephale Rassen an. In Deutschland wird die Zucht extrem kurznasiger Hunde zudem als mögliche Qualzucht diskutiert.
+- **Passt gut zu:** Ruhigen Stadthaushalten und Homeoffice-Menschen, die einen lustigen, leisen Begleiter suchen, sorgfältig nach freiatmenden Zuchtlinien suchen und höhere Tierarzt-Rücklagen einplanen.
+- **Schwierig für:** Jogger, Bergwanderer, heiße Regionen, Vielreisende im Flugzeug (viele Airlines schließen kurzköpfige Rassen im Frachtraum aus, und die meisten Frenchies sind schwerer als das 8-kg-Kabinenlimit).
 
-### Größenvarianten
+### Gesundheit & Zuchtwahl
 
-Der Rassestandard setzt eine Gewichtsobergrenze: Der AKC disqualifiziert Hunde über 12,7 kg (28 lb). Eine offizielle „Mini“- oder „Teacup“-Französische Bulldogge gibt es nicht. Sehr kleine Hunde, die unter diesen Namen verkauft werden, sind einfach zu klein geraten und oft weniger gesund.
+Achte unbedingt auf Züchter mit Belastungstest, freien Nasenlöchern, längerem Rücken/Fang sowie Untersuchungen auf **BOAS** und **IVDD** (Bandscheiben – siehe [Gentests & Erbkrankheiten](/de/erbkrankheiten/)). Halte den Hund strikt schlank ([BCS & Kalorien](/de/rechner/vitalwerte-kalorien/)), nutze ein Brustgeschirr und meide Modefarben wie Merle oder extreme Dilution ([Fellfarben-Genetik](/de/fellfarben-genetik/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; beliebteste Rassen des AKC 2022; Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard 101; VDH, AKC & The Kennel Club (RFG/BOAS-Programm).*

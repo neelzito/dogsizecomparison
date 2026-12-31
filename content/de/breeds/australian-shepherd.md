@@ -1,19 +1,23 @@
-Trotz seines Namens wurde der Australian Shepherd in den USA entwickelt. Seine Vorfahren kamen wahrscheinlich im 19. Jahrhundert mit aus Australien importierten Schafen, möglicherweise zusammen mit baskischen Schäfern, was den Namen erklären könnte. Rancher im amerikanischen Westen züchteten aus ihnen zähe, vielseitige Hütehunde, die bei Hitze, Kälte und in rauem Gelände den ganzen Tag Schafe und Rinder hüten konnten. Nach dem Zweiten Weltkrieg wurde die Rasse durch Rodeos, Pferdeshows und Filme bekannt. Heute ist der „Aussie“ ein Liebling aktiver Familien und im Hundesport.
+Trotz seines Namens entstand der Australian Shepherd auf Ranches im Westen der USA – nicht in Australien –, um dort Rinder und Schafe zu bewegen und nebenbei Hof und Besitz zu bewachen. Genau dieser doppelte Job prägt den Alltag mit einem Aussie: Du bekommst einen blitzschnell lernenden, eng gebundenen Arbeitshund mit deutlichem Wach- und Belltrieb, der klare Führung braucht.
 
-### Was die Größe eines Aussies im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Australian-Shepherd-Rüde misst etwa 51–58 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt 22–30 kg. Hündinnen sind kleiner und leichter, mit etwa 46–53 cm und 18–25 kg. Er ist ein mittelgroßer, gut bemuskelter Hund, etwas länger als hoch. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=australian-shepherd). Für die Flugzeugkabine ist er zu schwer.
+Ein Aussie bindet sich extrem eng an seine Menschen („Klettenhund“) und will überall dabei sein. Im Vergleich zum ruhigeren [Border Collie](/de/vergleich/border-collie-vs-australian-shepherd/) arbeitet der Australian Shepherd aufrechter („loses Auge“), handfester und bringt einen klar ausgeprägten **Schutz- und Wachtrieb** mit: Er meldet Besuch am Tor, behält Auto oder Garten im Blick und bleibt Fremden gegenüber anfangs oft reserviert.
 
-### Aussie und Miniature American Shepherd
+### Typische Herausforderungen
 
-Der [Miniature American Shepherd](/compare/australian-shepherd-vs-miniature-american-shepherd/) (manchmal „Mini Aussie“ genannt) wurde aus kleinen Australian Shepherds gezüchtet und ist beim AKC heute eine eigene Rasse. Er sieht fast genauso aus, misst aber nur etwa 33–46 cm. Neben dem [Border Collie](/compare/border-collie-vs-australian-shepherd/) ist der Aussie etwas größer und stämmiger, oft mit angeborener Stummelrute.
+- **Bellen & Wachtrieb:** Viele Aussies melden Klingeln, Jogger und Geräusche lautstark – ruhige Alltagsrituale von Anfang an zahlen sich aus.
+- **Hüten & Fersenkneifen:** Rennende Kinder, Fahrräder oder Roller können Hüte- und Zwickverhalten auslösen, wenn es nicht früh umgelenkt wird.
+- **Ruhe muss gelernt werden:** Endloses Ballwerfen dreht den Aussie eher hoch, als ihn müde zu machen – das wichtigste Lernziel im ersten Jahr ist echtes Abschalten auf der Decke.
+- **Alleinbleiben:** Wegen seiner engen Menschenbindung neigt er bei langen einsamen Stunden ohne Auslastung zu Unruhe oder Bellen.
 
-### Fell und Farben
+### Passt gut vs. passt eher nicht
 
-Aussies haben ein mittellanges, wetterfestes Doppelfell, das viel haart, besonders im Frühjahr und Herbst; wöchentliches Bürsten ist das Minimum. Bekannt ist die Rasse für ihre Merle-Farben (Blue Merle und Red Merle), oft mit weißen und kupferfarbenen Abzeichen und blauen oder verschiedenfarbigen Augen. Zwei Merle-Hunde dürfen nie miteinander verpaart werden: Etwa ein Viertel der Welpen kann „Double Merle“ sein, mit hohem Risiko für Taubheit und Blindheit. In Deutschland gilt eine solche Verpaarung als Qualzucht.
+- **Passt gut zu:** Aktiven Menschen, die Freude an Training, Wandern oder Hundesport (Agility, Mantrailing, Rally Obedience) haben und ruhige, konsequente Grenzen setzen.
+- **Schwierig für:** Haushalte mit wenig Zeit, hellhörige Stadtwohnungen mit empfindlichen Nachbarn oder Familien, die einen „selbstlaufenden“ Begleithund suchen.
 
-### Energie und Gesundheit
+### Fell, Farben & Gesundheit
 
-Aussies sind zum Arbeiten gezüchtet und brauchen täglich viel Bewegung und Kopfarbeit. Gelangweilte Aussies hüten Kinder oder andere Haustiere, zwicken, bellen oder kauen. Viele Aussies tragen eine Genvariante (MDR1), die sie gefährlich empfindlich gegenüber manchen gängigen Medikamenten macht, darunter bestimmte Wurmmittel. Ein einfacher DNA-Test zeigt, ob dein Hund sie trägt, und das Ergebnis solltest du deiner Tierarztpraxis mitteilen. Auch Hüftdysplasie und Augenkrankheiten kommen vor; frag Züchter nach den Gesundheitsergebnissen beider Elterntiere.
+Das wetterfeste Doppelfell haart im Frühjahr und Herbst stark und braucht mindestens wöchentliches Bürsten. Erlaubt sind vier Grundfarben (Schwarz, Rot, Blue Merle, Red Merle); **niemals zwei Merle-Träger verpaaren** (25 % Risiko für taube/blinde Doppel-Merles – siehe [Fellfarben-Genetik & Merle-Rechner](/de/fellfarben-genetik/)). Da der **MDR1**-Defekt beim Aussie häufig vorkommt, sollte vor Wurmkuren oder Narkosen ein DNA-Test vorliegen; dazu gehören HD-/ED-Röntgen und Augenuntersuchungen (`HSF4`) der Eltern ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)). Eine deutlich kleinere Alternative ist der [Miniature American Shepherd](/de/vergleich/australian-shepherd-vs-miniature-american-shepherd/).
 
-*Quellen: AKC-Rassestandards (Australian Shepherd, Miniature American Shepherd) und Rassegeschichte; Veterinary Clinical Pharmacology Lab der Washington State University (MDR1).*
+*Quellen: FCI-Standard 342; AKC-Standard; Washington State University Veterinary Clinical Pharmacology Lab (MDR1).*

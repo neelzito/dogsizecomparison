@@ -1,19 +1,23 @@
-Der Beauceron (*Berger de Beauce*) ist der größte Hütehund Frankreichs und stammt aus den Ebenen rund um Paris. Jahrhundertelang hütete und bewachte er Schaf- und Rinderherden, später diente er in beiden Weltkriegen der französischen Armee als Melde- und Wachhund. In Frankreich heißt er wegen der lohfarbenen Abzeichen an den Beinen „Bas-Rouge“ (Rotstrumpf). Eine Besonderheit sind doppelte Afterkrallen an den Hinterbeinen, die der Rassestandard sogar verlangt.
+Als größte französische Hütehunderasse – in Frankreich wegen seiner satten lohfarbenen Beinabzeichen liebevoll *Bas-Rouge* („Rotstrumpf“) genannt und mit vorgeschriebenen doppelten Hinter-Afterkrallen ausgestattet – wird der Beauceron (*Berger de Beauce*) oft für einen Dobermann- oder Rottweiler-Mix gehalten, ist aber **ein jahrhundertealter, hochathletischer, spätreifender französischer Schäfer- und Wachhund** für erfahrene Hände.
 
-### Was die Größe eines Beaucerons im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 65–70 cm Schulterhöhe für Rüden und 61–67,5 cm für Hündinnen. Beaucerons wiegen typischerweise etwa 32–50 kg. Einem Erwachsenen reicht ein Beauceron etwa bis zur Mitte des Oberschenkels. Er ist kraftvoll, muskulös und sportlich. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=beauceron) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Mit seinem eigenen vertrauten Menschen ist ein sauber geführter Beauceron grenzenlos loyal, mutig, feinfühlig für Tonlagen und unermüdlich in der Zusammenarbeit – stark im Hüten, [Obedience](/de/hundesport/#obedience), Fährten, IGP-Sport und auf langen Bergtouren. Verglichen mit seinem bärtigen, schwereren Vetter, dem [Bouvier des Flandres](/de/vergleich/beauceron-vs-bouvier-des-flandres/), ist der Beauceron schneller, drahtiger, pflegeleicht kurzhaarig und bringt mehr scharfen Schäferhund-Drive samt **natürlicher Fremden-Distanz und ernstem Wachinstinkt** mit.
 
-### Beauceron, Bouvier und Dobermann
+### Typische Herausforderungen
 
-Der [Bouvier des Flandres](/compare/beauceron-vs-bouvier-des-flandres/) ist etwa gleich groß, aber zottelig. Mit seinem schwarz-lohfarbenen Fell wird ein Beauceron oft für einen Dobermann oder einen Rottweiler-Mischling gehalten, ist aber eine ältere Rasse mit schwererem Körper, längerem Fell und Hütehund-Herkunft.
+- **Sehr späte Reife (3 Jahre) & pubertäres Grenzentesten:** Bleibt bis zum dritten Lebensjahr riesig (35–50 kg), ungestüm und prüft jede Regel – braucht ruhige, absolut souveräne, faire, erfahrene Führung von Anfang an (weder Härte noch Laissez-faire).
+- **Hoher täglicher Arbeitsanspruch:** Braucht täglich **90–120 Minuten** sportliche Bewegung plus echte Kopfarbeit; unterforderte Beaucerons werden laut, fordernd, territorial und zerstörerisch.
+- **Hütezwicken, Schutztrieb & Artgenossen-Selektivität:** Bewacht Besucher wachsam, neigt bei rennenden Kindern zum Hüten und kann bei fremden Hunden ohne frühe Sozialisierung durchsetzungsstark auftreten.
+- **Kräftiger Fellwechsel:** Pflegeleicht beim wöchentlichen Bürsten, doch das dichte Doppelfell haart zweimal im Jahr kräftig.
 
-### Wesen und Erziehung
+### Passt gut vs. passt eher nicht
 
-Beaucerons sind intelligent, selbstbewusst und treu, ihrer Familie ergeben und beschützend gegenüber ihrem Zuhause. Fremden gegenüber sind sie misstrauisch und können besonders in der Pubertät sehr eigenwillig sein, deshalb brauchen sie frühe Sozialisierung und konsequente, souveräne Erziehung. Sie werden spät erwachsen, oft erst mit etwa 3 Jahren. Sie brauchen täglich viel Bewegung und Kopfarbeit und glänzen beim Hüten, in der Unterordnung, bei der Fährtenarbeit und im Schutzdienst. Am besten passen sie zu erfahrenen, aktiven Haltern.
+- **Passt hervorragend zu:** Erfahrenen Gebrauchshunde- oder Hundesportlern, Läufern und aktiven ländlichen/vorstädtischen Haushalten auf der Suche nach einem eindrucksvollen, pflegeleichten französischen Schäferhund.
+- **Passt eher nicht zu:** Ersthaltern, ruhigen Sofahaushalten, lockeren Hundewiesen-Fans oder Menschen ohne Geduld für eine lange Jugendphase.
 
-### Fell und Gesundheit
+### Gesundheit & Merle-Vorsorge
 
-Das kurze, dichte Doppelfell haart saisonal und braucht nur wöchentliches Bürsten. Beaucerons gibt es in Schwarz-Loh oder Harlekin (Grau, Schwarz und Loh). Bekannte Gesundheitsprobleme sind Hüftdysplasie, Magendrehung (wie bei anderen tiefbrüstigen Rassen) und Augenerkrankungen. Beaucerons werden oft 10–12 Jahre alt.
+Prüfe Eltern-Befunde für **Hüften (HD)**, **Ellbogen (ED)**, **Herzultraschall (DCM)** und **Augen**, und kenne die Akutzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Wichtig: **Harlekin**-Beaucerons tragen das **Merle**-Gen – niemals zwei Harlekine verpaaren ([Fellfarben- & Merle-Rechner](/de/fellfarben-genetik/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 44 (Berger de Beauce); American Beauceron Club.*
+*Quellen: FCI-Standard Nr. 44 (Berger de Beauce); AKC & American Beauceron Club.*

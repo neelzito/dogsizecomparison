@@ -1,19 +1,23 @@
-The Bolognese is a small white Italian companion dog from the Bichon family, named after the city of Bologna. It was a favourite of Italian nobility during the Renaissance, and the Medici family gave Bolognese dogs as gifts to other royal courts. Unlike the Bichon Frise's curly coat, the Bolognese has a coat of loose, fluffy ringlets. It's a calm, devoted and quiet companion.
+Prized by Renaissance Italian nobility and gifted across European courts by the Medici family, the Bolognese was bred for one clear role: a serene, devoted indoor companion. Calmer and slightly more reserved than a Bichon Frise, and sharing compact lapdog charm with the [Maltese](/compare/bolognese-vs-maltese/) and [Russian Tsvetnaia Bolonka](/compare/bolognese-vs-russian-tsvetnaya-bolonka/), it trades high-voltage terrier hustle for quiet, velcro-like loyalty.
 
-### What a Bolognese's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for about 27–30 cm at the shoulder for males and 25–28 cm for females, and Bolognese weigh about 2.5–4.5 kg (6–10 lb). A Bolognese reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bolognese). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=bolognese).
+Don't confuse its small size with frantic energy—next to a brisk [Miniature Pinscher](/compare/bolognese-vs-miniature-pinscher/) of similar height, the Bolognese feels noticeably gentler, softer and more observant. It loves moderate daily strolls, playful indoor games and curling up beside its favourite person. Around unfamiliar people it often starts out politely shy before warming up at its own pace.
 
-### Bolognese vs Bichon, Maltese and Havanese
+### Common challenges to watch for
 
-The Bolognese is closely related to the Bichon Frise, the Maltese and the Havanese. It's usually a little smaller and calmer than the Bichon. Next to a [Miniature Pinscher](/compare/bolognese-vs-miniature-pinscher/), it's about the same size, with a completely different coat and temperament.
+- **Strong separation sensitivity:** Bred to shadow its owners all day, a Bolognese struggles badly with long solo workdays—expect whining, anxiety or clinginess if left alone too often.
+- **Mat-prone cottony ringlets:** Minimal shedding comes at a price: those loose white flocks tangle quickly around ears, collar and armpits without brushing several times a week.
+- **Timidity without early socialisation:** Sensitive by nature; rushed introductions or loud environments can create lasting wariness around strangers or boisterous children.
+- **House-training patience:** Small bladders and sensitive temperaments require upbeat, consistent routines rather than stern corrections.
 
-### Temperament
+### Best fit vs. poor fit
 
-Bolognese are gentle, calm and very attached to their people, often more reserved than the Bichon. They need short daily walks and play. They can be shy with strangers, and many don't like being left alone.
+- **Thrives with:** Work-from-home owners, retirees, calm flats and frequent travellers (easily meets most [airline cabin limits](/calculators/airline-cabin/#breed=bolognese)) who want an affectionate shadow.
+- **Tough match for:** Full-time away-from-home commuters, rough-and-tumble toddler households or owners who dislike regular coat grooming.
 
-### Coat and health
+### Health watch-outs
 
-The fluffy white coat sheds very little but mats easily, so it needs brushing several times a week. Bolognese are generally healthy. Known problems include loose kneecaps, dental problems and eye conditions. They often live 12–14 years.
+A hardy, long-lived toy breed (12–14 yr). Still check parent **patellas (luxating kneecaps)**, **eye exams (PRA/cataracts)** and stay proactive with **daily dental care** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: FCI standard No. 196 (Bolognese); AKC breed information; The Kennel Club breed standard.*

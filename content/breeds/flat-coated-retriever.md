@@ -1,23 +1,23 @@
-The Flat-Coated Retriever was developed in England in the mid-19th century from crosses of the St. John's water dog (the ancestor of the Labrador) with setters and other retrievers. It quickly became the gamekeeper's favourite retriever and was one of the most popular gundogs in Britain until the Labrador and Golden Retriever overtook it after the First World War. Known as the "Peter Pan" of retrievers, the Flat-Coat keeps its puppyish, playful nature well into old age.
+Developed in Victorian England as the British gamekeeper's favourite all-round retriever—before Labs and Goldens rose to fame after WWI—the Flat-Coated Retriever earned its enduring nickname **"the Peter Pan of retrievers"** because it stays joyfully, hilariously puppyish well into its senior years.
 
-### What a Flat-Coat's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 23–24.5 in (58.5–62 cm) at the shoulder for males and 22–23.5 in (56–59.5 cm) for females. Flat-Coats weigh about 27–32 kg (60–70 lb). A Flat-Coat reaches roughly an adult's mid-thigh. It's lean, elegant and athletic. It needs a big boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=flat-coated-retriever). Its wagging tail is at coffee-table height.
+Flat-Coats are radiantly friendly, optimistic, people-obsessed extroverts that **adore children, greet every stranger with full-body tail wags and get along happily with other dogs**. Slightly leaner, faster and more sensitive than the heavier [Golden Retriever](/compare/golden-retriever-vs-flat-coated-retriever/), they shine in dummy work, swimming, [Mantrailing](/sports/#mantrailing) and agility—and hate harsh voices, blooming instead under upbeat, varied, game-based training.
 
-### Flat-Coat vs Golden Retriever
+### Common challenges to watch for
 
-The [Golden Retriever](/compare/golden-retriever-vs-flat-coated-retriever/) is about the same height and usually a little heavier, with a fuller, golden coat. The Flat-Coat is leaner and usually black or liver, with a sleeker, flat-lying coat and a longer head.
+- **Slow maturity & relentless exuberance:** Acts like an oversized bouncy teenager until age 3–4; without 90+ minutes of daily running, retrieving and brain work, sheer joy turns into indoor chaos and counter-surfing.
+- **Velcro sensitivity:** Deeply attached to its people and prone to separation distress or whining if left alone all workday.
+- **Water & bird magnetism:** Will launch straight into muddy ponds and chase birds unless solid whistle recall is practised early.
+- **Ear drying & feathering:** Sleek glossy coat needs brushing 2× a week and thorough ear drying after swimming.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Flat-Coats are cheerful, friendly and enthusiastic, and they love people. They're excellent family dogs for active homes. They need plenty of daily exercise and love swimming and retrieving. Without enough activity, their exuberance can become chaos. They're intelligent and eager to please, but they mature slowly and can stay silly for years.
+- **Thrives with:** Outdoorsy, active families, dummy/gundog fans, hikers and upbeat owners who laugh at eternal puppy energy.
+- **Tough match for:** Calm couch-potato routines, commuters away 8+ hours, tidy neat-freaks or harsh obedience drills.
 
-### Coat care
+### Critical cancer & longevity watch-out
 
-The dense, flat, glossy coat with feathering on the legs and tail needs brushing a couple of times a week. It sheds moderately, more during seasonal moults. After swimming, dry the ears to prevent infections.
+**Cancer is the Flat-Coat's single biggest heartbreak:** breed health surveys show roughly half of Flat-Coats succumb to aggressive cancers—especially **histiocytic sarcoma**—pulling average lifespan down to **8–10 years**. Always ask breeders transparently about parent and grandparent longevity, alongside **hips (HD)**, **patellar luxation** and annual **eye/gonioscopy exams** ([Genetic Health Guide](/genetics-health/)).
 
-### Health: cancer risk
-
-Cancer is a serious problem in the breed. Studies have found it to be the cause of death in about half of Flat-Coats, especially histiocytic sarcoma and other aggressive cancers. As a result, the average life span is relatively short, about 8–10 years. Hip dysplasia, eye problems and kneecap problems are also known. Ask breeders how long their dogs' relatives lived.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 121 (Flat Coated Retriever); The Flat Coated Retriever Society health information.*
+*Sources: FCI standard 121; The Kennel Club & AKC breed standards; Flat Coated Retriever Society.*

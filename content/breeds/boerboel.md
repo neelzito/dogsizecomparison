@@ -1,23 +1,23 @@
-The Boerboel is a large South African mastiff, developed by Dutch, German and French settlers from the 17th century onwards. On isolated farms, they needed a powerful dog to guard the homestead against leopards, hyenas, baboons and intruders. They crossed their own mastiff-type dogs with local and imported breeds. The name means "farmer's dog" in Afrikaans. Boerboels remained mostly working farm dogs until breed clubs were formed in the 1980s. The AKC recognised the breed in 2015.
+Meaning "farmer's dog" in Afrikaans—forged on isolated South African homesteads from 17th-century European mastiffs to defend farms against leopards, baboons and intruders—the Boerboel is not a casual giant pet. Heavier and denser than a [Rottweiler](/compare/rottweiler-vs-boerboel/) or [Cane Corso](/compare/cane-corso-vs-boerboel/), and sharing serious guardian gravity with the [Tosa](/compare/boerboel-vs-tosa/), it pairs calm devotion to its household with formidable territorial power.
 
-### What a Boerboel's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 24–27 in (61–68.5 cm) at the shoulder for males and 22–25 in (56–63.5 cm) for females. Boerboels typically weigh about 68–90.5 kg (150–200 lb). That makes it one of the heaviest breeds on this site, even though it isn't especially tall: it reaches roughly an adult's mid-thigh. It's extremely muscular and solid. It needs a large vehicle, a ramp, and a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=boerboel).
+A well-bred, properly socialised Boerboel is steady, deeply loyal and quietly watchful around its own family—often surprisingly gentle and tolerant with children it knows. Rather than frantic barking, it prefers silent perimeter surveillance and decisive deterrence. With strangers, expect dignified reserve that turns instantly protective if it perceives a threat.
 
-### Boerboel vs Tosa
+### Common challenges to watch for
 
-The Japanese [Tosa](/compare/boerboel-vs-tosa/) is taller on average but usually lighter. Both are powerful guardian breeds that need very experienced owners.
+- **Extreme physical leverage:** At 68–90 kg of pure muscle, an untrained or reactive Boerboel cannot be held back by brute force—calm, early obedience is non-negotiable.
+- **Serious territorial & dog selectivity:** Naturally wary of unfamiliar guests and frequently intolerant of strange dogs, especially same-sex adults.
+- **Legal & housing restrictions:** Banned or restricted in several countries, municipalities and insurance policies—verify local rules and [ownership costs](/calculators/dog-cost/#breed=boerboel) before committing.
+- **Slow giant-breed growth:** Needs strict lean growth management and low-impact exercise until 18–24 months to protect developing joints.
 
-### Laws and restrictions
+### Best fit vs. poor fit
 
-Boerboels are banned or restricted in some countries, regions and cities, and some insurers and landlords have rules for them. Check the current laws where you live, and where you plan to travel or move, before getting one.
+- **Thrives with:** Seasoned giant-guardian handlers with solidly fenced rural or spacious suburban properties who provide calm structure, socialisation and clear boundaries.
+- **Tough match for:** First-time owners, flats, busy dog parks or anyone wanting a universally friendly social butterfly.
 
-### Temperament and training
+### Critical health watch-outs
 
-A well-bred Boerboel is calm, confident and devoted to its family, often gentle with children it knows. But it's a serious guardian: territorial, protective and wary of strangers, and it may not tolerate other dogs. Its strength means training and socialisation from puppyhood are essential. An untrained 80 kg dog is dangerous to handle. It isn't a breed for first-time owners. It needs daily exercise and a secure, fenced property.
+Expect a 9–11 year lifespan and high vet bills. Screen parents strictly for **hips and elbows (HD/ED)**, **eyelid entropion/ectropion**, **heart disease (DCM/SAS)**, **vaginal hyperplasia** in females and **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-### Care and health
-
-The short coat needs little grooming. Puppies grow very fast, so feed a giant-breed puppy food, keep them lean and avoid hard exercise until the growth plates close. Known health problems include hip and elbow dysplasia, eyelid problems, bloat and heart disease. Boerboels often live 9–11 years.
-
-*Sources: AKC breed standard and breed history; South African Boerboel Breeders' Society.*
+*Sources: AKC breed standard and breed history; South African Boerboel Breeders' Society (SABBS).*

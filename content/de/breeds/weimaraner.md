@@ -1,23 +1,23 @@
-Der Weimaraner entstand Anfang des 19. Jahrhunderts am Hof von Großherzog Carl August von Sachsen-Weimar-Eisenach. Der Adel wollte einen Allround-Jagdhund mit Tempo, guter Nase, Mut und Intelligenz, zunächst für Hochwild wie Wildschwein und Hirsch, später für Federwild. Jahrzehntelang hüteten die Deutschen die Rasse streng, sodass bis ins 20. Jahrhundert kaum Hunde das Land verließen. Sein silbergraues Fell und seine hellen bernsteinfarbenen, grauen oder blaugrauen Augen brachten ihm den Spitznamen „grauer Geist“ ein.
+Im 19. Jahrhundert am Weimarer Hof für die Jagd auf wehrhaftes Großwild (Schwarzwild, Hirsch) und später als vielseitiger Vorstehhund gezüchtet, ist der „Graue Geist“ größer, kerniger und schutzfreudiger, als viele Ersthundehalter ahnen. Hinter dem edlen silbergrauen Fell steckt ein extrem eng gebundener, unermüdlicher Jagd-Athlet.
 
-### Was die Größe eines Weimaraners im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Weimaraner-Rüde misst etwa 64–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 32–41 kg. Hündinnen messen etwa 59–64 cm und wiegen 25–34 kg. Er ist groß, schlank und sportlich, mit viel Kraft. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=weimaraner).
+Weimaraner hängen mit großer Hingabe an ihrer Familie, lernen schnell und bestehen drinnen gern auf engem Kontakt. Im Vergleich zum weicheren [Magyar Vizsla](/de/vergleich/weimaraner-vs-magyar-vizsla/) ist der Weimaraner meist **kerniger, wachsamer, Fremden gegenüber reservierter** und bei fremden Hunden teils bestimmender. Mit klarer Führung, Kilometerleistung und Nasenarbeit ist er ein beeindruckender Partner; unterfordert wird ein 35-kg-Weimaraner rasch zum Wirbelwind.
 
-### Weimaraner und Magyar Vizsla
+### Typische Herausforderungen
 
-Die beiden werden oft verglichen. Der [Magyar Vizsla](/compare/weimaraner-vs-vizsla/) ist kleiner und leichter, mit goldrostfarbenem Fell. Der Weimaraner ist größer, schwerer und grau. Beide sind anhängliche „Klettverschluss-Hunde“, die ständig bei ihren Menschen sein wollen, und beide brauchen viel Bewegung.
+- **Ausgeprägte Trennungsangst:** Berüchtigt für lautes Jaulen, Bellen oder zerkratzte Türen bei zu langem Alleinbleiben ohne schrittweisen Aufbau und vorherige Auslastung.
+- **Enorme Ausdauer & Jagdschärfe:** Gemacht für stundenlange Feldarbeit und echte Wildschärfe – braucht täglich 90+ Minuten echte körperliche und geistige Arbeit ([Canicross](/de/hundesport/#canicross), [Mantrailing](/de/hundesport/#mantrailing), Dummy/Jagd).
+- **Erfinderischer Kopf:** Öffnet gelangweilt mühelos Türen, Schubladen und Gartentore.
+- **Magendrehungs-Risiko (GDV):** Wegen des tiefen Brustkorbs rund um Mahlzeiten Ruhe einhalten.
 
-### Bewegung und Alleinsein
+### Passt gut vs. passt eher nicht
 
-Weimaraner sind energiegeladene Jagdhunde. Sie brauchen jeden Tag mindestens ein bis zwei Stunden intensive Bewegung, etwa Laufen, Schwimmen, Apportieren oder Hundesport, dazu Kopfarbeit. Sie sind sehr menschenbezogen und bekannt für Trennungsangst: Zu lange allein gelassen, werden viele zerstörerisch oder laut. Sie passen zu aktiven Haltern, die oft zu Hause sind. Ihr Jagdtrieb ist stark, Kleintiere und Wildtiere sind also womöglich nicht sicher. In Deutschland geben viele Züchter Weimaraner bevorzugt an Jäger ab.
+- **Passt gut zu:** Sehr sportlichen, souveränen Outdoor-Menschen (Jäger, Läufer, Rettungshund/Mantrailing), die viel Zeit zu Hause haben und konsequente Führung lieben.
+- **Schwierig für:** Vollzeit-Pendler, gemütliche Stadthaushalte, Haushalte mit frei laufenden Katzen/Kleintieren oder Ersthundehalter auf der Suche nach einem leichten Spazierhund.
 
-### Fell und Pflege
+### Gesundheit & Farbgenetik
 
-Das kurze, glatte graue Fell braucht kaum Pflege. Es gibt auch eine langhaarige Varietät, die die FCI anerkennt, die aber selten ist. Das kurze Fell schützt wenig vor Kälte, im Winter hilft also ein Mantel.
+Das typische Silbergrau entsteht durch reinerbige **Dilution (`d/d`)** ([Fellfarben-Genetik](/de/fellfarben-genetik/)). Wichtige Zuchtuntersuchungen: **HD-Röntgen**, **HUU** (Uratsteine), **HYM**, **SD** (Spinaler Dysraphismus) und Augen ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Weimaraner sind tiefbrüstig und haben daher ein hohes Risiko für eine Magendrehung, einen lebensbedrohlichen Notfall. Füttere zwei bis drei kleinere Mahlzeiten am Tag und vermeide harte Belastung direkt nach dem Fressen. Auch Hüftdysplasie, Lidprobleme und einige Immun- und Bluterkrankungen kommen vor. Weimaraner werden oft 10–13 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 99 (Weimaraner); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard 99 (Weimaraner Klub Deutschland); VDH & AKC.*

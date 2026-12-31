@@ -1,19 +1,23 @@
-The Schnoodle is a cross between a Schnauzer and a Poodle. It became popular in the US in the 1980s and 90s. The most common type is the Miniature Schnoodle, from a Miniature Schnauzer and a Miniature or Toy Poodle. Both parents have low-shedding coats, so most Schnoodles shed little. As a crossbreed, it has no official standard.
+Crossing the feisty, alert Miniature Schnauzer with the razor-sharp Miniature or Toy Poodle—popularised in the US since the 1980s—the Miniature Schnoodle delivers a **lively, low-shedding 5–9 kg companion** with noticeably more terrier spark and watchdog edge than a softer cross like the [Cavachon](/compare/cavachon-vs-schnoodle-miniature/).
 
-### How big does a Miniature Schnoodle get?
+### Personality & everyday behaviour
 
-Most Miniature Schnoodles stand about 28–38 cm at the shoulder, just below an adult's knee, and weigh about 5–9 kg (11–20 lb). Giant and Standard Schnoodles, from larger Schnauzers and Standard Poodles, are much bigger, and Toy Schnoodles smaller. Next to a [Cavachon](/compare/cavachon-vs-schnoodle-miniature/), a Miniature Schnoodle is about the same size. Use the [puppy weight calculator](/calculators/puppy-weight/#breed=schnoodle-miniature) as a rough guide.
+Bright, affectionate and always ready for action, a Miniature Schnoodle bonds tightly with its household and adapts well to both flats and houses. It thrives on daily brisk walks, interactive puzzles and [Agility](/sports/#agility), often combining the Poodle's eager-to-please brilliance with the Schnauzer's bold, comical confidence. Lighter dogs frequently qualify for cabin travel—check our [airline cabin check](/calculators/airline-cabin/#breed=schnoodle-miniature).
 
-### What a Schnoodle's size means at home
+### Common challenges to watch for
 
-A Miniature Schnoodle suits flats and houses and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=schnoodle-miniature). Lighter dogs may fit the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=schnoodle-miniature).
+- **Unpredictable crossbreed traits:** With no official breed standard, coat texture (wiry vs. curly), adult size and temperament vary widely even within one litter—and no dog is truly hypoallergenic.
+- **Vocal watchdog instinct:** Inheriting the Miniature Schnauzer's alert bark, many Schnoodles announce every doorstep delivery and hallway footstep unless trained early.
+- **High-maintenance grooming:** Low shedding means dead hair traps easily; expect thorough brushing several times a week plus professional clipping every 6–8 weeks.
+- **Stubborn streak & prey chase:** Smarter than average yet sometimes terrier-wilful, they test soft rules and may bolt after squirrels or neighbourhood cats.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Schnoodles are clever, lively and affectionate, often good watchdogs. They need daily walks and play, and mental stimulation. They learn quickly but can be stubborn.
+- **Thrives with:** Engaged families, active singles or first-time owners willing to commit to regular grooming, upbeat training and daily mental plus physical outlets.
+- **Tough match for:** Buyers wanting guaranteed coat predictability, zero-barking flat life, or a low-effort wash-and-wear coat.
 
-### Coat and health
+### Health watch-outs
 
-The coat can be wiry like a Schnauzer's or soft and curly like a Poodle's. It sheds little but needs regular brushing and a trim every 6–8 weeks. Schnoodles can inherit the Miniature Schnauzer's tendency to high blood fats and pancreatitis, along with eye problems and loose kneecaps. They often live 12–15 years.
+Living 12–15 years, Miniature Schnoodles need parents health-tested for **pancreatitis and hyperlipidaemia** (avoid fatty table scraps!), **PRA and cataracts**, **patellar luxation**, **bladder stones** and **PRA-PRCD** DNA ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: AKC breed standards for the Miniature Schnauzer and the Poodle.*

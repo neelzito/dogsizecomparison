@@ -172,6 +172,14 @@ const TRAIT_DE = {
   novice: { label: "Für Anfänger", vals: ["Eher für Erfahrene", "Geht", "Sehr gut"] },
   apt: { label: "Wohnung", vals: ["Braucht Platz", "Möglich", "Gut"] },
 };
+const BEHAV_DE = {
+  bark:  { label: "Bellfreudigkeit",      vals: ["Ruhig", "Mittel", "Bellfreudig"] },
+  prey:  { label: "Jagd- & Hütetrieb",    vals: ["Gering", "Mittel", "Stark"] },
+  guard: { label: "Wachtrieb & Fremde",   vals: ["Offen", "Wachsam / reserviert", "Schutztrieb"] },
+  dogs:  { label: "Mit anderen Hunden",   vals: ["Wählerisch", "Mittel", "Verträglich"] },
+  train: { label: "Trainierbarkeit",      vals: ["Eigenständig", "Ausgewogen", "Sehr lernwillig"] },
+  alone: { label: "Alleinbleiben",        vals: ["Wenig (Klettenhund)", "Mittel", "Eigenständig"] },
+};
 
 // ---------- URLs ----------
 const BREED_SLUG = {};
@@ -253,6 +261,6 @@ module.exports = {
   num, cm, kg, H, W, H1, W1, life, lifeDat, pct, times,
   SIZE_DE, sizeUrl, GROUP_DE, groupUrl, groupName, GROUP_NOTE,
   COUNTRY_DE, country, originName, ausOrigin, countryUrl, countryAdjList,
-  TRAIT_DE, BREED_SLUG, WILD_SLUG, breedUrl, toolLink,
+  TRAIT_DE, BEHAV_DE, BREED_SLUG, WILD_SLUG, breedUrl, toolLink,
   SITE_NAME_DE, topbar, siteFooter, page, breedCard, breedGrid, sortDe, CALC_NAV,
 };

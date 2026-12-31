@@ -1,15 +1,23 @@
-Der Pyrenäen-Mastiff (*Mastín del Pirineo*) ist ein riesiger Herdenschutzhund von der spanischen Seite der Pyrenäen, aus Aragonien und Navarra. Er schützte die Herden auf ihren saisonalen Wanderungen zwischen Sommer- und Winterweiden vor Wölfen und Bären. Er ist weiß mit dunkleren Platten an Kopf und Körper. Er ist ruhig, sanft mit seiner Familie und sehr beschützend.
+Jahrhundertelang schützte der Pyrenäen-Mastiff (*Mastín del Pirineo*) auf der spanischen Seite der Pyrenäen in Aragonien und Navarra wandernde Schafherden eigenständig vor Wölfen und Bären. Mit 72–77+ cm Widerristhöhe und 54,5–86 kg im weiß-gescheckten Fell steht er der [Deutschen Dogge](/de/vergleich/deutsche-dogge-vs-pyrenaeen-mastiff/) an Größe kaum nach, bringt aber weit massivere Substanz, dichteres Fell und tief verankerten Herdenschutz-Instinkt mit.
 
-### Was die Größe eines Pyrenäen-Mastiffs im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der Rassestandard nennt Mindestgrößen von etwa 77 cm für Rüden und 72 cm für Hündinnen. Die meisten wiegen etwa 54,5–86 kg. Einem Erwachsenen reicht ein Pyrenäen-Mastiff etwa bis zur Hüfte, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=pyrenean-mastiff)) und ein großes, sicheres Grundstück.
+Würdevoll, ausgeglichen und in der eigenen Familie – auch gegenüber respektvollen Kindern – erstaunlich sanft, beobachtet der Pyrenäen-Mastiff sein Revier tagsüber oft in gelassener Ruhe. Doch diese Besonnenheit täuscht nicht über seinen Beruf hinweg: **Als eigenständiger Herdenschutzhund bewertet er Gefahren selbst**, bleibt bei Dämmerung und Nacht hellwach und Fremden gegenüber ernsthaft territorial.
 
-### Pyrenäen-Mastiff, Deutsche Dogge und Spanischer Mastiff
+### Typische Herausforderungen
 
-Eine [Deutsche Dogge](/compare/great-dane-vs-pyrenean-mastiff/) ist etwa gleich groß und schwer, aber viel schlanker und kurzhaarig. Der [Spanische Mastiff](/breeds/spanish-mastiff/) ist ein naher Verwandter, meist einfarbig.
+- **Selbstständiger Schutztrieb:** Trifft Entscheidungen ohne Rücksprache; verlangt hohe, ausbruchsichere Einfriedung, frühe Besucher-Sozialisierung und souveräne, ruhige Führung.
+- **Nächtliches, dröhnendes Wachen:** Besonders nach Einbruch der Dunkelheit aktiv mit tiefem, weit hörbarem Bellen – für enge Wohnsiedlungen ungeeignet.
+- **Riesenrasse-Kosten, Sabber & Fellmassen:** Hohe Futter- und Tierarztkosten ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=pyrenean-mastiff)), reichlich Speichelfluss und gewaltiger saisonaler Fellwechsel gehören fest zum Alltag.
+- **Langsame Reife & Eigenwille:** Braucht 2–3 Jahre zum Erwachsenwerden und hält wenig von zackigem [Obedience](/de/hundesport/#obedience)-Drill – er kooperiert aus Vertrauen, nicht aus Kadavergehorsam.
 
-### Wesen und Pflege
+### Passt gut vs. passt eher nicht
 
-Pyrenäen-Mastiffs sind ruhig, edel und sanft mit ihrer Familie, aber beschützend und Fremden gegenüber misstrauisch. Sie brauchen frühe Sozialisierung und erfahrene Halter. Das dichte Doppelfell haart saisonal. Rechne mit Sabber. Bekannte Gesundheitsprobleme sind Hüftdysplasie und Magendrehung. Sie werden oft 10–12 Jahre alt.
+- **Passt hervorragend zu:** Herdenschutzhund-erfahrenen Haltern auf großen, sicher eingezäunten Landgrundstücken, die einen ruhigen, treuen und eindrucksvollen Naturwächter suchen.
+- **Passt eher nicht zu:** Ersthaltern, Stadtwohnungen oder kleinen Reihenhausgärten, peniblen Haushalten sowie knappen Budgets.
 
-*Quellen: FCI-Standard Nr. 92 (Mastín del Pirineo); Rasseinformationen des AKC.*
+### Gesundheit & Vorsorge
+
+Mit **10–12 Jahren** für einen Riesen solide langlebig. Prüfe Eltern-Befunde auf **Hüft- und Ellbogendysplasie (HD/ED)**, **Augenlid-Fehlstellungen (Entropium/Ektropium)** und **Herzgesundheit**, beuge **Magendrehung (GDV)** durch angepasste Fütterung vor und schone Gelenke im Wachstum ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: FCI-Standard Nr. 92 (Mastín del Pirineo); AKC-Rasseinformationen.*

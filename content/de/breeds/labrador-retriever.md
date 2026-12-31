@@ -1,19 +1,23 @@
-Der Labrador Retriever ist der klassische Familienhund: freundlich, arbeitswillig und gebaut, um den ganzen Tag zu arbeiten. Sein Vorfahr ist der St.-John's-Wasserhund, ein Arbeitshund, mit dem Fischer auf Neufundland Netze einholten und Leinen aus eisigem Wasser holten. Im 19. Jahrhundert importierten britische Gutsbesitzer wie die Earls of Malmesbury diese Hunde und züchteten sie zu Jagdhunden, die geschossenes Wild an Land und aus dem Wasser apportieren. Das dichte, wasserabweisende Fell, die Schwimmhäute und die kräftige „Otterrute“ stammen alle aus dieser Aufgabe. In den USA war der Labrador 31 Jahre in Folge die meistregistrierte Rasse, bis ihn die Französische Bulldogge überholte; auch in Deutschland gehört er seit Jahren zu den beliebtesten Rassen.
+Aus den Wasserhunden neufundländischer Fischer entstanden und auf britischen Jagdgütern zum zuverlässigen Apportierhund verfeinert, gilt der Labrador Retriever aus gutem Grund als klassischer Familienhund: freundliches Wesen, hohe Belastbarkeit und enorme Freude an der Zusammenarbeit mit Menschen.
 
-### Was die Größe eines Labradors im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Labrador ist ein kräftig gebauter großer Hund. Mit etwa 60 cm Schulterhöhe ist sein Rücken etwa auf Höhe der Mitte des Oberschenkels eines Erwachsenen, und sein Kopf reicht mühelos an die Küchenarbeitsplatte, Essen an der Kante ist also nicht sicher. Die meisten Labradore brauchen einen Kombi- oder SUV-Kofferraum oder eine Box von etwa 107 cm Länge (42 Zoll). Mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=labrador-retriever) kannst du das für deinen Hund prüfen. Für die Flugzeugkabine ist er viel zu schwer, er fliegt im Frachtraum.
+Ein gut sozialisierter Labrador begrüßt fast jeden Menschen und Hund begeistert – als **Wachhund taugt er kaum**, als unkomplizierter Alltagsbegleiter umso mehr. Labradore lieben Wasser und tragen gern Spielzeug, Socken oder Kissen durchs Haus. Wichtig bei der Wahl: **Showlinien** sind kräftiger, gelassener und etwas ruhiger; **Arbeits-/Field-Trial-Linien** sind leichter, schlanker und deutlich arbeitsfreudiger mit viel höherem Bewegungs- und Kopfarbeitsbedarf.
 
-### Showlinien und Arbeitslinien
+### Typische Herausforderungen
 
-Labradore gibt es in zwei recht unterschiedlichen Typen. Labradore aus **Showlinien** (oft „englische“ Labradore genannt) sind stämmiger, mit breiterem Kopf, dickerer Otterrute und schwererem Knochenbau. Labradore aus **Arbeits- oder Feldlinien** (oft „amerikanische“ Labradore genannt) sind schlanker, hochbeiniger und leichter und haben oft mehr Energie. Beides ist dieselbe Rasse mit demselben Zuchtbuch, doch zwei gleich große Labradore können sich je nach Linie um mehrere Kilo unterscheiden. Die Bereiche auf dieser Seite folgen dem Rassestandard. Ein schlanker Arbeitshund liegt womöglich am unteren Ende des Gewichtsbereichs, ein Showhund am oberen.
+- **Stürmische Junghundzeit:** Zwischen 6 und 24 Monaten steckt ein Welpenkopf in einem 30-kg-Körper – Leinenführigkeit, Anspringen und Impulskontrolle müssen konsequent geübt werden.
+- **Unersättlicher Appetit:** Viele Labradore tragen eine `POMC`-Genvariante, die das Sättigungsgefühl dämpft – Staubsaugen draußen und Übergewicht sind Dauer-Themen.
+- **Hohe Bindung:** Als enger Arbeitspartner gezüchtet; langes Alleinbleiben ohne schrittweisen Aufbau führt bei jungen Labradoren schnell zu angeknabberten Möbeln.
+- **Starkes Haaren:** Das dichte, wasserabweisende Doppelfell haart das ganze Jahr über spürbar.
 
-### Wie schnell ein Labradorwelpe wächst
+### Passt gut vs. passt eher nicht
 
-Labradore wachsen in den ersten sechs Monaten schnell und erreichen ihre Endgröße meist mit etwa 12 Monaten. Danach legen sie bis etwa 18 Monate oder 2 Jahre an Brust und Muskeln zu. Der [Welpen-Rechner](/calculators/puppy-weight/#breed=labrador-retriever) schätzt das Endgewicht aus dem aktuellen Gewicht deines Welpen.
+- **Passt gut zu:** Aktiven Familien, engagierten Ersthundehaltern, Wander- und Wasserfans sowie Hundesportarten wie Dummyarbeit, Mantrailing oder Besuchshund-Einsätzen.
+- **Schwierig für:** Sehr ordnungsliebende Haushalte, die Hundehaare scheuen, Bewegungsmuffel oder Menschen, die einen schützenden Wachhund suchen.
 
-### Gewicht und Gesundheit
+### Gewicht & Gesundheit
 
-Labradore lieben Futter, und viele tragen eine verbreitete Genvariante (im POMC-Gen), die sie hungriger macht als andere Hunde; übergewichtige Labradore sind daher sehr häufig. Übergewicht wiegt hier schwerer als bei den meisten Rassen, weil Hüft- und Ellbogendysplasie in der Rasse bekannte Probleme sind. Ein gesunder erwachsener Labrador sollte eine sichtbare Taille haben und Rippen, die man leicht fühlt. Deinen Hund schlank zu halten, ist eines der besten Dinge, die du für seine Gelenke und seine Lebenserwartung tun kannst.
+Einen Labrador konsequent schlank zu halten (**WSAVA-BCS 4–5** – siehe [Vitalwerte- & Kalorienrechner](/de/rechner/vitalwerte-kalorien/)) schützt seine Gelenke wirksamer als alles andere. Achte beim Züchter auf offizielle **HD-/ED-Röntgenbefunde**, Augenuntersuchungen (**PRA-prcd**) und **EIC**-Gentests beider Eltern ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Raffan et al., Cell Metabolism (2016) zur POMC-Genvariante.*
+*Quellen: FCI-Standard 122; AKC & The Kennel Club; Raffan et al., Cell Metabolism (2016) zu POMC.*

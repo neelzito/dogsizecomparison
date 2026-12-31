@@ -1,19 +1,23 @@
-The Korean Jindo comes from Jindo Island off the south-west coast of South Korea, where it was used for centuries to hunt deer, boar and smaller game, often working in small packs. It was designated a natural monument of Korea in 1962. The breed is famous for its loyalty and homing instinct. In 1993, a Jindo called Baekgu made headlines after finding her way home to Jindo Island from about 300 km away. It's a clean, independent and very devoted dog.
+Hailing from Jindo Island off South Korea's south-west coast—where it hunted deer and wild boar in small packs and was named a National Monument in 1962—the Korean Jindo is legendary for one-person devotion and homing instinct (famed through Baekgu, who walked roughly 300 km back to her original owner). Similar in build to a [Standard Schnauzer](/compare/korean-jindo-vs-standard-schnauzer/), it is far more primitive, self-reliant and fiercely selective.
 
-### What a Jindo's size means at home
+### Personality & everyday behaviour
 
-The breed standard calls for 19.5–22 in (49.5–56 cm) at the shoulder for males and 18–20.5 in (45.5–52 cm) for females. Jindos weigh about 18–22.5 kg (40–50 lb) for males and 13.5–18 kg (30–40 lb) for females. A Jindo reaches roughly an adult's knee. It's a medium-sized, athletic spitz. The [crate size calculator](/calculators/crate-size/#breed=korean-jindo) suggests a 42″ (107 cm) crate for an average male.
+Immaculately clean, quiet indoors and remarkably quick to house-train, the Jindo forms an intense, almost unbreakable bond with its core owner or household. Outside its inner circle it stays **coolly aloof, alert and territorial**. Athletic and sharp-eyed at 14–23 kg, it thrives on brisk daily hikes and structured routine rather than chaotic social gatherings.
 
-### Jindo vs Shiba and Standard Schnauzer
+### Common challenges to watch for
 
-A Jindo is taller and heavier than a Shiba Inu and looks a little like a small Akita. Next to a [Standard Schnauzer](/compare/korean-jindo-vs-standard-schnauzer/), it's a little taller and about the same weight.
+- **Relentless prey drive:** Centuries of independent hunting mean cats, rabbits and small wildlife trigger an immediate, hard-wired pursuit—never trust off-lead recall near game.
+- **Notorious escape artist:** Extraordinary jumping, climbing and digging ability makes a high, dug-in, rock-solid fence mandatory.
+- **Same-sex dog intolerance & stranger wariness:** Often dominant or intolerant with unfamiliar dogs and suspicious of strangers; avoid off-lead dog parks and prioritise calm early socialisation.
+- **Fiercely independent & heavy seasonal shedding:** Respects patient, fair, consistent leadership (never force) and blows massive clouds of undercoat once or twice a year.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Jindos are loyal, intelligent and very independent, often bonding with one person. They're reserved with strangers, may not tolerate other dogs, and have a strong prey drive. They're also escape artists, so they need a high, secure fence. They need daily exercise and patient, consistent training.
+- **Thrives with:** Experienced, calm, active owners (ideally single-dog homes) with escape-proof fencing who value spotless cleanliness, quiet loyalty and longevity (14–15 yr).
+- **Tough match for:** First-time buyers, multi-pet households with cats or small dogs, casual dog-park fans or owners who rehome easily (Jindos struggle deeply with bond breaks).
 
-### Coat and health
+### Health watch-outs
 
-The double coat sheds heavily once or twice a year. Jindos are known for being clean and easy to house-train. They're generally healthy. Known problems include hypothyroidism and allergies. Jindos often live 14–15 years.
+Jindos are among the **healthiest medium-sized breeds**, frequently reaching 14–15 years. Screen breeding lines for **hypothyroidism**, **hip dysplasia** and **skin or food allergies** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed information; FCI standard No. 334 (Korea Jindo Dog); Korean Jindo Dog Association.*
+*Sources: FCI standard No. 334 (Korea Jindo Dog); AKC breed information; Korean Jindo Dog Association.*

@@ -1,15 +1,23 @@
-The Landseer is a large black-and-white water dog, named after the English painter Sir Edwin Landseer, who painted these dogs in the 19th century. In Britain and the US, black-and-white dogs of this type are accepted as Newfoundlands. In continental Europe, the FCI recognises the Landseer (European Continental Type) as a separate breed, taller and leggier than the Newfoundland. It's a calm, gentle and powerful dog that loves water.
+Named after 19th-century British painter Sir Edwin Landseer and recognised in continental Europe as a distinct breed—taller, longer-legged and more athletic than the stockier Newfoundland—the Landseer (European Continental Type) is a gentle black-and-white water-rescue giant. Rivaling the [Leonberger](/compare/landseer-european-vs-leonberger/) at 45–70 kg, it combines serene family patience with formidable swimming power.
 
-### What a Landseer's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 72–80 cm at the shoulder for males and 67–72 cm for females, with weights of about 50–70 kg for males and 45–60 kg for females. A Landseer reaches roughly an adult's hip, and its weight puts it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=landseer-european)) and plenty of space.
+Calm, affectionate and remarkably steady around children and friendly dogs, the Landseer is happiest beside its family—or plunged chest-deep in any cold lake or river within reach. Unlike harsher estate guardians, it is naturally warm and approachable once visitors are welcomed, yet its booming bark and sheer stature still command instant respect at the front gate.
 
-### Landseer vs Leonberger and Newfoundland
+### Common challenges to watch for
 
-The [Leonberger](/compare/landseer-european-vs-leonberger/) is about the same size. The Newfoundland is a little shorter and more heavily built.
+- **Drool, mud & colossal shedding:** Thick, long water-repellent double coat sheds heavily year-round, tracks swamp water indoors and needs thorough brushing multiple times a week—plus a drool cloth on standby.
+- **Giant-breed costs & logistics:** Feeding, joint supplements, vet dosing, large-vehicle transport and ground-floor access add up quickly (plan ahead with the [dog cost calculator](/calculators/dog-cost/#breed=landseer-european)).
+- **Slow skeletal growth (18–24 months):** Pushing stairs, jumping or forced jogging too early risks permanent joint damage in heavy growing puppies.
+- **Powerful water & pulling drive:** A 60+ kg dog lunging toward a pond or squirrel requires solid early loose-lead manners before it reaches adult weight.
 
-### Temperament and care
+### Best fit vs. poor fit
 
-Landseers are gentle, friendly and patient, good with children and other dogs. They love swimming. The long double coat sheds heavily and needs regular brushing. Expect drool. Known health problems include hip and elbow dysplasia, heart disease and bloat. Landseers often live 10–12 years.
+- **Thrives with:** Spacious, ground-level or rural homes with water access and easy-going families who embrace fur, drool and a devoted 10–12 yr gentle giant.
+- **Tough match for:** Upper-floor walk-up flats, spotless house-proud owners, hot climates or tight pet budgets.
 
-*Sources: FCI standard No. 226 (Landseer, European Continental Type); Deutscher Landseer Club.*
+### Health watch-outs
+
+Insist on rigorous club screening for **hip and elbow dysplasia (HD/ED)**, **inherited heart disease (SAS/DCM)** and **Muscular Dystrophy (MD) / thrombopathia (CTP)** DNA clearances, and learn emergency signs of **bloat (GDV)** ([Genetic Health Guide](/genetics-health/)).
+
+*Sources: FCI standard No. 226 (Landseer, European Continental Type); Deutscher Landseer Club (DLC).*

@@ -1,19 +1,23 @@
-The Sealyham Terrier was developed in the mid-19th century by Captain John Edwardes at Sealyham House in Pembrokeshire, Wales. He wanted a white, short-legged, fearless terrier to hunt otters, badgers and foxes. The breed was very fashionable in the early 20th century, with owners including Alfred Hitchcock, who walked his two Sealyhams in his cameo in *The Birds* (1963). Today it's rare, and The Kennel Club lists it as a vulnerable native breed.
+Developed in mid-19th-century Pembrokeshire, Wales by Captain John Edwardes to bolt badgers, otters and foxes—later immortalised walking beside Alfred Hitchcock in *The Birds* (1963) and now a Kennel Club Vulnerable Native Breed—the Sealyham Terrier is a **low-slung, sturdy, surprisingly laid-back working terrier**, calmer indoors than many earthdogs yet matching the grit of a [Scottish Terrier](/compare/scottish-terrier-vs-sealyham-terrier/) and the solid muscle of a [Miniature Bull Terrier](/compare/miniature-bull-terrier-vs-sealyham-terrier/).
 
-### What a Sealyham's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 10.5 in (26.5 cm) at the shoulder and about 23–24 lb (10.5–11 kg) for males, with females slightly lighter. A Sealyham reaches around mid-shin on an adult. It's low, sturdy and heavy for its size. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=sealyham-terrier). It's too heavy for the airline cabin.
+Affectionate, humorous and deeply loyal to its household, the Sealyham brings big-dog presence in a 10–11 kg, short-legged frame. Indoors it happily relaxes beside its people after moderate daily walks and play, yet outdoors its fearless watchdog alertness and comical independence shine through.
 
-### Sealyham vs Scottish Terrier and Mini Bull Terrier
+### Common challenges to watch for
 
-The [Scottish Terrier](/compare/scottish-terrier-vs-sealyham-terrier/) is about the same height and a little lighter, usually black. The [Miniature Bull Terrier](/compare/miniature-bull-terrier-vs-sealyham-terrier/) is a little taller and about the same weight.
+- **Dignified terrier stubbornness:** Smart enough to grasp rules quickly, Sealyhams still prefer negotiating on their own terms—patient, reward-based consistency beats drilling.
+- **Big-voiced watchdog & prey drive:** Deep, booming bark for a 27 cm dog, plus intact badger-hunter instincts around squirrels, rabbits and neighbourhood cats.
+- **Serious white-coat maintenance:** That weatherproof wiry jacket and long beard collect mud and mat beneath without brushing several times a week plus regular hand-stripping or clipping.
+- **Long-backed, heavy frame:** Too heavy for airline cabins, and their elongated spine means avoiding steep stairs, high jumps and excess weight.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Sealyhams are calmer than many terriers but still brave, independent and alert. They're devoted to their family and good watchdogs. They need daily walks and play, and they can be stubborn.
+- **Thrives with:** Calm, patient owners—from city flats to country cottages—who appreciate dry terrier humour, moderate daily walks and hands-on grooming.
+- **Tough match for:** Buyers wanting instant Labrador-style obedience, zero grooming effort, or homes with loose small rodents.
 
-### Coat and health
+### Health watch-outs
 
-The wiry white coat needs regular brushing and hand-stripping or clipping. Known health problems include eye diseases (lens luxation, retinal dysplasia), deafness and back problems. Sealyhams often live 12–14 years.
+Living 12–14 years, Sealyhams require strict parent DNA and clinical screening for **Primary Lens Luxation (PLL)**, **retinal dysplasia**, **congenital deafness (BAER)** and **intervertebral disc disease (IVDD)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard and vulnerable native breeds list.*
+*Sources: AKC breed standard and breed history; The Kennel Club breed standard and Vulnerable Native Breeds list.*

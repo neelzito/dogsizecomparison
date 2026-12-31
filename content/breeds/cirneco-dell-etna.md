@@ -1,19 +1,23 @@
-The Cirneco dell'Etna (say "cheer-NEH-ko") is an ancient hunting dog from Sicily, named after Mount Etna, the volcano on whose slopes it has hunted rabbits for centuries. It works on hard, sharp lava terrain, using scent, sight and hearing together. Dogs like it appear on Sicilian coins from the 5th century BC. It's a smaller cousin of the Pharaoh Hound and Ibizan Hound, with the same large upright ears and lean build. The AKC recognised it in 2015.
+Sculpted over millennia on the volcanic lava slopes of Sicily's Mount Etna to hunt wild rabbits without human direction—combining sight, scent and razor-sharp hearing—the Cirneco dell'Etna is an ancient primitive hunter, not a miniaturised lap greyhound. Lighter and more agile than a [Whippet](/compare/cirneco-dell-etna-vs-whippet/) and closely rivalling the [Basenji](/compare/basenji-vs-cirneco-dell-etna/) in independence, it blends cat-like indoor quiet with explosive outdoor speed.
 
-### What a Cirneco's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18–20 in (46–50 cm) at the shoulder for males and 16.5–18 in (42–46 cm) for females. Cirnechi weigh about 9–12.5 kg (20–28 lb) for males and 8.5–11.5 kg (18–25 lb) for females. A Cirneco reaches roughly an adult's knee. It's lean, elegant and light. The [crate size calculator](/calculators/crate-size/#breed=cirneco-dell-etna) suggests a 36″ (91 cm) crate because of its leg length and big ears. It's too heavy for most airline cabins.
+Inside the house, a Cirneco is gentle, clean, deeply affectionate and quietly comical, curling up in sunbeams with its family. Outside, its volcanic-terrain athleticism wakes up immediately: it thrives on free-running in secure fields, lure coursing and high-speed sprints ([dog speed rankings](/speed/)). With strangers it remains politely aloof rather than effusive.
 
-### Cirneco vs Basenji and Whippet
+### Common challenges to watch for
 
-The [Basenji](/compare/basenji-vs-cirneco-dell-etna/) is a little shorter and about the same weight. The [Whippet](/compare/cirneco-dell-etna-vs-whippet/) is a little taller and heavier. The Cirneco is always tan, sometimes with white markings.
+- **Relentless small-game prey drive:** Bred to hunt rabbits autonomously across rocky scrub, recall vanishes the second a hare, squirrel or neighbourhood cat bolts—off-lead runs require safely fenced ground.
+- **Sensitive, independent mind:** Harsh corrections destroy trust instantly; it responds only to patient, upbeat, short positive sessions and dislikes mindless repetition.
+- **Cold intolerance:** Paper-thin skin and a short, undercoat-free tan coat mean shivering in rain and winter frost—a fitted coat is essential in northern climates.
+- **Escape & jumping athleticism:** Springy and agile enough to clear low garden fences effortlessly when wildlife passes by.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Cirnechi are affectionate, gentle and playful with their family, and reserved with strangers. They're independent hunters, so recall can be unreliable near rabbits or cats, and they need a secure garden. They need daily exercise and a chance to run. They're sensitive and respond best to gentle training.
+- **Thrives with:** Calm, active owners with securely fenced gardens who love primitive sighthound-type independence, quiet indoor elegance and lure coursing or brisk hikes.
+- **Tough match for:** Homes with free-roaming pet rabbits or outdoor cats, anyone demanding off-lead reliability in open woods or heavy-handed traditional trainers.
 
-### Care and health
+### Health watch-outs
 
-The short coat needs very little grooming. Cirnechi feel the cold, so a coat helps in winter. They're generally healthy and long-lived, often 15–16 years. Like other sighthound-type dogs, they can be sensitive to some anaesthetics.
+One of the **healthiest, longest-lived breeds** (often 14–16 years). Watch for sighthound-style **anaesthetic sensitivity**, occasional **patellar luxation**, **eye checks** and minor **skin abrasions** on its thin coat ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 199 (Cirneco dell'Etna); Cirneco dell'Etna Club of America.*
+*Sources: FCI standard 199; AKC breed standard; Cirneco dell'Etna Club of America.*

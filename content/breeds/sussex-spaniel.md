@@ -1,19 +1,23 @@
-The Sussex Spaniel was developed in Sussex, England, in the late 18th century, notably by Augustus Fuller at Rosehill Park. It was bred to work slowly and steadily through thick cover, giving voice as it hunted. With its long, low body, golden liver coat and frowning expression, it's very distinctive. It nearly died out after the Second World War, and it's still rare: The Kennel Club lists it as a vulnerable native breed. A Sussex called Stump won Best in Show at Westminster in 2009, aged ten.
+Developed in late-18th-century Sussex, England—notably at Augustus Fuller's Rosehill Park—to push methodically through dense brambles while giving voice on scent, the Sussex Spaniel is a rare, golden-liver low-rider whose trademark brooding frown hides a warm, comical, gloriously unhurried companion.
 
-### What a Sussex's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 13–15 in (33–38 cm) at the shoulder, and Sussex Spaniels weigh about 16–20.5 kg (35–45 lb). A Sussex reaches just below an adult's knee, but it's long and heavy for its height. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=sussex-spaniel). It's too heavy for an airline cabin.
+Listed as a vulnerable native breed by The Kennel Club (and famously winning Westminster in 2009 at age ten via Stump), the Sussex works and lives at a steadier pace than high-octane spaniels. Unlike the bouncier, curly-coated [American Water Spaniel](/compare/american-water-spaniel-vs-sussex-spaniel/), it prefers deliberate sniff-walks, [Mantrailing](/sports/#mantrailing) or tracking games followed by long, contented naps beside its people—gentle, affectionate and quietly devoted to family life.
 
-### Sussex vs American Water Spaniel
+### Common challenges to watch for
 
-The [American Water Spaniel](/compare/american-water-spaniel-vs-sussex-spaniel/) is taller and a little lighter, with a curly coat.
+- **Distinctively vocal baying:** One of the very few spaniels bred to give tongue on scent—expects to howl, bay or grumble at excitement, doorbells or boredom, which can test thin apartment walls.
+- **Stubborn, independent streak:** Moves on "Sussex time"—sharp commands rarely rush it, so keep training light, short and generously food-motivated.
+- **Easy weight gain & back strain:** Its long, heavy-boned 16–20.5 kg body puts extra load on joints and spine; strict portion control and avoiding high jumps are essential.
+- **Low-slung dirt & ear care:** Feathered golden-liver coat collects burrs and mud, and heavy pendulous ears need regular cleaning to prevent yeast infections.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Sussex Spaniels are calm, affectionate and easy-going, slower than other spaniels. They need daily walks and enjoy sniffing. They can be vocal and stubborn.
+- **Thrives with:** Relaxed, humorous households wanting an affectionate, slower-paced sporting companion that loves sniffing walks and sofa company.
+- **Tough match for:** Strict zero-noise flats, runners wanting a marathon jogging partner or trainers expecting instant, snappy obedience.
 
-### Coat and health
+### Health watch-outs
 
-The flat, feathered coat needs brushing a couple of times a week. Known health problems include back problems, ear infections, hip dysplasia and heart conditions. Keep them lean. Sussex Spaniels often live 13–15 years.
+Living 13–15 years, Sussex Spaniels need parent clearances for **hip dysplasia (HD)**, **heart exams** (including PDA/pulmonic stenosis), DNA testing for **PDP1 deficiency** (exercise-intolerance metabolic disorder) and careful **spine and ear care** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club vulnerable native breeds list; Westminster Kennel Club.*
+*Sources: FCI standard No. 127 (Sussex Spaniel); AKC & The Kennel Club vulnerable native breeds list.*

@@ -1,24 +1,23 @@
-Der Manchester Terrier entstand im 19. Jahrhundert rund um Manchester im Nordwesten Englands aus Kreuzungen schwarz-lohfarbener Terrier mit Whippets. Als Begründer der Rasse gilt John Hulme. Er wurde zum Rattentöten eingesetzt, in Häusern ebenso wie bei den damals beliebten Rattenkämpfen. Er ist ein glatter, eleganter, schwarz-lohfarbener Terrier und heute selten: Der Kennel Club führt ihn als gefährdete einheimische Rasse.
+Im 19. Jahrhundert im nordenglischen Manchester aus Black-and-Tan-Terriern und Whippets für die blitzschnelle Ratten- und Kaninchenjagd gezüchtet, ist der Manchester Terrier ein drahtiger, pfeilschneller Athlet – in Großbritannien heute eine gefährdete einheimische Rasse. Optisch erinnert er an einen Mini-Dobermann, doch im Jagdinstinkt steht er dem [Glatthaar-Foxterrier](/de/vergleich/manchester-terrier-vs-foxterrier-glatthaar/) deutlich näher.
 
-### Standard und Toy
+### Wesen & Verhalten im Alltag
 
-In den USA kennt der AKC zwei Varietäten:
+Katzenhaft reinlich, eng an seine Menschen gebunden und verblüffend lernfähig verbindet der Manchester Terrier ruhige Eleganz im Haus mit explosiver Energie draußen. In den USA unterscheidet der AKC zwischen Standard (5,5–10 kg) und Toy (bis 5,5 kg; in Großbritannien gilt der English Toy Terrier als eigene Rasse) – sehr kleine Vertreter passen teils noch in den [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=manchester-terrier). Er glänzt im [Agility](/de/hundesport/#agility) und [Obedience](/de/hundesport/#obedience), bleibt Fremden gegenüber jedoch höflich distanziert.
 
-- **Standard Manchester Terrier:** über 5,5 bis 10 kg (über 12 bis 22 lb)
-- **Toy Manchester Terrier:** bis 5,5 kg (12 lb)
+### Typische Herausforderungen
 
-Der britische English Toy Terrier ist eine eigene Rasse. Ein typischer Standard-Manchester misst etwa 38–40,5 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=manchester-terrier) empfiehlt für einen durchschnittlichen Standard eine Box von etwa 76 cm Länge (30 Zoll). Toys passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=manchester-terrier).
+- **Blitzschneller Beutetrieb:** Katzen, Eichhörnchen, Kaninchen und Kleintiere lösen reflexartige Hetzjagd aus – ohne absolut sichere Umgebung ist Freilauf riskant.
+- **Sensibel bei grober Erziehung:** Trotz typischem Terrier-Mut macht harter Druck ihn unsicher oder abwehrend; ruhiges, kluges Training über positive Bestärkung wirkt Wunder.
+- **Wachsam & reserviert:** Meldet zuverlässig und reagiert bei aufdringlichen Fremden oder fremden Hunden teils eigen – frühe, positive Sozialisierung ist essenziell.
+- **Frierkatze & Langeweile-Gefahr:** Das kurze Fell ohne Unterwolle braucht im Winter einen Mantel; unterforderte Hunde neigen zu Kläffen oder Zerstörungswut.
 
-### Manchester und Foxterrier
+### Passt gut vs. passt eher nicht
 
-Der [Foxterrier (Glatthaar)](/compare/manchester-terrier-vs-smooth-fox-terrier/) ist etwa gleich groß, aber überwiegend weiß. Der Manchester sieht aus wie ein kleiner Dobermann, die beiden sind aber nicht eng verwandt.
+- **Passt hervorragend zu:** Aktiven, terriererfahrenen Menschen, die einen pflegeleichten, extrem langlebigen (15–17 Jahre) und hochintelligenten Sportpartner suchen.
+- **Passt eher nicht zu:** Haushalten mit Kleintieren oder Freigängerkatzen, groben Kleinkindern oder Haltern, die einen distanzlosen „Jedermanns-Hund“ erwarten.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Manchester sind klug, lebhaft und anhänglich, ihrer Familie ergeben. Sie brauchen täglich Bewegung und jagen gern. Sie lernen schnell.
+Sehr langlebig, doch Zuchttiere sollten unbedingt auf **von-Willebrand-Krankheit (vWD)** per DNA, **Augen (Glaukom, PLL)**, **Legg-Calvé-Perthes** und **Herzerkrankungen** geprüft sein ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Das kurze, glänzende Fell braucht kaum Pflege. Bekannte Gesundheitsprobleme sind die Von-Willebrand-Krankheit, Augenerkrankungen und die Legg-Calvé-Perthes-Krankheit. Manchester werden alt, oft 15–17 Jahre.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club und Liste gefährdeter einheimischer Rassen.*
+*Quellen: FCI-Standard Nr. 71; AKC; The Kennel Club (Vulnerable Native Breeds).*

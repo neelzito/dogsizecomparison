@@ -1,23 +1,23 @@
-Der Bichon Frisé gehört zu einer alten Familie kleiner weißer Gesellschaftshunde aus dem Mittelmeerraum, zu der auch Malteser, Havaneser und Bologneser zählen. Seine Vorfahren, die „Teneriffa-Hunde“, wurden von Seeleuten und Händlern verbreitet. Im 16. Jahrhundert wurden sie zu Lieblingen des europäischen Adels, besonders am französischen Hof, und verdienten ihr Brot später als Straßenkünstler und Zirkushunde. Der Name kommt vom französischen *bichon à poil frisé*, „kleiner Hund mit gelocktem Haar“. Heute ist der Bichon ein fröhlicher, anhänglicher Familienhund, der Menschen und Aufmerksamkeit liebt.
+Einst als freundlicher Schiffshund im Mittelmeerraum und später an französischen Königshöfen beliebt, ist der Bichon Frisé pure Lebensfreude auf vier Pfoten: ein fröhliches, robustes, kaum haarendes weißes Lockenbündel, das fast jeden Menschen begeistert begrüßt.
 
-### Was die Größe eines Bichons im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Bichon Frisé misst etwa 24–29 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 5,5–8 kg. Er ist eher robust als zart, und sein Puderquasten-Fell lässt ihn größer wirken, als er ist. Er passt in Wohnungen und kleine Häuser, mag tägliche Spaziergänge und Spiel und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=bichon-frise).
+Bichons sind **außergewöhnlich gesellig, gutmütig und unkompliziert** – sie begegnen Kindern, Fremden und anderen Hunden mit neugieriger Offenheit statt Misstrauen. Im Vergleich zum zarteren [Malteser](/de/vergleich/bichon-frise-vs-malteser/) bringt der Bichon etwas mehr Knochensubstanz und Robustheit mit, was ihn zu einem noch besseren Familienhund mit rücksichtsvollen Kindern macht. Er lernt begeistert Tricks, passt wunderbar in Wohnungen und liebt kurze, witzige Spiel-Sprints gefolgt von langen Kuschelpausen.
 
-### Darf ein Bichon in die Flugzeugkabine?
+### Typische Herausforderungen
 
-Manchmal. Kleinere Bichons bleiben mit Tasche unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere nicht. Prüfe das für deinen Hund mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=bichon-frise).
+- **Intensiver Pflege- & Kostenplan:** Das plüschige Doppelfell haart kaum auf Böden, verfilzt aber dicht an der Haut ohne **3–4× wöchentliches Bürsten und Scheren alle 5–6 Wochen** ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=bichon-frise)).
+- **Starke Bindung:** Lange einsame Tage führen rasch zu Fiepen, Bellen oder Unsauberkeit.
+- **Geduld bei der Stubenreinheit:** Lieb und lernwillig, brauchen Bichons erfahrungsgemäß etwas mehr Zeit bis zur 100%igen Stubenreinheit.
+- **Leichtes Meldebellen:** Begrüßt Besuch gern mit ein paar freudigen Bellern.
 
-### Bichon, Malteser und Havaneser
+### Passt gut vs. passt eher nicht
 
-Der Bichon ist größer und robuster als der [Malteser](/compare/bichon-frise-vs-maltese/), und sein Fell ist lockig statt glatt und seidig. Der [Havaneser](/compare/havanese-vs-bichon-frise/), sein kubanischer Verwandter, ist ähnlich groß, aber deutlich leichter, und kommt in vielen Farben vor, nicht nur in Weiß.
+- **Passt gut zu:** Ersthundehaltern, Familien mit Kindern, Stadtwohnungen und Haushalten, die wenig Hundehaare schätzen (auch wenn kein Hund 100 % allergenfrei ist) und Salontermine einplanen; viele passen in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=bichon-frise).
+- **Schwierig für:** Vollzeit-Abwesenheit ohne Betreuung oder Menschen ohne Lust auf Fellpflege.
 
-### Fellpflege
+### Gesundheit
 
-Das Doppelfell des Bichons ist unten weich und dicht, mit lockigem Deckhaar. Es haart sehr wenig, weshalb viele Allergiker gut mit Bichons zurechtkommen. Weil die losen Haare aber im Fell bleiben, verfilzt es schnell. Plane mehrmals pro Woche Bürsten bis auf die Haut und alle 4–6 Wochen einen Termin beim Hundefriseur für den klassischen runden Schnitt ein. Halte das Haar um die Augen kurz und wisch Tränenspuren weg.
+Meist sehr langlebig (14–15+ Jahre); achte auf Haut-/Futterallergien, Blasensteine, Patellaluxation, Zahnpflege und Augen (Katarakt). Vergleiche mit dem seidigeren [Havaneser](/de/vergleich/havaneser-vs-bichon-frise/).
 
-### Wesen und Gesundheit
-
-Bichons sind mit fast allen freundlich, auch mit anderen Haustieren, und meist gut mit Kindern. Stubenrein werden sie manchmal schwer, sei also geduldig und konsequent. Allein bleiben sie oft ungern. Gesundheitlich kommen Allergien und Hautprobleme, Patellaluxation, Blasensteine und Zahnerkrankungen vor. Bichons werden oft 14–15 Jahre alt oder älter.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; FCI-Standard Nr. 215 (Bichon à poil frisé).*
+*Quellen: FCI-Standard 215; VDH, AKC & The Kennel Club.*

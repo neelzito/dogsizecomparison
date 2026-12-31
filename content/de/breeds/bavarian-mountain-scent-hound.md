@@ -1,19 +1,23 @@
-Der Bayerische Gebirgsschweißhund entstand Ende des 19. Jahrhunderts in Bayern aus Kreuzungen des schweren Hannoverschen Schweißhunds mit leichteren Gebirgsbracken. Seine Spezialität ist die Nachsuche: Er folgt der Schweißfährte von verletztem Rotwild und anderem Wild, manchmal viele Stunden alt, durch steiles Berggelände, damit Jäger das Tier finden. Er ist bis heute vor allem ein Arbeitshund in den Händen von Jägern und Berufsjägern.
+Im späten 19. Jahrhundert in Bayern aus dem schweren Hannoverschen Schweißhund und wendigen Alpenbracken gezüchtet, ist der Bayerische Gebirgsschweißhund ein kompromissloser Spezialist für die Nachsuche: Er arbeitet kalte Wundfährten von krankem Wild selbst Stunden nach dem Schuss im steilen Gebirge aus. Deutlich fokussierter und arbeitsintensiver als gemütlichere Laufhunde wie [Basset Hound](/de/vergleich/basset-hound-vs-bayerischer-gebirgsschweisshund/) oder [Grand Basset Griffon Vendéen](/de/vergleich/bayerischer-gebirgsschweisshund-vs-grand-basset-griffon-vendeen/), gehört er bis heute fast ausschließlich in Jäger- und Försterhand.
 
-### Was die Größe eines Bayerischen Gebirgsschweißhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 47–52 cm Schulterhöhe für Rüden und 44–48 cm für Hündinnen, und die Hunde wiegen etwa 17–30 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er ist schlank, leicht und wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=bavarian-mountain-scent-hound).
+Ruhig, nervenstark und eng auf seinen Führer fixiert, zeigt sich der Bayerische Gebirgsschweißhund im Haus ausgeglichen und würdevoll – vorausgesetzt, seine Nase hat echte Arbeit. Anders als eigenständigere nordische Jagdhunde wie der [Norwegische Elchhund](/de/vergleich/bayerischer-gebirgsschweisshund-vs-norwegischer-elchhund/) lebt er für die enge Eins-zu-eins-Teamarbeit mit seiner Bezugsperson und bleibt Fremden gegenüber höflich reserviert.
 
-### Gebirgsschweißhund, Basset, GBGV und Elchhund
+### Typische Herausforderungen
 
-Ein [Basset Hound](/compare/basset-hound-vs-bavarian-mountain-scent-hound/) ist viel kleiner und etwa gleich schwer. Der [Grand Basset Griffon Vendéen](/compare/bavarian-mountain-scent-hound-vs-grand-basset-griffon-vendeen/) ist kleiner und leichter. Der [Norwegische Elchhund](/compare/bavarian-mountain-scent-hound-vs-norwegian-elkhound/) ist etwas größer und schwerer.
+- **Unstillbare Nasenpassion:** Für stundenlange Fährtenarbeit selektiert; reine Freizeitspaziergänge lasten seinen Kopf nicht aus – Unterforderung führt zu Unruhe, Fiepen oder Zerstörungswut.
+- **Strenge Zuchtabgabe:** Seriöse Zuchtvereine im deutschsprachigen Raum geben Welpen nahezu ausschließlich an aktive Jäger, Förster oder professionelle Rettungshunde-/[Mantrailing](/de/hundesport/#mantrailing)-Teams ab.
+- **Sensible Ein-Mann-Bindung:** Sehr feinfühlig gegenüber seinem Führer; grobe Härte verdirbt das Vertrauen, während fremde Menschen kaum Interesse wecken.
+- **Kompromissloser Wildtrieb:** Verfolgt Wildfährten mit eiserner Ausdauer – ohne echte jagdliche Ausbildung ist Freilauf im Wald kaum verantwortbar.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Bayerische Gebirgsschweißhunde sind ruhig, treu und ihrem Führer ergeben, Fremden gegenüber oft zurückhaltend. Sie brauchen viel Bewegung und Nasenarbeit, ohne die sie unruhig werden. In Deutschland geben die Züchter des Zuchtvereins Welpen in der Regel nur an Jäger ab, die Nachsuchen führen.
+- **Passt hervorragend zu:** Berufsjägern, Förstern und aktiven Nachsuchengespannen – im Ausnahmefall auch sehr erfahrenen Rettungshunde- oder Mantrailing-Führern mit täglicher Waldarbeit.
+- **Passt eher nicht zu:** Familien auf der Suche nach einem schicken braunen Begleithund, Stadtwohnungen oder Ersthaltern ohne seriöse Nasenarbeit.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell braucht wenig Pflege. Die Rasse ist im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie. Sie werden oft 12–15 Jahre alt.
+Dank strenger Leistungszucht zählt der Bayerische Gebirgsschweißhund zu den robusten, langlebigen Rassen (12–15 Jahre). Achte dennoch auf Eltern-Befunde zu **Hüftdysplasie (HD)**, **Ellenbogendysplasie**, **Epilepsie**, **Augen** und **Ohrenentzündungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: FCI-Standard Nr. 217 (Bayerischer Gebirgsschweißhund); Klub für Bayerische Gebirgsschweißhunde.*

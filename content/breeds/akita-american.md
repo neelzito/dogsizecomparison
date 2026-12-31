@@ -1,19 +1,23 @@
-The American Akita descends from Japanese Akitas brought to the United States after the Second World War, notably by US servicemen. American breeders preferred a bigger, heavier, bear-headed type and accepted all colours, while breeders in Japan went back to a lighter, fox-like type. Over time the two drifted apart. The FCI and The Kennel Club now treat them as separate breeds: the American Akita and the Akita Inu (Japanese Akita). In the US, the AKC's "Akita" is the American type. It is a powerful, dignified and fiercely loyal guardian.
+Diverging from the lighter, fox-faced [Japanese Akita Inu](/compare/akita-inu-japanese-vs-akita-american/) after WWII when US breeders favoured a heavier, bear-headed silhouette in all colours, the American Akita is a massive, quiet, spotless 40–60 kg guardian—combining deep family devotion with **formidable independence and serious dog-to-dog intolerance**.
 
-### What an American Akita's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 26–28 in (66–71 cm) at the shoulder for males and 24–26 in (61–66 cm) for females. Typical weights are about 45.5–59 kg (100–130 lb) for males and 32–45.5 kg (70–100 lb) for females. An American Akita reaches roughly an adult's mid-thigh. It's massive and broad-chested, heavy enough to put it in the giant size class on this site. It needs a large vehicle and, because of its height and bulk, the [crate size calculator](/calculators/crate-size/#breed=akita-american) suggests a 54″ (137 cm) crate for an average male.
+Inside its trusted household, an American Akita is calm, dignified, remarkably clean (almost odourless and easy to housetrain) and **surprisingly quiet**, rarely barking unless genuinely alerted. With strangers it stays aloof, watchful and naturally protective—similar in commanding presence to the [Cane Corso](/compare/akita-american-vs-cane-corso/), yet far more cat-like and self-contained rather than handler-focused.
 
-### American vs Japanese Akita
+### Common challenges to watch for
 
-The [Japanese Akita](/compare/akita-inu-japanese-vs-akita-american/) is about the same height but much lighter, with a fox-like head and a limited range of colours (red, white, sesame or brindle with white markings). The American Akita has a broad, bear-like head, often a black mask, and comes in almost any colour. Next to a [Cane Corso](/compare/akita-american-vs-cane-corso/), it's a little taller and heavier.
+- **Strong same-sex dog intolerance:** Adult American Akitas very frequently do **not** tolerate unfamiliar dogs (especially of the same sex)—skip off-leash dog parks completely and manage walks calmly on a sturdy lead.
+- **High prey drive & heavy power:** At 45–60 kg, an Akita locking onto deer, rabbits or outdoor cats is physically unstoppable; secure fencing and early loose-leash obedience are non-negotiable.
+- **Stubborn pride & guarding:** Needs a calm, confident, fair, experienced owner who sets clear boundaries without harsh confrontation (yelling breeds distrust and defensiveness); check regional breed rules too.
+- **Seasonal coat blizzards:** Dense double coat blows giant piles of undercoat twice a year.
 
-### Temperament
+### Best fit vs. poor fit
 
-American Akitas are calm, clean and deeply loyal to their family, but reserved and often aloof with strangers. They're naturally protective and frequently don't tolerate other dogs, especially of the same sex. They need extensive early socialisation, consistent, confident training and an experienced owner. In some countries and regions, Akitas are subject to breed-specific rules, so check local laws.
+- **Thrives with:** Calm, experienced, confident owners with securely fenced space wanting a quiet, clean, deeply devoted single-dog guardian.
+- **Tough match for:** First-time dog owners, multi-dog same-sex homes, dog-park regulars or families expecting a bubbly retriever.
 
-### Coat and health
+### Health watch-outs
 
-The thick double coat sheds heavily, with big moults once or twice a year, and needs regular brushing. Known health problems include hip dysplasia, bloat, hypothyroidism, autoimmune diseases such as sebaceous adenitis and VKH-like syndrome, and eye diseases. American Akitas often live 10–14 years.
+Verify breeders screen parents for **hips (HD)**, **eye exams**, **thyroid**, **amelogenesis imperfecta** DNA and honest family history for autoimmune disorders (**Sebaceous Adenitis / SA** and **VKH uveodermatologic syndrome**), plus watch closely for deep-chested **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard (Akita) and breed history; FCI standard No. 344 (American Akita); The Kennel Club breed standard.*
+*Sources: FCI standard 344; AKC (Akita) & The Kennel Club breed standards.*

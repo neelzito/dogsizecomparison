@@ -1,23 +1,23 @@
-The Wire Fox Terrier was developed in England in the 19th century to go to ground and bolt foxes for mounted fox hunts. It had to be small enough to follow a fox into its den, fast enough to keep up with the hounds, and mostly white so it wasn't mistaken for the fox. The Wire and Smooth Fox Terriers were shown as one breed for years before being separated. The Wire Fox Terrier has won Best in Show at Westminster more times than any other breed, and Snowy, Tintin's companion, is one.
+Bred in 19th-century England to gallop alongside foxhounds and fearlessly enter underground dens to bolt foxes—mostly white so riders never mistook them for quarry—the Wire Fox Terrier is pure, spring-loaded terrier electricity. While Tintin's Snowy and a record haul of Westminster Best in Show titles made it iconic, living with one means harnessing the exact same bold, high-octane fire found in its sleek twin, the [Smooth Fox Terrier](/compare/smooth-fox-terrier-vs-wire-fox-terrier/).
 
-### What a Wire Fox Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard says males should not exceed 15.5 in (39.5 cm) at the shoulder, and calls for about 18 lb (8 kg) for males and 15–17 lb (7–7.5 kg) for females. A Wire reaches just below an adult's knee. It's square, leggy and athletic. It suits most homes and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=wire-fox-terrier). Most adults are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+Alert, fearless, endlessly curious and brimming with comic confidence, a Wire Fox Terrier treats every walk like an expedition. It adores active play, ball games, [Agility](/sports/#agility), nosework and interactive puzzles, and bonds warmly with owners who match its sharp wit. Indoors it can be entertaining and affectionate—provided its high physical and mental batteries are properly drained first.
 
-### Wire vs Smooth Fox Terrier
+### Common challenges to watch for
 
-The [Smooth Fox Terrier](/compare/smooth-fox-terrier-vs-wire-fox-terrier/) is the same size and build, with a short, flat coat instead of the Wire's dense, wiry one.
+- **Hair-trigger prey drive & digging:** Anything small that darts—cats, squirrels, rodents, birds—triggers instant pursuit; off-lead recall near wildlife or traffic is famously unreliable, and gardens need escape-proof borders.
+- **Feisty dog-to-dog reactivity:** Bold, scrappy and rarely willing to back down from a stare; calm early socialisation and avoiding chaotic dog parks prevent turf wars.
+- **Quick-fire barking & boredom mischief:** High alertness makes it a vocal watchdog; an under-stimulated Wire Fox Terrier rapidly invents its own indoor demolition projects.
+- **Regular hand-stripping or grooming:** Virtually non-shedding, yet the dense wiry coat needs hand-stripping to stay crisp and rich in colour (or clipping every 6–8 weeks, which softens texture) plus regular beard brushing.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Wire Fox Terriers are lively, bold, curious and full of energy, real terriers in every sense. They love to dig, chase and explore, so they need a secure garden, and recall can be unreliable around small animals. They need plenty of daily exercise and mental stimulation, or they'll find their own entertainment. They can be noisy and may not tolerate other dogs, so early socialisation matters. With the right owner, they're funny, affectionate and loyal.
+- **Thrives with:** Energetic, confident, humorous owners who enjoy brisk daily exercise, clever training games and a fearless, big-hearted compact dynamo.
+- **Tough match for:** First-time buyers expecting a calm storybook "Snowy", homes with small pets or cats, or laid-back households wanting a quiet couch companion.
 
-### Coat care
+### Health watch-outs
 
-The wiry coat sheds very little. Show dogs are hand-stripped to keep the coat harsh and the colours crisp. Pet dogs are usually clipped every 6–8 weeks, which softens the coat. The beard and leg furnishings need regular brushing.
+Hardy and long-lived (12–15 years). Screen parents for **PLL (Primary Lens Luxation)** DNA, **congenital deafness (BAER)**, **patellar luxation**, **Legg-Calvé-Perthes disease** and **skin allergies** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Wire Fox Terriers are generally healthy. Known problems include eye conditions such as lens luxation (a displaced lens in the eye), deafness, loose kneecaps, skin allergies and Legg-Calvé-Perthes disease (a hip condition). They often live 12–15 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Westminster Kennel Club records.*
+*Sources: FCI standard No. 169 (Fox Terrier Wire); AKC & The Kennel Club breed standards; Westminster Kennel Club records.*

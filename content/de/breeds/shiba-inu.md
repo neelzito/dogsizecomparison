@@ -1,23 +1,23 @@
-Der Shiba Inu ist die kleinste der sechs einheimischen Spitzrassen Japans, ein uralter Jagdhund, mit dem in den Bergen Vögel und Kleinwild aufgescheucht wurden. 1936 wurde er zum japanischen Naturdenkmal erklärt. Während und nach dem Zweiten Weltkrieg rotteten Bombardierungen, Nahrungsmangel und eine Staupe-Epidemie ihn fast aus. Die moderne Rasse wurde aus den wenigen überlebenden Linien neu aufgebaut. Heute ist er die beliebteste Hunderasse Japans und weltweit bekannt, auch dank seines Internetruhms als „Doge“.
+Als eine der ältesten japanischen Urtyp-Rassen für die Jagd auf Kleinwild und Vögel im dichten Bergwald gezüchtet, wird der Shiba Inu oft treffend als „Katze im Hundekörper“ beschrieben. Sauber, drinnen angenehm ruhig, würdevoll und extrem eigenständig – ein Traum für Liebhaber selbstständiger Charaktere und eine echte Geduldsprobe für alle, die Retriever-Gehorsam erwarten.
 
-### Was die Größe eines Shibas im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Shiba-Rüde misst etwa 37–42 cm an der Schulter, reicht einem Erwachsenen also bis knapp unter das Knie, und wiegt etwa 10,5 kg. Hündinnen messen etwa 35–40 cm und wiegen 7,5–8 kg. Er ist kompakt, muskulös und fuchsähnlich, eine gute Größe für Wohnung und Stadtleben, solange er täglich Bewegung bekommt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=shiba-inu). Für die meisten Flugzeugkabinen ist ein Shiba zu schwer.
+Shibas sind auffallend reinlich (sie putzen sich fast wie Katzen und werden oft rasch stubenrein), **im Haus ruhig** und kommen mit moderatem Alleinbleiben deutlich besser zurecht als viele andere Rassen. Gegenüber ihren eigenen Menschen sind sie loyal, **gegenüber Fremden jedoch distanziert** und gegenüber **fremden Hunden oft wählerisch** (besonders bei aufdringlichen gleichgeschlechtlichen Hunden).
 
-### Shiba und Akita
+### Typische Herausforderungen
 
-Der [Akita Inu](/compare/shiba-inu-vs-akita-inu-japanese/) sieht aus wie ein viel größerer Shiba: Er ist etwa 25 cm höher und ungefähr dreimal so schwer. Beide teilen die Ringelrute, die Stehohren und das eigenständige Wesen der japanischen Spitzrassen. Der Shiba ist etwa so groß wie ein [Boston Terrier](/compare/boston-terrier-vs-shiba-inu/), aber ein ganz anderer Hundetyp.
+- **Unzuverlässiger Freilauf & starker Jagdtrieb:** Ein Shiba ohne Leine nahe Straßen, Eichhörnchen oder Katzen ist ein echtes Ausbüchsrisiko – Leine und sicherer Zaun sind Pflicht.
+- **Hohe Eigenständigkeit im Training:** Hochintelligent, verweigert aber stupide Wiederholungen ohne klaren Nutzen; harter Druck zerstört das Vertrauen nachhaltig.
+- **Der „Shiba-Schrei“:** Normalerweise still, kann er beim Krallenschneiden, Tierarzt oder Festhalten ohrenbetäubend theatralisch schreien – Medical Training ab dem Welpenalter hilft enorm.
+- **Fellwechsel & Ressourcen:** Verliert zweimal jährlich gewaltige Büschel Unterwolle und verteidigt teils hochwertiges Kauzeug, wenn Tauschgeschäfte nicht geübt werden.
 
-### Wesen: eigenständig und stolz
+### Passt gut vs. passt eher nicht
 
-Shibas sind reinlich, im Haus ruhig und treu, aber berühmt eigenständig, eher wie eine Katze als wie ein Labrador. Sie kommen nicht immer, wenn man sie ruft, und wegen ihres starken Jagdtriebs kann man vielen ohne Leine nicht trauen. Außerdem sind sie Ausbruchskünstler. Shibas können Fremden gegenüber zurückhaltend sein und Futter oder Spielzeug verteidigen, deshalb sind frühe Sozialisierung und geduldige, belohnungsbasierte Erziehung wichtig. Sind sie unzufrieden, stoßen manche einen lauten, schrillen „Shiba-Schrei“ aus.
-
-### Fell und Pflege
-
-Das Doppelfell des Shibas haart stark, besonders wenn er ein- bis zweimal im Jahr seine Unterwolle abwirft. Rechne mit Fellwolken und bürste in diesen Wochen täglich. Das Fell gibt es in Rot, Schwarz-Loh und Sesam, jeweils mit cremefarbenen Abzeichen (*Urajiro*).
+- **Passt gut zu:** Ruhigen, geduldigen, respektvollen Menschen (auch in der Stadtwohnung), die einen sauberen, leisen und eigenständigen Begleiter mit trockenem Humor suchen.
+- **Schwierig für:** Ersthundehalter mit Wunsch nach einem verschmusten, freilaufenden Hundewiesen-Hund oder mühelosem Kadavergehorsam.
 
 ### Gesundheit
 
-Shibas sind im Allgemeinen gesund und langlebig, oft 13–16 Jahre. Bekannte Probleme sind Allergien, Patellaluxation, Augenkrankheiten wie grüner Star und die GM1-Gangliosidose, eine seltene erbliche Nervenerkrankung, für die es einen DNA-Test gibt.
+Meist robust und langlebig (oft 13–16 Jahre); typische Untersuchungen sind Patellaluxation, Hüfte, Allergien und Augen (Glaukom, Katarakt). Vergleiche mit seinem viel größeren japanischen Verwandten, dem [Akita Inu](/de/vergleich/shiba-inu-vs-akita-inu/).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 257 (Shiba); Nihon Ken Hozonkai (NIPPO).*
+*Quellen: FCI-Standard 257; Nippo, VDH & AKC.*

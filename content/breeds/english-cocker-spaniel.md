@@ -1,23 +1,23 @@
-The English Cocker Spaniel is a British gundog bred to flush and retrieve game birds, especially woodcock, which gave the "cocker" its name. In the 19th century, land spaniels were sorted by size: the smaller ones were used on woodcock and became Cockers, and the larger ones became Springers. The Cocker was recognised as a separate breed in 1893. It is one of the most popular breeds in the UK, loved for its merry, wagging nature, and is still widely used as a working gundog.
+Bred in Britain to flush woodcock and retrieve game through dense brambles all day, the English Cocker Spaniel is famous for its nonstop wagging tail ("merry cocker") and deep devotion to its family. Just remember there are really **two distinct versions**: calmer, fuller-coated **show lines** and rocket-propelled, sleeker **working lines** that behave closer to a compact sporting athlete.
 
-### What a Cocker's size means at home
+### Personality & everyday behaviour
 
-An English Cocker stands about 38–43 cm at the shoulder, just below an adult's knee, and weighs about 12–15.5 kg (26–34 lb). Males are a little bigger than females. It is a compact, sturdy dog that suits most homes, but it has lots of energy. It needs daily walks and play, ideally off the lead somewhere safe where it can use its nose. The [crate size calculator](/calculators/crate-size/#breed=english-cocker-spaniel) suggests a 36″ (91 cm) crate for an average adult. Cockers are too heavy for an airline cabin.
+English Cockers are upbeat, affectionate, eager-to-please dogs that **love children, welcome strangers and usually get along warmly with other dogs**. They thrive on human company and excel in scentwork, [Mantrailing](/sports/#mantrailing), dummy retrieving and agility. Outdoors, their nose drops straight to the ground and they zig-zag joyfully through every bush.
 
-### Working Cockers vs show Cockers
+### Common challenges to watch for
 
-The two types are almost different dogs. **Show Cockers** have a longer, thicker coat, long ears, a more domed head and a calmer nature. **Working Cockers** are smaller and lighter, with less coat and shorter ears, and they have huge energy and drive. They're superb in the field and at dog sports but need much more exercise and mental work. Before you get a puppy, decide which type suits your life.
+- **Strong bird & wildlife flush drive:** Working-line Cockers especially have intense hunting instincts—build a rock-solid whistle recall before giving off-leash freedom in woods.
+- **Velcro attachment:** Strongly bonded to their household and prone to separation distress if left alone for long workdays.
+- **Ear infections & coat care:** Long, heavy, feathered ears trap moisture and burrs; regular ear checks plus brushing 3× a week and trimming every 8 weeks keep mats away.
+- **Resource guarding (some lines):** Occasionally guard stolen socks or high-value chews—teach cheerful trade-up games from puppyhood.
 
-### English vs American Cocker and Springer
+### Best fit vs. poor fit
 
-The [American Cocker Spaniel](/compare/english-cocker-spaniel-vs-american-cocker-spaniel/) is a separate breed. It is smaller, with a shorter muzzle, a rounder head and a much fuller coat. The [English Springer Spaniel](/compare/english-springer-spaniel-vs-english-cocker-spaniel/) is the Cocker's bigger, leggier cousin. Cocker Spaniels are also one parent of the popular [Cockapoo](/breeds/cockapoo/).
+- **Thrives with:** Active families, first-time owners (especially show lines), hikers and scentwork fans wanting a joyful, medium-small sporting companion.
+- **Tough match for:** Full-time commuters away 8+ hours, tidy owners who hate muddy paws/ears or calm homes accidentally picking a high-octane working-line puppy.
 
-### Coat and ears
+### Health watch-outs
 
-The silky, feathered coat needs brushing a few times a week and regular trimming, especially around the feet and ears. Those long, hanging ears trap warmth and moisture, so check and clean them weekly to prevent ear infections.
+Ask breeders for parent **PRA-prcd** and **FN** (Familial Nephropathy) DNA results, hip X-rays (**HD**), eye exams and **AON** (Adult-Onset Neuropathy) screening ([Genetic Health Guide](/genetics-health/)). Compare with the fluffier [American Cocker Spaniel](/compare/english-cocker-spaniel-vs-american-cocker-spaniel/) and larger [English Springer Spaniel](/compare/english-springer-spaniel-vs-english-cocker-spaniel/).
 
-### Health
-
-Health issues include eye diseases such as progressive retinal atrophy (PRA), hip dysplasia and familial nephropathy, a kidney disease. DNA tests exist for several of these, so ask breeders for the parents' results. Some solid-coloured Cockers are prone to "rage syndrome" (sudden aggression), which is rare but well documented. English Cockers often live 12–14 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; The Cocker Spaniel Club (UK).*
+*Sources: FCI standard 5; The Kennel Club & AKC breed standards.*

@@ -1,23 +1,23 @@
-The Parson Russell Terrier is the closest modern breed to the original fox terriers of the Reverend John "Jack" Russell, a hunting parson in Devon in the 19th century. He bred mostly white terriers with long enough legs to keep up with horses and hounds, and a narrow enough chest to follow a fox underground. Over time, Russell-type terriers split into several breeds. The Parson is the taller, square-built type, while the Jack Russell Terrier is shorter in the leg.
+The closest living match to Reverend John "Jack" Russell's 19th-century Devon fox terriers, the Parson Russell Terrier was bred with longer legs to gallop beside hounds and a narrow chest to bolt foxes underground. Expect **maximum athleticism in a 6–7.5 kg package**: sharper, taller and faster than the shorter-legged [Jack Russell Terrier](/compare/jack-russell-terrier-vs-parson-russell-terrier/), with an engine that rarely idles.
 
-### What a Parson's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 14 in (35.5 cm) at the shoulder for males and 13 in (33 cm) for females. Parsons weigh about 6–7.5 kg (13–17 lb). A Parson reaches just below an adult's knee. It's square, athletic and narrow-chested. It suits most homes but needs a lot of exercise. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=parson-russell-terrier).
+Bold, whip-smart and irrepressibly fun, Parsons are true working terriers that bond tightly with active owners. More intense than a [Border Terrier](/compare/border-terrier-vs-parson-russell-terrier/) or [Miniature Schnauzer](/compare/miniature-schnauzer-vs-parson-russell-terrier/), they shine in [Agility](/sports/#agility), flyball, earthdog trials and trail running. Give a Parson daily physical mileage plus brain work and it turns into a comic, affectionate housemate; skimp on outlets and it invents chaotic ones.
 
-### Can a Parson fly in the cabin?
+### Common challenges to watch for
 
-Sometimes. A light Parson in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but bigger ones won't. Check with the [airline cabin check](/calculators/airline-cabin/#breed=parson-russell-terrier).
+- **Relentless energy & boredom destruction:** Short strolls never touch the sides—under-exercised Parsons dig craters, shred cushions and bark relentlessly.
+- **Hair-trigger prey drive:** Small wildlife, cats and fast joggers trigger instant chase; secure fencing and realistic off-lead management are essential.
+- **Boldness toward other dogs:** Confident and quick to escalate with pushy dogs, requiring early socialisation and calm, clear boundaries.
+- **Escape artist & climber:** Athletic enough to scale low fences, squeeze through gaps and dig under gates—plus lighter dogs only barely fit [airline cabins](/calculators/airline-cabin/#breed=parson-russell-terrier).
 
-### Parson vs Jack Russell and Border Terrier
+### Best fit vs. poor fit
 
-The [Jack Russell Terrier](/compare/jack-russell-terrier-vs-parson-russell-terrier/) is shorter in the leg and slightly longer than tall, at about 25–30 cm. The [Border Terrier](/compare/border-terrier-vs-parson-russell-terrier/) is a similar size but has an otter-like head and a grizzle or red coat. A [Miniature Schnauzer](/compare/miniature-schnauzer-vs-parson-russell-terrier/) is about the same height.
+- **Thrives with:** Energetic, outdoorsy, humorous owners or dog-sport handlers who want a tireless, clever partner and enjoy daily training.
+- **Tough match for:** Sedentary households, families with free-roaming small pets or first-time owners expecting a low-key small companion.
 
-### Temperament and exercise
+### Health watch-outs
 
-Parsons are energetic, clever, bold and full of fun, real working terriers. They need plenty of exercise every day and mental stimulation: long walks, games, agility, earthdog trials or flyball. They love to dig, chase and explore, so a secure garden is essential, and recall can be unreliable near small animals. A bored Parson can be noisy and destructive. With enough to do, they're affectionate and entertaining companions.
+Hardy and long-lived (13–15 years), yet buy only from breeders testing parents for **Primary Lens Luxation (PLL)**, **Late-Onset & Spinocerebellar Ataxia (LOA/SCA)** via DNA, **BAER hearing tests** (congenital deafness in white-coated terriers) and **patellar luxation** ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-Parsons come in a smooth coat and a broken (rough) coat. Both shed and need weekly brushing, and broken coats benefit from occasional hand-stripping. Known health problems include lens luxation (a displaced lens in the eye), deafness, ataxia and loose kneecaps, and DNA tests exist for some of these. Parsons often live 13–15 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 339 (Parson Russell Terrier).*
+*Sources: FCI standard 339; AKC & The Kennel Club breed standards.*

@@ -1,23 +1,23 @@
-Der Brüsseler Griffon begann im Brüssel des 19. Jahrhunderts als Stallhund, den Kutscher zum Rattenfangen hielten. Kreuzungen mit Mops, King Charles Spaniel und Affenpinscher gaben ihm sein flaches Gesicht und seine große Persönlichkeit, und er wurde zum Liebling des belgischen Königshauses, vor allem von Königin Marie Henriette. Sein fast menschlicher Ausdruck mit großen Augen und bärtigem, affenähnlichem Gesicht machte ihn zum Filmstar in *Besser geht's nicht* (1997). Heute ist er ein anhänglicher, sensibler und selbstbewusster Begleiter.
+Im 19. Jahrhundert als Stall-Rattenfänger in Brüssel entstanden und durch Einkreuzung von Mops, King Charles Spaniel und Affenpinscher zum Liebling von Königin Marie Henriette geworden, trägt der Brüsseler Griffon einen unverwechselbar fast menschlichen Ausdruck. Die FCI trennt drei Varietäten – den rauen roten **Griffon Bruxellois**, den rauen schwarzen/lohfarbenen **Griffon Belge** und den glatthaarigen **Petit Brabançon** –, allesamt temperamentvoller als [Pekingese](/de/vergleich/bruesseler-griffon-vs-pekingese/) oder [Japan Chin](/de/vergleich/bruesseler-griffon-vs-japan-chin/).
 
-### Eine Rasse oder drei?
+### Wesen & Verhalten im Alltag
 
-Die FCI erkennt drei verwandte Rassen an: den **Griffon Bruxellois** (raues, rotes Fell), den **Griffon Belge** (raues Fell in Schwarz oder Schwarz-Loh) und den **Petit Brabançon** (glattes Fell). AKC und Kennel Club führen sie als eine Rasse, den Brussels Griffon, mit rauem und glattem Fell und mehreren Farben.
+Ein Brüsseler Griffon wohnt nicht nur bei dir – er kommentiert deinen Alltag mit komischem Ernst. Innig anhänglich und oft besonders stark auf eine Bezugsperson fixiert, ist er klug, verspielt und im Klein-Hunde-[Agility](/de/hundesport/#agility) überraschend flink, am liebsten aber hautnah auf dem Sofa.
 
-### Was die Größe eines Brüsseler Griffons im Alltag bedeutet
+### Typische Herausforderungen
 
-Der AKC-Standard verlangt etwa 3,5–4,5 kg. Brüsseler Griffons messen etwa 18–25 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins. Sie sind quadratische, robuste kleine Hunde mit kurzem Rücken. Ein Griffon passt in jedes Zuhause und braucht meist eine Box oder Tasche von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=brussels-griffon).
+- **Starke Anhänglichkeit:** Langes Alleinsein verkraftet er schlecht – ohne behutsames Training drohen Jammern und Trennungsstress.
+- **Kurznasige Hitze- & Flug-Grenzen:** Die flache Schnauze erschwert das Hecheln bei Sommerhitze und schließt Frachtraum-Flüge aus – zum Glück erfüllt er meist locker die [Flugzeugkabinen-Grenzen](/de/rechner/flugzeugkabine/#breed=brussels-griffon).
+- **Sensibel, aber selbstbewusst:** Grobe Strenge verletzt ihn nachhaltig, während fehlende Grenzen schnell einen kleinen Haustyrannen formen.
+- **Fell- & Gesichtspflege:** Rauhaarige Griffons müssen getrimmt werden; der glatte Petit Brabançon haart stärker, und Augenfalten brauchen tägliche Reinigung.
 
-### Fliegen mit einem Brüsseler Griffon
+### Passt gut vs. passt eher nicht
 
-Ein Griffon passt problemlos in die Kabine und bleibt selbst mit Tasche weit unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=brussels-griffon). Wegen seines flachen Gesichts nehmen ihn viele Airlines ohnehin nicht im Frachtraum mit.
+- **Passt hervorragend zu:** Zugewandten Singles, Paaren, Homeoffice-Haltern und Stadtwohnungen mit Sinn für einen originellen, verschmusten Charakterkopf.
+- **Passt eher nicht zu:** Stürmischen Kleinkind-Haushalten (empfindliche Augen), langen Bürotagen außer Haus oder Hitze-Joggern.
 
-### Griffon, Pekingese und Japan-Chin
+### Wichtige Gesundheits- & Qualzucht-Vorsorge
 
-Der [Pekingese](/compare/brussels-griffon-vs-pekingese/) und der [Japan-Chin](/compare/brussels-griffon-vs-japanese-chin/) sind ähnlich groß und ebenfalls flachgesichtig. Der Pekingese ist niedriger und länger, mit langem Fell, der Chin eleganter, mit seidigem Fell.
+Langlebig (12–15 Jahre), aber anatomisch belastet: Prüfe seriöse Zuchten zwingend auf **freie Atemwege (BOAS)**, **CM/SM (Syringomyelie)**, **Patellaluxation** und **Augenerkrankungen/Hornhautverletzungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Wesen und Gesundheit
-
-Griffons sind sehr an ihre Menschen gebunden, oft an eine Person besonders. Sie sind sensibel, aufmerksam und manchmal stur, mit großem Selbstbewusstsein. Sie brauchen sanfte Erziehung und bleiben ungern allein. Rauhaarige Griffons müssen regelmäßig gebürstet und getrimmt werden, glatthaarige haaren mehr, brauchen aber weniger Pflege. Gesundheitlich kommen Atemprobleme durch das flache Gesicht, Augenverletzungen, Patellaluxation und Syringomyelie vor, eine Erkrankung des Rückenmarks. Griffons werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standards Nr. 80, 81 und 82 (Griffon Bruxellois, Griffon Belge, Petit Brabançon).*
+*Quellen: FCI-Standards Nr. 80, 81 und 82 (Griffon Bruxellois, Griffon Belge, Petit Brabançon); AKC.*

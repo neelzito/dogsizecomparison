@@ -1,19 +1,23 @@
-The Kai Ken comes from the mountains of Yamanashi Prefecture (formerly Kai province) in Japan, where it was used to hunt deer, boar and other game. It's one of Japan's six native spitz breeds and was declared a natural monument in 1934. It's known as the "tiger dog" (*Tora Inu*) because of its brindle coat. It's rare outside Japan.
+Forged in the steep mountains of Japan's Yamanashi Prefecture (formerly Kai province) to hunt deer and wild boar—and declared a Natural Monument in 1934—the Kai Ken (*Tora Inu*, or "tiger dog") is one of Japan's six native spitz breeds. Larger and slightly more people-orientated than the [Shiba Inu](/compare/shiba-inu-vs-kai-ken/) yet leaner than a [Standard Schnauzer](/compare/kai-ken-vs-standard-schnauzer/), it stays a nimble, primitive mountain hunter at heart.
 
-### What a Kai Ken's size means at home
+### Personality & everyday behaviour
 
-The breed standard calls for about 18.5–19.5 in (47–49.5 cm) at the shoulder for males and 15.5–17 in (39.5–43 cm) for females. Kai Ken weigh about 13.5–18 kg (30–40 lb) for males and 11.5–16 kg (25–35 lb) for females. A Kai reaches roughly an adult's knee. It's lean, agile and athletic. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=kai-ken). It's too heavy for an airline cabin.
+Beneath its striking brindle coat (see how tiger-striping works in our [Coat Genetics Guide](/coat-genetics/)), the Kai Ken is fiercely loyal, quiet indoors and deeply bonded to its immediate family. With strangers it remains **naturally aloof and watchful**. Agile enough to climb trees and swim cold rivers, it thrives on brisk trail hikes, nosework and [Mantrailing](/sports/#mantrailing) rather than crowded dog parks.
 
-### Kai Ken vs Shiba, Shikoku and Klee Kai
+### Common challenges to watch for
 
-The Kai Ken is larger than the Shiba Inu and similar in height to the [Shikoku](/breeds/shikoku/), but lighter. The [Alaskan Klee Kai](/compare/alaskan-klee-kai-vs-kai-ken/), despite the similar name, is unrelated and much smaller. Next to a [Standard Schnauzer](/compare/kai-ken-vs-standard-schnauzer/), a Kai is about the same height and lighter.
+- **Escape-artist agility:** Bred for rocky mountain terrain, a Kai can scale or leap standard fences with ease—high, escape-proof fencing is non-negotiable.
+- **Intense hunting & prey drive:** Wildlife, cats and fast-moving small animals trigger instant pursuit; off-lead freedom is rarely reliable outside fenced areas.
+- **Reserved & selective with strangers:** Can turn wary or defensive without calm, steady early socialisation; never force greetings from unfamiliar people or pushy dogs.
+- **Sensitive yet independent:** Learns fast, yet shuts down under harsh corrections—requires respectful, reward-based consistency and blows its dense double coat seasonally.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Kai Ken are loyal, intelligent and alert, often bonding closely with their family and reserved with strangers. They're agile and can climb, so they need a secure garden, and their prey drive is strong. They need daily exercise and patient training.
+- **Thrives with:** Experienced, outdoorsy owners with a securely fenced garden who respect primitive spitz independence and want a clean, devoted (12–15 yr) trail partner.
+- **Tough match for:** First-time buyers expecting off-lead golden-retriever friendliness, busy dog-park regulars or homes with free-roaming small pets.
 
-### Care and health
+### Health watch-outs
 
-The double coat sheds seasonally. Kai Ken are generally healthy and often live 12–15 years.
+Thanks to careful preservation breeding, the Kai Ken is notably hardy. Still check parent clearances for **hips**, **patellas** and **eyes**, and watch for mild hereditary **epilepsy** or **autoimmune** lines ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 317 (Kai); Kai Ken Society of America; Nihon Ken Hozonkai.*
+*Sources: FCI standard No. 317 (Kai); Nihon Ken Hozonkai; Kai Ken Society of America.*

@@ -1,23 +1,23 @@
-Der Kerry Blue Terrier stammt aus dem County Kerry im Südwesten Irlands, wo er als Allround-Hofhund diente: Er jagte Ratten, Dachse und Otter, hütete Vieh und bewachte das Haus. Anfang des 20. Jahrhunderts wurde er zum Symbol des irischen Nationalismus, und Michael Collins besaß einen berühmten Kerry Blue. Das auffälligste Merkmal der Rasse ist ihr weiches, welliges blaugraues Fell, das schwarz zur Welt kommt und nach und nach heller wird.
+Im irischen County Kerry als vielseitiger Hof-Allrounder gezüchtet – zum Jagen von Ratten, Dachsen und Ottern ebenso wie zum Hüten und Bewachen –, verbirgt der Kerry Blue Terrier unter seinem weichen, welligen blaugrauen Fell geballte Muskelkraft. Optisch eng verwandt mit dem [Irish Soft Coated Wheaten Terrier](/de/vergleich/kerry-blue-terrier-vs-irish-soft-coated-wheaten-terrier/), zeigt er spürbar mehr Schärfe und Durchsetzungskraft, vergleichbar mit einem [American Pit Bull Terrier](/de/vergleich/american-pit-bull-terrier-vs-kerry-blue-terrier/).
 
-### Was die Größe eines Kerry Blue im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 45,5–49,5 cm Schulterhöhe für Rüden, Hündinnen sind etwas kleiner. Rüden wiegen etwa 15–18 kg, Hündinnen etwas weniger. Einem Erwachsenen reicht ein Kerry Blue etwa bis zum Knie. Er ist quadratisch, sportlich und gut bemuskelt. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=kerry-blue-terrier). Für die Flugzeugkabine ist er zu schwer.
+Pechschwarz geboren, hellt das Fell innerhalb von bis zu 18 Monaten zu Schiefer- oder Silberblau auf (mehr im [Fellfarben-Genetik-Guide](/de/fellfarben-genetik/)). Der 15–18 kg schwere Athlet ist schlau, verspielt, wachsam und seiner Familie tief ergeben. Mit klarer Führung blüht er im [Agility](/de/hundesport/#agility), bei Suchspielen oder langen Laufrunden richtig auf.
 
-### Kerry Blue und Soft Coated Wheaten
+### Typische Herausforderungen
 
-Der [Irish Soft Coated Wheaten Terrier](/compare/kerry-blue-terrier-vs-soft-coated-wheaten-terrier/), ein weiterer irischer Terrier, ist etwa gleich groß. Beide haben ein ähnlich weiches, welliges Fell, doch der Wheaten ist weizenfarben und mit anderen Hunden meist umgänglicher. Der [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-kerry-blue-terrier/) ist etwas größer und deutlich schwerer.
+- **Unverträglichkeit mit Artgenossen:** Selbstbewusst und schnell bereit zur Auseinandersetzung – besonders bei gleichgeschlechtlichen Hunden; Hundewiesen meiden und frühes Leinen-Training priorisieren.
+- **Hoher Pflege- & Kostenaufwand:** Das kaum haarende Fell wächst lebenslang nach und braucht zweimal pro Woche gründliches Bürsten sowie alle 4–8 Wochen einen Schnitt (plane mit dem [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=kerry-blue-terrier)).
+- **Starker Jagdtrieb:** Katzen, Kaninchen und Wild wecken sofort seinen Jagdeifer.
+- **Eigenwilliger Dickkopf:** Braucht von Anfang an souveräne, konsequente und abwechslungsreiche Erziehung – Inkonsequenz nutzt er sofort aus.
 
-### Schwarz geboren, blau geworden
+### Passt gut vs. passt eher nicht
 
-Kerry-Blue-Welpen kommen schwarz zur Welt. Ihr Fell hellt sich nach und nach zu Blaugrau auf, was bis zu 18 Monate oder länger dauern kann. Erwachsene Hunde reichen von tiefem Schiefergrau bis hellem Silberblau.
+- **Passt hervorragend zu:** Aktiven, selbstsicheren Haltern, die einen klugen, nicht haarenden, loyalen Sport-Terrier (12–15 Jahre) suchen und Zeit für regelmäßige Fellpflege einplanen.
+- **Passt eher nicht zu:** Ersthaltern auf der Suche nach einem pflegeleichten Jedermanns-Hund oder Haushalten mit freilaufenden Kleintieren.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Kerry Blues sind klug, lebhaft und treu, mit ihrer Familie anhänglich und gute Wachhunde. Wie viele Terrier können sie eigenwillig sein und sich mit anderen Hunden nicht vertragen, besonders mit gleichgeschlechtlichen, deshalb ist frühe Sozialisierung wichtig. Sie brauchen täglich Bewegung und geistige Beschäftigung und haben Freude an Agility, Hüten und Baujagd-Prüfungen.
+Achte unbedingt auf DNA-Befunde der Eltern für **zerebelläre Abiotrophie (PNA)** und **Faktor-XI-Mangel** (Gerinnungsstörung) sowie auf **Augenuntersuchungen** und mögliche gutartige **Hautzysten** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fell und Gesundheit
-
-Das weiche Fell ohne Unterwolle haart sehr wenig, wächst aber ständig. Es sollte zweimal pro Woche gebürstet und alle 4–8 Wochen geschnitten werden. Bekannte Gesundheitsprobleme sind Augenprobleme, Hautzysten sowie zerebelläre Abiotrophie (eine Nervenerkrankung) und Faktor-XI-Mangel (eine Blutgerinnungsstörung), für die es DNA-Tests gibt. Kerry Blues werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 3 (Kerry Blue Terrier); United States Kerry Blue Terrier Club.*
+*Quellen: FCI-Standard Nr. 3; AKC-Rassestandard; United States Kerry Blue Terrier Club.*

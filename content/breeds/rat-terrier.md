@@ -1,24 +1,23 @@
-The Rat Terrier is an American farm dog, developed in the early 20th century from crosses of fox terriers, Manchester Terriers, Whippets, Beagles and other breeds. Farmers used it to kill rats and other vermin and to hunt small game. Legend has it that President Theodore Roosevelt named the breed after his terriers cleared the White House of rats. The AKC recognised the Rat Terrier in 2013.
+Developed on early 20th-century American farms from Fox Terriers, Manchester Terriers, Whippets and Beagles—and famously linked in lore to President Theodore Roosevelt's White House ratters—the Rat Terrier (AKC-recognised in 2013, not FCI-recognised) was built to clear barns of vermin and hunt small game at top speed. Coming in Miniature (25.5–33 cm) and Standard (33–45.5 cm) sizes weighing 4.5–11.5 kg, it swaps the wiry coat and sharper terrier edge of the [Lakeland Terrier](/compare/lakeland-terrier-vs-rat-terrier/) for wash-and-wear smoothness and a more biddable, family-friendly streak.
 
-### Two sizes
+### Personality & everyday behaviour
 
-The AKC recognises two sizes, measured at the shoulder:
+Bright, agile and clownishly affectionate, the Rat Terrier balances serious outdoor zip with a genuine love of burrowing under blankets once the day's work is done. More eager to please than many traditional earthdogs, it excels in [Agility](/sports/#agility), [Obedience](/sports/#obedience), barn hunt and earthdog trials, while remaining **alert, quick-witted and politely reserved with strangers**.
 
-- **Miniature:** 10–13 in (25.5–33 cm)
-- **Standard:** over 13 in up to 18 in (33–45.5 cm)
+### Common challenges to watch for
 
-Rat Terriers weigh about 4.5–11.5 kg (10–25 lb). A typical one reaches just below an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=rat-terrier) suggests a 30″ (76 cm) crate for an average dog. Miniatures may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=rat-terrier).
+- **Hair-trigger vermin prey drive:** Rodents, squirrels, rabbits and fleeing cats activate instant pursuit—unsuitable around free-roaming small pets and risky off-lead near wildlife.
+- **Dedicated digger & jumper:** Whippet-like springs and terrier digging instincts demand solid, gap-free fencing and supervised garden time.
+- **High mental & physical needs:** Compact size hides farm-dog stamina; without brisk daily walks and brain games, expect barking, chewing and relentless zoomies.
+- **Vocal watchdog habits:** Quick to announce visitors or yard intruders—consistent early cues keep apartment barking under control (Miniatures often fit cabin limits; check our [Airline Cabin Calculator](/calculators/airline-cabin/#breed=rat-terrier)).
 
-### Rat Terrier vs Lakeland and Toy Fox Terrier
+### Best fit vs. poor fit
 
-The [Lakeland Terrier](/compare/lakeland-terrier-vs-rat-terrier/) is about the same size, with a wiry coat. The Toy Fox Terrier, a close relative, is smaller.
+- **Thrives with:** Active families, urban or rural sport enthusiasts and upbeat owners wanting a low-grooming, portable, ultra-clever companion.
+- **Tough match for:** Homes with pet rodents, birds or reptiles, low-energy couch-potatoes, or owners annoyed by curious, high-tempo dogs.
 
-### Temperament and exercise
+### Health watch-outs
 
-Rat Terriers are clever, lively and affectionate, devoted to their family and sometimes reserved with strangers. They need plenty of daily exercise and love to dig and chase. They're quick learners and do well at agility and earthdog trials.
-
-### Care and health
-
-The short, smooth coat needs very little grooming. Rat Terriers are generally hardy. Known problems include loose kneecaps, allergies and dental problems. They're long-lived, often 12–18 years.
+Exceptionally hardy and long-lived (**12–18 years**). Verify parent screening for **patellar luxation**, **PLL (Primary Lens Luxation)** DNA, **Legg-Calvé-Perthes disease** and **hip/cardiac checks**, and keep up with **dental care** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: AKC breed standard and breed history; Rat Terrier Club of America.*

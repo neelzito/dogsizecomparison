@@ -1,23 +1,23 @@
-Der Puli ist ein ungarischer Hütehund mit über tausendjähriger Geschichte. Seine Vorfahren kamen wahrscheinlich mit den Magyaren, die sich im 9. Jahrhundert im Karpatenbecken niederließen. Ungarische Hirten hüteten mit dem kleinen, wendigen Puli die Schafe, während der große Komondor die Herde bewachte. Berühmt ist der Puli für sein Schnurfell, das natürliche Dreadlocks bildet, die ihn vor Wetter und Wölfen schützten. Er ist schnell, klug und voller Energie, mit federnder, springender Bewegung.
+Vor über tausend Jahren mit den Magyaren ins Karpatenbecken gelangt, um Schafherden flink zu treiben, während der riesige Komondor sie bewachte, verbirgt der Puli unter seinen berühmten Zottelschnüren einen akrobatischen, unermüdlichen ungarischen Hütehund. Mit 11,5–16 kg liegt er größenmäßig beim [Miniature American Shepherd](/de/vergleich/miniature-american-shepherd-vs-puli/) und steht dem [Norwegischen Buhund](/de/vergleich/norwegischer-buhund-vs-puli/) an Ausdauer in nichts nach.
 
-### Was die Größe eines Pulis im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 43 cm Schulterhöhe für Rüden und 40,5 cm für Hündinnen bei etwa 11,5–16 kg. Einem Erwachsenen reicht ein Puli bis knapp unter das Knie, und sein Fell lässt ihn größer und runder wirken. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=puli). Für die Flugzeugkabine ist er zu schwer.
+Blitzgescheit, tief loyal und federnd-lebhaft verfolgt der Puli jeden Schritt seiner Familie, bleibt aber **Fremden gegenüber von Natur aus misstrauisch**. Darauf gezüchtet, blitzschnell zu wenden und sogar über Schafsrücken zu springen, brilliert er im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience) und an der Herde. Bis ins hohe Alter verspielt, will er ein vollwertiger Partner im Alltag sein.
 
-### Puli, Komondor und Miniature American Shepherd
+### Typische Herausforderungen
 
-Der Komondor ist der riesige, weiß beschnürte Vetter des Pulis: viel größer und etwa viermal so schwer. Der [Miniature American Shepherd](/compare/miniature-american-shepherd-vs-puli/) ist etwa gleich groß, sieht mit seinem normalen Doppelfell aber völlig anders aus. Der [Norwegische Buhund](/compare/norwegian-buhund-vs-puli/) ist etwas größer und schwerer.
+- **Aufwendige Schnurenpflege (oder Kurzschur):** Ab etwa 9 Monaten bilden sich Schnüre, die regelmäßig von Hand getrennt – niemals gebürstet – werden müssen; nach dem Baden dauert das Trocknen oft über 24 Stunden (viele Familien wählen eine pflegeleichte Kurzschur, plane Pflegekosten ein im [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=puli)).
+- **Stimmfreudiger Wächter:** Meldet Klingeln, Jogger und Gartengeräusche ausdauernd – in enger Nachbarschaft muss ein verlässliches Ruhesignal früh sitzen.
+- **Bestimmender Hütetrieb:** Schlau und etwas eigensinnig – neigt ohne klare, humorvolle Führung dazu, rennende Kinder zu maßregeln oder den Haushalt zu dirigieren.
+- **Hoher Beschäftigungsbedarf:** Braucht täglich echte Kopfarbeit und flotte Bewegung, sonst entlädt sich die Federkraft in Dauerbellen und Unsinn.
 
-### Die Schnüre
+### Passt gut vs. passt eher nicht
 
-Puli-Welpen haben weiches, flauschiges Fell. Ab etwa 9 Monaten beginnt das Fell, Schnüre zu bilden, die regelmäßig von Hand getrennt werden müssen, damit sie nicht zu großen Klumpen verfilzen. Ein voll beschnürtes Fell kann bis zum Boden reichen und braucht lange zum Baden und Trocknen. Ist das Fell einmal beschnürt, darf es nie gebürstet werden. Viele Halter halten es kurz, was viel einfacher ist. Pulis sind meist schwarz, aber auch weiß, grau und falbfarben.
+- **Passt hervorragend zu:** Aktiven, hundesportbegeisterten Menschen, die Spaß an bewusster Fellpflege (oder regelmäßigem Scheren) und einem treuen, witzigen Hütehund haben.
+- **Passt eher nicht zu:** Käufern, die ein pflegeleichtes Fell suchen, sehr ruhigen Mietshäusern oder bequemen Haltern ohne Lust auf meinungsstarke Hunde.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Pulis sind lebhaft, intelligent und sehr treu, ihrer Familie ergeben und Fremden gegenüber oft misstrauisch, was sie zu guten Wachhunden macht. Sie sind echte Hütehunde: energiegeladen, schnell und manchmal herrisch. Sie brauchen täglich Bewegung und geistige Beschäftigung und machen sich gut im Agility, in der Unterordnung und beim Hüten. Sie können stur sein, das Training sollte also konsequent sein und Spaß machen.
+Insgesamt robuste Rasse mit **10–15 Jahren** Lebenserwartung. Achte auf Zuchtbefunde zu **Hüftdysplasie (HD)**, **Augenerkrankungen (PRA)**, **DM (Degenerative Myelopathie)** und **Patellaluxation** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Pulis sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie, Augenkrankheiten wie progressive Retinaatrophie (PRA) und degenerative Myelopathie. Sie werden oft 10–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 55 (Puli); Puli Club of America.*
+*Quellen: FCI-Standard Nr. 55 (Puli); AKC-Rassestandard; Puli Club of America.*

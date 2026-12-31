@@ -1,19 +1,23 @@
-Der Field Spaniel entstand im 19. Jahrhundert in England aus denselben Linien wie Cocker und Sussex Spaniel. Züchter sortierten Spaniels nach Gewicht, und Hunde über etwa 11 kg (25 lb) wurden zu Field Spaniels. Ausstellungszüchter übertrieben dann seinen langen, niedrigen Körper, und die Rasse starb fast aus. Im 20. Jahrhundert stellten Züchter einen ausgewogeneren, praktischen Jagdhund wieder her. Er ist bis heute selten: Der Kennel Club führt ihn als gefährdete einheimische Rasse.
+Im England des 19. Jahrhunderts als kräftiger, gründlicher Stöberhund entstanden – und nach extremen Show-Übertreibungen beinahe ausgestorben –, gehört der restaurierte Field Spaniel heute zu den seltensten britischen Jagdhunden. Ruhiger und überlegter als ein hibbeliger Cocker und etwas zurückhaltender als ein [Welsh Springer Spaniel](/de/vergleich/field-spaniel-vs-welsh-springer-spaniel/), verbindet er ein sanftes Wesen mit echter Ausdauer im Gelände.
 
-### Was die Größe eines Field Spaniels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 45,5 cm Schulterhöhe für Rüden und 43 cm für Hündinnen. Field Spaniels wiegen etwa 16–22,5 kg. Einem Erwachsenen reicht ein Field etwa bis zum Knie. Er ist etwas länger als hoch, kräftig und sportlich. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=field-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Liebevoll, feinfühlig und eng an seine Menschen gebunden, möchte der Field Spaniel mitten im Familienalltag leben, ohne im Haus überzudrehen. Draußen übernimmt seine Nase das Kommando: Er liebt Waldrunden, Schwimmen, Apportieren und Nasenarbeit wie [Mantrailing](/de/hundesport/#mantrailing). Anders als stürmische Spaniels, die jeden Fremden anspringen, begegnet er unbekannten Menschen anfangs höflich abwartend, taut aber herzlich auf.
 
-### Field, Welsh Springer und Cocker
+### Typische Herausforderungen
 
-Der [Welsh Springer Spaniel](/compare/field-spaniel-vs-welsh-springer-spaniel/) ist etwa gleich groß und etwas schwerer, immer rot-weiß. Der English Cocker ist kleiner. Field Spaniels sind meist einfarbig schwarz, leberbraun oder schimmelfarben.
+- **Sehr feinfühliges Wesen:** Grobe Korrekturen oder ständige Hektik verunsichern ihn sofort; er braucht ruhige, motivierende Erziehung über positive Verstärkung.
+- **Schlechtes Alleinbleiben:** Als ausgesprochen menschenbezogener Begleiter leidet er unter langen Arbeitstagen allein und neigt dann zu Jammern oder Zerstören.
+- **Jagdnase im Unterholz:** Zum Stöbern im dichten Gebüsch gezüchtet, blendet er Rufe aus, wenn der Rückruf unter Wildgeruch nicht sauber trainiert wird.
+- **Ohren- & Fellpflege:** Die langen, schweren Behänge stauen nach dem Schwimmen Feuchtigkeit und brauchen regelmäßige Kontrolle, das seidige Fell zwei Bürsten-Einheiten pro Woche.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Field Spaniels sind sanft, anhänglich und sensibel, ruhiger als viele Spaniels. Sie brauchen täglich Bewegung und lieben Apportieren und Schwimmen. Sie sprechen am besten auf sanfte, belohnungsbasierte Erziehung an.
+- **Passt hervorragend zu:** Sanften, naturverbundenen Familien oder Aktiven, die gerne wandern, schwimmen oder Nasenarbeit machen und viel Zeit für ihren Hund haben.
+- **Passt eher nicht zu:** Vollzeit-Pendlern ohne Betreuung, ungeduldigen Ausbildern oder Menschen, die einen sofort aufgeschlossenen Draufgänger erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das seidige, glatte Fell mit Befederung sollte zweimal pro Woche gebürstet werden, und die Ohren müssen regelmäßig kontrolliert werden. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Schilddrüsenunterfunktion und Ohrenentzündungen. Field Spaniels werden oft 12–13 Jahre alt.
+Wegen des kleinen Genpools ist eine seriöse Zucht entscheidend. Achte auf **HD-Röntgen**, **Schilddrüsen-Checks (Hypothyreose)**, **Augenuntersuchungen (PRA/Katarakt)** und konsequente **Ohrenpflege** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung: etwa 12–13 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club und Liste gefährdeter einheimischer Rassen.*
+*Quellen: FCI-Standard Nr. 123 (Field Spaniel); The Kennel Club Rassestandard & Liste bedrohter einheimischer Rassen; AKC-Standard.*

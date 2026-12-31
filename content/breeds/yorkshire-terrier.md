@@ -1,19 +1,23 @@
-The Yorkshire Terrier was developed in Yorkshire and Lancashire, in the north of England, in the 19th century. Workers in the textile mills and coal mines kept small terriers to catch rats. Over time the dogs got smaller and their coats longer and silkier, and the Yorkie went from working ratter to fashionable lapdog in Victorian England. Underneath the silky coat it is still a terrier: brave, curious and sometimes bossy.
+Before becoming a silk-coated Victorian lapdog, the Yorkshire Terrier was bred by Scottish weavers in northern England's textile mills to hunt rats and mice. That fearless, tenacious terrier core is still very much alive underneath the silky steel-blue and tan coat.
 
-### What a Yorkie's size means at home
+### Personality & everyday behaviour
 
-A Yorkshire Terrier stands about 18–20 cm at the shoulder, around ankle height on an adult, and weighs about 2–3 kg. The AKC standard sets an upper limit of 7 lb (3.2 kg). It is one of the smallest breeds and fits easily into a flat, a car seat or a lap. It usually needs an 18″ (46 cm) crate or carrier. See the [crate size calculator](/calculators/crate-size/#breed=yorkshire-terrier). Its tiny size also means it can be hurt by a fall from a sofa or arms, or by being stepped on, so supervise it with young children and bigger dogs.
+Yorkies are affectionate, sprightly, fiercely loyal little dogs that act ten times their weight. They love curling up with their people, yet stay alert and curious outdoors—ready to chase squirrels, bark at passing dogs or investigate every rustle in the hedge. Because their hair grows continuously like human hair rather than shedding seasonally, they leave far less loose hair on furniture than double-coated toy breeds.
 
-### Flying with a Yorkie
+### Common challenges to watch for
 
-A Yorkie is one of the easiest breeds to take on a plane. Even with a carrier, it stays well under the 8 kg (17.6 lb) limit many airlines set for dogs in the cabin, so it can usually travel at your feet. Use the [airline cabin check](/calculators/airline-cabin/#breed=yorkshire-terrier) for your airline, and get your Yorkie used to its carrier before the trip.
+- **Vocal terrier watchdog:** Quick to bark at doorbells, noises and unfamiliar visitors unless calmly trained early.
+- **Ongoing grooming budget:** Low shedding trades vacuuming for **daily brushing** (if kept long) or **professional clipping every 6–8 weeks**—check the [Dog Cost Calculator](/calculators/dog-cost/#breed=yorkshire-terrier).
+- **Feisty bravery & prey drive:** Bold enough to challenge much larger dogs; supervise closely around small pets and large unfamiliar dogs.
+- **Stubbornness & house-training:** Clever and trainable, yet independent enough to need patient, upbeat housebreaking.
 
-### Coat care
+### Best fit vs. poor fit
 
-The Yorkie's coat is fine and silky, more like human hair than fur, and it sheds very little. A show coat is grown to the floor, but most pet owners keep it in a short "puppy cut", which is much easier to look after. Either way, it needs regular brushing and trimming, and the hair on top of the head is often tied up so it stays out of the eyes.
+- **Thrives with:** City and apartment owners wanting a lively, portable, low-shedding companion with real spunk and easy [in-cabin air travel](/calculators/airline-cabin/#breed=yorkshire-terrier).
+- **Tough match for:** Homes with very young toddlers (fragile 2–3 kg bones), noise-sensitive walls without training commitment, or owners avoiding regular grooming bills.
 
-### Health
+### Health watch-outs
 
-Small breeds often have dental problems because their teeth are crowded in a small jaw. Brush your Yorkie's teeth regularly and have them checked at vet visits. Loose kneecaps (luxating patella) and a weak windpipe (tracheal collapse) are also known in the breed, so many owners use a harness instead of a collar. Be wary of "teacup" Yorkies: very small dogs bred below the standard size tend to have more health problems. Yorkies often live 11–15 years.
+Key concerns include dental tartar, patellar luxation, tracheal collapse (use a soft harness!), hypoglycaemia in small puppies, portosystemic liver shunts and **pancreatitis** from fatty table scraps ([Toxic Foods & Plants](/toxic-foods-plants/)). Compare with the [Chihuahua](/compare/chihuahua-vs-yorkshire-terrier/).
 
-*Sources: AKC breed standard; The Kennel Club breed standard; Yorkshire Terrier Club of America.*
+*Sources: FCI standard 86; The Kennel Club & AKC breed standards.*

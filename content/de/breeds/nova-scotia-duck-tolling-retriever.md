@@ -1,19 +1,23 @@
-Der Nova Scotia Duck Tolling Retriever, kurz „Toller“, entstand im 19. Jahrhundert im Yarmouth County in Nova Scotia im Osten Kanadas. Er hat eine ungewöhnliche Jagdtechnik, das „Tolling“: Der Hund spielt und tollt am Ufer herum, woraufhin neugierige Enten näher heranschwimmen, bis in Schussweite des versteckten Jägers. Dann apportiert der Hund die geschossenen Vögel aus dem Wasser. Vermutlich ahmt dieses Verhalten nach, wie Füchse Wasservögel anlocken. Der Toller ist der kleinste der Retriever und der Provinzhund von Nova Scotia.
+In Nova Scotia im Osten Kanadas gezüchtet, um spielerisch am Ufer entlangzutollen – neugierige Enten anzulocken („tolling“) und anschließend aus eiskaltem Wasser zu apportieren –, ist der Nova Scotia Duck Tolling Retriever („Toller“) zwar der kleinste aller Retriever, bringt aber **deutlich mehr Arbeitsfokus und Border-Collie-ähnlichen Drive mit, als viele Golden-Retriever-Fans erwarten**.
 
-### Was die Größe eines Tollers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 45,5–53,5 cm für Rüden und 43–51 cm für Hündinnen bei etwa 16–22,5 kg. Einem Erwachsenen reicht ein Toller etwa bis zum Knie. Er ist kompakt, muskulös und wendig. Der [Hundebox-Rechner](/calculators/crate-size/#breed=nova-scotia-duck-tolling-retriever) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll); ein kleinerer Toller passt womöglich in eine 91-cm-Box. Für die Flugzeugkabine ist er zu schwer.
+Toller sind messerscharfe, zutiefst loyale, athletische Arbeitspartner, die ihre Familie lieben und im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Dock Diving und in der Dummyarbeit glänzen. Anders als rundum distanzlose Golden oder Labradore bleiben Toller **Fremden gegenüber oft höflich zurückhaltend**, hoch fokussiert auf ihren Menschen und emotional überraschend sensibel. Ähnlich groß wie ein [Epagneul Breton](/de/vergleich/epagneul-breton-vs-nova-scotia-duck-tolling-retriever/) und etwas kompakter als ein [English Springer Spaniel](/de/vergleich/english-springer-spaniel-vs-nova-scotia-duck-tolling-retriever/), ist er ein echter mittelgroßer Hochleistungssportler.
 
-### Toller, Golden Retriever, Breton und Springer
+### Typische Herausforderungen
 
-Viele halten einen Toller für einen kleinen Golden Retriever. Er ist aber viel kleiner, mit röterem Fell und meist weißen Abzeichen an Brust, Pfoten und Rutenspitze. Der [Epagneul Breton](/compare/brittany-vs-nova-scotia-duck-tolling-retriever/) ist etwa gleich groß, aber leichter. Der [English Springer Spaniel](/compare/english-springer-spaniel-vs-nova-scotia-duck-tolling-retriever/) ist etwas größer.
+- **Der legendäre „Toller-Schrei“:** Hohe Erregung beim Hundesport, am See oder beim Anblick des Dummys löst ein ohrenbetäubend hohes Kreischen aus – völlig rassetypisch, für Nachbarn aber gewöhnungsbedürftig!
+- **Echter Arbeitsdrang, kein Mini-Golden:** Braucht täglich 90+ Minuten echtes Laufen, Schwimmen, Apportieren und Kopfarbeit; unterforderte Toller werden unruhig, laut und zerstörerisch.
+- **Sensibilität & Fremden-Zurückhaltung:** Harsche Korrekturen verunsichern ihn rasch; ruhige frühe Sozialisierung verhindert Scheu vor neuen Menschen.
+- **Starker Fellwechsel:** Das dichte, wasserabweisende rote Doppelfell wirft zweimal im Jahr enorme Unterwolle ab und braucht 2–3× wöchentliches Bürsten.
 
-### Energie und der „Toller-Schrei“
+### Passt gut vs. passt eher nicht
 
-Toller sind intelligent, energiegeladen und verspielt, mit starkem Apportierdrang. Sie brauchen jeden Tag viel Bewegung, am besten mit Schwimmen und Apportieren, dazu Kopfarbeit. Sie glänzen im Agility, in der Unterordnung und beim Dock Diving. Vor Aufregung stoßen viele einen hohen, schrillen Laut aus, den „Toller-Schrei“. Mit ihrer Familie sind sie anhänglich, Fremden gegenüber manchmal zurückhaltend, und sie können sensibel sein.
+- **Passt hervorragend zu:** Aktiven Hundesportlern, Wanderern, Schwimmern und Dummy-Fans, die einen handlichen, hochintelligenten, stark menschenfokussierten Retriever suchen.
+- **Passt eher nicht zu:** Gemütlichen Ersthaltern auf der Suche nach einem „kleinen Golden Retriever“, ruhigen Sofaroutinen oder hellhörigen Wohnungen mit Nulltoleranz für helle Freudenlaute.
 
-### Fell und Gesundheit
+### Wichtige Autoimmun- & DNA-Vorsorge
 
-Das mittellange, wasserabweisende Doppelfell haart stark, besonders saisonal, und sollte mehrmals pro Woche gebürstet werden. Bekannte Gesundheitsprobleme sind Morbus Addison, Autoimmunerkrankungen, Augenkrankheiten wie progressive Retinaatrophie (PRA), Hüftdysplasie und Gaumenspalte. Für einige davon gibt es DNA-Tests. Toller werden oft 12–14 Jahre alt.
+Toller tragen ein erhöhtes Risiko für Autoimmunerkrankungen (**Morbus Addison**, **SRMA / Steroid-responsive Meningitis-Arteriitis** und Polyarthritis). Achte zwingend auf Eltern-DNA-Tests für **PRA-prcd**, **CEA**, **JADD** (Juveniles Addison), **DE (Degenerative Enzephalopathie)**, **CP1/CLPS (Gaumenspalte)** sowie **Hüften (HD)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Canadian Kennel Club; FCI-Standard Nr. 312 (Nova Scotia Duck Tolling Retriever).*
+*Quellen: FCI-Standard Nr. 312; AKC & Canadian Kennel Club Rassestandards.*

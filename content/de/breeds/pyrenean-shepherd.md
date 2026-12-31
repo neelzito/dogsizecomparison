@@ -1,19 +1,23 @@
-Der Pyrenäen-Schäferhund (*Berger des Pyrénées*) ist der kleinste französische Hütehund und stammt aus den Pyrenäen. Jahrhundertelang hütete er Schafe auf den Hochweiden, oft zusammen mit dem viel größeren Pyrenäenberghund, der die Herde bewachte. Im Ersten Weltkrieg dienten Pyrenäen-Schäferhunde als Melde- und Suchhunde. Es gibt sie in zwei Typen: den **Langhaarigen** mit zotteligem Fell und den **Kurzhaarigen** (*à face rase*) mit kürzerem Haar im Gesicht.
+Als kleinster französischer Hütehund – jahrhundertelang an der Seite des riesigen Pyrenäen-Berghundes auf steilen Gebirgsweiden im Einsatz und im Ersten Weltkrieg als wendiger Melde- und Suchhund bewährt – ist der Pyrenäen-Schäferhund (*Berger des Pyrénées*) pure Hochspannung auf 7–13,5 kg. Er existiert als langhaariger (*à poil long*, FCI Nr. 141) und kurzhaariger Typ (*à face rase*, FCI Nr. 138), liegt größenmäßig beim [Mudi](/de/vergleich/mudi-vs-pyrenaeen-schaeferhund/), übertrifft aber viele Hüter noch an Reaktionsschnelle und Sensibilität.
 
-### Was die Größe eines Pyrenäen-Schäferhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 39,5–53,5 cm Schulterhöhe für Rüden und 38–52 cm für Hündinnen, wobei der kurzhaarige Typ etwas größer sein darf. Pyrenäen-Schäferhunde wiegen etwa 7–13,5 kg. Einem Erwachsenen reicht er etwa bis zum Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pyrenean-shepherd). Für die Flugzeugkabine ist er zu schwer.
+Seiner Hauptbezugsperson oft wie ein Schatten ergeben, ist der „Pyr Shep“ blitzgescheit, verspielt und extrem aufmerksam. Darauf selektiert, kleinste Zeichen des Hirten über weite Berghänge zu lesen, glänzt er auf Top-Niveau in [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Hüte- und Sucharbeit. Fremden gegenüber bleibt er jedoch **von Natur aus vorsichtig, misstrauisch und zurückhaltend**.
 
-### Pyrenäen-Schäferhund und Mudi
+### Typische Herausforderungen
 
-Der [Mudi](/compare/mudi-vs-pyrenean-shepherd/) ist etwa gleich groß. Der Pyrenäen-Schäferhund ist schlank, leicht und sehr flink.
+- **Hochspannungs-Energie & dünnes Nervenkostüm:** Braucht täglich sinnvolle Kopf- und Bewegungsarbeit sowie gezielt geübte Entspannung; unausgelastet kippt er rasch in Unruhe oder Stress.
+- **Hohe Umweltsensibilität:** Reagiert blitzschnell auf plötzliche Geräusche, Hektik oder harsche Töne – behutsame, konsequente Frühsozialisierung schützt vor Scheu und Reaktivität.
+- **Stimmfreude & Bewegungsreize:** Meldet rasch lautstark und neigt ohne Impulskontrolle zum Hüten von Joggern, Radfahrern oder tobenden Kindern.
+- **Fellbesonderheiten:** Die langhaarige Variante kann an der Hinterhand lockere Zotten bilden und braucht regelmäßiges Kämmen hinter Ohren und Läufen gegen Verfilzungen.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Pyrenäen-Schäferhunde sind intensiv, energiegeladen und sehr treu, binden sich oft eng an eine Person und sind Fremden gegenüber misstrauisch. Sie brauchen viel Bewegung und Kopfarbeit, lernen schnell und glänzen im Agility und beim Hüten. Sie können bellfreudig sein.
+- **Passt hervorragend zu:** Ambitionierten Hundesportlern, Trailrunnern und feinfühligen, geduldigen Haltern, die einen tief verbundenen, extrem wendigen und sehr langlebigen Arbeitspartner suchen.
+- **Passt eher nicht zu:** Lauten Haushalten mit groben Kleinkindern, entspannten Ersthaltern, ruppigen Trainingsmethoden oder bewegungsarmem Alltag.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das raue Fell braucht gelegentliches Bürsten und kann an der Hinterhand lockere Schnüre bilden. Pyrenäen-Schäferhunde sind im Allgemeinen gesund und gehören zu den langlebigsten Rassen, oft bis weit ins Teenageralter. Bekannte Probleme sind Hüftdysplasie und Augenerkrankungen.
+Zählt zu den **langlebigsten Hunderassen überhaupt** und erreicht oft **14–17 Jahre**. Achte auf Eltern-Befunde für **Hüftdysplasie (HD)**, **Augenuntersuchungen (PRA)**, **Patellaluxation** sowie **Epilepsie-Freiheit** in den Linien ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 141 (Berger des Pyrénées à poil long).*
+*Quellen: FCI-Standards Nr. 141 & 138 (Berger des Pyrénées); AKC-Rassestandard.*

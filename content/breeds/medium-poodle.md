@@ -1,19 +1,23 @@
-The Medium Poodle, or Moyen Poodle, is the second largest of the four Poodle sizes recognised by the FCI, the international kennel federation. It is at home in continental Europe, where German speakers call it the *Kleinpudel*. The American Kennel Club and The Kennel Club in the UK have no such class: there a dog of this height is either a large Miniature or a Standard. In the FCI standard it is the reference size, with the Standard described as an enlarged copy of it and the Miniature as a reduced one.
+Serving as the reference size in the FCI Poodle standard (35–45 cm; called *Kleinpudel* or Moyen Poodle in continental Europe, though not recognised as a separate class by the AKC or UK Kennel Club), the Medium Poodle is a sharp, athletic water-retriever descendant. It hits the sweet spot between the [Miniature Poodle](/compare/miniature-poodle-vs-medium-poodle/) and [Standard Poodle](/compare/medium-poodle-vs-standard-poodle/)—sturdy enough for mountain hikes yet easy to lift.
 
-### What a Medium Poodle's size means at home
+### Personality & everyday behaviour
 
-The FCI puts a Medium Poodle at over 35 and up to 45 cm (14–18 in) at the shoulder, around knee height on an adult or a little below. It typically weighs about 7–12 kg (15–26 lb). The standard sets no weight, so treat that as a guide. It is big enough for long walks and dog sports and still easy to lift. Check crate dimensions with the [crate size calculator](/calculators/crate-size/#breed=medium-poodle).
+Forget the pampered show-ring stereotype: underneath the curly, low-shedding coat is an exuberant, razor-sharp working athlete. Medium Poodles read human body language effortlessly and excel in [Agility](/sports/#agility), [Obedience](/sports/#obedience), [Mantrailing](/sports/#mantrailing), trick work and therapy roles. They are upbeat, social and deeply devoted to their people, bouncing happily between outdoor adventure and calm sofa company once their mind has been worked.
 
-### Medium vs Miniature and Standard Poodle
+### Common challenges to watch for
 
-The [Miniature Poodle](/compare/miniature-poodle-vs-medium-poodle/) (28–35 cm) is a head shorter. The [Standard Poodle](/compare/medium-poodle-vs-standard-poodle/) (45–60 cm) is much larger and often more than twice as heavy. All four are one breed with the same coat, colours and temperament. See [poodle sizes explained](/articles/poodle-sizes/).
+- **Serious grooming commitment & cost:** Continuously growing curls mat tightly to the skin without brushing several times a week plus professional clipping every 4–8 weeks—budget realistically with the [dog cost calculator](/calculators/dog-cost/#breed=medium-poodle).
+- **Too clever to ignore:** Boredom quickly breeds nuisance barking, counter-surfing or neurotic restlessness; daily brainwork matters as much as physical walks.
+- **Emotional sensitivity:** Picks up on household tension and wilts under harsh corrections—thrives on upbeat, consistent positive reinforcement.
+- **Strong attachment & latent hunting spark:** Hates long solo workdays, and some lines retain real bird- and water-retrieving enthusiasm near lakes or fields.
 
-### Coat care
+### Best fit vs. poor fit
 
-Like every Poodle it has a curly coat that sheds very little and keeps growing. Brush down to the skin several times a week and clip every 4–8 weeks, or it mats.
+- **Thrives with:** Active first-time or experienced owners, families and dog-sport fans who enjoy daily training and don't mind regular grooming bills.
+- **Tough match for:** Anyone wanting a wash-and-wear low-maintenance coat, or busy households leaving a dog alone without mental stimulation.
 
-### Temperament and health
+### Health watch-outs
 
-Medium Poodles are bright, quick to learn and lively, and they need daily exercise and something to think about. Inherited eye diseases such as progressive retinal atrophy occur in Poodles, so ask a breeder for eye-test results.
+Generally sturdy (12–15 years), yet verify breeder clearances for **progressive retinal atrophy (PRA)** DNA and annual **eye exams**, **patellar luxation**, **hip dysplasia (HD)**, **epilepsy** and **Addison's disease** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 172 (Poodle). Weights are typical figures from breed guides.*
+*Sources: FCI standard No. 172 (Poodle); VDH & European Poodle clubs.*

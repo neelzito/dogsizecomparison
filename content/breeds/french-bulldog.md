@@ -1,19 +1,23 @@
-The French Bulldog is a small, muscular companion with bat ears, a flat face and a big personality. Its story starts in England: in the 19th century, lace workers from Nottingham brought small "toy" bulldogs with them when they moved to northern France for work. In France the little bulldogs became fashionable in Paris, developed their upright bat ears, and later returned to England and America as the French Bulldog. Today it is hugely popular. In 2022 it became the most registered breed in the United States, overtaking the Labrador Retriever.
+Bred from miniature English Bulldogs brought to 19th-century France by lace workers, the French Bulldog was shaped for one job above all: being a compact, comical, low-barking city companion. That explains its explosive popularity in apartments—alongside very real anatomical health trade-offs every prospective owner needs to understand honestly.
 
-### What a French Bulldog's size means at home
+### Personality & everyday behaviour
 
-A Frenchie is short but heavy for its height. At about 30 cm at the shoulder it reaches roughly mid-shin on an adult, but it weighs 8–12.5 kg (18–28 lb), about as much as a [Shiba Inu](/breeds/shiba-inu/) that stands almost 10 cm taller. That compact build makes it a good flat and city dog: it doesn't need a big garden, and it fits on a sofa or in a small car. A 24″ (61 cm) crate usually fits. Check with the [crate size calculator](/calculators/crate-size/#breed=french-bulldog).
+Frenchies are affectionate, clownish "shadow dogs" that want to sit directly on your feet or beside you on the sofa. Unlike many small terriers or toy breeds, they are **remarkably quiet**—rarely yapping at hallway footsteps—and need only moderate daily walks rather than marathon runs. They generally enjoy people and adapt well to flat living, though some can be stubborn in training and occasionally pushy or selective with unfamiliar dogs.
 
-### Can a French Bulldog fly in the cabin?
+### Common challenges to watch for
 
-Usually not in Europe. Most European airlines that allow dogs in the cabin cap dog and carrier together at 8 kg (17.6 lb), and an adult Frenchie alone is usually heavier than that. Some US airlines have no weight limit as long as the carrier fits under the seat. The hold is a problem too: because of their short noses, many airlines don't accept French Bulldogs and other snub-nosed (brachycephalic) breeds in the hold at all. Check your airline's rules before you book, and see our [guide to flying with a dog in the cabin](/articles/flying-with-a-dog-in-the-cabin/).
+- **Heat & exercise intolerance:** As a flat-faced (brachycephalic) breed, Frenchies overheat dangerously fast in warm or humid weather—walk early/late in summer and never push jogging.
+- **Velcro attachment:** Strongly people-oriented; can struggle with long hours left alone without gradual training.
+- **Stubborn streak & house-training:** Playful and food-motivated, yet independent enough to ignore commands that don't feel rewarding.
+- **Snorting, snoring & flatulence:** Loud breathing, snoring and gassiness are everyday realities; noisy laboured breathing at rest is a medical warning sign, not just "normal Frenchie cute".
 
-### Breathing, heat and exercise
+### Best fit vs. poor fit
 
-The flat face that makes Frenchies so appealing also shortens their airways. Many French Bulldogs struggle to cool down, can overheat quickly in warm weather, and snore. They enjoy short walks and play, but long runs and hot days aren't for them. If you're choosing a puppy, look for parents with open nostrils that breathe quietly, and ask the breeder about breathing tests. Some kennel clubs now offer a breathing assessment for brachycephalic breeds.
+- **Thrives with:** Apartment dwellers, remote workers and relaxed households looking for a quiet, funny, affectionate indoor companion who can budget for higher veterinary/insurance costs.
+- **Tough match for:** Runners/hikers, hot-climate outdoor lifestyles, frequent flyers (most airlines ban brachycephalic breeds from cargo holds, and most Frenchies exceed the 8 kg cabin limit), or tight vet budgets.
 
-### Size variations
+### Health, spine & breathing watch-outs
 
-The breed standard sets an upper weight limit: the AKC disqualifies dogs over 28 lb (12.7 kg). There is no official "mini" or "teacup" French Bulldog. Very small dogs sold under those names are simply undersized, and are often less healthy.
+French Bulldogs carry high risks of **BOAS** (Brachycephalic Obstructive Airway Syndrome), **IVDD** spinal disc disease, skin-fold allergies and eye injuries. Seek ethical breeders using respiratory grading (RFG/BOAS) and spine/patella screening ([Genetic Health Guide](/genetics-health/)), keep your Frenchie strictly lean ([BCS & Calorie Calculator](/calculators/vitals-calories/)), use a Y-harness instead of a neck collar, and avoid fad "rare" colours like merle or extreme dilution ([Coat Genetics](/coat-genetics/)).
 
-*Sources: AKC breed standard and breed history; AKC most popular breeds 2022; The Kennel Club breed standard.*
+*Sources: FCI standard 101; AKC & The Kennel Club (RFG/BOAS scheme).*

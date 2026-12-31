@@ -1,19 +1,23 @@
-The Smooth Fox Terrier is one of the oldest fox terrier breeds, developed in England in the 18th and 19th centuries to bolt foxes from their dens for mounted hunts. It's mostly white so hunters wouldn't mistake it for the fox. The Smooth and Wire Fox Terriers were shown as one breed until they were separated. The Smooth was very popular in the late 19th century and appeared as Nipper, the dog listening to the gramophone in the "His Master's Voice" logo, though Nipper was probably a mix.
+Bred in 18th- and 19th-century England to run with mounted foxhounds and bolt foxes from underground earths—kept predominantly white so riders would not mistake it for the quarry—the Smooth Fox Terrier is a coiled spring of fearless energy, razor-sharp wit and classic earth-dog tenacity.
 
-### What a Smooth Fox Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard says males should not exceed 15.5 in (39.5 cm) at the shoulder and calls for about 18 lb (8 kg), with females a little smaller and lighter. A Smooth Fox Terrier reaches just below an adult's knee. It's square, leggy and athletic. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=smooth-fox-terrier). Most adults are over the cabin limit for dog and carrier.
+Athletic, bold and perpetually ready for action, the Smooth Fox Terrier brings big-dog confidence in an agile 8 kg frame. It shares the electric spirit of the [Wire Fox Terrier](/compare/smooth-fox-terrier-vs-wire-fox-terrier/) without hand-stripping maintenance, and is noticeably more boisterous and impulsive than the sleeker [Manchester Terrier](/compare/manchester-terrier-vs-smooth-fox-terrier/). Given daily structure, it is a hilarious, affectionate comrade that excels in [Agility](/sports/#agility), earthdog trials and fast-paced training games.
 
-### Smooth vs Wire Fox Terrier and Manchester
+### Common challenges to watch for
 
-The [Wire Fox Terrier](/compare/smooth-fox-terrier-vs-wire-fox-terrier/) is the same size, with a wiry coat. The [Manchester Terrier](/compare/manchester-terrier-vs-smooth-fox-terrier/) is about the same size, black and tan.
+- **Relentless prey & digging drive:** Squirrels, cats, rabbits and rodents ignite instant pursuit; solid fencing (dug-proofed underneath) is essential and off-lead recall near wildlife is rarely foolproof.
+- **Same-sex dog feistiness:** Never backs down from a stare-down and can spark scraps with unfamiliar dogs—early, selective socialisation and attentive management matter.
+- **Quick to bark & react:** Hyper-alert to motion, doorbells and passing dogs; without an off-switch routine, it stays permanently keyed up.
+- **High daily workload:** Short strolls barely dent its battery—bored Smooth Fox Terriers redecorate lawns and furniture creatively.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Smooth Fox Terriers are lively, bold and playful, with lots of energy. They need daily exercise and mental stimulation, and they love to dig and chase. They may not tolerate other dogs, and they're vocal.
+- **Thrives with:** Energetic, humorous, consistent owners who love terrier fire, daily training games and fast-paced outdoor adventures.
+- **Tough match for:** Multi-pet homes with rodents or cats, relaxed dog-park loungers or owners looking for a quiet, easy-going lapdog.
 
-### Care and health
+### Health watch-outs
 
-The short, flat coat sheds and needs weekly brushing. Known health problems include lens luxation, deafness and loose kneecaps. Smooth Fox Terriers often live 12–15 years.
+Long-lived (12–15 years), yet insist on **primary lens luxation (PLL)** DNA testing, **BAER hearing checks** (congenital deafness linked to heavy white coats), **patellar luxation** and **Legg-Calvé-Perthes** screening ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard.*
+*Sources: FCI standard No. 12 (Fox Terrier Smooth); AKC & The Kennel Club.*

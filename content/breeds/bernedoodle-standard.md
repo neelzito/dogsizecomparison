@@ -1,25 +1,23 @@
-The Bernedoodle is a cross between a Bernese Mountain Dog and a Poodle. The first intentional Bernedoodles are usually credited to a breeder in Ontario, Canada, in 2003. The aim was to combine the Bernese's gentle, affectionate nature and striking tricolour markings with the Poodle's intelligence and lower-shedding coat. The cross quickly became popular across North America and Europe. As a crossbreed, it isn't recognised by the major kennel clubs and has no official standard.
+First bred intentionally in Ontario in 2003 by crossing the Bernese Mountain Dog with the Standard Poodle, the Standard Bernedoodle aims to merge the Bernese's warm, gentle devotion and tricolour coat with the Poodle's brisk intelligence, lighter shedding and longer lifespan. Comparable in goofy big-dog energy to a [Sheepadoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/)—and usually more athletic and alert than a purebred [Bernese Mountain Dog](/compare/bernese-mountain-dog-vs-bernedoodle-standard/)—it is a large, people-craving companion whose traits still vary considerably from puppy to puppy.
 
-### How big does a Bernedoodle get?
+### Personality & everyday behaviour
 
-Size depends mainly on the Poodle parent:
+Affectionate, silly and eager to be in the middle of family life, a well-raised Standard Bernedoodle bonds deeply with adults and children alike. Many inherit the Standard Poodle's quick brain for [Obedience](/sports/#obedience) and nose games alongside the Bernese's affectionate, lean-on-your-legs cuddliness—making them cheerful adventure partners who love cool-weather hikes, swimming and sofa time.
 
-- **Standard Bernedoodle** (Standard Poodle parent): about 58–74 cm at the shoulder and 32–41 kg (70–90 lb) for males
-- **Mini Bernedoodle:** about 45–56 cm
-- **Tiny or Toy Bernedoodle:** about 30–43 cm
+### Common challenges to watch for
 
-These are informal breeder terms. This page shows the Standard Bernedoodle, which reaches roughly mid-thigh on an adult. Next to a [Bernese Mountain Dog](/compare/bernese-mountain-dog-vs-bernedoodle-standard/), a Standard Bernedoodle is about as tall but usually lighter. The [Sheepadoodle](/compare/bernedoodle-standard-vs-sheepadoodle-standard/) is a little smaller. Ask breeders about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=bernedoodle-standard) as a rough guide.
+- **Unpredictable coat & steep grooming costs:** Not reliably "hypoallergenic"—coats range from heavy-shedding straight hair to dense curls that mat to the skin without brushing several times a week plus professional grooms every 6–8 weeks (estimate expenses with the [Dog Cost Calculator](/calculators/dog-cost/#breed=bernedoodle-standard)).
+- **Bouncy 32–41 kg adolescence:** Slow-maturing, exuberant and sometimes Bernese-stubborn; early leash and greeting manners are vital before it reaches full size.
+- **Strong separation sensitivity:** Both parent breeds crave constant human proximity—leaving one alone all workday often triggers barking, anxiety or chewing.
+- **Wildly uneven breeder quality:** Unrecognised by FCI/AKC with no enforced standard; unscrupulous breeders skip health testing while charging premium prices.
 
-### What a Bernedoodle's size means at home
+### Best fit vs. poor fit
 
-A Standard Bernedoodle is a big, bouncy dog that needs a large vehicle and plenty of space. The [crate size calculator](/calculators/crate-size/#breed=bernedoodle-standard) suggests a 54″ (137 cm) crate for an average adult. It needs daily exercise and is far too heavy for an airline cabin.
+- **Thrives with:** Active families with space, time at home and a dedicated grooming budget who want a goofy, affectionate large companion and will vet health-tested parents carefully.
+- **Tough match for:** Allergy sufferers expecting guaranteed non-shedding, low-maintenance owners skipping brushing, or households gone 8–10 hours daily.
 
-### Coat and care
+### Health watch-outs
 
-Bernedoodle coats range from curly to wavy to straight. Curly and wavy coats shed less but mat easily, so they need brushing several times a week and a professional groom every 6–8 weeks. Straight coats shed more, like a Bernese. No dog is truly hypoallergenic. The classic black, white and rust tricolour is popular, but colours vary.
+Crossbreeding does **not** guarantee immunity from inherited disease: demand full OFA/PennHIP **hip and elbow dysplasia (HD/ED)**, **vWD (von Willebrand disease)**, **DM**, **PRA eye clearances**, **heart exams** and pedigree **cancer history** from both parents ([Genetic Health Guide](/genetics-health/)). Lifespan averages 10–14 years (often longer than purebred Bernese).
 
-### Temperament and health
-
-Bernedoodles are usually friendly, affectionate and playful, and good with children. Some are stubborn, especially as puppies. They can inherit problems from both parents, including hip and elbow dysplasia, eye diseases, and the Bernese's high risk of cancer. Crossbreeding doesn't guarantee better health. Choose a breeder who health-tests both parents. Standard Bernedoodles often live 12–15 years, longer on average than purebred Bernese.
-
-*Sources: AKC breed standards for the Bernese Mountain Dog and the Poodle; Bernedoodle breeder associations.*
+*Sources: AKC breed standards (Bernese Mountain Dog & Poodle); Bernedoodle breeder health guidelines.*

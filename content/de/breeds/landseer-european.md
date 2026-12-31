@@ -1,15 +1,23 @@
-Der Landseer ist ein großer schwarz-weißer Wasserhund, benannt nach dem englischen Maler Sir Edwin Landseer, der diese Hunde im 19. Jahrhundert malte. In Großbritannien und den USA gelten schwarz-weiße Hunde dieses Typs als Neufundländer. In Kontinentaleuropa erkennt die FCI den Landseer (Europäisch-Kontinentaler Typ) als eigene Rasse an, größer und hochbeiniger als der Neufundländer. Er ist ein ruhiger, sanfter und kraftvoller Hund, der Wasser liebt.
+Benannt nach dem britischen Tiermaler Sir Edwin Landseer und auf dem europäischen Festland als eigenständige Rasse anerkannt – hochläufiger, eleganter und beweglicher als der schwerere Neufundländer –, ist der Landseer ein sanftmütiger schwarz-weißer Wasserrettungs-Riese. Mit 45–70 kg auf Augenhöhe mit dem [Leonberger](/de/vergleich/landseer-vs-leonberger/), vereint er gelassene Familiengeduld mit enormer Schwimmkraft.
 
-### Was die Größe eines Landseers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 72–80 cm Schulterhöhe für Rüden und 67–72 cm für Hündinnen, bei etwa 50–70 kg für Rüden und 45–60 kg für Hündinnen. Einem Erwachsenen reicht ein Landseer etwa bis zur Hüfte, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=landseer-european)) und viel Platz.
+Ruhig, anhänglich und bemerkenswert geduldig im Umgang mit Kindern und freundlichen Artgenossen, fühlt sich der Landseer mitten in seiner Familie am wohlsten – oder schwimmend im nächstgelegenen kühlen See. Anders als scharfe Wachhunde begegnet er willkommenen Gästen offen und freundlich, verschafft sich mit seiner tiefen Stimme und imposanten Statur am Gartentor aber dennoch mühelos Respekt.
 
-### Landseer, Leonberger und Neufundländer
+### Typische Herausforderungen
 
-Der [Leonberger](/compare/landseer-european-vs-leonberger/) ist etwa gleich groß. Der Neufundländer ist etwas kleiner und massiger gebaut.
+- **Sabber, Schlamm & massiver Haarverlust:** Das lange, wasserabweisende Doppelfell haart ganzjährig stark, trägt Nässe und Sand ins Haus und verlangt mehrmals wöchentliches Bürsten – samt Sabbertuch griffbereit.
+- **Riesenhund-Kosten & Logistik:** Futter, Tierarzt-Dosierungen, großes Auto und ebenerdiger Zugang schlagen deutlich zu Buche (kalkuliere mit dem [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=landseer-european)).
+- **Langsames Wachstum (18–24 Monate):** Treppensteigen, Sprünge oder langes Joggen im ersten Lebensjahr gefährden die schweren Gelenke nachhaltig.
+- **Kraftvoller Wasser- & Zugdrang:** Wenn 60+ kg Richtung See oder Wild ziehen, ist saubere Leinenführigkeit schon im Welpenalter unverzichtbar.
 
-### Wesen und Pflege
+### Passt gut vs. passt eher nicht
 
-Landseer sind sanft, freundlich und geduldig, gut mit Kindern und anderen Hunden. Sie schwimmen leidenschaftlich gern. Das lange Doppelfell haart stark und muss regelmäßig gebürstet werden. Rechne mit Sabber. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Herzerkrankungen und Magendrehung. Landseer werden oft 10–12 Jahre alt.
+- **Passt hervorragend zu:** Geräumigen, ebenerdigen oder ländlichen Haushalten nahe am Wasser und entspannten Familien, die Haare, Sabber und einen treuen sanften Riesen (10–12 Jahre) lieben.
+- **Passt eher nicht zu:** Etagenwohnungen ohne Aufzug, makellos klinischen Haushalten, sehr heißen Regionen oder knappen Budgets.
 
-*Quellen: FCI-Standard Nr. 226 (Landseer, Europäisch-Kontinentaler Typ); Deutscher Landseer Club.*
+### Gesundheit & Vorsorge
+
+Achte auf strenge Vereins-Befunde für **Hüft- und Ellbogendysplasie (HD/ED)**, **Herzerkrankungen (SAS/DCM)** sowie DNA-Tests auf **Muskeldystrophie (MD)** und **Thrombopathie (CTP)** – und kenne die Notfall-Anzeichen einer **Magendrehung** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: FCI-Standard Nr. 226 (Landseer, Europäisch-Kontinentaler Typ); Deutscher Landseer Club (DLC).*

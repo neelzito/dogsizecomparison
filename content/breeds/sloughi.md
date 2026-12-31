@@ -1,19 +1,23 @@
-The Sloughi is an ancient sighthound from North Africa, especially Morocco, Algeria, Tunisia and Libya. Berber and Bedouin peoples have used it for centuries to hunt gazelles, hares and jackals, and to guard their camps. It's short-coated and elegant, with a melancholy expression. Unlike the Saluki, it has no feathering, and it has a strong, quiet loyalty to its family.
+Forged over centuries by Berber and Bedouin nomads across North Africa to course gazelles, hares and jackals—and quietly guard desert camps—the Sloughi is an aristocratic, short-coated sighthound defined by intense family loyalty, feline grace and an uncompromising gaze.
 
-### What a Sloughi's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 26–29 in (66–73.5 cm) at the shoulder for males and 24–27 in (61–68.5 cm) for females. Sloughis weigh about 18–29.5 kg (40–65 lb). A Sloughi reaches roughly an adult's mid-thigh. It's very lean for its height, so its weight puts it in the medium size class on this site. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=sloughi) suggests a 54″ (137 cm) crate for an average male.
+Often described as having a soulful, slightly melancholy expression, the Sloughi bonds deeply with its own household while remaining cool and aloof toward outsiders. Indoors it is astonishingly clean, quiet and fond of soft couches; outdoors it transforms into an explosive sprinter (see our [dog speed comparison](/speed/)). Unlike the feathered [Saluki](/compare/saluki-vs-sloughi/) or flowing [Afghan Hound](/compare/afghan-hound-vs-sloughi/), its sleek coat needs minimal upkeep while its temperament carries a distinctly stronger watchful edge.
 
-### Sloughi vs Saluki and Afghan Hound
+### Common challenges to watch for
 
-The [Saluki](/compare/saluki-vs-sloughi/) is a little shorter and about the same weight, often with feathered ears and tail. The [Afghan Hound](/compare/afghan-hound-vs-sloughi/) is about the same size, with a long, silky coat.
+- **Extreme visual prey drive:** Movement on the horizon triggers an instant 60+ km/h chase—reliable off-lead freedom requires high, securely fenced running grounds.
+- **Aloofness with strangers:** Naturally suspicious of unfamiliar visitors and handsy strangers; respectful early socialisation builds neutrality rather than forced friendliness.
+- **Deep sensitivity & low repetition tolerance:** Harsh tones break trust permanently, and mindless drill obedience bores them quickly; train briefly, gently and with purpose.
+- **Cold & hard-surface intolerance:** Thin skin and minimal body fat mean winter coats, dry shelter and plush bedding are necessities, not luxuries.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Sloughis are gentle, sensitive and loyal, very attached to their family and reserved with strangers. They need regular chances to run in a large, secure area, and they have a strong chase instinct. They're quiet and calm indoors and dislike cold.
+- **Thrives with:** Quiet, respectful sighthound enthusiasts who provide regular safe sprints, warm indoor comfort and patient, non-coercive guidance.
+- **Tough match for:** Loud, chaotic homes, off-lead forest hikers or anyone expecting Golden-Retriever-style greetings for every guest.
 
-### Care and health
+### Health watch-outs
 
-The short coat needs almost no grooming. Like other sighthounds, Sloughis can be sensitive to some anaesthetics. Progressive retinal atrophy (PRA) is known, and a DNA test exists. Sloughis often live 10–15 years.
+Sloughis are generally hardy and live 10–15 years, but insist on **PRA (progressive retinal atrophy)** DNA clearance and ensure your vet understands **sighthound anaesthetic sensitivity** and lean blood-panel norms ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 188 (Sloughi); American Sloughi Association.*
+*Sources: FCI standard No. 188 (Sloughi); AKC & American Sloughi Association.*

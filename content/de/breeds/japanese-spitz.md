@@ -1,19 +1,23 @@
-Der Japan-Spitz entstand in den 1920er- und 30er-Jahren in Japan aus weißen Deutschen Spitzen, wahrscheinlich mit etwas Samojede und anderen Spitzrassen. Nach dem Zweiten Weltkrieg wurde er in Japan sehr beliebt. Er ist immer reinweiß, mit flauschigem, abstehendem Fell, spitzen Ohren, schwarzen Augen und schwarzer Nase und einer buschigen, über den Rücken gerollten Rute. Er ist ein fröhlicher, anhänglicher Begleiter.
+In den 1920er- und 1930er-Jahren in Japan aus weißen Deutschen Spitzen gezielt als fröhlicher, anpassungsfähiger Familienhund entwickelt, vereint der Japan-Spitz nordische Optik mit unkompliziertem Alltagswesen. Größenmäßig nahe bei [Mittelspitz](/de/vergleich/mittelspitz-vs-japan-spitz/) und [American Eskimo Dog](/de/vergleich/japan-spitz-vs-american-eskimo-dog/), punktet er durch sein freundliches Gemüt und deutlich weniger Bellfreude als viele andere Spitze.
 
-### Was die Größe eines Japan-Spitzes im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt etwa 30–38 cm Schulterhöhe, und Japan-Spitze wiegen etwa 4,5–11,5 kg. Einem Erwachsenen reicht ein Japan-Spitz bis knapp unter das Knie. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=japanese-spitz). Leichtere Hunde in einer leichten Tasche bleiben womöglich unter der 8-kg-Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=japanese-spitz).
+Aufgeweckt, lernfreudig und stark menschenbezogen fügt sich der Japan-Spitz leicht in den Familienalltag ein und versteht sich bei guter Einführung meist problemlos mit Kindern und anderen Haustieren. Er meldet Besuch wachsam, ohne zum Dauerkläffer zu werden, liebt Tricks und glänzt im [Agility](/de/hundesport/#agility). Leichtere Vertreter passen teils in die Kabine – prüfe es im [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=japanese-spitz).
 
-### Japan-Spitz, Deutscher Spitz, Samojede und Eskie
+### Typische Herausforderungen
 
-Der [Mittelspitz](/compare/german-spitz-mittel-vs-japanese-spitz/) ist etwa gleich groß und etwas schwerer. Der Samojede ist viel größer, und der American Eskimo Dog ist ähnlich, kommt aber in drei Größen. Das [Löwchen](/compare/japanese-spitz-vs-lowchen/) ist etwa gleich groß und leichter, mit Löwenschur.
+- **Heftiger Fellwechsel:** Das schneeweiße Doppelfell weist Schmutz erstaunlich gut ab, wirft aber ein- bis zweimal jährlich gewaltige Unterwolle ab und muss regelmäßig gebürstet werden.
+- **Bleibt ungern lange allein:** Als echter Begleithund entwickelt er bei zu langen Alleinzeiten rasch Fiepen oder Frustbellen.
+- **Wachsamer Melder:** Ruhiger als viele Spitze, aber dennoch geräuschsensibel – ein klares „Ruhe“-Signal sollte früh trainiert werden.
+- **Cleverer Charmeur:** Sehr kooperativ, nutzt aber inkonsequente Regeln schnell zu seinem Vorteil, wenn man ihn nicht freundlich-klar führt.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Japan-Spitze sind lebhaft, freundlich und treu, gut mit Kindern und meist mit anderen Haustieren. Sie sind aufmerksame Wächter, aber weniger laut als viele Spitzrassen. Sie brauchen tägliche Spaziergänge und Spiel und lernen gern Tricks.
+- **Passt hervorragend zu:** Aktiven Familien, Paaren oder engagierten Ersthaltern, die einen klugen, liebevollen 5–11-kg-Begleiter (10–14 Jahre) suchen und Haare im Fellwechsel gelassen sehen.
+- **Passt eher nicht zu:** Haushalten mit täglich 9+ Stunden Abwesenheit, extrem haar-empfindlichen Menschen oder Haltern, die einen völlig stillen Hund erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das weiße Fell sieht pflegeintensiv aus, stößt Schmutz durch seine Struktur aber gut ab. Es haart ein- bis zweimal im Jahr stark und muss regelmäßig gebürstet werden. Bekannte Gesundheitsprobleme sind Patellaluxation und tränende Augen, die das Fell verfärben können. Japan-Spitze werden oft 10–14 Jahre alt.
+Der Japan-Spitz gilt als robust und langlebig. Achte auf Zuchtuntersuchungen für **Patellaluxation** (lockere Kniescheiben) und auf **tränende Augen**, die das weiße Gesichtsfell verfärben können ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 262 (Japan-Spitz); Rassestandard des Kennel Club; United Kennel Club.*
+*Quellen: FCI-Standard Nr. 262; The Kennel Club Rassestandard; United Kennel Club.*

@@ -1,23 +1,23 @@
-The German Shorthaired Pointer was developed in Germany in the 19th century as a versatile hunting dog, one that could do everything: find and point game birds, retrieve on land and from water, track wounded game and even hunt rabbits and foxes. German breeders crossed older pointing dogs with English Pointers and other breeds to add speed and style. The result was one of the most capable all-round gundogs in the world. Today the GSP is a popular hunting companion and an energetic family dog for active homes.
+Engineered in 19th-century Germany as the ultimate all-purpose hunting dog ("Deutsch Kurzhaar")—pointing birds, tracking wounded deer, retrieving from icy lakes and keeping watch over the hunter's gear—the German Shorthaired Pointer is pure athletic rocket fuel wrapped in a sleek, wash-and-wear coat.
 
-### What a GSP's size means at home
+### Personality & everyday behaviour
 
-A male GSP stands about 58–64 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 25–32 kg (55–70 lb). Females are about 53–59 cm and 20–27 kg. It is lean, muscular and athletic. It usually needs a 48″ (122 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=german-shorthaired-pointer)) and a big boot.
+GSPs are cheerful, deeply affectionate, goofy and **exceptionally enthusiastic partners** that generally get along well with children and other active dogs. They are smart, trainable and crave working alongside their human—yet their daily energy ceiling sits near the very top of the entire dog world. Compare with the slightly softer, slightly smaller [Vizsla](/compare/german-shorthaired-pointer-vs-vizsla/).
 
-### GSP vs Vizsla and Wirehaired Vizsla
+### Common challenges to watch for
 
-The GSP is [a little taller and heavier than the Vizsla](/compare/german-shorthaired-pointer-vs-vizsla/), and usually liver or liver-and-white, often ticked or roan, rather than golden-rust. The [Wirehaired Vizsla](/compare/german-shorthaired-pointer-vs-wirehaired-vizsla/) is similar in size, with a wiry coat and a beard. The German Wirehaired Pointer is the GSP's rough-coated cousin.
+- **Extreme daily exercise demand:** A 30-minute walk does almost nothing—GSPs need 90–120+ minutes of real running, swimming, [Canicross](/sports/#canicross), [Dock Diving](/sports/#dock-diving) or structured scent/dummy work every single day.
+- **Intense hunting & prey drive:** Birds, squirrels, hares and cats trigger instant pointing or explosive pursuit; rock-solid recall training on a long line takes dedicated work.
+- **Slow maturity & boundless enthusiasm:** Stay exuberant, counter-surfing, leaping teenagers well past age two.
+- **Separation restlessness:** Strongly people-focused; bored, unexercised GSPs can whine, pace or shred furniture if left alone all day.
 
-### Exercise: a lot of it
+### Best fit vs. poor fit
 
-GSPs are among the most energetic of all breeds. They need at least one to two hours of hard exercise every day: running, swimming, retrieving, hunting or dog sports. They make excellent partners for runners and cyclists once fully grown. Without enough exercise and mental work, many become restless, noisy or destructive. Their hunting instinct is strong, so cats, poultry and wildlife may need protecting, and recall needs a lot of training.
+- **Thrives with:** Serious runners, cyclists, hunters, hikers and active outdoor families who want an upbeat, clean, short-coated endurance teammate.
+- **Tough match for:** Sedentary households, city flats without daily off-leash/running access, or anyone looking for a calm weekday companion.
 
-### Coat and care
+### Health watch-outs
 
-The short, dense coat needs little more than a weekly brush, and it dries quickly after swimming. It sheds moderately all year. GSPs feel the cold more than long-coated dogs, so a coat helps on cold, wet days when they're not working.
+Generally vigorous and athletic (10–14 years); ask breeders for parent hip & elbow X-rays (**HD/ED**), heart clearances, eye exams, **vWD2** and cone degeneration DNA results ([Genetic Health Guide](/genetics-health/)). Watch for bloat/GDV around vigorous exercise.
 
-### Health
-
-GSPs are generally healthy. Known problems include hip and elbow dysplasia, bloat (gastric dilatation-volvulus, as in other deep-chested breeds), some eye diseases, and a rare form of lupus (EFCLE) for which a DNA test exists. They often live 10–12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 119 (Deutsch Kurzhaar); The Kennel Club breed standard.*
+*Sources: FCI standard 119 (DK Germany); VDH & AKC breed standards.*

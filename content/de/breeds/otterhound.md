@@ -1,19 +1,23 @@
-Der Otterhund ist ein großer, rauhaariger britischer Laufhund, gezüchtet, um an Flüssen Otter zu jagen. Er hat Schwimmhäute, ein fettiges, wasserdichtes Doppelfell und eine kräftige Nase, die einer Spur auch über Wasser folgen kann. Als die Otterjagd in Großbritannien 1978 verboten wurde, verlor die Rasse ihre Aufgabe, und heute gehört sie mit nur wenigen Hundert Tieren zu den seltensten der Welt. Der Kennel Club führt sie als gefährdete einheimische Rasse.
+In Großbritannien mit Schwimmhäuten, öligem wasserfestem Fell und einer Nase gezüchtet, die selbst über Wasser Fährten hält, verlor der Otterhund 1978 mit dem Verbot der Otterjagd seine Aufgabe und zählt heute zu den seltensten Rassen der Welt. Hinter der zotteligen 50-kg-Fassade steckt ein **herzensguter, poltriger Clown** mit der eisernen Ausdauer eines echten Laufhundes.
 
-### Was die Größe eines Otterhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 68,5 cm Schulterhöhe und etwa 52 kg für Rüden sowie etwa 61 cm und 36,5 kg für Hündinnen. Einem Erwachsenen reicht ein Otterhund etwa bis zur Mitte des Oberschenkels. Er ist groß, zottelig und kräftig. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=otterhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Freundlich, ungestüm und zutiefst menschenbezogen, liebt der Otterhund meist Kinder, Fremde und andere Hunde gleichermaßen. Noch alberner und ausgelassener als der ernstere [Bloodhound](/de/vergleich/bloodhound-vs-otterhund/), blüht er im Wasser und beim [Mantrailing](/de/hundesport/#mantrailing) völlig auf. Ist er körperlich und geistig über die Nase ausgelastet, schläft er im Haus tiefenentspannt – gern mitten im Weg.
 
-### Otterhund, Bloodhound und Airedale
+### Typische Herausforderungen
 
-Der [Bloodhound](/compare/bloodhound-vs-otterhound/) ist etwas kleiner und leichter, mit kurzem Fell und loser Haut. Der Airedale Terrier entstand zum Teil aus dem Otterhund und ist viel kleiner.
+- **Nase an, Ohren aus:** Sobald eine Spur lockt, verpufft jeder Rückruf – ein hoch eingezäunter Garten und Spaziergänge an der Schleppleine sind im Alltag Standard.
+- **Dröhnender Spurlaut:** Seine tiefe, weit tragende Stimme wurde für Flussläufe gezüchtet und sorgt in dicht besiedelten Wohngebieten schnell für Ärger.
+- **Schlamm, Wasser & Bart-Chaos:** Wöchentliches Bürsten, tropfende Bärte nach jedem Trinken und große Rassekosten ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=otterhound)) verlangen entspannte Halter.
+- **Stürmische Riesen-Junghunde:** Der fröhliche 45–52-kg-Hund räumt ungeschult mühelos Tische ab und zieht Menschen von den Beinen – freundliche Leinenführigkeit ab Tag eins zählt.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Otterhunde sind freundlich, ungestüm und anhänglich, gut mit Kindern und anderen Hunden. Sie brauchen sehr viel Bewegung und lieben Wasser. Ihre Nase führt sie, der Rückruf ist also unzuverlässig. Sie haben einen lauten, tiefen Jagdlaut.
+- **Passt hervorragend zu:** Naturverbundenen, humorvollen Land- oder Stadtrand-Haltern mit großem, sicher eingezäuntem Garten, geräumigem Auto und Faible für wasserliebende Nasenspezialisten.
+- **Passt eher nicht zu:** Ordnungsfanatikern, Stadtwohnungen, lärmempfindlichen Nachbarschaften oder Fans von präzisem Freilauf-Gehorsam.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das raue Fell braucht wöchentliches Bürsten und wird sehr schlammig. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Magendrehung und eine Blutgerinnungsstörung (Glanzmann-Thrombasthenie), für die es einen DNA-Test gibt. Otterhunde werden oft 10–13 Jahre alt.
+Zwingend wichtig sind der **DNA-Test auf Glanzmann-Thrombasthenie** (schwere erbliche Blutgerinnungsstörung), Befunde zu **Hüft- und Ellbogendysplasie (HD/ED)**, **Epilepsie** sowie regelmäßige Ohrenkontrolle. Beuge der tiefbrüstigen **Magendrehung (GDV)** durch ruhige, geteilte Mahlzeiten vor ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung: 10–13 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Liste gefährdeter einheimischer Rassen des Kennel Club; Otterhound Club of America.*
+*Quellen: FCI-Standard Nr. 294; The Kennel Club Vulnerable Native Breeds & AKC Rassestandard; Otterhound Club of America.*

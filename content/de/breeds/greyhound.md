@@ -1,23 +1,23 @@
-Der Greyhound ist einer der ältesten Hundetypen. Greyhound-ähnliche Windhunde finden sich in der Kunst des alten Ägypten, Griechenlands und Roms. In Großbritannien war die Rasse lange ein Symbol des Adels und wurde zur Hetzjagd auf Hasen und Hirsche eingesetzt. Im 20. Jahrhundert wurden Windhundrennen in Großbritannien, Irland, den USA und Australien enorm populär. Der Greyhound ist die schnellste Hunderasse und erreicht auf kurzer Strecke etwa 70 km/h. Zu Hause ist er dagegen als ruhige, sanfte „Couchpotato mit 70 km/h“ bekannt.
+Als eine der ältesten Windhundrassen der Welt – fähig zu rund 70 km/h Spitzengeschwindigkeit im Kurzstreckensprint – verkörpert der Greyhound einen der charmantesten Gegensätze der Hundewelt: Draußen ein gespannter Hochleistungssprinter für die Hasenjagd, drinnen aber die **ruhigste, leiseste „70-km/h-Couchpotato“ überhaupt**.
 
-### Was die Größe eines Greyhounds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Greyhound-Rüde misst etwa 71–76 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 30–32 kg. Hündinnen messen etwa 69–71 cm und wiegen 27–30 kg. Renn-Greyhounds sind oft etwas kleiner als Ausstellungs-Greyhounds. Er ist groß und hochbeinig, aber schlank, und faltet sich auf dem Sofa überraschend klein zusammen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=greyhound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Greyhounds sind sanfte, würdevolle, feinfühlige und erstaunlich unaufgeregte Hausgenossen. Die meisten schlafen 16–18 Stunden am Tag, **bellen kaum**, bleiben bei rücksichtsvollen Kindern freundlich und kommen mit anderen Windhunden und ruhigen Artgenossen bestens zurecht. Jedes Jahr finden Tausende ehemalige Rennhunde im Alter von 2–5 Jahren über Tierschutzvereine ein Zuhause – sobald sie Treppen, Glastüren und Alltagsgeräusche kennengelernt haben, werden sie oft zu außergewöhnlich entspannten Wohnungs- und Familienhunden.
 
-### Greyhound und Whippet
+### Typische Herausforderungen
 
-Der [Whippet](/compare/greyhound-vs-whippet/) sieht aus wie ein kleiner Greyhound: Er ist etwa 20 cm kleiner und halb so schwer. Der English Foxhound ist kleiner, aber ähnlich schwer. Unter den Windhunden sind Irischer Wolfshund, Deerhound und Barsoi im Schnitt größer.
+- **Explosiver Sichtjagdtrieb:** Sobald ein Hase, Eichhörnchen oder eine fremde Katze rennt, beschleunigt ein Greyhound in drei Sprüngen auf Höchsttempo und schaltet die Ohren ab – Freilauf gehört nur auf sicher eingezäunte Flächen, und Katzenverträglichkeit muss bei Ex-Racern gezielt getestet sein.
+- **Dünne Haut, kaum Körperfett & Kälteempfindlichkeit:** Das hauchdünne Kurzhaarfell friert schnell (Wintermantel ist Pflicht) und reißt an Dornen leicht ein; weiche Liegekissen schützen die Gelenke.
+- **Ausbruchsichere Halsbänder nötig:** Durch den schmalen Kopf rutschen normale Halsbänder sofort ab – immer ein passendes **Martingale- oder breites Windhundhalsband** nutzen.
+- **Schlafschreck (bei manchen Tierschutzhunden):** Zwingergewohnte Ex-Racer können im Schlaf reflexhaft schnappen, wenn sie plötzlich angefasst werden – Kinder sollten den Hund erst freundlich mit Namen ansprechen.
 
-### Ehemalige Renn-Greyhounds
+### Passt gut vs. passt eher nicht
 
-Jedes Jahr gehen Tausende Greyhounds aus dem Rennsport in Rente, oft mit nur 2–5 Jahren, und Tierschutzorganisationen vermitteln sie als Familienhunde, auch nach Deutschland. Ehemalige Renner sind meist ruhig, sanft und unkompliziert. Oft brauchen sie Hilfe mit Dingen, die sie nie gesehen haben, etwa Treppen, Glastüren oder das Innere eines Hauses. Viele haben einen starken Drang, Kleintieren nachzujagen; frag also die Organisation, ob ein Hund mit Katzen getestet wurde.
+- **Passt hervorragend zu:** Ruhigen Haushalten, auch geräumigen Wohnungen und Ersthaltern, die einen leisen, sauberen, entspannten sanften Riesen für zwei zügige Leinenspaziergänge plus gelegentliche eingezäunte Sprints suchen.
+- **Passt eher nicht zu:** Haushalten mit freilaufenden Katzen/Kleintieren, Fans von zuverlässigem Freilauf im Wald oder sehr lauten, ruppigen Familien.
 
-### Leben mit einem Greyhound
+### Gesundheit & Narkose-Vorsorge
 
-Greyhounds brauchen weniger Bewegung, als viele denken. Zwei Spaziergänge am Tag und die Gelegenheit, auf einem eingezäunten Gelände sicher zu sprinten, reichen meist, und sie schlafen viel. In der Nähe von Straßen oder Weidetieren sollten sie nicht ohne Leine laufen, denn bei vollem Tempo hören sie dich nicht. Ihre dünne Haut und das kurze Fell schützen wenig, im Winter brauchen sie also einen Mantel und ein weiches Bett. Nutze ein Zugstopp-Halsband (Martingale), denn aus normalen Halsbändern rutscht der schmale Greyhound-Kopf heraus.
+Greyhounds sind insgesamt robust, tragen aber ein erhöhtes Risiko für **Osteosarkom** (Knochenkrebs) sowie schmerzhafte Ballen-Hühneraugen (*Corns*). Wegen des extrem niedrigen Körperfetts und spezieller Blutwerte sollte man unbedingt einen **windhunderfahrenen Tierarzt** für Narkosen und Laborwerte wählen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Für dasselbe sanfte Sofa-Wesen zum halben Gewicht lohnt der Vergleich mit dem [Whippet](/de/vergleich/greyhound-vs-whippet/).
 
-### Gesundheit
-
-Greyhounds sind im Allgemeinen gesund, doch Knochenkrebs (Osteosarkom) ist häufiger als bei vielen anderen Rassen. Außerdem reagieren sie wegen ihres geringen Körperfetts anders auf manche Narkosemittel, wähle also eine Tierarztpraxis, die Windhunde kennt. Sie werden oft 10–13 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 158 (Greyhound); Rassestandard des Kennel Club; Greyhound Trust (Großbritannien).*
+*Quellen: FCI-Standard Nr. 158; AKC & The Kennel Club Rassestandards; Greyhound Trust (UK).*

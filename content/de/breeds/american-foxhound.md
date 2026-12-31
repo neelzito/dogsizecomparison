@@ -1,19 +1,23 @@
-Der American Foxhound ist eine der ältesten amerikanischen Rassen. Er stammt von englischen Foxhounds ab, die 1650 nach Virginia kamen und später mit französischen Laufhunden gekreuzt wurden. George Washington züchtete Foxhounds auf seinem Landsitz Mount Vernon, und der American Foxhound ist der Staatshund von Virginia. Gezüchtet ist er, um in der Meute über weite Strecken, oft in unwegsamem Gelände, Füchse zu jagen und auf der Spur Laut zu geben.
+Als eine der ältesten amerikanischen Hunderassen – hervorgegangen aus 1650 nach Virginia gebrachten englischen Laufhunden, veredelt mit französischen Meutehunden unter anderem durch George Washington und offizieller Staatshund Virginias – wurde der **American Foxhound** für stundenlange Fuchsjagden in großen Meuten geschaffen. Schlanker, hochbeiniger und schneller als der kräftigere [English Foxhound](/de/vergleich/american-foxhound-vs-english-foxhound/), verbindet er enorme Laufleistung mit einem ausgesprochen sanften Meutewesen.
 
-### Was die Größe eines American Foxhounds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 56–63,5 cm Schulterhöhe für Rüden und 53,5–61 cm für Hündinnen. Typisch sind etwa 27–32 kg. Einem Erwachsenen reicht ein American Foxhound etwa bis zur Mitte des Oberschenkels. Er ist schlank, hochbeinig und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/#breed=american-foxhound) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 122 cm Länge (48 Zoll).
+Im Kreis seiner Familie und mit Artgenossen ist der American Foxhound freundlich, unkompliziert und fast frei von Aggression. Im Freien übernimmt jedoch sein Erbe das Steuer: Der 27–32 kg schwere Athlet bleibt **eigenständig, fährtenbesessen und unermüdlich** – ideal auslastbar über weite Läufe oder anspruchsvolles [Mantrailing](/de/hundesport/#mantrailing).
 
-### American und English Foxhound
+### Typische Herausforderungen
 
-Der [English Foxhound](/compare/american-foxhound-vs-english-foxhound/) ist etwa gleich groß und schwer, aber kräftiger in den Knochen und kompakter. Der Amerikaner ist leichter, schneller und hochbeiniger. Beide teilen dasselbe freundliche Meutewesen.
+- **Extremes Laufpensum:** Normale Gassirunden lasten ihn nicht annähernd aus; ohne echte Ausdauer- und Nasenarbeit drohen Frust, Heulen und Zerstörung.
+- **Kaum abrufbar auf Spur:** Sobald die Nase Witterung aufnimmt, zählt kein Kommando mehr – Freilauf klappt nur in sicher umzäuntem Gelände.
+- **Weit hallender Meutelaut:** Seine melodische, laute Stimme trägt über Hunderte Meter und passt schlecht in dichte Wohngebiete oder Mietshäuser.
+- **Meutetier mit Trennungsstress:** Jahrhunderte im Rudel machen viele Foxhounds als allein gelassene Einzelhunde unglücklich.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-American Foxhounds sind gutmütig, unkompliziert und verträglich mit anderen Hunden. Sie brauchen sehr viel Bewegung, am besten lange Läufe, und folgen ihrer Nase, weshalb der Rückruf oft unzuverlässig ist. Sie haben einen lauten, melodischen Jagdlaut. Weil sie für das Leben in der Meute gezüchtet wurden, bleiben viele ungern allein.
+- **Passt hervorragend zu:** Sehr sportlichen, ländlichen Haltern, Reitern oder Mantrailing-Fans mit großem, hoch eingezäuntem Grundstück – idealerweise mit Zweithund.
+- **Passt eher nicht zu:** Stadtwohnungen, entspannten Freilauf-Fans, Vollzeit-Einzelhaltung oder Liebhabern von Kadavergehorsam.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, harte Fell braucht nur wöchentliches Bürsten. Bekannte Gesundheitsprobleme sind Hüftdysplasie und Thrombozytopathie (eine Störung der Blutplättchen). American Foxhounds werden oft 11–13 Jahre alt.
+Eine robuste, langlebige Rasse (11–13 Jahre). Prüfe Eltern-Befunde für **Hüften (HD)** sowie den DNA-Test auf **Thrombozytopathie** (erbliche Blutgerinnungsstörung), pflege die Hängeohren regelmäßig und beachte **Magendrehung-Vorsorge (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; American Foxhound Club.*
+*Quellen: AKC-Rassestandard; American Foxhound Club.*

@@ -1,23 +1,23 @@
-The Italian Greyhound is a miniature sighthound kept as a companion for more than two thousand years. Small greyhound-type dogs appear in ancient Mediterranean art, and in Renaissance Italy they were favourites of nobles and royalty. Famous owners included Catherine the Great, Frederick the Great of Prussia and Queen Victoria. Despite its tiny size, it is a true sighthound: fast, graceful and built to chase.
+Treasured by Renaissance nobility from Catherine the Great to Queen Victoria for over two millennia, the Italian Greyhound ("IG" or "Iggy") is the smallest true sighthound—combining delicate porcelain elegance, intense sofa-burrowing affection and sudden high-speed sprints inside a feather-light 3–6 kg frame.
 
-### What an Italian Greyhound's size means at home
+### Personality & everyday behaviour
 
-An Italian Greyhound stands about 33–38 cm at the shoulder, just below an adult's knee, but it weighs only about 3–6.5 kg (7–14 lb), very light for its height. It's slim and long-legged, so the [crate size calculator](/calculators/crate-size/#breed=italian-greyhound) suggests a 30″ (76 cm) crate because of its leg length. It suits flats and small homes, and loves a soft sofa and a blanket.
+Italian Greyhounds are sweet, sensitive, clean, low-odour velcro companions that **sleep under blankets beside their people for hours, rarely bark excessively and stay gentle with calm adults and other tiny dogs**. Compared with their sturdier, three-times-heavier cousin the [Whippet](/compare/whippet-vs-italian-greyhound/) (and the similarly light [Chinese Crested](/compare/chinese-crested-vs-italian-greyhound/)), IGs are far more delicate physically yet equally driven to chase fluttering leaves or squirrels outdoors.
 
-### Flying with an Italian Greyhound
+### Common challenges to watch for
 
-An Italian Greyhound usually fits in the cabin. Even with a carrier, it stays under the 8 kg (17.6 lb) limit many airlines set. Check carrier sizes with the [airline cabin check](/calculators/airline-cabin/#breed=italian-greyhound), and look for a carrier tall enough for its long legs.
+- **Extremely fragile leg bones:** Pencil-thin radius/ulna bones fracture notoriously easily—especially between **4 and 18 months**—from jumping off sofas, falling out of arms or colliding with larger dogs; pet stairs, soft rugs and strict supervision are essential.
+- **Notorious rain-hating housetraining:** Many IGs flatly refuse to step onto wet grass or snow—plan for waterproof coats, covered potty areas or indoor litter/pad backup.
+- **Strong separation sensitivity & cold aversion:** Deeply people-bonded and shivers even in mild autumn breezes without a sweater.
+- **Sighthound chase & dental care:** Can bolt after moving prey (use a snug martingale collar/harness) and prone to early periodontal disease without **daily tooth brushing**.
 
-### Italian Greyhound vs Whippet
+### Best fit vs. poor fit
 
-The [Whippet](/compare/whippet-vs-italian-greyhound/) is the next size up: about 15 cm taller and roughly three times as heavy. The Greyhound is much bigger still. All three share the same shape, gentle nature and need to sprint. The [Chinese Crested](/compare/chinese-crested-vs-italian-greyhound/) is a little smaller, and a very different, mostly hairless dog.
+- **Thrives with:** Quiet adult or teen apartments, home-based owners, gentle sighthound fans and frequent flyers (most fit within [airline cabin weight rules](/calculators/airline-cabin/#breed=italian-greyhound), though check carrier height for their long legs).
+- **Tough match for:** Homes with young toddlers or rough giant dogs, rainy-climate owners impatient with housetraining, or busy commuters away all day.
 
-### Fragile legs
+### Health watch-outs
 
-Italian Greyhounds' fine leg bones break easily, especially in young dogs between about 4 and 18 months old. Common causes are jumping off furniture or from someone's arms, or landing badly when running. Use ramps or pet steps, discourage big jumps, and teach children to sit down when holding one.
+Often living 14–15 years, IGs should come from parents screened for **patellar luxation**, **PRA / eye exams**, **FEH (enamel hypoplasia)** DNA, **epilepsy** and **Legg-Calvé-Perthes**—and always use a sighthound-aware vet for anaesthesia ([Genetic Health Guide](/genetics-health/)).
 
-### Living with an Italian Greyhound
-
-Italian Greyhounds are affectionate, sensitive and playful, and very attached to their people. They need a daily chance to run in a safe, enclosed area, but they also sleep a lot. They feel the cold, so a coat or jumper is essential in winter. Many hate rain, which can make house-training slow. Dental disease is common, so brush their teeth regularly. They often live 14–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 200 (Piccolo Levriero Italiano); The Kennel Club breed standard.*
+*Sources: FCI standard 200 (Piccolo Levriero Italiano); AKC & The Kennel Club breed standards.*

@@ -1,19 +1,23 @@
-Der Welsh Terrier ist eine der ältesten Terrierrassen und stammt aus den Hügeln von Wales, wo er Füchse, Dachse und Otter jagte, oft zusammen mit Laufhundmeuten. Er ist schwarz-lohfarben, quadratisch und drahtig und sieht aus wie ein kleiner Airedale Terrier. Die Familie von Präsident John F. Kennedy hatte einen Welsh Terrier namens Charlie im Weißen Haus.
+In den rauen Hügeln von Wales gezüchtet, um mit Hundemeuten zu laufen und Fuchs, Dachs sowie Fischotter aus engen Bauten zu sprengen, zählt der Welsh Terrier zu den ältesten Arbeitsterriern Großbritanniens. Optisch gleicht er einem kompakten, 9 kg schweren Airedale in Schwarz-Brand, bringt jedoch oft etwas mehr Gelassenheit mit als manch hitzigerer Vetter. Gegenüber dem feineren [Bedlington Terrier](/de/vergleich/bedlington-terrier-vs-welsh-terrier/) oder dem [American Hairless Terrier](/de/vergleich/american-hairless-terrier-vs-welsh-terrier/) ist er robuster, wetterfester und kerniger.
 
-### Was die Größe eines Welsh Terriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 38 cm Schulterhöhe und etwa 9 kg für Rüden, Hündinnen sind etwas kleiner. Einem Erwachsenen reicht ein Welsh Terrier bis knapp unter das Knie. Er ist quadratisch, robust und sportlich. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=welsh-terrier). Für die meisten Flugzeugkabinen ist er zu schwer.
+Fröhlich, mutig und familiär – berühmt geworden durch John F. Kennedys Welshie „Charlie“ im Weißen Haus – punktet der Welsh Terrier mit souveränem Humor ohne ständige Nervosität. Er liebt lange Wanderungen, Schwimmen, Suchspiele und [Agility](/de/hundesport/#agility) und schaltet zuhause nach echter Auslastung angenehm ab.
 
-### Welsh Terrier, Airedale und Bedlington
+### Typische Herausforderungen
 
-Der Airedale ist viel größer, mit derselben Farbe. Der Lakeland Terrier ist etwas kleiner und kommt in mehr Farben vor. Der [Bedlington Terrier](/compare/bedlington-terrier-vs-welsh-terrier/) ist etwas größer und etwa gleich schwer, mit lammähnlichem Lockenfell.
+- **Typischer Terrier-Dickkopf:** Klug genug, Kommandos blitzschnell zu verstehen – und eigenständig genug, sie abzuwägen; kurze, abwechslungsreiche, spielerische Einheiten wirken am besten.
+- **Ausgeprägter Jagd- und Buddeltrieb:** Eichhörnchen, Kaninchen, Katzen und Wühlmäuse wecken sofortigen Einsatz – ausbruchsicherer Zaun und Schleppleine in Wildgebieten sind Pflicht.
+- **Selbstbewusst gegenüber Artgenossen:** Meist etwas umgänglicher als ein Foxterrier, aber keineswegs konfliktschwach – frühe, wohlüberlegte Sozialisierung lohnt sich.
+- **Trimmfell statt Schermaschine:** Das kaum haarende Drahthaar bleibt nur durch regelmäßiges Handtrimmen (3–4 Mal jährlich) wetterfest und farbintensiv; Scheren macht es weich und blass.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Welsh Terrier sind freundlich, temperamentvoll und selbstbewusst, meist weniger hitzköpfig als manche Terrier, aber dennoch eigenständig. Sie brauchen täglich Bewegung und geistige Beschäftigung und graben und jagen gern. Sie sind klug, können aber stur sein.
+- **Passt hervorragend zu:** Aktiven, humorvollen, konsequenten Haltern oder naturverbundenen Familien, die einen wetterfesten, kaum haarenden, kernigen Begleiter suchen.
+- **Passt eher nicht zu:** Haushalten mit Kleintieren (Kaninchen, Meerschweinchen), sehr inkonsequenten Haltern oder Fans völlig mühelosen Freilaufs.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das drahtige Fell haart wenig und wird traditionell ein paar Mal im Jahr getrimmt oder bei Familienhunden geschoren. Welsh Terrier sind im Allgemeinen gesund. Bekannte Probleme sind Augenerkrankungen wie Linsenluxation und grüner Star sowie Allergien. Sie werden oft 12–15 Jahre alt.
+Insgesamt sehr robust mit 12–15 Jahren Lebenserwartung. Achte dennoch auf Zuchtuntersuchungen zu **Augen (Primäre Linsenluxation/PLL und Glaukom)**, **Schilddrüse** und **Hautallergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 78 (Welsh Terrier); Welsh Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 78 (Welsh Terrier); AKC-Rassestandard; Welsh Terrier Club of America.*

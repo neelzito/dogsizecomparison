@@ -1,19 +1,23 @@
-Der Riesenschnauzer entstand in Bayern aus dem Mittelschnauzer, vermutlich gekreuzt mit größeren Rassen wie der Deutschen Dogge, dem Bouvier des Flandres und schwarzen Hütehunden. Bauern und Viehtreiber setzten ihn ein, um Rinder zum Markt zu treiben und Höfe und Metzgereien zu bewachen; in München hieß er deshalb auch „Münchener Schnauzer“. Als der Viehtrieb endete, fand die Rasse in Deutschland eine neue Aufgabe als Polizei- und Militärhund. Heute ist er ein kraftvoller, intelligenter und treuer Arbeitshund und Begleiter für erfahrene Halter.
+In Bayern aus dem [Mittelschnauzer](/de/vergleich/mittelschnauzer-vs-riesenschnauzer/) hochgezüchtet, um Rinderherden zum Markt zu treiben und Höfe, Brauereien sowie Metzgereien zu bewachen – bevor er als deutscher Dienst- und Polizeihund Geschichte schrieb –, ist der Riesenschnauzer mächtig, respekteinflößend, stark territorial und **eindeutig ein ernsthafter Arbeits- und Wachhund, kein bequemer Großfamilienhund nebenbei**.
 
-### Was die Größe eines Riesenschnauzers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 65–70 cm Schulterhöhe für Rüden und 60–65 cm für Hündinnen. Riesenschnauzer wiegen etwa 34–43 kg (Rüden) und 25–36,5 kg (Hündinnen). Einem Erwachsenen reicht ein Riesenschnauzer etwa bis zur Mitte des Oberschenkels. Er ist groß, quadratisch und kräftig. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=giant-schnauzer) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+In seiner eigenen, souverän geführten Familie ist der Riesenschnauzer tief loyal, verspielt (er reift langsam bis etwa 3 Jahre) und hochintelligent; er glänzt im [Obedience](/de/hundesport/#obedience), Fährten, IGP-Gebrauchshundesport und auf langen Bergtouren. Fremden gegenüber bleibt er **reserviert, eindrucksvoll und ausgeprägt schutzbereit** – ähnlich in seiner wuchtigen Hofwächter-Präsenz wie [Hovawart](/de/vergleich/riesenschnauzer-vs-hovawart/) und [Bouvier des Flandres](/de/vergleich/riesenschnauzer-vs-bouvier-des-flandres/).
 
-### Drei Schnauzergrößen
+### Typische Herausforderungen
 
-Der Riesenschnauzer ist der größte von drei verwandten Rassen. Der [Mittelschnauzer](/compare/standard-schnauzer-vs-giant-schnauzer/) ist viel kleiner, etwa 19 cm niedriger und halb so schwer, und der Zwergschnauzer ist noch kleiner. Sie sehen sich ähnlich, mit Bart, Augenbrauen und drahtigem Fell, sind aber eigene Rassen mit sehr unterschiedlichem Energie- und Platzbedarf. Neben einem [Hovawart](/compare/giant-schnauzer-vs-hovawart/), einem weiteren deutschen Arbeitshund, ist der Riesenschnauzer ähnlich groß.
+- **Ernsthafter Schutztrieb & Grenzentesten:** Ein 35–45 kg schwerer Wächter mit scharfem Verstand und starkem Willen braucht ruhige, erfahrene, absolut konsequente Führung und planvolle Sozialisierung von klein auf – Inkonsequenz führt rasch zu ernsten Führungsproblemen.
+- **Hoher Energie- und Arbeitsbedarf:** Braucht täglich 90–120 Minuten aktive Auslastung plus echte Kopfarbeit; unterforderte Riesenschnauzer werden laut, fordernd und zerstörerisch.
+- **Durchsetzungsstärke bei Artgenossen & Jagdtrieb:** Gegenüber aufdringlichen fremden Hunden oft wenig tolerant und stark interessiert an Wild oder fremden Katzen.
+- **Hohe Trimmkosten & nasser Bart:** Das kaum haarende Drahtfell verfilzt ohne 2× wöchentliches Bürsten plus **Trimmen/Scheren alle 6–8 Wochen** auf Großhunde-Preisniveau ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=giant-schnauzer)), und nach jedem Trinken tropft der Bart quer durch den Flur.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Riesenschnauzer sind intelligent, energiegeladen und beschützend. Ihrer Familie sind sie treu, Fremden gegenüber misstrauisch. Sie brauchen täglich viel Bewegung und Kopfarbeit, etwa Training, Fährte, Schutzdienst oder Agility. Ohne das können sie schwer zu führen sein. Sie brauchen frühe Sozialisierung und konsequente, souveräne Erziehung und passen am besten zu erfahrenen Haltern.
+- **Passt hervorragend zu:** Erfahrenen Gebrauchshundehaltern, Hundesportlern und aktiven Haushalten mit sicher eingezäuntem Grundstück, die einen kaum haarenden, tief loyalen Schutz- und Arbeitspartner suchen.
+- **Passt eher nicht zu:** Ersthaltern, Stadtwohnungen ohne Auslastungsplan, Hundewiesen-Fans oder Menschen ohne Zeit für Pflege und strukturiertes Training.
 
-### Fell und Gesundheit
+### Wichtige Gesundheitsvorsorge
 
-Das drahtige, wetterfeste Fell haart wenig, muss aber zweimal pro Woche gebürstet und alle 6–8 Wochen geschoren oder getrimmt werden. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Schilddrüsenunterfunktion, Augenkrankheiten und Zehenkrebs (Plattenepithelkarzinom), der bei schwarzen Rassen häufiger ist. Riesenschnauzer werden oft 10–13 Jahre alt.
+Prüfe Eltern-Befunde auf **Hüften (HD)**, **Ellbogen (ED)**, **DCM (Dilatative Kardiomyopathie)** per DNA/Herzcheck, **PRA5**, **Schilddrüse** und **Augen**, kontrolliere bei schwarzen Hunden Krallen/Zehen regelmäßig auf **Plattenepithelkarzinome (Zehenkrebs)** und kenne die Warnzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 181 (Riesenschnauzer); Giant Schnauzer Club of America.*
+*Quellen: FCI-Standard Nr. 181 (Riesenschnauzer); AKC Rassestandard; Giant Schnauzer Club of America.*

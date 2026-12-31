@@ -1,23 +1,23 @@
-The Doberman (Dobermann in Europe) was created in the 1890s by Karl Friedrich Louis Dobermann, a tax collector in Apolda, Thuringia, in Germany. He also ran the local dog pound. Collecting taxes in rough areas, he wanted a fast, alert and protective dog to accompany him. He probably crossed old German shepherd-type dogs, Rottweilers, pinschers and other breeds. The result was a sleek, athletic guard dog that later served as a police and military dog. Today's well-bred Doberman is loyal, sensitive and very attached to its family, much softer than its reputation suggests.
+Created in 1890s Germany by tax collector Louis Dobermann to be a sleek, fearless personal protector on dangerous rounds, the Doberman Pinscher combines greyhound-like athleticism with lightning-fast trainability and intense devotion to its owner. Behind the intimidating silhouette sits one of the most deeply attached "velcro" dogs in the working group.
 
-### What a Doberman's size means at home
+### Personality & everyday behaviour
 
-A male Doberman stands about 66–71 cm at the shoulder, roughly an adult's mid-thigh, and weighs 34–45 kg (75–100 lb). Females stand about 61–66 cm and weigh less. It is tall, muscular and elegant, with a short coat that needs very little grooming but offers little warmth, so a coat helps in cold weather. With its long legs and deep chest, the [crate size calculator](/calculators/crate-size/#breed=doberman-pinscher) suggests a 54″ (137 cm) crate for an average male.
+A well-bred Doberman wants to be glued to your side every waking hour—watching your face, reading your mood and learning complex obedience, tracking or protection work at blistering speed. Naturally **alert and protective toward strangers** and **often selective with unfamiliar same-sex dogs**, it makes an unmistakable guardian without needing constant nuisance barking. **European working lines** are generally heavier-boned and sharper in drive than many **North American show lines**.
 
-### Doberman vs Rottweiler and German Shepherd
+### Common challenges to watch for
 
-The Doberman is the [tallest of these three German working breeds](/compare/rottweiler-vs-doberman-pinscher/), but it's leaner than the Rottweiler, which is shorter and much heavier. Next to a [German Shepherd](/compare/doberman-pinscher-vs-german-shepherd-dog/), the Doberman is a few centimetres taller, squarer and short-coated.
+- **Intense velcro bond & separation anxiety:** Dobermans hate being shut away in a kennel or yard; they need to live inside with their handler and learn calm alone-time gradually.
+- **High physical + mental drive:** Needs serious daily exercise (running, scentwork, obedience, rally) plus steady structure—a bored Doberman gets pacing, whining or destructive fast.
+- **Stranger & dog management:** Protective instincts require thorough, calm puppy socialisation so watchfulness stays poised rather than anxious or reactive.
+- **Cold sensitivity:** Short, single-layer coat needs a winter jacket in freezing weather.
 
-### Ears and tail
+### Best fit vs. poor fit
 
-Dobermans are often pictured with cropped ears and a docked tail. Both are banned in the UK, much of Europe and Australia, so there you'll see Dobermans with their natural floppy ears and long tail. In the US, cropping and docking are still common but increasingly questioned.
+- **Thrives with:** Active, confident, experienced owners who love daily training, want a deeply loyal shadow-dog and appreciate an athletic, short-coated guardian.
+- **Tough match for:** Casual first-time owners, hands-off households, crowded dog-park lifestyles, or anyone wanting an independent dog that shrugs off long workdays alone.
 
-### Training and exercise
+### Critical heart & bleeding screening watch-outs
 
-Dobermans are intelligent, quick to learn and eager to work with their owners. They need daily exercise and mental challenges, and they do well in obedience, tracking and dog sports. They're sensitive, so calm, consistent, reward-based training works best. Good socialisation from puppyhood helps them become confident rather than suspicious.
+**Dilated Cardiomyopathy (DCM)** is the single biggest health concern in Dobermans—insist on breeders doing **annual veterinary cardiologist echocardiograms + 24-hour Holter monitors** (DNA tests alone are NOT enough!), plus **vWD1** (Von Willebrand clotting factor), hip X-rays and thyroid/eye screening ([Genetic Health Guide](/genetics-health/)). Compare with the heavier, calmer [Rottweiler](/compare/rottweiler-vs-doberman-pinscher/) and [German Shepherd](/compare/doberman-pinscher-vs-german-shepherd-dog/).
 
-### Health: the heart
-
-The Doberman's biggest health risk is dilated cardiomyopathy (DCM), a disease of the heart muscle that can cause sudden death without warning. A large European study found DCM in 58% of Dobermans that were followed into old age. Annual screening with a 24-hour ECG (Holter) and a heart ultrasound from about age two can catch it early. If you're buying a puppy, ask about the parents' heart screening results. Von Willebrand's disease, a bleeding disorder, is also found in the breed, and a DNA test exists for it.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 143 (Dobermann); Wess et al., Journal of Veterinary Internal Medicine (2010) on DCM prevalence in Dobermans.*
+*Sources: FCI standard 143 (DV Germany); AKC & Doberman Pinscher Club of America.*

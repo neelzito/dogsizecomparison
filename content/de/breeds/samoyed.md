@@ -1,23 +1,23 @@
-Der Samojede ist nach den samojedischen Völkern im Nordwesten Sibiriens benannt, vor allem den Nenzen, die mit diesen Hunden Rentiere hüteten, Schlitten zogen und sich nachts in ihren Zelten wärmten. Ende des 19. Jahrhunderts brachten Forscher Samojeden nach Europa, und einige begleiteten Fridtjof Nansen und Roald Amundsen auf Polarexpeditionen. Berühmt ist die Rasse für ihr strahlend weißes Fell und die nach oben gezogenen Mundwinkel, das „Samojeden-Lächeln“, das verhindert, dass Sabber im Gesicht gefriert.
+Von den nomadischen Samojeden-Völkern Sibiriens gezüchtet, um Rentiere zu hüten, Schlitten zu ziehen und nachts direkt im Zelt die Kinder zu wärmen, trägt der Samojede sein berühmtes „Samojeden-Lächeln“ nicht umsonst: Er ist eine der wärmsten, freundlichsten nordischen Rassen – eingehüllt in eine pflegeintensive weiße Fellwolke mit einer erstaunlich lauten Stimme.
 
-### Was die Größe eines Samojeden im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Samojeden-Rüde misst etwa 53–60 cm an der Schulter, reicht einem Erwachsenen also etwa bis zum Knie, und wiegt etwa 20–30 kg. Hündinnen messen etwa 48–53 cm und wiegen 16–23 kg. Sein riesiges Fell lässt ihn viel größer wirken, als er ist. Er braucht ein mittelgroßes Auto und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=samoyed). Für die Flugzeugkabine sind Samojeden zu schwer.
+Samojeden sind fröhliche, sanfte, gesellige Rudelhunde, die **Menschen, Kinder und meist auch andere Hunde lieben** – als Wachhund völlig ungeeignet (jeder Einbrecher wird begeistert begrüßt), als lebensfroher Familienhund dafür umso herzlicher. Gegenüber dem etwas eigenbrötlerischeren [Siberian Husky](/de/vergleich/samojede-vs-siberian-husky/) zeigt sich der Samojede im Training oft eine Spur kooperativer, behält aber reichlich nordischen Eigensinn und Humor.
 
-### Samojede und Siberian Husky
+### Typische Herausforderungen
 
-Die beiden sind sich [in der Größe sehr ähnlich](/compare/samoyed-vs-siberian-husky/) und beides sibirische Arbeitshunde. Der Samojede ist immer weiß, creme oder biskuitfarben, mit volleren, flauschigerem Fell und lächelndem Gesicht. Der Husky hat kürzeres Fell, kommt in vielen Farben vor und ist mehr auf Tempo gebaut. Beide sind freundlich, gesprächig und energiegeladen.
+- **Sehr gesprächig & laut:** Berühmt für durchdringendes Bellen, Jodeln und aufgeregtes „Erzählen“ bei Freude, Langeweile oder Erwartung – in hellhörigen Wohnungen oft problematisch.
+- **Riesiger Pflege- & Haaraufwand:** Das schneeweiße Doppelfell haart ganzjährig stark, wirft im Fellwechsel Berge an Wolle ab und braucht **mehrmals wöchentliches gründliches Bürsten** gegen Verfilzungen (niemals scheren!).
+- **Starke Rudelbindung:** Gezüchtet zum engen Zusammenleben im Zelt – lange einsame Tage verträgt er schlecht.
+- **Hohe Energie & Hitzeempfindlichkeit:** Braucht 60–90+ Minuten kühle Bewegung ([Canicross](/de/hundesport/#canicross), Wandern, Zughundesport) und leidet bei sommerlicher Hitze deutlich.
 
-### Das Fell
+### Passt gut vs. passt eher nicht
 
-Das Doppelfell eines Samojeden ist sein Stolz und seine größte Arbeit. Es haart das ganze Jahr stark und ein- bis zweimal im Jahr gewaltig, rechne also mit weißen Haaren überall. Es muss mehrmals pro Woche bis auf die Haut gebürstet werden, im Fellwechsel täglich. Das Fell stößt Schmutz überraschend gut ab, doch einen Samojeden zu baden und zu trocknen ist ein großes Projekt. Schere es nicht: Das Fell schützt vor Hitze und Sonnenbrand ebenso wie vor Kälte.
-
-### Wesen und Bewegung
-
-Samojeden sind gesellig, sanft und freundlich und lieben meist alle, auch Fremde, und sind daher schlechte Wachhunde. Sie sind klug, aber eigenständig und können stur sein. Sie brauchen täglich Bewegung und haben Freude an Zugsport, Wanderungen und Spielen. Ein gelangweilter oder einsamer Samojede bellt, heult, gräbt oder kaut womöglich.
+- **Passt gut zu:** Aktiven Familien in kühleren Regionen, die gern bürsten, über einen „redseligen“ Hund lachen können und einen freundlichen, geselligen Nordischen suchen.
+- **Schwierig für:** Hellhörige Mietshäuser, heiße Regionen, Allergiker/Haar-Empfindliche oder Vollzeit-Abwesenheit.
 
 ### Gesundheit
 
-Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenkrankheiten wie progressive Retinaatrophie (PRA), Diabetes und die erbliche Samojeden-Glomerulopathie, eine Nierenerkrankung. Samojeden werden oft 12–14 Jahre alt.
+Beim Züchter wichtig: **HD-Röntgen**, Augenuntersuchungen (**PRA** / Retinadysplasie), erbliche Nierenerkrankung (**Samoyed Hereditary Glomerulopathy**), Herz und Diabetes-Vorsorge ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 212 (Samojede); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard 212; VDH, AKC & The Kennel Club.*

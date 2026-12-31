@@ -9,7 +9,7 @@
   var emptyEl = document.getElementById("finder-empty");
   var cmpEl = document.getElementById("finder-compare");
   var clearPickBtn = document.getElementById("finder-clear-pick");
-  var SELECTS = ["maxw", "shed", "groom", "kids", "novice", "apt", "group"];
+  var SELECTS = ["maxw", "shed", "groom", "kids", "novice", "apt", "bark", "prey", "dogs", "alone", "group"];
   var chipGroups = form.querySelectorAll(".chips");
   var DE = !!window.I18N;
   var picked = [];
@@ -39,6 +39,10 @@
     if (st.kids && parseInt(d.kids, 10) < parseInt(st.kids, 10)) return false;
     if (st.novice && parseInt(d.novice, 10) < parseInt(st.novice, 10)) return false;
     if (st.apt && parseInt(d.apt, 10) < parseInt(st.apt, 10)) return false;
+    if (st.bark && parseInt(d.bark, 10) > parseInt(st.bark, 10)) return false;
+    if (st.prey && parseInt(d.prey, 10) > parseInt(st.prey, 10)) return false;
+    if (st.dogs && parseInt(d.dogs, 10) < parseInt(st.dogs, 10)) return false;
+    if (st.alone && parseInt(d.alone, 10) < parseInt(st.alone, 10)) return false;
     if (st.cabin && d.cabin === "no") return false;
     if (st.group && d.group !== st.group) return false;
     return true;

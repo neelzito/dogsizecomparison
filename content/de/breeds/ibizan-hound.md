@@ -1,23 +1,23 @@
-Der Podenco Ibicenco stammt von den Balearen, vor allem von Ibiza, wo er seit Jahrhunderten, oft in der Meute, zur Kaninchenjagd eingesetzt wird. Er gehört zu den mediterranen Kaninchenjägern, zusammen mit Pharaonenhund und den Podencos, mit schlankem Körper, großen Stehohren und feiner Nase, scharfen Augen und gutem Gehör. Berühmt sind Podencos Ibicencos für ihre Sprungkraft: Aus dem Stand springen sie senkrecht nach oben, oft weit über 1,5 m, um über Gestrüpp zu schauen oder Beute zu entdecken.
+Jahrhundertelang auf den Balearen gezüchtet, um im felsigen Gestrüpp mit Augen, Nase und riesigen Stehohren Kaninchen zu jagen, ist der Podenco Ibicenco ein rehgleicher Athlet – berühmt für seine senkrechten Sprünge aus dem Stand über mehr als 1,5 Meter. Im ursprünglichen Stöber- und Jagdverhalten dem [Podenco Canario](/de/vergleich/podenco-canario-vs-podenco-ibicenco/) näher als reinen Wüstensprintern wie [Saluki](/de/vergleich/podenco-ibicenco-vs-saluki/) oder [Azawakh](/de/vergleich/azawakh-vs-podenco-ibicenco/), vereint er explosives Tempo mit einem herrlich albernen, sofa-verliebten Hauswesen.
 
-### Was die Größe eines Podenco Ibicenco im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 59,5–70 cm Schulterhöhe und etwa 22,5 kg für Rüden sowie 57–66 cm und etwa 20,5 kg für Hündinnen. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist groß und für seine Größe sehr leicht, deshalb stellt ihn sein Gewicht auf dieser Website in die mittlere Größenklasse. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=ibizan-hound) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Ob Kurz- oder Rauhaar: Im eigenen Zuhause ist der Podenco Ibicenco sanft, leise, verschmust und oft überraschend clownesk – nach einem ordentlichen Sprint rollt er sich katzenhaft auf dem wärmsten Kissen ein. Fremden gegenüber bleibt er höflich distanziert. Sobald draußen jedoch etwas im Gebüsch raschelt, schaltet der entspannte Begleiter in Sekundenbruchteilen auf hochfokussierten Jäger um.
 
-### Podenco Ibicenco, Pharaonenhund, Podenco Canario und Saluki
+### Typische Herausforderungen
 
-- Der [Pharaonenhund](/breeds/pharaoh-hound/) ist etwas kleiner und ähnlich schwer, immer rot oder lohfarben.
-- Der [Podenco Canario](/compare/podenco-canario-vs-ibizan-hound/) ist kleiner, der [Podenco Andaluz (groß)](/compare/podenco-andaluz-large-vs-ibizan-hound/) etwas kleiner, aber schwerer.
-- Der [Saluki](/compare/ibizan-hound-vs-saluki/) ist etwa gleich groß und schwer, aber ein klassischer Windhund mit befederten Ohren.
+- **Unglaubliche Sprungkraft:** Normale Gartenzäune überwindet er mühelos aus dem Stand – für echte Sicherheit sind meist mindestens 1,80 m Höhe nötig.
+- **Massiver Jagdtrieb & kaum Freilauf:** Kaninchen, Eichhörnchen, Katzen und Kleintiere lösen sofortiges Durchstarten aus; Freilauf gehört ausschließlich auf sicher eingezäunte Flächen.
+- **Sensibler Eigenkopf:** Druck, Lautstärke oder stupider Gehorsamsdrill lassen ihn sofort blockieren; gefragt sind sanfte Konsequenz, Humor und kurze Einheiten.
+- **Kälteempfindlichkeit:** Kaum Körperfett und feines Fell bedeuten, dass er bei nasskaltem Wetter rasch friert und einen warmen Mantel sowie weiche Liegeplätze braucht.
 
-Podencos Ibicencos gibt es glatt- oder rauhaarig, in Rot, Weiß oder Rot-Weiß.
+### Passt gut vs. passt eher nicht
 
-### Leben mit einem Podenco Ibicenco
+- **Passt hervorragend zu:** Ruhigen, windhunderfahrenen Haltern mit hoch eingezäuntem Auslauf oder Zugang zu sicheren Freilaufflächen, die einen eleganten, sanften Charakterhund lieben.
+- **Passt eher nicht zu:** Niedrig eingezäunten Gärten, Haushalten mit Kleintieren oder Katzen sowie Menschen, die entspannte Freilauf-Wanderungen erwarten.
 
-Podencos Ibicencos sind mit ihrer Familie sanft, anhänglich und oft clownesk, Fremden gegenüber zurückhaltend. Sie brauchen täglich Bewegung, auch die Gelegenheit, auf einem großen, sicheren Gelände zu rennen, und wegen ihrer Sprungkraft einen hohen Zaun, am besten 1,8 m oder mehr. Ihr Jagdtrieb ist stark, daher ist der Rückruf oft unzuverlässig, und Kleintiere sind womöglich nicht sicher. Sie sind sensibel und eigenständig, deshalb funktioniert sanfte, belohnungsbasierte Erziehung am besten. Viele Podencos kommen über den Tierschutz aus Spanien nach Deutschland.
+### Gesundheit & Vorsorge
 
-### Pflege und Gesundheit
+Grundsätzlich vital und langlebig (11–14 Jahre). Achte auf **BAER-Hörtests**, **Augenuntersuchungen**, **HD-Befunde**, **Allergie- und Epilepsiefreiheit** sowie die windhundtypische **Narkose-Empfindlichkeit** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-Das Fell braucht wenig Pflege. Podencos Ibicencos frieren leicht und freuen sich im Winter über einen Mantel. Wie andere Windhunde können sie empfindlich auf manche Narkosemittel reagieren. Bekannte Gesundheitsprobleme sind Taubheit, Augenkrankheiten, Allergien und Krampfanfälle. Sie werden oft 11–14 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 89 (Podenco Ibicenco); Ibizan Hound Club of the United States.*
+*Quellen: FCI-Standard Nr. 89 (Podenco Ibicenco); AKC-Rassestandard; Ibizan Hound Club of the United States.*

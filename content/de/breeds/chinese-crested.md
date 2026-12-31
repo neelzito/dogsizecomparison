@@ -1,28 +1,23 @@
-Der Chinesische Schopfhund ist ein kleiner, eleganter Begleithund, berühmt für seinen größtenteils nackten Körper mit seidigem Haar am Kopf (dem Schopf), an den Pfoten (den Socken) und an der Rute (der Fahne). Seine Herkunft ist ungewiss. Eine beliebte Geschichte erzählt, chinesische Seeleute hätten diese Hunde als Rattenfänger auf Schiffen gehalten, doch Nackthunde stammen wahrscheinlich aus Afrika oder Amerika. Entwickelt wurde die Rasse ab dem späten 19. Jahrhundert in Europa und Amerika. Ein Schopfhund namens Sam gewann in den 2000er-Jahren dreimal in Folge den Wettbewerb „Hässlichster Hund der Welt“, doch die meisten Schopfhunde sind zierlich und anmutig.
+Von Seefahrer-Legenden umrankt, im 19. Jahrhundert in Europa und Amerika jedoch gezielt als anhänglicher Gesellschaftshund geformt, fällt der Chinesische Schopfhund in zwei Varianten im selben Wurf: als **Hairless** (nackt mit seidigem Schopf, Pfoten- und Rutenbehang) und als voll behaarter **Powderpuff**. Kuschelbedürftiger als ein [Zwergpinscher](/de/vergleich/chinesischer-schopfhund-vs-zwergpinscher/) und etwas weniger zerbrechlich als ein [Italienisches Windspiel](/de/vergleich/chinesischer-schopfhund-vs-italienisches-windspiel/), ist er ein verspielter, menschenverliebter Schatten.
 
-### Nackthund und Powderpuff
+### Wesen & Verhalten im Alltag
 
-Chinesische Schopfhunde gibt es in zwei Varietäten, die oft im selben Wurf fallen:
+Hinter dem exotischen Aussehen steckt ein feinfühliger, fröhlicher und extrem verschmuster Begleiter, der sich am liebsten unter Decken einkuschelt. Zugleich sind Schopfhunde erstaunlich wendig und lernfreudig – sie begeistern bei Tricks, Klein-Hunde-[Agility](/de/hundesport/#agility) oder [Obedience](/de/hundesport/#obedience) und reisen dank geringem Gewicht problemlos in der [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=chinese-crested) mit.
 
-- **Hairless (Nackthund):** größtenteils nackte Haut, mit seidigem Haar an Kopf, Pfoten und Rute.
-- **Powderpuff:** bedeckt mit einem weichen, langen Doppelfell.
+### Typische Herausforderungen
 
-Das Nackt-Gen ist dominant, und Welpen mit zwei Kopien überleben nicht. Deshalb werden Nackthunde immer mit Powderpuffs im Hintergrund gezüchtet.
+- **Spezielle Haut- oder Fellpflege:** Nackthunde brauchen Sonnenschutz, wärmende Mäntel im Winter und milde Hautpflege gegen Mitesser oder Akne; Powderpuffs verfilzen ohne regelmäßiges Bürsten schnell.
+- **Schweres Alleinbleiben:** Als extremer Menschenhund leidet er bei langen Arbeitstagen allein rasch unter Trennungsstress und Unsauberkeit.
+- **Sensible Natur:** Grobe Töne oder hektische Kinder verunsichern ihn nachhaltig; freundliche Sozialisierung schützt vor Scheu gegenüber Fremden.
+- **Zahnprobleme bei Hairless-Linien:** Das Haarlos-Gen beeinflusst die Zahnanlagen direkt – fehlende Zähne und früher Zahnstein sind häufig.
 
-### Was die Größe eines Chinesischen Schopfhunds im Alltag bedeutet
+### Passt gut vs. passt eher nicht
 
-Der AKC-Standard verlangt 28–33 cm Schulterhöhe. Die meisten Schopfhunde wiegen etwa 3,5–5,5 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er ist feingliedrig und leicht und passt in jedes Zuhause. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chinese-crested). Unter die Kabinengrenze passt er problemlos; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=chinese-crested).
+- **Passt hervorragend zu:** Zugewandten Singles, Paaren, Homeoffice-Haltern und Stadtwohnungen, die einen originellen, innig anhänglichen Wärmesucher schätzen.
+- **Passt eher nicht zu:** Vollzeit-Berufstätigen ohne Betreuung, stürmischen Kleinkind-Haushalten oder wetterfesten Pflege-Minimalisten.
 
-### Schopfhund, Italienisches Windspiel und Zwergpinscher
+### Wichtige Genetik- & Gesundheits-Hinweise
 
-Das [Italienische Windspiel](/compare/chinese-crested-vs-italian-greyhound/) ist etwas größer und ähnlich schwer, mit kurzem Fell. Der [Zwergpinscher](/compare/chinese-crested-vs-miniature-pinscher/) ist etwa gleich groß, aber robuster und terrierähnlicher.
+Sehr langlebig (13–18 Jahre). Da das dominante *FOXI3*-Haarlos-Gen reinerbig tödlich wirkt, ist saubere Zuchtgenetik unverzichtbar ([Fellfarben-Genetik](/de/fellfarben-genetik/)). Prüfe DNA-Tests auf **PLL (Primäre Linsenluxation)** und **prcd-PRA**, sowie **Patella** und **Gebiss** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege der nackten Haut
-
-Nackte Schopfhunde brauchen bei Sonne Sonnenschutz, bei Kälte Mantel und Pullover und regelmäßige Bäder gegen Mitesser und Akne. Ihre Haut kann empfindlich auf manche Produkte reagieren. Powderpuffs müssen wie jeder langhaarige Hund regelmäßig gebürstet werden, damit das Fell nicht verfilzt. Beide Varietäten haaren kaum.
-
-### Wesen und Gesundheit
-
-Schopfhunde sind anhänglich, verspielt und sehr an ihre Menschen gebunden. Sie kuscheln gern und tun sich oft schwer, allein zu bleiben. Sie sind sanft und sensibel und brauchen einen behutsamen Umgang. Bekannte Gesundheitsprobleme sind Zahnprobleme (häufig bei Nackthunden, denen oft Zähne fehlen), Patellaluxation, Augenkrankheiten wie progressive Retinaatrophie (PRA) und Linsenluxation sowie Hautprobleme. Schopfhunde werden alt, oft 13–18 Jahre.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 288 (Chinesischer Schopfhund); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 288 (Chinesischer Schopfhund); AKC; The Kennel Club.*

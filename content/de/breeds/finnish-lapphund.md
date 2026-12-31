@@ -1,19 +1,23 @@
-Der Finnische Lapphund stammt aus Lappland im hohen Norden Finnlands, Schwedens und Norwegens, wo die Samen ihn jahrhundertelang zum Hüten von Rentieren einsetzten. Er ist ein robuster Hund vom Spitz-Typ mit dichtem Fell, das ihn in arktischen Wintern schützt. Als nach dem Zweiten Weltkrieg Motorschlitten die Hütehunde zu ersetzen begannen, setzten sich finnische Züchter für seinen Erhalt ein. Heute gehört er zu den beliebtesten Rassen Finnlands: freundlich, ruhig und gutmütig.
+Jahrhundertelang von den Samen als Rentierhütehund in Lappland gezüchtet, ist der Finnische Lapphund (*Suomenlapinkoira*) ein warmherziger nordischer Spitz, der scharfkantige Hütetrieb-Härte gegen unkomplizierte Geselligkeit tauscht. Im Vergleich zu einem extrem kernigen Treiber wie dem [Australian Cattle Dog](/de/vergleich/australian-cattle-dog-vs-finnischer-lapphund/) ist der „Lappie“ deutlich weicher, fremdenfreundlicher und weit alltagstauglicher in der Familie.
 
-### Was die Größe eines Lapphunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 46–52 cm Schulterhöhe für Rüden und 41–47 cm für Hündinnen. Lapphunde wiegen etwa 15–24 kg. Einem Erwachsenen reicht ein Lapphund etwa bis zum Knie, und sein dichtes Fell lässt ihn größer wirken. Der [Hundebox-Rechner](/calculators/crate-size/#breed=finnish-lapphund) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Fröhlich, aufmerksam und ausgesprochen freundlich zu Kindern wie Artgenossen, zählt der Finnische Lapphund in Finnland zu den beliebtesten Familienhunden. Beim Wandern, Rally-Obedience oder [Agility](/de/hundesport/#agility) zeigt er lebhafte Arbeitsfreude, kommt danach im Haus aber entspannt zur Ruhe. Da er Rentiere historisch eher mit der Stimme als mit Fersenzwicken lenkte, bleibt er sehr kommunikativ, ohne die Nervosität mancher Hochleistungs-Hütehunde.
 
-### Lapphund und Australian Cattle Dog
+### Typische Herausforderungen
 
-Der [Australian Cattle Dog](/compare/australian-cattle-dog-vs-finnish-lapphund/), ein weiterer Hütehund, ist etwa gleich groß, aber kurzhaarig. Der Schwedische Lapphund ist ein naher Verwandter, meist schwarz.
+- **Ausgeprägte Bellfreude:** Bellen war sein ursprüngliches Arbeitswerkzeug – ohne früh trainiertes Abbruchsignal kommentiert er Paketboten, Eichhörnchen und Treppenhausgeräusche.
+- **Eigenständiger Spitz-Charakter:** Schlau und kooperativ, aber schnell gelangweilt von monotonem Drill; kurze, abwechslungsreiche Einheiten funktionieren am besten.
+- **Massiver Fellwechsel:** Das üppige arktische Doppelfell haart ein- bis zweimal pro Jahr stark ab, braucht wöchentliches Ausbürsten und darf niemals geschoren werden.
+- **Hitzeempfindlichkeit:** Für strenge Winter gebaut, macht dem Lapphund schwüle Sommerhitze rasch zu schaffen – Spaziergänge gehören dann in die kühlen Morgenstunden.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Lapphunde sind freundlich, sanft und ruhig und meist gut mit Kindern und anderen Hunden. Sie haben noch einen Hütetrieb und können bellfreudig sein. Sie brauchen täglich Bewegung und haben Freude an Hüten, Agility und langen Spaziergängen, besonders bei kaltem Wetter. Sie sind arbeitswillig und recht leicht zu erziehen.
+- **Passt hervorragend zu:** Aktiven Familien, Wanderfreunden und auch engagierten Ersthaltern in gemäßigten bis kühlen Regionen, die einen freundlichen, kommunikativen Begleiter suchen.
+- **Passt eher nicht zu:** Sehr hellhörigen Mietwohnungen, heißen Klimazonen oder Haushalten, die keine Hundehaare tolerieren.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange, dichte Doppelfell haart stark, besonders ein- bis zweimal im Jahr, und sollte mindestens wöchentlich gebürstet werden, im Fellwechsel öfter. Mit heißem Wetter haben Lapphunde zu kämpfen. Bekannte Gesundheitsprobleme sind progressive Retinaatrophie (PRA), für die es einen DNA-Test gibt, Hüftdysplasie und grauer Star. Lapphunde werden oft 12–15 Jahre alt.
+Insgesamt robust und langlebig (12–15 Jahre). Achte unbedingt auf DNA-Tests der Eltern auf **prcd-PRA** und **Morbus Pompe (GSD II)** sowie **HD-Auswertungen** und regelmäßige **Katarakt-Augenchecks** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 189 (Suomenlapinkoira); Finnish Lapphund Club of America.*
+*Quellen: FCI-Standard Nr. 189 (Suomenlapinkoira); AKC-Rassestandard; Finnish Lapphund Club of America.*

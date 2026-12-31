@@ -1,26 +1,23 @@
-Der Dackel, auch Teckel oder Dachshund genannt, wurde in Deutschland für die Jagd auf Dachse gezüchtet. Sein langer Körper, die kurzen Beine, die tiefe Brust und das laute Bellen haben alle einen Zweck: einem Dachs oder Fuchs in den Bau zu folgen, ihn dort zu stellen und dem Jäger zu verraten, wo er ist. Die Rasse gibt es in drei Haararten (Kurzhaar, Rauhaar und Langhaar) und mehreren Größen, und in Deutschland werden Dackel bis heute zur Nachsuche auf verletztes Wild eingesetzt.
+Vergiss das Schoßhund-Klischee: Der Standard-Dackel (Teckel) wurde in Deutschland gezüchtet, um allein in dunkle Dachs- und Fuchsbaue einzuschliefen und wehrhaftes Wild ohne menschliche Hilfe zu stellen. Genau dieser mutige, eigenständige Jäger steckt noch heute in jedem Dackel.
 
-### Normalgröße, Zwerg oder Kaninchen?
+### Wesen & Verhalten im Alltag
 
-Wie ein Dackel eingeteilt wird, hängt vom Zuchtverband ab:
+Dackel sind selbstbewusste, humorvolle, enorm loyale Persönlichkeiten, die engen Körperkontakt lieben und sich liebend gern unter Decken eingraben. Ihr tiefes, überraschend lautes Bellen macht sie zu **aufmerksamen Wächtern**, die jedes Geräusch im Hausflur melden. Auch die Haarart prägt oft Nuancen: **Rauhaardackel** zeigen häufig etwas mehr kerniges Terrier-Temperament, **Langhaardackel** wirken teils etwas weicher, **Kurzhaardackel** liegen genau dazwischen.
 
-- **AKC (USA):** zwei Größen nach Gewicht. Standard-Dackel wiegen 7,3–14,5 kg, Miniatures höchstens 5 kg.
-- **FCI und Deutscher Teckelklub (Europa):** drei Größen nach **Brustumfang**, gemessen ab einem Alter von 15 Monaten. Teckel in Normalgröße messen über 35 cm um die Brust, Zwergteckel 30–35 cm und die kleinsten, die Kaninchenteckel, bis 30 cm. Die Idee dahinter: Der Brustumfang entscheidet, in welchen Bau ein Hund passt.
+### Typische Herausforderungen
 
-Ein „Standard“-Dackel in den USA und ein Teckel in Normalgröße in Deutschland werden also nicht gleich gemessen. Diese Seite zeigt die AKC-Standardgröße; der [Zwergdackel](/breeds/dachshund-miniature/) hat eine eigene Seite.
+- **Dickkopf & Stubenreinheit:** Gezüchtet für eigene Entscheidungen unter der Erde – Dackel hören gern selektiv und brauchen bei Regen oft besonders viel Geduld bei der Stubenreinheit.
+- **Jagd- & Buddeltrieb:** Mäuse, Kaninchen, Eichhörnchen und frische Blumenbeete sind unwiderstehlich.
+- **Bellfreudigkeit:** Meldet zuverlässig am Fenster und an der Tür – in hellhörigen Wohnungen früh ruhige Alternativen üben.
+- **Rückenschutz (Dackellähme):** Langer Rücken + kurze Beine (`CDDY`) bedeuten hohes Risiko bei Sofa-Sprüngen und vielen Treppen.
 
-### Was die Größe eines Dackels im Alltag bedeutet
+### Passt gut vs. passt eher nicht
 
-Ein Dackel in Normalgröße misst nur etwa 20–23 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber viel länger als hoch. Berücksichtige diese Länge bei Bett und Box: Eine Box von etwa 76 cm Länge (30 Zoll) passt meist, wie der [Hundebox-Rechner](/calculators/crate-size/#breed=dachshund-standard) zeigt. Für eine Wohnung hat er eine gute Größe, für die meisten Flugzeugkabinen ist ein normaler Dackel aber zu schwer. Ein Zwergdackel passt oft in die Kabine.
+- **Passt gut zu:** Menschen mit Humor, die Großhund-Charakter im kompakten Format lieben, Geduld im positiven Training mitbringen, gern Nasenarbeit ([Mantrailing](/de/hundesport/#mantrailing)) machen und den Rücken konsequent mit Rampen schützen.
+- **Schwierig für:** Sehr lärmempfindliche Mietshäuser, stürmische Kleinkinder (empfindlicher Rücken + wehrhaftes Temperament) oder Menschen, die mühelosen Gehorsam erwarten.
 
-### Den Rücken schützen
+### Rücken, Gesundheit & Merle-Warnung
 
-Der lange Rücken bringt ein bekanntes Risiko mit sich: den Bandscheibenvorfall (Dackellähme, IVDD), bei dem eine Bandscheibe vorfällt oder platzt und auf das Rückenmark drückt. Dackel sind die am häufigsten betroffene Rasse, und etwa jeder vierte zeigt im Lauf seines Lebens Anzeichen von Rückenproblemen. Du kannst das Risiko senken:
+Dackel tragen das höchste Rasserisiko für Bandscheibenvorfälle (**IVDD** / Dackellähme): konsequent schlank halten ([WSAVA-BCS 4–5](/de/rechner/vitalwerte-kalorien/)), Rampen statt Sofa-Sprünge nutzen und am Brustgeschirr führen. Niemals zwei Tigerdackel (Merle) miteinander verpaaren – hohes Doppel-Merle-Risiko für Taubheit und Blindheit ([Fellfarben-Genetik](/de/fellfarben-genetik/) · [Gentests & Erbkrankheiten](/de/erbkrankheiten/)).
 
-- Halte deinen Hund schlank, denn Übergewicht belastet die Wirbelsäule.
-- Nutze Rampen oder Treppchen, statt ihn auf Sofa oder Bett springen zu lassen, und trag ihn Treppen hinauf und hinunter, wo es geht.
-- Sorge für regelmäßige, maßvolle Bewegung, damit die Rückenmuskulatur kräftig bleibt.
-
-Schreit dein Dackel plötzlich auf, will sich nicht bewegen, wackelt auf den Hinterbeinen oder schleift sie nach, geh sofort zur Tierärztin oder zum Tierarzt.
-
-*Quellen: AKC-Rassestandard; FCI-Standard Nr. 148 (Dachshund); Gesundheitsinformationen des Dachshund Breed Council (Großbritannien).*
+*Quellen: FCI-Standard 148 (DTK Deutschland); VDH & AKC.*

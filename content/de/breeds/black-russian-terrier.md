@@ -1,19 +1,23 @@
-Der Schwarze Russische Terrier wurde in den 1940er- und 50er-Jahren von der sowjetischen Armee in der Zwingeranlage „Roter Stern“ bei Moskau geschaffen. Nach dem Zweiten Weltkrieg brauchte die Sowjetunion einen großen, zähen, gut ausbildbaren Wachhund, der mit dem russischen Klima zurechtkam. Die Züchter kreuzten Riesenschnauzer, Airedale Terrier, Rottweiler, Neufundländer und andere Rassen. Trotz seines Namens ist er eigentlich kein Terrier, sondern ein großer Arbeits- und Wachhund. Die FCI erkannte ihn 1984 an, der AKC 2004.
+In den späten 1940er- und 1950er-Jahren im sowjetischen Armeezwinger „Roter Stern“ bei Moskau aus Riesenschnauzer, Airedale Terrier, Rottweiler und Neufundländer gezüchtet, ist der Schwarze Russische Terrier kein eigentlicher Terrier, sondern ein mächtiger 36–59-kg-Dienst- und Wachhund für eisiges Klima. Deutlich führiger und arbeitswilliger als eigenständige Herdenschutzhunde wie [Komondor](/de/vergleich/schwarzer-russischer-terrier-vs-komondor/) oder [Kuvasz](/de/vergleich/schwarzer-russischer-terrier-vs-kuvasz/), vereint er ruhige Nervenstärke mit tiefer Familientreue.
 
-### Was die Größe eines Schwarzen Russischen Terriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 68,5–76 cm Schulterhöhe für Rüden und 66–73,5 cm für Hündinnen. Die Hunde wiegen etwa 36,5–59 kg, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels, und sein dichtes schwarzes Fell lässt ihn noch größer wirken. Er braucht ein großes Auto, und wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=black-russian-terrier) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Gelassen, würdevoll und eng auf seine Menschen bezogen sucht ein gut erzogener Schwarzer Russischer Terrier stets die Nähe seiner Familie – sanft mit eigenen Kindern und drinnen erstaunlich ruhig. Sein kluger Kopf liebt strukturiertes [Obedience](/de/hundesport/#obedience), Fährten- und Gebrauchshundearbeit, während er Fremde mit besonnener, ernster Wachsamkeit mustert.
 
-### Schwarzer Russischer Terrier, Komondor und Kuvasz
+### Typische Herausforderungen
 
-Der ungarische [Komondor](/compare/black-russian-terrier-vs-komondor/) ist im Schnitt etwas größer und schwerer, mit seinen einzigartigen weißen Schnüren. Der [Kuvasz](/compare/black-russian-terrier-vs-kuvasz/), ein weiterer weißer ungarischer Wachhund, ist etwa gleich groß. Verglichen mit dem Riesenschnauzer, einem seiner Vorfahren, ist der Schwarze Russische Terrier größer und schwerer gebaut.
+- **Ernsthafter Schutztrieb & gewaltige Kraft:** Fremden gegenüber von Natur aus skeptisch – ruhige Frühsozialisierung und glasklare Erziehung sind Pflicht, bevor über 50 kg erwachsen werden.
+- **Aufwendige Fell- & Bartpflege:** Das kaum haarende Fell verlangt zweimal wöchentliches Bürsten plus Schnitt alle 6–8 Wochen – und der dichte Bart tropft nach jedem Trinken (Kosten im [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=black-russian-terrier) prüfen).
+- **Langsame Reife & Eigenwille:** Erst mit 2–3 Jahren wirklich erwachsen; akzeptiert souveräne, faire Konsequenz, aber weder grobe Härte noch schwammige Regeln.
+- **Kein reiner Hofhund:** Braucht engen Familienanschluss im Haus – dauerhafte Isolation im Garten erzeugt Frust und übersteigertes Territorialverhalten.
 
-### Wesen und Erziehung
+### Passt gut vs. passt eher nicht
 
-Schwarze Russische Terrier sind ruhig, selbstbewusst und sehr treu, mit der eigenen Familie und Kindern oft sanft, aber von Natur aus beschützend und Fremden gegenüber misstrauisch. Sie sind intelligent, können aber eigenwillig sein, deshalb brauchen sie frühe Sozialisierung und konsequente, souveräne Erziehung. Sie brauchen täglich Bewegung und Kopfarbeit und wollen in der Nähe ihrer Menschen sein. Allein im Garten gelassen, langweilen sie sich und können zerstörerisch werden.
+- **Passt hervorragend zu:** Souveränen, erfahrenen Großhundehaltern mit Platz, Trainingsfreude und Zeit für Fellpflege, die einen ruhigen, führigen Familienwächter suchen.
+- **Passt eher nicht zu:** Ersthaltern, sorglosen Hundewiesen-Runden, Putzfans ohne Bart-Toleranz oder Menschen, die einen jedem Fremden zulaufenden Hund wünschen.
 
-### Fell und Gesundheit
+### Wichtige Gesundheitsvorsorge
 
-Das dichte, wellige, wetterfeste Fell haart wenig, muss aber mindestens zweimal pro Woche gebürstet und alle paar Monate geschnitten werden. Der Bart sammelt Futter und Wasser und muss regelmäßig gesäubert werden. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Augenerkrankungen und die juvenile Larynxparalyse mit Polyneuropathie, für die es einen DNA-Test gibt. Schwarze Russische Terrier werden oft 10–12 Jahre alt.
+Bestehe zwingend auf DNA-Tests für **JLPP (Juvenile Larynxparalyse & Polyneuropathie – bei Welpen tödlich)** und **Hyperurikosurie (HUU)**. Prüfe zudem **Hüft- und Ellenbogendysplasie (HD/ED)**, **Herz**, **Augen** und beachte das Risiko für **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung: 10–12 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 327 (Russischer Schwarzer Terrier); Black Russian Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 327 (Schwarzer Russischer Terrier); AKC-Rassestandard; Black Russian Terrier Club of America.*

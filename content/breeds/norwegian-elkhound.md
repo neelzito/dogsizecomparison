@@ -1,19 +1,23 @@
-The Norwegian Elkhound (*Norsk Elghund Grå*) is an ancient Nordic spitz used for thousands of years in the forests of Norway. Its main job was hunting moose, called "elk" in Europe. The dog finds a moose, holds it at bay by barking and dodging around it, and keeps it there until the hunter arrives. Elkhound-type dogs have been found in Viking-era graves, and the breed is Norway's national dog. It's a hardy, bold and friendly companion, still used for hunting in Scandinavia.
+Norway's national dog and a Viking-era forest hunter (*Norsk Elghund Grå*), the Norwegian Elkhound was bred to track moose across miles of rugged terrain, darting around massive antlers and holding them at bay with a booming bark until the hunter caught up. While comparable in build to hounds like the [Harrier](/compare/harrier-vs-norwegian-elkhound/) and [Bavarian Mountain Scent Hound](/compare/bavarian-mountain-scent-hound-vs-norwegian-elkhound/), it brings pure independent Nordic spitz grit rather than pack-hound pliancy.
 
-### What an Elkhound's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 20.5 in (52 cm) at the shoulder and 55 lb (25 kg) for males, and 19.5 in (49.5 cm) and 48 lb (22 kg) for females. An Elkhound reaches roughly an adult's knee. It's square, compact and sturdy, with a tightly curled tail. It suits most homes, and the [crate size calculator](/calculators/crate-size/#breed=norwegian-elkhound) suggests a 42″ (107 cm) crate for an average male. It's too heavy for an airline cabin.
+Bold, dignified and deeply loyal to its family, the Elkhound is normally good-natured with children and remarkably sturdy on cold-weather trails. It shines in endurance hiking, skijoring and [Mantrailing](/sports/#mantrailing), where its astonishing nose gets a legitimate job. Treat it as a respected partner rather than a robot: it bonds closely, yet always keeps a quiet Viking streak of self-reliance.
 
-### Elkhound vs Harrier
+### Common challenges to watch for
 
-The [Harrier](/compare/harrier-vs-norwegian-elkhound/), an English pack hound, is about the same height and weight, but a very different type of dog. The Elkhound is a spitz with a thick coat and curled tail, the Harrier a short-coated scent hound. The [Bavarian Mountain Scent Hound](/compare/bavarian-mountain-scent-hound-vs-norwegian-elkhound/) is a little shorter.
+- **Resonant, persistent barking:** Holding moose at bay required a loud, tireless voice—expect emphatic alerting at passers-by, wildlife and yard activity.
+- **Independent recall & negotiation:** Bred to make solo decisions far ahead of the hunter; off-leash recall collapses fast on fresh game scents, and harsh commands trigger flat-out stubbornness.
+- **Heavy shedding & heat sensitivity:** Its thick weatherproof double coat sheds massively twice a year and overheats quickly during hot, humid summers.
+- **Food-driven weight gain:** A famously hearty appetite quickly pads its compact frame if treats aren't strictly measured.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Elkhounds are friendly, confident and independent, very loyal to their family and usually good with children. They were bred to work independently and bark at game, so they're vocal and can be stubborn. Patient, consistent training works best, and recall can be unreliable. They need daily exercise and enjoy hiking, especially in cold weather. They love food, so watch their weight.
+- **Thrives with:** Cool-climate hikers, hunters and patient, confident owners with fenced yards who respect a bold, independent Nordic companion.
+- **Tough match for:** Hot humid climates, thin-walled apartments or owners demanding automatic off-leash obedience.
 
-### Coat and health
+### Health watch-outs
 
-The thick, weatherproof double coat sheds a lot, with heavy moults once or twice a year. It needs brushing a couple of times a week and daily during moults. The coat insulates well against cold but makes Elkhounds sensitive to heat. Known health problems include hip dysplasia, hypothyroidism, progressive retinal atrophy (PRA) and Fanconi syndrome, a kidney disease. Elkhounds often live 12–15 years.
+Generally sturdy (12–15 years), yet verify breeder clearances for **hip dysplasia (HD)**, **Fanconi syndrome** (kidney disorder), **progressive retinal atrophy (PRA)**, **hypothyroidism** and **sebaceous cysts** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 242 (Norwegian Elkhound Grey); Norwegian Elkhound Association of America.*
+*Sources: FCI standard No. 242 (Norwegian Elkhound Grey); AKC; Norwegian Elkhound Association of America.*

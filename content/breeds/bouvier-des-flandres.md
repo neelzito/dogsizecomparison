@@ -1,23 +1,23 @@
-The Bouvier des Flandres comes from Flanders, the region spanning northern France and Belgium. Farmers used it as an all-round farm dog: driving cattle (*bouvier* means "cowherd"), guarding the farm and pulling carts. During the First World War, it served as a messenger and ambulance dog, and the breed nearly vanished as the fighting destroyed Flanders. It was rebuilt from a few survivors, especially a dog called Nic de Sottegem. President Ronald Reagan's Bouvier, Lucky, briefly made the breed famous in the US. Today it's a calm, loyal and powerful working dog.
+Forged on the farms of Flanders spanning Belgium and northern France—driving stubborn cattle (*bouvier* = "cowherd"), hauling carts and guarding homesteads before serving as WWI ambulance dogs—the bearded, heavy-boned Bouvier des Flandres is **a steady, powerful, deeply devoted guardian-herder** that pairs calm poise with real working muscle.
 
-### What a Bouvier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 24.5–27.5 in (62–70 cm) at the shoulder for males and 23.5–26.5 in (59.5–67.5 cm) for females. Bouviers weigh about 32–50 kg (70–110 lb). A Bouvier reaches roughly an adult's mid-thigh. It's compact, square and very strong, and its shaggy coat makes it look even bigger. It needs a large boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=bouvier-des-flandres).
+Inside a well-led family home, Bouviers are remarkably **even-tempered, dignified, gentle with familiar children and deeply loyal**, offering reassuring territorial watchfulness without frantic barking. They shine in [Obedience](/sports/#obedience), tracking, herding, carting and protection sports—sharing that serious 35–50 kg European working-guardian stature with the sleeker, faster [Beauceron](/compare/beauceron-vs-bouvier-des-flandres/) and sharper-edged [Giant Schnauzer](/compare/giant-schnauzer-vs-bouvier-des-flandres/).
 
-### Bouvier vs Beauceron
+### Common challenges to watch for
 
-The French [Beauceron](/compare/beauceron-vs-bouvier-des-flandres/) is a similar size, but it's short-coated, usually black and tan, and more athletic in build. Both are powerful herding and guardian breeds.
+- **Strong-willed cattle-driver independence:** Calm and sensible, yet far too heavy and clever to tolerate sloppy rules—needs confident, fair, consistent leadership and structured puppy socialisation around visitors and unfamiliar dogs.
+- **Heavy low-shedding coat & messy beard:** Rough double coat sheds little onto sofas yet mats tightly without **thorough brushing 2–3× a week plus clipping/trimming every 6–8 weeks** at large-dog salon prices ([Dog Cost Calculator](/calculators/dog-cost/#breed=bouvier-des-flandres)), and drags mud, twigs and wet beard drips inside daily.
+- **Slow maturity & real daily activity:** Stays playful until age 2–3 and needs an hour+ of brisk daily exercise and mental focus—plus hates being isolated outdoors away from family.
+- **Warm-weather fatigue:** Dense dark coat heats up quickly in summer sun.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Bouviers are calm, steady and devoted to their family, and naturally protective. They're intelligent and willing but can be independent and dominant, so they need consistent, confident training and early socialisation. They need daily exercise and mental work, and they excel at herding, tracking, obedience and protection sports. They're happiest as part of family life, not left alone in a kennel.
+- **Thrives with:** Confident, active families or experienced owners with space and a grooming budget who want a calm, steady, low-shedding guardian companion.
+- **Tough match for:** Passive first-time owners, neat freaks hating muddy beards, people avoiding grooming bills or cramped hot flats.
 
-### Coat care
+### Health watch-outs
 
-The rough, tousled double coat sheds little but needs a lot of care: thorough brushing a couple of times a week and trimming or hand-stripping every 6–8 weeks. The beard collects food and water and needs regular cleaning. The coat traps dirt and leaves, so expect mess indoors.
+Verify breeders test parents for **hips (HD)**, **elbows (ED)**, **cardiac echo (SAS)**, **eye exams (glaucoma / gonioscopy / cataracts)**, **thyroid** and **laryngeal paralysis** history, and stay alert for deep-chested **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Known health problems include hip and elbow dysplasia, hypothyroidism, eye diseases (glaucoma, cataracts), and laryngeal paralysis, an inherited condition affecting the voice box. Bouviers often live 10–12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 191 (Bouvier des Flandres); American Bouvier des Flandres Club.*
+*Sources: FCI standard 191; AKC & American Bouvier des Flandres Club.*

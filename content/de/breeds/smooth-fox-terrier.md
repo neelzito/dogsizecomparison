@@ -1,19 +1,23 @@
-Der Foxterrier (Glatthaar) ist eine der ältesten Foxterrierrassen, entstanden im England des 18. und 19. Jahrhunderts, um bei berittenen Jagden Füchse aus dem Bau zu sprengen. Er ist überwiegend weiß, damit die Jäger ihn nicht mit dem Fuchs verwechselten. Glatt- und Drahthaar-Foxterrier wurden als eine Rasse ausgestellt, bis man sie trennte. Ende des 19. Jahrhunderts war der Glatthaar sehr beliebt und erschien als Nipper, der Hund, der dem Grammophon im Logo „His Master's Voice“ lauscht, auch wenn Nipper vermutlich ein Mischling war.
+Im 18. und 19. Jahrhundert in England für die Parforcejagd gezüchtet, um Füchse furchtlos aus dem Bau zu sprengen – bewusst überwiegend weiß, um nicht mit dem Wild verwechselt zu werden –, ist der Foxterrier (Glatthaar) ein energiegeladener, blitzgescheiter Erdhund mit unerschütterlichem Schneid.
 
-### Was die Größe eines Glatthaar-Foxterriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Laut AKC-Standard sollten Rüden 39,5 cm Schulterhöhe nicht überschreiten und etwa 8 kg wiegen, Hündinnen sind etwas kleiner und leichter. Einem Erwachsenen reicht ein Foxterrier bis knapp unter das Knie. Er ist quadratisch, hochbeinig und sportlich. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=smooth-fox-terrier). Die meisten erwachsenen Hunde liegen über der Kabinengrenze für Hund und Tasche.
+Sportlich, mutig und stets einsatzbereit vereint der Glatthaar-Foxterrier Großhund-Selbstbewusstsein in kompakten rund 8 kg. Er teilt das sprühende Temperament des [Drahthaar-Foxterriers](/de/vergleich/foxterrier-glatthaar-vs-foxterrier-drahthaar/) ohne Trimmaufwand und wirkt dabei noch stürmischer als der elegantere [Manchester Terrier](/de/vergleich/manchester-terrier-vs-foxterrier-glatthaar/). Bei guter Führung ist er ein witziger, anhänglicher Partner, der im [Agility](/de/hundesport/#agility), in der Nasenarbeit und bei flotten Trainingsaufgaben glänzt.
 
-### Glatthaar-Foxterrier, Drahthaar-Foxterrier und Manchester
+### Typische Herausforderungen
 
-Der [Foxterrier (Drahthaar)](/compare/smooth-fox-terrier-vs-wire-fox-terrier/) ist gleich groß, mit drahtigem Fell. Der [Manchester Terrier](/compare/manchester-terrier-vs-smooth-fox-terrier/) ist etwa gleich groß, schwarz-lohfarben.
+- **Kompromissloser Jagd- und Buddeltrieb:** Eichhörnchen, Katzen und Mäuse lösen sofortige Jagd aus – ein ausbruchsicherer Garten ist Pflicht, Freilauf im Wildgebiet bleibt riskant.
+- **Konfliktbereitschaft mit Artgenossen:** Geht Provokationen selten aus dem Weg und kann gleichgeschlechtlichen Hunden forsch begegnen; kluge Sozialisierung und vorausschauendes Management sind zentral.
+- **Hohe Reizoffenheit & Bellfreude:** Reagiert blitzschnell auf Bewegung und Geräusche; ein sauber trainiertes Ruhe-Ritual verhindert Dauerstrom.
+- **Enormer Bewegungs- und Beschäftigungsdrang:** Kurze Runden um den Block reichen nicht – gelangweilt gestaltet er Garten und Wohnung selbst um.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Glatthaar-Foxterrier sind lebhaft, kühn und verspielt, mit viel Energie. Sie brauchen täglich Bewegung und geistige Beschäftigung und graben und jagen gern. Andere Hunde dulden sie womöglich nicht, und sie sind bellfreudig.
+- **Passt hervorragend zu:** Aktiven, konsequenten Menschen mit Humor, die Terrier-Temperament, konsequente Erziehung und sportlichen Alltag lieben.
+- **Passt eher nicht zu:** Haushalten mit Kleintieren oder Katzen, entspannten Hundewiesen-Treffs oder Haltern mit Wunsch nach einem ruhigen Schoßhund.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, glatte Fell haart und braucht wöchentliches Bürsten. Bekannte Gesundheitsprobleme sind Linsenluxation, Taubheit und Patellaluxation. Glatthaar-Foxterrier werden oft 12–15 Jahre alt.
+Mit 12–15 Jahren langlebig, dennoch sind DNA-Tests auf **Primäre Linsenluxation (PLL)**, **BAER-Hörtests** (angeborene Taubheit bei hohem Weißanteil) sowie Kontrollen auf **Patellaluxation** und **Legg-Calvé-Perthes** Pflicht ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 12 (Foxterrier Glatthaar); AKC & The Kennel Club.*

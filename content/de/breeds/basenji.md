@@ -1,19 +1,23 @@
-Der Basenji ist ein uralter Jagdhund aus Zentralafrika, wo Menschen im Kongobecken mit ihm Kleinwild in Netze trieben. Genetische Studien zählen ihn zu den Rassen, die den frühesten Haushunden am nächsten stehen. Europäische Reisende brachten Basenjis in den 1930er-Jahren nach Großbritannien. Berühmt ist die Rasse als „Hund, der nicht bellt“: Wegen der Form seines Kehlkopfs bellt er nicht, sondern jodelt, heult und gibt einen Laut von sich, den man oft „Baroo“ nennt.
+Als einer der ältesten Urhunde der Menschheit – im zentralafrikanischen Kongobecken dafür eingesetzt, Kleinwild geräuschlos in Netze zu treiben – ist der Basenji weltberühmt als **„Hund, der nicht bellt“**; Halter merken aber rasch, dass er keineswegs stumm ist: Statt zu bellen, jodelt, gluckst und ruft er mit seinem unverwechselbaren „Baroo“.
 
-### Was die Größe eines Basenjis im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 43 cm und 11 kg für Rüden und 40,5 cm und 10 kg für Hündinnen. Einem Erwachsenen reicht ein Basenji bis knapp unter das Knie. Er ist leicht, elegant und quadratisch gebaut, mit Ringelrute und gerunzelter Stirn. Er passt in Wohnung und Haus, solange er genug Bewegung bekommt, und wegen seiner Beinlänge empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=basenji) eine Box von etwa 91 cm Länge (36 Zoll). Für die meisten Flugzeugkabinen ist ein Basenji zu schwer.
+Basenjis sind außergewöhnlich **saubere, geruchlose, katzenhafte Urhunde**: Sie putzen sich mit den Pfoten, hassen Regen und Pfützen, sonnen sich am liebsten auf Fensterbänken und bleiben Fremden gegenüber kühl distanziert, während sie zu ihrer Familie eine enge Bindung aufbauen. Neben verwandten Urtyp-Jägern wie dem [Cirneco dell'Etna](/de/vergleich/basenji-vs-cirneco-dell-etna/) und dem [Podengo Português (Mittel)](/de/vergleich/podengo-portugues-mittel-vs-basenji/) wirkt der Basenji noch eigenständiger, wendiger und bei Unterforderung legendär einfallsreich.
 
-### Basenji, Cirneco und Podengo
+### Typische Herausforderungen
 
-Der Basenji teilt sein „ursprüngliches“ Aussehen mit anderen alten Jagdrassen. Der [Cirneco dell'Etna](/compare/basenji-vs-cirneco-dell-etna/) aus Sizilien ist etwas größer und ähnlich schwer, mit großen Stehohren. Der [Podengo Português (mittel)](/compare/portuguese-podengo-medium-vs-basenji/) ist größer und schwerer.
+- **Kein Bellen ≠ leise:** Trennungsstress oder Aufregung äußern sich in lautem Jodeln, Kreischen und Heulen – kein Trick gegen strikte Miet-Lärmregeln.
+- **Ausbruchskünstler & extremer Jagdtrieb:** Klettert über Maschendrahtzäune, öffnet Riegel und verschwindet bei Kaninchen oder Katzen in Sekunden – außerhalb sicher eingezäunter Flächen kaum freilauftauglich.
+- **Katzenhafter Eigensinn & Langeweile-Schäden:** Hochintelligente Problemlöser, die jedes Kommando kritisch prüfen und ohne tägliches Laufen und Kopfarbeit schnell Polster zerlegen.
+- **Kälteempfindlich & Läufigkeit einmal im Jahr:** Das feine Kurzhaarfell friert im Winter schnell, und unkastrierte Hündinnen werden wie Wildcaniden meist nur einmal jährlich läufig.
 
-### Katzenhaft und unabhängig
+### Passt gut vs. passt eher nicht
 
-Basenjis gelten als katzenhaft: Sie sind reinlich, putzen sich selbst, mögen kein Wasser und können Fremden gegenüber distanziert sein. Sie sind klug, aber unabhängig, und die Erziehung braucht Geduld und Einfallsreichtum. Ihr Jagdtrieb ist stark, daher ist der Rückruf oft unzuverlässig, und Kleintiere sind womöglich nicht sicher. Außerdem sind sie geschickte Ausbruchskünstler und Kletterer. Sie brauchen täglich Bewegung und geistige Beschäftigung und können zerstörerisch werden, wenn sie sich langweilen.
+- **Passt hervorragend zu:** Humorvollen, aktiven, geduldigen Haltern (gern Coursing- oder Agility-Fans), die kluge, saubere, unabhängige Urhunde lieben.
+- **Passt eher nicht zu:** Ersthaltern mit Wunsch nach leichtem Gehorsam oder entspanntem Waldfreilauf, Haushalten mit Kleintieren/Katzen oder Menschen ohne Nerven für kreativen Schabernack.
 
-### Pflege und Gesundheit
+### Wichtige DNA-Vorsorge
 
-Das kurze, feine Fell haart sehr wenig und riecht kaum nach Hund. Basenjis frieren leicht. Wie Wildhunde werden Hündinnen meist nur einmal im Jahr läufig. Bekannte Gesundheitsprobleme sind das Fanconi-Syndrom, eine Nierenerkrankung, für die es einen DNA-Test gibt, progressive Retinaatrophie (PRA) und Schilddrüsenunterfunktion. Basenjis werden oft 13–14 Jahre alt.
+Achte unbedingt auf Eltern-DNA-Tests für das **Fanconi-Syndrom** (eine schwere, heute per Test vermeidbare Nierenerkrankung!) und **PRA-BJ1** (Netzhautabbau) sowie **Hüften**, **Schilddrüse** und **Pyruvatkinase-Mangel** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 43 (Basenji); Basenji Club of America.*
+*Quellen: FCI-Standard Nr. 43; AKC Rassestandard; Basenji Club of America.*

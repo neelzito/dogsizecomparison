@@ -1,19 +1,23 @@
-The American Foxhound is one of the oldest American breeds, descended from English foxhounds brought to Virginia in 1650 and later crossed with French hounds. George Washington bred foxhounds at Mount Vernon, and the American Foxhound is the state dog of Virginia. It's bred to hunt foxes in packs over long distances, often in rough country, and to give voice as it follows the scent.
+One of America's oldest native breeds—developed from English hounds brought to Virginia in 1650, refined with French stock by breeders including George Washington, and honoured as Virginia's state dog—the **American Foxhound** was built to pursue foxes in large packs across miles of rough country. Leaner, leggier and faster than the heavier-boned [English Foxhound](/compare/american-foxhound-vs-english-foxhound/), it pairs marathon endurance with a famously sweet pack temperament.
 
-### What an American Foxhound's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 22–25 in (56–63.5 cm) at the shoulder for males and 21–24 in (53.5–61 cm) for females. Typical weights are about 27–32 kg (60–70 lb). An American Foxhound reaches roughly an adult's mid-thigh. It's lean, long-legged and athletic. The [crate size calculator](/calculators/crate-size/#breed=american-foxhound) suggests a 48″ (122 cm) crate for an average male.
+Around family and other dogs, American Foxhounds are gentle, amiable and non-confrontational, rarely showing aggression toward strangers or canine companions. Yet outdoors their working heritage rules: this 27–32 kg athlete is **independent, scent-obsessed and built to run** (see our [dog speed guide](/speed/)), thriving in long trail runs or structured [Mantrailing](/sports/#mantrailing).
 
-### American vs English Foxhound
+### Common challenges to watch for
 
-The [English Foxhound](/compare/american-foxhound-vs-english-foxhound/) is about the same height and weight, but heavier-boned and more solid. The American is lighter, faster and leggier. Both share the same friendly pack temperament.
+- **Relentless endurance needs:** Casual neighbourhood walks barely warm it up; without serious daily mileage and nosework, boredom leads to howling and destruction.
+- **Unreliable off-lead recall:** Once its nose locks onto a trail, commands disappear—exercise requires secure fencing or a long line.
+- **Carrying, musical bay:** Bred to sing out across rolling hills; its booming voice is poorly suited to flats or tightly packed suburbs.
+- **Pack separation distress:** Centuries of kennel-pack life mean many Foxhounds hate being left alone as a solitary dog.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-American Foxhounds are sweet-natured, easy-going and good with other dogs. They need a lot of exercise, ideally long runs, and their nose leads them, so recall is often unreliable. They have a loud, musical bay. Because they were bred to live in packs, many don't like being left alone.
+- **Thrives with:** Rural endurance runners, equestrians or scent-sport handlers with tall fencing and ideally a second dog for company.
+- **Tough match for:** Urban flats, casual off-lead walkers, busy solo-dog homes or owners seeking snappy obedience.
 
-### Care and health
+### Health watch-outs
 
-The short, hard coat needs only weekly brushing. Known health problems include hip dysplasia and thrombocytopathy (a blood platelet disorder). American Foxhounds often live 11–13 years.
+A hardy, clean-bred hound living 11–13 years. Verify parent **hip scores (HD)** and DNA clearance for **thrombocytopathy** (an inherited platelet bleeding disorder), keep long ears clean, and watch for **bloat (GDV)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; American Foxhound Club.*
+*Sources: AKC breed standard; American Foxhound Club.*

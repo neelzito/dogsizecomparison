@@ -1,19 +1,23 @@
-Der Drahthaarige Magyar Vizsla (*Drótszőrű Magyar Vizsla*) wurde in den 1930er-Jahren in Ungarn von Jägern gezüchtet, die einen Vizsla mit dichterem Fell für kaltes Wetter, eisiges Wasser und dichte Deckung wollten. Sie kreuzten Vizslas mit Deutsch Drahthaar und möglicherweise weiteren Rassen. Das Ergebnis hat die goldrostfarbene Farbe und das sanfte Wesen des Vizslas, mit drahtigem Fell, Bart und buschigen Augenbrauen. Die FCI erkannte ihn 1986 an, der AKC 2014. Er ist ein vielseitiger Jagdhund und ein anhänglicher Begleiter.
+In den 1930er-Jahren in Ungarn aus kurzhaarigen Vizslas und Deutsch Drahthaar gezüchtet, um einen wetterfesten Vollgebrauchshund für eisige Gewässer und dichtes Schilf zu schaffen, ist ein **Drahthaariger Magyar Vizsla** (*Drótszőrű Magyar Vizsla*) eine eigenständige Rasse – keineswegs bloß eine bärtige Variante des [Magyar Vizsla](/de/vergleich/magyar-vizsla-vs-drahthaariger-magyar-vizsla/). Etwas kräftiger gebaut und nervenstärker als sein glatthaariger Vetter, verbindet er dessen feinfühlige Führerbezogenheit mit der robusten Härte eines [Deutsch Kurzhaar](/de/vergleich/deutsch-kurzhaar-vs-drahthaariger-magyar-vizsla/).
 
-### Was die Größe eines Drahthaarigen Vizslas im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 58,5–63,5 cm Schulterhöhe für Rüden und 54,5–58,5 cm für Hündinnen. Drahthaarige Vizslas wiegen etwa 25–29,5 kg (Rüden) und 20,5–25 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank, muskulös und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=wirehaired-vizsla).
+Tief loyal, freundlich und extrem arbeitsfreudig schließt sich der Drahthaarige Magyar Vizsla eng an seine Familie an und schläft nach getaner Arbeit am liebsten mit Körperkontakt. Etwas weniger extrem „klettig“ als der Kurzhaar-Vizsla, bleibt er dennoch ein sanfter Teamplayer, der bei Jagd, Dummyarbeit, Schwimmen, [Mantrailing](/de/hundesport/#mantrailing) und [Obedience](/de/hundesport/#obedience) aufblüht.
 
-### Drahthaariger und kurzhaariger Vizsla und Deutsch Kurzhaar
+### Typische Herausforderungen
 
-Der [Magyar Vizsla](/compare/vizsla-vs-wirehaired-vizsla/) ist eine eigene Rasse mit derselben Farbe, etwas kleiner und leichter, mit kurzem, glattem Fell. Der [Deutsch Kurzhaar](/compare/german-shorthaired-pointer-vs-wirehaired-vizsla/) ist etwa gleich groß, meist braun oder braun-weiß.
+- **Hoher Bewegungs- und Nasenbedarf:** Für stundenlange Feld- und Wasserarbeit geschaffen; täglich 90+ Minuten echte Bewegung samt Kopfarbeit sind Pflicht, sonst entsteht Frust.
+- **Ungern lange allein:** Zwar etwas gelassener als der Kurzhaar-Kollege, aber tief auf seine Menschen fixiert – lange Bürotage allein fördern Stress und Zerstörungslust.
+- **Sensibles Wesen:** Grobe Härte, lautes Schimpfen oder hektisches Umfeld verunsichern ihn sofort; klare, ruhige und positive Führung holt das Beste aus ihm heraus.
+- **Bart- & Drahthaar-Pflege:** Das wetterfeste Fell haart mäßig und verlangt wöchentliches Bürsten plus gelegentliches Trimmen – inklusive nasser Bartspuren rund um den Wassernapf.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Drahthaarige Vizslas sind sanft, anhänglich und treu und wollen nah bei ihren Menschen sein. Sie sind weniger „Klettverschluss-Hund“ als der kurzhaarige Vizsla, bleiben aber trotzdem ungern lange allein. Sie brauchen täglich viel Bewegung, etwa Laufen, Schwimmen, Apportieren oder Jagen, dazu Kopfarbeit. Sie sind sensibel, daher funktioniert sanfte, belohnungsbasierte Erziehung am besten.
+- **Passt hervorragend zu:** Jägern, Läufern, Radfahrern und aktiven, feinfühligen Familien, die bei jedem Wetter draußen unterwegs sind und echte Zusammenarbeit schätzen.
+- **Passt eher nicht zu:** Vollzeit-Berufstätigen ohne Betreuung, gemütlichen Kurzspaziergängern oder ruppigen Erziehungsmethoden.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das dichte, drahtige Fell haart mäßig und schützt gut vor Kälte, Wasser und Dornen. Es braucht wöchentliches Bürsten und gelegentliches Trimmen. Der Bart muss nach dem Fressen gesäubert werden. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Allergien und einige Augenerkrankungen. Drahthaarige Vizslas werden oft 12–14 Jahre alt.
+Eine weitgehend robuste Jagdhunderasse (12–14 Jahre). Achte auf Eltern-Befunde zu **Hüften und Ellbogen (HD/ED)**, **Augen**, **HUU (Hyperurikosurie)** per DNA sowie auf **Allergien** und **Sebadenitis** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 239 (Drótszőrű Magyar Vizsla); Wirehaired Vizsla Club of America.*
+*Quellen: FCI-Standard Nr. 239 (Drótszőrű Magyar Vizsla); AKC-Rassestandard; Wirehaired Vizsla Club of America.*

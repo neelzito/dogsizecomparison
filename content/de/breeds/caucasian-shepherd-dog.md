@@ -1,23 +1,23 @@
-Der Kaukasische Owtscharka (*Kawkasskaja Owtscharka*) ist ein großer Herdenschutzhund aus dem Kaukasus, dem heutigen Georgien, Armenien, Aserbaidschan und Südrussland. Jahrhundertelang schützten Hirten mit ihm ihre Herden vor Wölfen, Bären und Dieben. In der Sowjetzeit wurde er als Wachhund für Militäranlagen, Gefängnisse und Grenzen gezüchtet, auch an der Berliner Mauer. Er ist ein massiger, kraftvoller und äußerst beschützender Hund, der sehr erfahrene Halter braucht.
+Im schroffen Kaukasusgebirge zur Abwehr von Wölfen und Bären geschmiedet – und später in der Sowjetzeit gezielt als Wachhund für Militäranlagen, Gefängnisse und Grenzen selektiert –, ist der gewaltige Kaukasische Owtscharka **einer der schutzstärksten, furchtlosesten und kompromisslosesten Herdenschutzhunde der Welt**, der ausschließlich in sehr erfahrene ländliche Hände gehört.
 
-### Was die Größe eines Kaukasischen Owtscharkas im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC nennt typische Größen von etwa 58,5–76 cm Schulterhöhe und Gewichte von etwa 45–77 kg, und viele Rüden sind schwerer. Einem Erwachsenen reicht ein Kaukase etwa bis zur Mitte des Oberschenkels. Mit seinem dichten Fell und dem breiten Kopf wirkt er riesig, und sein Gewicht stellt ihn auf dieser Website in die Klasse der sehr großen Rassen. Er braucht ein großes Auto, ein sehr sicheres Grundstück und eine Box von etwa 137 cm Länge (54 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=caucasian-shepherd-dog).
+In seinem engsten, absolut vertrauten Familienkreis kann ein sauber aufgezogener Kaukase tief treu, souverän und ruhig sein. Gegenüber jedem Menschen und Tier außerhalb dieses Kreises bleibt er jedoch **äußerst misstrauisch, hoch territorial und blitzschnell reaktionsbereit** – noch konsequenter in seiner kompromisslosen Revierverteidigung als verwandte Hochgebirgsriesen wie der [Tibet-Mastiff](/de/vergleich/tibet-mastiff-vs-kaukasischer-owtscharka/) oder schwere Hof-Molosser wie der [Mastino Napoletano](/de/vergleich/kaukasischer-owtscharka-vs-mastino-napoletano/).
 
-### Kaukase, Tibet-Mastiff, Mastino Napoletano und Tosa Inu
+### Typische Herausforderungen
 
-Der [Tibet-Mastiff](/compare/tibetan-mastiff-vs-caucasian-shepherd-dog/) ist im Schnitt etwas größer, meist aber leichter. Der [Mastino Napoletano](/compare/caucasian-shepherd-dog-vs-neapolitan-mastiff/) und der [Tosa Inu](/compare/caucasian-shepherd-dog-vs-tosa/) sind im Schnitt größer und etwas schwerer, aber kurzhaarig.
+- **Kompromisslose Revierverteidigung bei 50–80+ kg:** Sichert Haus, Hof und Familie ohne Zögern gegen unangekündigte Fremde, Handwerker oder fremde Hunde – **niemals geeignet für offene Familienhäuser, Kinderbesuch oder Hundewiesen**.
+- **Autonomer Dickkopf & Festungs-Zäune:** Trifft eigene Entscheidungen ohne Rückfrage; verlangt ruhige, absolut souveräne Expertenführung ab Welpenalter und extrem hohe, stabile Zäune.
+- **Strikte Rasselisten & Verbote:** In zahlreichen Ländern (u. a. Dänemark), mehreren deutschen Bundesländern sowie bei vielen Versicherern und Vermietern verboten oder streng reglementiert – **Rechtslage zwingend vorab prüfen**.
+- **Hitzeempfindlichkeit & gewaltiges Haaren:** Das dicke Doppelfell liebt Schnee, leidet unter Sommerhitze und wechselt saisonal massiv.
 
-### Gesetze und Einschränkungen
+### Passt gut vs. passt eher nicht
 
-Der Kaukasische Owtscharka ist in einer Reihe von Ländern, Regionen und Städten verboten oder nur mit Auflagen erlaubt, und manche Versicherungen und Vermieter haben Regeln für ihn. Prüfe die aktuellen Gesetze an deinem Wohnort und an Orten, an die du reisen oder ziehen willst, bevor du einen aufnimmst.
+- **Passt hervorragend zu:** Abgelegenen ländlichen Höfen, Weidebetrieben und langjährigen Herdenschutzhund-Profis mit massivem Zaun und ruhigem, besucherarmem Alltag.
+- **Passt eher nicht zu:** Ersthaltern, Städten oder Vororten, Familien mit regem Besuch, Mietern oder jedem Wunsch nach einem geselligen Begleithund.
 
-### Ein ernsthafter Wächter
+### Gesundheit & Vorsorge
 
-Kaukasische Owtscharkas sind ihrer Familie ergeben, Fremden gegenüber aber zutiefst misstrauisch, und sie verteidigen ihr Revier ohne zu zögern. Sie sind eigenständig und eigenwillig, dafür gezüchtet, selbst zu entscheiden. Sie brauchen vom Welpenalter an umfassende Sozialisierung, sehr erfahrene und souveräne Halter und ein großes, sicher eingezäuntes Grundstück. Für Ersthundehalter, vielbeschäftigte Haushalte oder Häuser mit häufigem Besuch sind sie nicht geeignet.
+Für seine gewaltige Größe relativ widerstandsfähig (oft 10–12 Jahre). Achte auf Eltern-Befunde für **Hüften (HD)**, **Ellbogen (ED)**, **Herzchecks** und **Augen**, halte ihn schlank zur Gelenkschonung und bleibe wachsam bei **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fell und Gesundheit
-
-Das dichte Doppelfell gibt es kurz, mittellang und lang. Es haart ein- bis zweimal im Jahr stark und muss regelmäßig gebürstet werden. Kälte macht Kaukasen wenig aus, Hitze dagegen viel. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Übergewicht und Herzprobleme. Sie werden oft 10–12 Jahre alt.
-
-*Quellen: Rasseinformationen des AKC; FCI-Standard Nr. 328 (Kaukasischer Owtscharka); Russischer Kynologenverband (RKF).*
+*Quellen: FCI-Standard Nr. 328 (Kaukasischer Owtscharka); AKC FSS & RKF Rassestandards.*

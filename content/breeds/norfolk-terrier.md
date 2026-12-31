@@ -1,19 +1,23 @@
-The Norfolk Terrier is one of the smallest working terriers, from East Anglia in England. It was shown together with the Norwich Terrier until 1964, when The Kennel Club separated them. The AKC followed in 1979. The main difference is the ears: the Norfolk's fold forward, while the Norwich's stand upright. Bred to hunt rats and bolt foxes, the Norfolk is a fearless, cheerful little dog.
+Bred in England's East Anglia to dispatch farm rats and bolt foxes from burrows—and separated from the prick-eared [Norwich Terrier](/compare/norfolk-terrier-vs-norwich-terrier/) by The Kennel Club in 1964 (AKC 1979)—the drop-eared Norfolk Terrier is one of the smallest true working terriers. Do not let its 5 kg frame or travel-ready size ([airline cabin check](/calculators/airline-cabin/#breed=norfolk-terrier)) fool you: it carries big-dog courage in a cheerful, sturdy package.
 
-### What a Norfolk's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 9–10 in (23–25.5 cm) at the shoulder and about 11–12 lb (5–5.5 kg). A Norfolk reaches around mid-shin on an adult. It's compact, short-legged and sturdy. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=norfolk-terrier). It usually fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=norfolk-terrier).
+Upbeat, affectionate and surprisingly sociable with other dogs because it historically worked in packs, the Norfolk Terrier is generally easier-going than sharper solo-hunting terriers. It loves vigorous walks, earthdog games, [Agility](/sports/#agility) and snuggling up beside its owners afterward. Bold without being brittle, it adapts readily to both countryside cottages and city flats when its active mind stays engaged.
 
-### Norfolk vs Norwich
+### Common challenges to watch for
 
-The [Norwich Terrier](/compare/norfolk-terrier-vs-norwich-terrier/) is the same size and build, with pricked ears. Both come in red, wheaten, black and tan, or grizzle.
+- **Hardwired digging & prey chase:** Mice, squirrels, rabbits and neighbourhood cats override recall fast; gardens must be securely fenced and dig-proofed.
+- **Alert, enthusiastic barking:** Quick to sound the alarm at hallway noises or wildlife unless taught reliable quiet cues early.
+- **Independent terrier stubbornness:** Clever enough to learn fast, yet happy to ignore boring repetition—keep training upbeat, short and food-rewarded.
+- **Hand-stripping coat care:** Its harsh, weatherproof double coat sheds little but should be hand-stripped twice a year rather than clipped if you want to preserve its wiry texture and colour.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Norfolks are affectionate, bold and full of energy, and generally more sociable with other dogs than many terriers. They need daily walks and play. They love to dig and chase small animals, so a secure garden is essential, and recall can be unreliable.
+- **Thrives with:** Active singles, travellers and families with respectful children who want a fearless, companionable, long-lived (12–16 yr) small terrier.
+- **Tough match for:** Homes with free-roaming pet rodents or rabbits, off-leash-everywhere dreamers or manicured flowerbeds.
 
-### Coat and health
+### Health watch-outs
 
-The harsh, wiry coat sheds little and is traditionally hand-stripped a couple of times a year. Known health problems include heart conditions (mitral valve disease), hip dysplasia and loose kneecaps. Norfolks often live 12–16 years.
+Robust and long-lived, though ask breeders for clearances on **mitral valve heart disease**, **hip dysplasia (HD)**, **patellar luxation** and **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Norfolk Terrier Club.*
+*Sources: FCI standard No. 272 (Norfolk Terrier); AKC & The Kennel Club breed standards; Norfolk Terrier Club.*

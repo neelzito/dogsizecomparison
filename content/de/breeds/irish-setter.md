@@ -1,23 +1,23 @@
-Der Irish Red Setter entstand im 18. Jahrhundert in Irland als Jagdhund, der vor dem Jäger weiträumig sucht, Federwild findet und „setzt“, also erstarrt oder sich duckt, um zu zeigen, wo die Vögel sind. Frühe irische Setter waren oft rot-weiß, das einfarbige Mahagonirot wurde im 19. Jahrhundert modern. Der Irish Red and White Setter besteht als eigene Rasse weiter. Der Film *Big Red* (1962) machte den Irish Setter in den USA zum beliebten Familienhund. Bekannt ist er für sein glänzend rotes Fell, seine Eleganz und sein fröhliches, aufgeschlossenes Wesen.
+Im Irland des 18. Jahrhunderts gezüchtet, um weite Moorflächen mit hoher Nase nach Federwild abzusuchen und vor dem Wild starr vorzustehen („to set“), ist der Irish Red Setter einer der fröhlichsten, kontaktfreudigsten und begeisterungsfähigsten Jagdhunde überhaupt – berühmt für sein mahagonirotes Seidenfell und ein welpenhaftes Temperament, das oft weit über das dritte Lebensjahr anhält.
 
-### Was die Größe eines Irish Setters im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 68,5 cm und 32 kg für Rüden sowie 63,5 cm und 27 kg für Hündinnen. Einem Erwachsenen reicht ein Irish Setter etwa bis zur Mitte des Oberschenkels. Er ist groß, schlank und rassig, mit langen Beinen. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=irish-setter) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Er braucht einen großen Kofferraum und Platz zum Bewegen.
+Irish Red Setter sind überschäumend freundliche, anhängliche Gute-Laune-Hunde, die **Kinder lieben, Fremde wie alte Freunde begrüßen und sich fast immer blendend mit anderen Hunden verstehen**. Schutztrieb fehlt ihnen praktisch völlig; sie blühen in aktiven, geselligen Haushalten auf. Im Vergleich zum schwereren, ruhigeren schottischen [Gordon Setter](/de/vergleich/gordon-setter-vs-irish-red-setter/) ist der Irish Red Setter leichter, schneller und im Haus spürbar verspielter und lebhafter.
 
-### Irish Setter und Gordon Setter
+### Typische Herausforderungen
 
-Der [Gordon Setter](/compare/gordon-setter-vs-irish-setter/) aus Schottland ist etwas kleiner und ähnlich schwer, mit schwarz-lohfarbenem Fell und kräftigerem Körperbau. Auch der English Setter ist etwas kleiner, meist weiß mit farbigen Sprenkeln.
+- **Späte Reife & hoher Bewegungsbedarf:** Bleibt 3–4 Jahre lang stürmisch und verspielt; braucht täglich 90+ Minuten echtes Laufen, Schwimmen oder Nasenarbeit, sonst wird er drinnen unruhig und erfinderisch.
+- **Weiter Suchentrieb & Vogeljagd:** Darauf gezüchtet, Hunderte Meter vor dem Jäger zu galoppieren – ein zuverlässiger Pfeifenrückruf verlangt geduldiges, hochwertiges Training von klein auf.
+- **Hohe Sensibilität & Nähebedürfnis:** Verträgt grobe Strenge überhaupt nicht und leidet bei langen Alleinzeiten (Trennungsstress, Küchendiebstahl).
+- **Seidige Befederung & Kletten:** Lange rote Fahnen an Ohren, Brust und Läufen verfilzen ohne 3× wöchentliches Bürsten rasch.
 
-### Bewegung und Wesen
+### Passt gut vs. passt eher nicht
 
-Irish Setter sind freundlich, begeisterungsfähig und voller Energie, und sie lieben Menschen und andere Hunde. Sie werden spät erwachsen und bleiben mehrere Jahre welpenhaft und ungestüm. Sie brauchen jeden Tag mindestens ein bis zwei Stunden Bewegung, am besten mit freiem Laufen auf sicherem Gelände. Weil sie weit suchen und gern Vögeln nachjagen, braucht der Rückruf viel Training. Sie sind sensibel und sprechen am besten auf positive Erziehung an.
+- **Passt hervorragend zu:** Läufern, Wanderern, sportlichen Familien mit größeren Kindern und geduldigen, gut gelaunten Haltern, die einen herzlichen Laufpartner suchen.
+- **Passt eher nicht zu:** Ruhigen Sofahaushalten, kleinen Stadtwohnungen ohne sichere Freilaufmöglichkeiten oder Menschen, die einen Wachhund oder schnellen Gehorsam erwarten.
 
-### Fellpflege
+### Gesundheit & Vorsorge
 
-Das lange, seidige rote Fell mit Befederung an Ohren, Brust, Beinen und Rute braucht mehrmals pro Woche Bürsten gegen Verknotungen und regelmäßiges Schneiden an Pfoten und Ohren. Es haart mäßig.
+Achte auf Eltern-DNA-Tests für **PRA-rcd1 / rcd4** und **CLAD** (Canine Leukozyten-Adhäsionsdefizienz) sowie **Hüft-Röntgen (HD)**, **Schilddrüse**, **Epilepsie** und **Gluten-sensitive Enteropathie**; wegen des tiefen Brustkorbs unbedingt die Warnzeichen einer **Magendrehung (GDV)** kennen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Hüftdysplasie, Magendrehung (wie bei anderen tiefbrüstigen Rassen), Schilddrüsenunterfunktion, Epilepsie sowie progressive Retinaatrophie (PRA) und canine Leukozyten-Adhäsionsdefizienz (CLAD), für die es jeweils DNA-Tests gibt. Irish Setter werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 120 (Irish Red Setter); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 120 (Irish Red Setter); AKC & The Kennel Club Rassestandards.*

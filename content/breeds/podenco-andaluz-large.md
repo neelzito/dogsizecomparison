@@ -1,19 +1,23 @@
-The large Podenco Andaluz (*Podenco Andaluz grande*) is the biggest of the three sizes of the Andalusian Hound. In southern Spain it was traditionally used on bigger game such as boar and deer, as well as rabbits, often in packs. Like all Podencos, it hunts by scent, sight and hearing at once, and it has the classic large upright ears and lean build of the Mediterranean warren hounds. For the breed's history and the three sizes and coats, see the [medium Podenco Andaluz](/breeds/podenco-andaluz-medium/).
+The largest of Andalusia's three traditional warren-hound sizes (*Podenco Andaluz grande*, RSCE No. 401; not FCI-recognised), this 21–33 kg powerhouse hunted wild boar, deer and rabbits across southern Spain in packs using sight, scent and hearing at once. Behind its lean, upright-eared athlete's frame hides a **surprisingly gentle, sofa-loving indoor companion**—and an unstoppable outdoor hunter.
 
-### What a large Podenco's size means at home
+### Personality & everyday behaviour
 
-The RSCE standard (No. 401) calls for 54–64 cm at the shoulder for males and 53–61 cm for females, and about 27 kg ± 6 kg. A large Podenco reaches roughly an adult's mid-thigh. It's strong, athletic and a great jumper, so garden fences need to be high, ideally 1.8 m (6 ft) or more. The [crate size calculator](/calculators/crate-size/#breed=podenco-andaluz-large) suggests a 48″ (122 cm) crate for an average male.
+Heavier-boned than an [Ibizan Hound](/compare/podenco-andaluz-large-vs-ibizan-hound/) or [Podenco Valenciano](/compare/podenco-valenciano-vs-podenco-andaluz-large/), and noticeably bolder than the [medium Podenco Andaluz](/compare/podenco-andaluz-medium-vs-podenco-andaluz-large/), the large variety comes in smooth (*liso*), wiry (*duro*) or long (*sedeño*) coats. Pack-bred to cooperate, it usually excels with other dogs, enjoys [Mantrailing](/sports/#mantrailing) or long hikes alongside endurance hounds like the [Treeing Walker Coonhound](/compare/podenco-andaluz-large-vs-treeing-walker-coonhound/), and sleeps quietly indoors.
 
-### Large Podenco vs Ibizan Hound and Podenco Valenciano
+### Common challenges to watch for
 
-The [Ibizan Hound](/compare/podenco-andaluz-large-vs-ibizan-hound/) is taller and lighter. The [Podenco Valenciano](/compare/podenco-valenciano-vs-podenco-andaluz-large/) is about the same height and lighter. A [Treeing Walker Coonhound](/compare/podenco-andaluz-large-vs-treeing-walker-coonhound/) is a little taller and about the same weight.
+- **All-senses hunting instinct:** Tracks by nose, eyes and ears simultaneously—recall fails reliably around deer, rabbits or cats, making long lines and enclosed run fields essential.
+- **High-jumping escape artist:** Athletic enough to clear 1.8 m (6 ft) fences and push open latched doors; standard backyard boundaries rarely hold.
+- **Rescue trauma & cautious sensitivity:** Most large Podencos outside Spain arrive via shelters after hunting season—expect initial wariness, startle responses and a strict need for patient, positive handling.
+- **Strong pulling when locked on scent:** At 25–33 kg, a sudden lunge after wildlife demands a secure, escape-proof harness (three-point safety harness) rather than a loose collar.
 
-### Living with a large Podenco
+### Best fit vs. poor fit
 
-Large Podencos are affectionate and gentle at home, and usually good with other dogs. Their hunting instinct is strong, so recall is often unreliable and cats may not be safe. They need daily exercise and a secure area to run. Many large Podencos come from Spanish rescue organisations, which rehome them across Europe.
+- **Thrives with:** Patient, active adopters or hound-savvy households with tall, secure fencing and empathy for sensitive, independent Spanish rescues.
+- **Tough match for:** Homes with cats or free-roaming small pets, harsh trainers or owners expecting reliable off-lead hiking.
 
-### Care and health
+### Health watch-outs
 
-The coat can be smooth, wiry or long, and it's easy to care for. Podencos are generally hardy and often live 12–14 years.
+Naturally hardy with a 12–14 year lifespan. For Spanish rescues, **mandatory screening for Mediterranean vector-borne diseases** (**Leishmaniasis**, **Ehrlichiosis**, **Anaplasmosis**, **heartworm**) is critical, alongside noting **sighthound-like sensitivity to certain anaesthetics** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: RSCE breed standard No. 401 (Podenco Andaluz).*

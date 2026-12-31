@@ -1,19 +1,23 @@
-Der Kangal ist der Nationalhund der Türkei, benannt nach der Stadt Kangal in der Provinz Sivas in Zentralanatolien. Türkische Hirten schützen mit ihm seit Jahrhunderten ihre Herden vor Wölfen, Bären und Schakalen. Typischerweise trägt er zum Schutz ein Stachelhalsband, und er patrouilliert und bewacht sehr selbstständig. In der Türkei ist der Kangal ein Nationalstolz: Er erschien auf Briefmarken und Münzen, und die Ausfuhr reinrassiger Kangals wurde eingeschränkt. Seit den 1990er-Jahren schützen Kangals auch in Namibia und Kenia Nutztiere vor Geparden.
+Als türkisches Nationalheiligtum aus dem Hochland von Sivas in Zentralanatolien – wo er bis heute Schafherden völlig selbstständig gegen Wölfe, Bären und in Namibia sogar gegen Geparden schützt – ist der Kangal **ein hochspezialisierter Herdenschutzhund der Spitzenklasse**: ruhig, edel und verblüffend sanft zu seiner eigenen Familie und Herde, aber völlig ungeeignet für gewöhnliches Stadt- oder Vorstadtleben.
 
-### Was die Größe eines Kangals im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 72–78 cm Schulterhöhe und etwa 48–60 kg für Rüden sowie 65–73 cm und etwa 40–50 kg für Hündinnen. Einem Erwachsenen reicht ein Kangal etwa bis zur Mitte des Oberschenkels. Er ist groß, kraftvoll und sportlich, schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=kangal-shepherd-dog)) und ein großes, sicher eingezäuntes Grundstück.
+Auf seinem eigenen Grundstück mit Familie und Tieren zeigt sich der Kangal gelassen, tief loyal, sanft zu den eigenen Kindern und bemerkenswert ausgeglichen – seine gewaltige Kraft und Schnelligkeit spart er gezielt für echte Bedrohungen auf. Anders als langhaarige Bergwächter wie der [Pyrenäenberghund](/de/vergleich/pyrenaeenberghund-vs-kangal/) trotzt der kurzhaarige, schwarzmaskige Kangal glühender Sommerhitze genauso wie eisigem Frost und teilt seine anatolischen Wurzeln direkt mit dem eng verwandten [Anatolischen Hirtenhund](/de/vergleich/kangal-vs-anatolischer-hirtenhund/) (die FCI führte beide Standards 2018 unter Kangal zusammen).
 
-### Kangal, Anatolischer Hirtenhund und Pyrenäenberghund
+### Typische Herausforderungen
 
-Der [Anatolische Hirtenhund](/compare/kangal-shepherd-dog-vs-anatolian-shepherd-dog/) ist sehr ähnlich groß. Die FCI benannte ihren Standard für den Anatolischen Hirtenhund 2018 in „Kangal Shepherd Dog“ um, manche Verbände führen die beiden aber weiter getrennt. Der Kangal ist immer einfarbig falb oder graugelb mit schwarzer Maske. Der [Pyrenäenberghund](/compare/great-pyrenees-vs-kangal-shepherd-dog/) ist etwa gleich groß und etwas leichter, mit langem weißem Fell.
+- **Autonomer Herdenschutzhund statt Befehlsempfänger:** Darauf gezüchtet, weite Flächen ohne Menschenkommando zu sichern und Gefahren selbst einzuschätzen – Freilauf-Rückruf ist notorisch unsicher, und klassischer Hundeplatz-Drill langweilt ihn.
+- **Riesiger Raum-, Zaun- & Nachtbell-Anspruch:** Braucht große Flächen und hohe, ausbruchsichere Zäune; im kleinen Garten oder in der Wohnung entlädt sich aufgestauter Patrouillentrieb in Ausbrüchen und lautem Nachtbellen.
+- **Ernsthafte Revierverteidigung & Rasselisten:** Gegenüber ungebetenen Fremden und fremden Hunden hochgradig territorial – verlangt sehr erfahrene Führung und **unbedingte Prüfung regionaler Listenhund-Auflagen** (in mehreren deutschen Bundesländern wie Hessen/Hamburg sowie Teilen Europas reglementiert!).
+- **Kräftiger Fellwechsel:** Das dichte Kurzhaarfell wirft zweimal jährlich stark ab.
 
-### Ein Herdenschutzhund
+### Passt gut vs. passt eher nicht
 
-Kangals sind ruhig, treu und sanft mit ihrer Familie und ihren Tieren und sehr beschützend. Sie sind eigenständig, gezüchtet, um ohne Kommandos zu arbeiten; die Erziehung braucht daher Geduld, und der Rückruf ist oft unzuverlässig. Sie brauchen ein großes, sicheres Grundstück, frühe Sozialisierung und erfahrene Halter. Am glücklichsten sind sie mit einer Aufgabe, am besten dem Bewachen von Tieren. In manchen Ländern und Regionen, auch in einigen deutschen Bundesländern, gelten für große Herdenschutzrassen besondere Regeln; prüfe also die Vorschriften vor Ort.
+- **Passt hervorragend zu:** Höfen, Weidebetrieben und großen, fest eingezäunten ländlichen Anwesen mit erfahrenen Herdenschutzhund-Haltern und echter Revieraufgabe.
+- **Passt eher nicht zu:** Städten, Vororten, Ersthaltern, Hundewiesen oder Menschen auf der Suche nach einem normalen Familienhund.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, dichte Doppelfell haart ein- bis zweimal im Jahr stark, braucht sonst aber wenig Pflege. Kangals kommen mit Hitze und Kälte gut zurecht. Sie sind im Allgemeinen robust. Bekannte Probleme sind Hüftdysplasie, Entropium und eine Empfindlichkeit gegenüber Narkosemitteln. Kangals werden oft 12–15 Jahre alt.
+Für einen Riesen außergewöhnlich robust und langlebig (**12–15 Jahre**). Prüfe Eltern-Befunde für **Hüften (HD)**, **Ellbogen (ED)** und **Augenlid-Entropium** und weise den Tierarzt immer auf die **Narkoseempfindlichkeit großer Herdenschutzhunde** hin ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 331 (Kangal Shepherd Dog); Rassestandard des United Kennel Club; Cheetah Conservation Fund.*
+*Quellen: FCI-Standard Nr. 331 (Kangal-Hirtenhund); UKC Rassestandard; Cheetah Conservation Fund.*

@@ -1,19 +1,23 @@
-Der Sealyham Terrier entstand Mitte des 19. Jahrhunderts bei Captain John Edwardes auf Sealyham House in Pembrokeshire, Wales. Er wollte einen weißen, kurzbeinigen, furchtlosen Terrier für die Jagd auf Otter, Dachse und Füchse. Anfang des 20. Jahrhunderts war die Rasse sehr modern, zu den Haltern gehörte Alfred Hitchcock, der in seinem Cameo-Auftritt in *Die Vögel* (1963) seine beiden Sealyhams ausführt. Heute ist er selten, und der Kennel Club führt ihn als gefährdete einheimische Rasse.
+Mitte des 19. Jahrhunderts in Pembrokeshire (Wales) von Captain John Edwardes für die Jagd auf Dachs, Otter und Fuchs gezüchtet – berühmt durch Alfred Hitchcocks Auftritt mit seinen beiden Hunden in *Die Vögel* (1963) und heute eine seltene, vom Kennel Club als bedroht gelistete Rasse –, ist der Sealyham Terrier ein **kompakter, kerniger und im Haus überraschend ruhiger Arbeitsterrier**, ebenso mutig wie der [Scottish Terrier](/de/vergleich/scottish-terrier-vs-sealyham-terrier/) und ähnlich muskulös wie der [Miniatur-Bullterrier](/de/vergleich/miniatur-bullterrier-vs-sealyham-terrier/).
 
-### Was die Größe eines Sealyhams im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 26,5 cm Schulterhöhe und etwa 10,5–11 kg für Rüden, Hündinnen sind etwas leichter. Einem Erwachsenen reicht ein Sealyham etwa bis zur Mitte des Schienbeins. Er ist niedrig, robust und für seine Größe schwer. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=sealyham-terrier). Für die Flugzeugkabine ist er zu schwer.
+Anhänglich, humorvoll und seiner Familie tief ergeben, bringt der Sealyham im 10–11 kg schweren, kurzläufigen Körper echtes Großhund-Selbstbewusstsein mit. Nach moderaten täglichen Spaziergängen und Spielrunden entspannt er im Haus erstaunlich gelassen, bleibt draußen aber ein wachsamer, charmanter Individualist.
 
-### Sealyham, Scottish Terrier und Miniatur-Bullterrier
+### Typische Herausforderungen
 
-Der [Scottish Terrier](/compare/scottish-terrier-vs-sealyham-terrier/) ist etwa gleich groß und etwas leichter, meist schwarz. Der [Miniatur-Bullterrier](/compare/miniature-bull-terrier-vs-sealyham-terrier/) ist etwas größer und etwa gleich schwer.
+- **Würdevoller Terrier-Eigensinn:** Klug genug, jedes Signal rasch zu verstehen, verhandelt er dennoch gern über den Sinn – geduldige, freundliche Konsequenz schlägt jeden Drill.
+- **Tiefe Stimme & echter Jagdtrieb:** Überraschend kräftiges Bellen für nur rund 27 cm Schulterhöhe sowie erhaltener Jagdinstinkt auf Kleintiere und fremde Katzen.
+- **Aufwendige weiße Fellpflege:** Das drahtige Fell samt üppigem Bart sammelt Schmutz und verfilzt ohne mehrmaliges Bürsten pro Woche plus regelmäßiges Trimmen oder Scheren.
+- **Langer Rücken & kräftiger Bau:** Zu schwer für die Flugzeugkabine; wegen des gestreckten Rückens sollten Übergewicht, hohe Sprünge und ständiges Treppensteigen vermieden werden.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Sealyhams sind ruhiger als viele Terrier, aber trotzdem mutig, eigenständig und wachsam. Sie sind ihrer Familie ergeben und gute Wachhunde. Sie brauchen tägliche Spaziergänge und Spiel und können stur sein.
+- **Passt hervorragend zu:** Gelassenen, geduldigen Haltern in Wohnung oder Haus, die trockenen Terrier-Humor, moderate Bewegung und regelmäßige Fellpflege schätzen.
+- **Passt eher nicht zu:** Menschen, die blinden Gehorsam suchen, Fellpflege scheuen oder frei laufende Kleintiere im Haushalt halten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das drahtige weiße Fell braucht regelmäßiges Bürsten und Trimmen oder Scheren. Bekannte Gesundheitsprobleme sind Augenkrankheiten (Linsenluxation, Netzhautdysplasie), Taubheit und Rückenprobleme. Sealyhams werden oft 12–14 Jahre alt.
+Bei 12–14 Jahren Lebenserwartung sind bei den Eltern zwingend DNA- und Fachuntersuchungen auf **Primäre Linsenluxation (PLL)**, **Retinadysplasie**, **angeborene Taubheit (BAER)** sowie Rückenschonung gegen **Bandscheibenvorfälle (IVDD)** wichtig ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club und Liste gefährdeter einheimischer Rassen.*
+*Quellen: AKC-Rassestandard; The Kennel Club (Rassestandard und Liste bedrohter einheimischer Rassen).*

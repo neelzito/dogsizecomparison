@@ -1,19 +1,23 @@
-Der Kleinpudel ist die zweitgrößte der vier Pudelgrößen, die die FCI, der Weltverband der Hundezucht, anerkennt. Zu Hause ist er vor allem in Kontinentaleuropa, international heißt er auch „Medium“ oder „Moyen“. Der American Kennel Club und der britische Kennel Club führen diese Klasse nicht: Dort ist ein Hund dieser Größe entweder ein großer „Miniature“ oder ein „Standard“. Im FCI-Standard ist er die Bezugsgröße: Der Großpudel wird als vergrößertes, der Zwergpudel als verkleinertes Abbild des Kleinpudels beschrieben.
+Im FCI-Standard gilt der Kleinpudel (35–45 cm; in den USA und Großbritannien gibt es keine eigene Mittelklasse) als das historische Referenzmaß der gesamten Rasse – ursprünglich ein ausdauernder Wasserapportierhund. Er trifft die perfekte Mitte zwischen [Zwergpudel](/de/vergleich/zwergpudel-vs-kleinpudel/) und [Großpudel](/de/vergleich/kleinpudel-vs-grosspudel/): robust genug für lange Bergtouren und dennoch handlich genug zum Hochheben.
 
-### Was die Größe eines Kleinpudels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Laut FCI misst ein Kleinpudel über 35 bis 45 cm Schulterhöhe und reicht einem Erwachsenen damit etwa bis zum Knie oder knapp darunter. Er wiegt meist etwa 7–12 kg. Der Standard nennt kein Gewicht, das ist also ein Richtwert. Er ist groß genug für lange Spaziergänge und Hundesport und lässt sich trotzdem gut hochheben. Die passende Box zeigt der [Hundebox-Rechner](/calculators/crate-size/#breed=medium-poodle).
+Vergiss das Klischee vom verweichlichten Modehund: Unter dem kaum haarenden Lockenfell steckt ein spritziger, blitzgescheiter Allrounder. Kleinpudel lesen ihre Menschen feinfühlig und begeistern im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), [Mantrailing](/de/hundesport/#mantrailing) oder als Therapiehunde. Nach guter geistiger Auslastung zeigen sie sich im Haus angenehm ruhig, verspielt und ausgesprochen familienfreundlich.
 
-### Kleinpudel, Zwergpudel und Großpudel
+### Typische Herausforderungen
 
-Der [Zwergpudel](/compare/miniature-poodle-vs-medium-poodle/) (28–35 cm) ist einen Kopf kleiner. Der [Großpudel](/compare/medium-poodle-vs-standard-poodle/) (45–60 cm) ist deutlich größer und oft mehr als doppelt so schwer. Alle vier sind eine Rasse mit demselben Fell, denselben Farben und demselben Wesen. Mehr dazu unter [Pudelgrößen erklärt](/articles/poodle-sizes/).
+- **Hoher Pflege- und Kostenaufwand:** Die stetig wachsenden Locken verfilzen ohne mehrfaches wöchentliches Bürsten und regelmäßiges Scheren alle 4–8 Wochen bis auf die Haut – kalkuliere Salonkosten im [Hundekosten-Rechner](/de/rechner/hundekosten/#breed=medium-poodle) ein.
+- **Zu klug für Langeweile:** Unterforderte Kleinpudel erfinden rasch eigene Hobbys wie Kläffen, Türenöffnen oder Unruhe; Kopfarbeit ist genauso wichtig wie Auslauf.
+- **Feinfühlige Sensibilität:** Reagiert sensibel auf Spannungen oder groben Druck und blüht erst bei fairer, motivierender Erziehung richtig auf.
+- **Enge Bindung & Rest-Jagdlust:** Bleibt ungern dauerhaft allein, und manche Linien zeigen an Wasser und Feld durchaus lebendige Apportier- und Jagdfreude.
 
-### Fellpflege
+### Passt gut vs. passt eher nicht
 
-Wie jeder Pudel hat er ein lockiges Fell, das kaum haart und ständig wächst. Bürste mehrmals pro Woche bis auf die Haut und lass alle 4–8 Wochen scheren, sonst verfilzt es.
+- **Passt hervorragend zu:** Aktiven Erst- oder erfahrenen Haltern, Familien und Hundesport-Fans, die Freude an Training haben und regelmäßige Fellpflege einplanen.
+- **Passt eher nicht zu:** Menschen, die einen pflegefreien Kurzhaarhund suchen oder ihren Hund täglich viele Stunden unbeschäftigt allein lassen.
 
-### Wesen und Gesundheit
+### Gesundheit & Vorsorge
 
-Kleinpudel sind aufgeweckt, lernen schnell und sind lebhaft. Sie brauchen tägliche Bewegung und etwas zum Nachdenken. Beim Pudel kommen erbliche Augenkrankheiten wie die progressive Retinaatrophie vor, frag den Züchter also nach den Augenuntersuchungen.
+Insgesamt langlebig (12–15 Jahre). Achte dennoch auf Zuchtbefunde zu **PRA (Augen)** per DNA und jährlicher Augenuntersuchung, **Patellaluxation**, **Hüften (HD)**, **Epilepsie** sowie **Morbus Addison** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 172 (Pudel). Die Gewichte sind Richtwerte aus Rasseportalen.*
+*Quellen: FCI-Standard Nr. 172 (Pudel); VDH & Deutsche Pudel-Klubs.*

@@ -1,19 +1,23 @@
-Der Bergamasker Hirtenhund stammt aus den Alpen rund um Bergamo in Norditalien, wo er jahrhundertelang Schafe hütete und bewachte. Berühmt ist er für sein einzigartiges Fell, das flache, verfilzte Platten bildet, die den Körper bedecken und ihn vor Wetter und Raubtieren schützen. Nach dem Zweiten Weltkrieg, als die Schafhaltung zurückging, verschwand die Rasse fast, doch italienische Züchter retteten sie.
+In den rauen italienischen Alpen rund um Bergamo gezüchtet, um Schafherden selbstständig über Bergpässe zu treiben und gegen Wölfe sowie eisigen Wind zu schützen, ist der Bergamasker Hirtenhund eine der unverwechselbarsten Hirtenrassen der Welt. Unter seinen berühmten flachen Filzplatten („Zotten“) steckt ein besonnener, ausgeglichener Arbeiter – deutlich ruhiger und überlegter als hochtourige Treibhunde wie der [Catahoula Leopard Dog](/de/vergleich/bergamasker-hirtenhund-vs-catahoula-leopard-dog/).
 
-### Was die Größe eines Bergamaskers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 59,5 cm Schulterhöhe für Rüden und 56 cm für Hündinnen, bei etwa 32–38 kg für Rüden und 26–32 kg für Hündinnen. Einem Erwachsenen reicht ein Bergamasker etwa bis zur Mitte des Oberschenkels. Er ist kräftig und solide gebaut. Der [Hundebox-Rechner](/calculators/crate-size/#breed=bergamasco-sheepdog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 107 cm Länge (42 Zoll).
+Geduldig, aufmerksam und eng auf seine Familie abgestimmt, agiert der Bergamasker Hirtenhund eher als kluger Partner auf Augenhöhe denn als Befehlsempfänger. Er gilt als ausgesprochen sanft und geduldig mit Kindern, souverän im Umgang mit Tieren und liebt ausgedehnte Wanderungen ebenso wie abwechslungsreiches [Obedience](/de/hundesport/#obedience). Fremden gegenüber bleibt er höflich abwartend, prüft ruhig die Lage und taut erst mit Vertrauen auf.
 
-### Bergamasker, Catahoula und Komondor
+### Typische Herausforderungen
 
-Der [Catahoula Leopard Dog](/compare/bergamasco-sheepdog-vs-catahoula-leopard-dog/) ist etwa gleich groß, aber kurzhaarig. Auch der Komondor hat verfilztes Fell, allerdings in Schnüren, und er ist viel größer.
+- **Die Zotten-Bildung (1.–2. Lebensjahr):** Das dreischichtige Fell bildet natürliche Filzplatten, die in der Jugend sorgfältig per Hand bis auf die Haut geteilt werden müssen; danach wird nie gebürstet – aber nach dem Baden dauert das Trocknen viele Stunden.
+- **Eigenständiger Denker:** Für selbstständige Entscheidungen am Berg selektiert – reagiert gut auf faire, partnerschaftliche Führung, aber verweigert sturen Drill.
+- **Ernsthafter Wachinstinkt:** Kein grundloser Kläffer, nimmt Haus- und Familienschutz jedoch ernst; ruhige Frühsozialisierung hält ihn gelassen.
+- **Wald-Mitbringsel & Pflegekontrolle:** Die Zotten isolieren hervorragend gegen Kälte und Hitze, sammeln im Unterholz aber Kletten, Zweige und Nässe.
 
-### Die Filzplatten
+### Passt gut vs. passt eher nicht
 
-Das Fell bildet seine Platten etwa zwischen dem ersten und zweiten Lebensjahr. Während sie entstehen, müssen sie von Hand getrennt werden, danach braucht das Fell überraschend wenig Pflege und wird nicht gebürstet. Nach dem Baden dauert das Trocknen sehr lange. Das Fell haart sehr wenig.
+- **Passt hervorragend zu:** Geduldigen, naturverbundenen Familien oder ländlichen Haushalten, die einen ruhigen, klugen, kaum haarenden Hirtenhund samt seinem einzigartigen Fell schätzen.
+- **Passt eher nicht zu:** Pingeligen Haushalten ohne Toleranz für nasse Zotten, Turnier-Obedience-Perfektionisten oder Haltern, die das Funktionsfell einfach abscheren wollen.
 
-### Wesen und Gesundheit
+### Gesundheit & Vorsorge
 
-Bergamasker sind ruhig, geduldig und intelligent, ihrer Familie ergeben und Fremden gegenüber zurückhaltend. Sie brauchen tägliche Bewegung. Sie sind im Allgemeinen gesund und werden oft 13–15 Jahre alt.
+Nach dem Zweiten Weltkrieg durch sorgfältige Zucht vor dem Aussterben bewahrt, gilt der Bergamasker als sehr robust und langlebig (13–15 Jahre). Prüfe dennoch Eltern-Befunde für **Hüft- und Ellenbogendysplasie (HD/ED)**, **Augen (PRA)** und **Schilddrüse** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 194 (Cane da Pastore Bergamasco).*
+*Quellen: FCI-Standard Nr. 194 (Cane da Pastore Bergamasco); AKC-Rassestandard; Bergamasco Sheepdog Club of America.*

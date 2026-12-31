@@ -1,23 +1,23 @@
-Der English Cocker Spaniel ist ein britischer Jagdhund, gezüchtet, um Federwild aufzuscheuchen und zu apportieren, vor allem Waldschnepfen (englisch *woodcock*), denen der „Cocker“ seinen Namen verdankt. Im 19. Jahrhundert wurden Landspaniels nach Größe sortiert: Die kleineren jagten Waldschnepfen und wurden zu Cockern, die größeren zu Springern. 1893 wurde der Cocker als eigene Rasse anerkannt. Er gehört zu den beliebtesten Rassen in Großbritannien und auch in Deutschland, geliebt für sein fröhliches, rutenwedelndes Wesen, und wird noch heute viel jagdlich geführt.
+Ursprünglich in Großbritannien gezüchtet, um den ganzen Tag Waldschnepfen aus dichtem Gestrüpp zu stöbern und Wild zu apportieren, ist der English Cocker Spaniel weltberühmt für seine dauerwedelnde Rute („Merry Cocker“) und tiefe Familienbindung. Wichtig bei der Züchterwahl: In der Praxis gibt es **zwei deutlich unterschiedliche Typen** – ruhigere, üppiger behaarte **Showlinien** und extrem spritzige, schlankere **Arbeitslinien**, die sich wie kompakte Hochleistungssportler verhalten.
 
-### Was die Größe eines Cockers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein English Cocker misst etwa 38–43 cm an der Schulter, reicht einem Erwachsenen also bis knapp unter das Knie, und wiegt etwa 12–15,5 kg. Rüden sind etwas größer als Hündinnen. Er ist ein kompakter, robuster Hund, der in die meisten Haushalte passt, aber viel Energie hat. Er braucht tägliche Spaziergänge und Spiel, am besten ohne Leine an einem sicheren Ort, wo er seine Nase einsetzen kann. Der [Hundebox-Rechner](/calculators/crate-size/#breed=english-cocker-spaniel) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 91 cm Länge (36 Zoll). Für die Flugzeugkabine sind Cocker zu schwer.
+English Cocker sind lebensfrohe, verschmuste und kooperative Hunde, die **Kinder lieben, Fremde freundlich begrüßen und meist sehr verträglich mit anderen Hunden** sind. Sie blühen in enger Menschennähe auf und glänzen bei Nasenarbeit, [Mantrailing](/de/hundesport/#mantrailing), Dummyarbeit und Agility. Draußen geht die Nase sofort tief an den Boden, und jedes Gebüsch wird freudig im Zickzack abgesucht.
 
-### Arbeits-Cocker und Show-Cocker
+### Typische Herausforderungen
 
-Die beiden Typen sind fast verschiedene Hunde. **Show-Cocker** haben längeres, dichteres Fell, lange Ohren, einen gewölbteren Kopf und ein ruhigeres Wesen. **Arbeits-Cocker** sind kleiner und leichter, mit weniger Fell und kürzeren Ohren, und sie haben enorm viel Energie und Arbeitseifer. Im Feld und im Hundesport sind sie großartig, brauchen aber viel mehr Bewegung und Kopfarbeit. Entscheide vor dem Welpenkauf, welcher Typ zu deinem Leben passt.
+- **Starker Stöber- und Jagdtrieb:** Besonders Cocker aus Arbeitslinien haben enorme Jagdpassion – ein bombenfester Pfeifenrückruf muss vor jedem Freilauf im Wald sitzen.
+- **Hohe Anhänglichkeit:** Sehr eng an ihre Bezugspersonen gebunden; neigen zu Trennungsstress, wenn sie regelmäßig lange allein bleiben.
+- **Ohrenpflege & Fellfilz:** Lange, schwere, stark behaarte Schlappohren speichern Feuchtigkeit und Kletten – regelmäßige Ohrenkontrollen plus 3× wöchentliches Bürsten und Trimmen alle 8 Wochen beugen Entzündungen und Filz vor.
+- **Ressourcenverteidigung (einzelne Linien):** Manche Cocker verteidigen geklaute Socken oder besondere Kauartikel – fröhliches Tauschen sollte ab dem Welpenalter geübt werden.
 
-### English Cocker, American Cocker und Springer
+### Passt gut vs. passt eher nicht
 
-Der [American Cocker Spaniel](/compare/english-cocker-spaniel-vs-american-cocker-spaniel/) ist eine eigene Rasse. Er ist kleiner, mit kürzerer Schnauze, runderem Kopf und viel üppigerem Fell. Der [English Springer Spaniel](/compare/english-springer-spaniel-vs-english-cocker-spaniel/) ist der größere, hochbeinigere Vetter des Cockers. Cocker Spaniels sind außerdem ein Elternteil des beliebten [Cockapoos](/breeds/cockapoo/).
+- **Passt hervorragend zu:** Aktiven Familien, engagierten Ersthaltern (besonders aus Showlinien), Wanderern und Nasenarbeit-Fans, die einen fröhlichen, mittelkleinen Begleiter suchen.
+- **Passt eher nicht zu:** Vollzeitpendlern mit 8+ Stunden Abwesenheit, extrem ordnungsliebenden Haushalten ohne Lust auf Matschpfoten oder ruhigen Haushalten, die versehentlich eine Arbeitslinie wählen.
 
-### Fell und Ohren
+### Gesundheit & Vorsorge
 
-Das seidige, befederte Fell braucht mehrmals pro Woche Bürsten und regelmäßiges Schneiden, besonders an Pfoten und Ohren. Die langen Hängeohren halten Wärme und Feuchtigkeit, daher solltest du sie wöchentlich kontrollieren und reinigen, um Ohrenentzündungen vorzubeugen.
+Achte auf Eltern-Befunde für **PRA-prcd** und **FN** (Familiäre Nephropathie) per DNA-Test, Hüft-Röntgen (**HD**), Augenuntersuchungen sowie **AON** (Adult-Onset Neuropathy) ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Vergleiche auch mit dem üppiger behaarten [American Cocker Spaniel](/de/vergleich/english-cocker-spaniel-vs-american-cocker-spaniel/) und dem größeren [English Springer Spaniel](/de/vergleich/english-springer-spaniel-vs-english-cocker-spaniel/).
 
-### Gesundheit
-
-Gesundheitlich kommen Augenkrankheiten wie progressive Retinaatrophie (PRA), Hüftdysplasie und die familiäre Nephropathie, eine Nierenerkrankung, vor. Für mehrere davon gibt es DNA-Tests, frag Züchter also nach den Ergebnissen der Elterntiere. Manche einfarbigen Cocker neigen zum „Rage-Syndrom“ (plötzliche Aggression), das selten, aber gut dokumentiert ist. English Cocker werden oft 12–14 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; The Cocker Spaniel Club (Großbritannien).*
+*Quellen: FCI-Standard Nr. 5; The Kennel Club & AKC Rassestandards.*

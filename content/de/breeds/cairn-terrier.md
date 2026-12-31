@@ -1,23 +1,23 @@
-Der Cairn Terrier ist einer der ältesten schottischen Terrier und stammt aus den Highlands und von der Isle of Skye. Bauern jagten mit diesen kleinen, zähen Hunden Füchse, Otter und Raubzeug, das sich in Cairns versteckte, den Steinhaufen, die in Schottland Felder und Grenzen markieren. Der berühmteste Hund der Rasse ist Terry, die Toto in *Der Zauberer von Oz* (1939) spielte. Heute ist der Cairn ein fröhlicher, mutiger und anhänglicher Begleiter mit viel Terrier-Temperament.
+Als einer der ältesten schottischen Arbeitsterrier – benannt nach den felsigen Steinhaufen (*Cairns*) der Highlands und der Isle of Skye, aus denen er Füchse, Otter und Ratten sprengte, und weltberühmt als Toto in *Der Zauberer von Oz* – ist der Cairn Terrier ein zäher, zotteliger, gut gelaunter kleiner Abenteurer voller echtem Terrier-Temperament.
 
-### Was die Größe eines Cairns im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 25,5 cm und 6,4 kg für Rüden sowie 24 cm und 5,9 kg für Hündinnen. Einem Erwachsenen reicht ein Cairn etwa bis zur Mitte des Schienbeins. Er ist kompakt und robust mit kurzen Beinen und passt in Wohnungen und kleine Häuser. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=cairn-terrier).
+Cairns sind mutige, neugierige, verschmuste und erstaunlich anpassungsfähige Begleiter, die tägliche Spaziergänge, Suchspiele und Familienleben lieben und dabei deutlich robuster sind als feingliedrige Zwerghunde. Mit älteren, rücksichtsvollen Kindern harmonieren sie meist wunderbar. Verglichen mit seinem engen weißen Vetter, dem [West Highland White Terrier](/de/vergleich/west-highland-white-terrier-vs-cairn-terrier/), ist der Cairn etwas leichter und zotteliger in Weizen-, Grau- oder Brindle-Tönen; der stehohrige [Norwich Terrier](/de/vergleich/cairn-terrier-vs-norwich-terrier/) bleibt noch eine Spur kleiner.
 
-### Fliegen mit einem Cairn
+### Typische Herausforderungen
 
-Ein Cairn Terrier passt meist in die Kabine. Mit einer leichten Tasche bleibt er unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=cairn-terrier).
+- **Fest verdrahtetes Buddeln & Jagen:** Fünf unbeaufsichtigte Minuten im Blumenbeet reichen für einen Fuchsbau; Nager, Kaninchen und flüchtende Katzen lösen blitzschnellen Jagdtrieb aus, weshalb Freilauf bei Wild gut gemanagt werden muss.
+- **Charmanter Terrier-Eigensinn:** Blitzgescheit und witzig, ignoriert aber stupiden Drill – kurze, spielerische Einheiten mit guten Belohnungen wirken Wunder.
+- **Meldebellen & Mut vor großen Hunden:** Kommentiert Gartenbesucher gern und überschätzt seine 6 kg bei Begegnungen mit großen fremden Hunden.
+- **Handtrimmen für echtes Drahtfell:** Das wetterfeste, kaum haarende Fell bleibt schmutzabweisend, wenn es wöchentlich gebürstet und mehrmals im Jahr getrimmt wird (Scheren macht es weicher).
 
-### Cairn, Westie und Norwich
+### Passt gut vs. passt eher nicht
 
-Der Cairn und der [West Highland White Terrier](/compare/west-highland-white-terrier-vs-cairn-terrier/) sind nahe Verwandte und ähnlich groß. Der Westie ist etwas schwerer und immer weiß, der Cairn hat ein zotteligeres Fell in Weizen-, Rot- und Grautönen oder gestromt. Der [Norwich Terrier](/compare/cairn-terrier-vs-norwich-terrier/) ist etwa gleich groß und etwas leichter, mit Stehohren.
+- **Passt hervorragend zu:** Aktiven Wohnungen oder sicher eingezäunten Häusern, humorvollen Ersthaltern, Familien mit größeren Kindern und Reisenden (passt meist in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=cairn-terrier)).
+- **Passt eher nicht zu:** Makellosen Ziergärten, Haushalten mit freilaufenden Kleintieren oder Wunsch nach leisem, automatischem Freilaufgehorsam.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Cairns sind neugierig, lebhaft und eigenständig. Sie graben, erkunden und jagen gern, deshalb ist ein sicher eingezäunter Garten Pflicht, und in der Nähe von Kleintieren ist der Rückruf oft unzuverlässig. Mit ihrer Familie sind sie anhänglich und meist gut mit Kindern. Sie brauchen tägliche Spaziergänge und Spiel und lernen mit belohnungsbasiertem Training schnell, können aber stur sein.
+Zäh und langlebig (oft 13–15 Jahre); achte dennoch auf Eltern-Befunde für **Patellaluxation**, **Augenuntersuchungen (Okuläre Melanose / Glaukom)**, **Lebershunt (PSS)**-Vorsorge, **Krabbe-Krankheit (Globoidzell-Leukodystrophie)** per DNA und **Hautallergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fell und Gesundheit
-
-Das harte, wetterfeste Doppelfell haart wenig und braucht wöchentliches Bürsten. Traditionell wird es getrimmt statt geschoren, damit es seine Struktur behält. Bekannte Gesundheitsprobleme sind Patellaluxation, Augenerkrankungen, Lebershunts und einige seltene Erbkrankheiten. Cairns sind robust und langlebig, oft 13–15 Jahre.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; FCI-Standard Nr. 4 (Cairn Terrier).*
+*Quellen: FCI-Standard Nr. 4; AKC & The Kennel Club Rassestandards.*

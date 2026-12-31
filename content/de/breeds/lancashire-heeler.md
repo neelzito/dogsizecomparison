@@ -1,19 +1,23 @@
-Der Lancashire Heeler ist ein kleiner Treibhund aus der Gegend um Ormskirk in Lancashire im Nordwesten Englands, wo er Rinder durch Zwicken in die Fersen zum Markt trieb und auf Höfen Ratten fing. Er stammt wahrscheinlich von Welsh Corgis und Manchester Terriern ab. Meist ist er schwarz-lohfarben, niedrig und kräftig, und heute ist er selten: Der Kennel Club führt ihn als gefährdete einheimische Rasse.
+Rund um Ormskirk im Nordwesten Englands gezüchtet, um Rinder durch flinke Fersenzwicker zum Markt zu treiben und Höfe von Ratten zu befreien – wohl aus Welsh Corgi und Manchester Terrier hervorgegangen –, ist der Lancashire Heeler der kleinste echte Treibhund und zählt im Kennel Club zu den bedrohten einheimischen Rassen. Ähnlich hoch wie ein [Welsh Corgi Pembroke](/de/vergleich/lancashire-heeler-vs-welsh-corgi-pembroke/), aber nur halb so schwer (4–7,5 kg), steckt er voller Arbeitsfreude.
 
-### Was die Größe eines Lancashire Heelers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 25,5–30,5 cm Schulterhöhe, und Heeler wiegen etwa 4–7,5 kg. Einem Erwachsenen reicht ein Heeler etwa bis zur Mitte des Schienbeins. Wegen seines langen Körpers braucht er meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=lancashire-heeler). Ein leichter Heeler passt womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=lancashire-heeler).
+Hellwach, verschmust und berühmt für sein fröhliches „Heeler-Lächeln“ (hochgezogene Lefzen bei großer Freude), bindet sich dieser kompakte Schwarz-Brand-Athlet eng an seine Familie. Er liebt Tempo und Kopfarbeit, glänzt im [Agility](/de/hundesport/#agility) und [Obedience](/de/hundesport/#obedience), und passt dank seines geringen Gewichts oft in die Kabine – prüfe es im [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=lancashire-heeler).
 
-### Lancashire Heeler und Welsh Corgi Pembroke
+### Typische Herausforderungen
 
-Ein [Welsh Corgi Pembroke](/compare/lancashire-heeler-vs-pembroke-welsh-corgi/) ist etwa gleich groß, aber ungefähr doppelt so schwer.
+- **Angeborenes Fersenzwicken:** Der Hüte- und Treibinstinkt richtet sich ohne frühe Umlenkung schnell auf rennende Kinder, Jogger oder Radfahrer.
+- **Doppelter Trieb (Hüten + Jagen):** Kombiniert hohe Bewegungsreize mit echtem Terrier-Eifer bei Nagern, Eichhörnchen und Katzen.
+- **Wachsamer, mitteilsamer Melder:** Meldet Geräusche prompt und wird bei Unterforderung unruhig – braucht tägliche Bewegung und geistige Aufgaben statt nur Sofazeit.
+- **Selbstbewusst & forsch:** Großes Ego im kleinen Körper; höfliche Hundekontakte und entspanntes Ressourcen-Management früh üben.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Heeler sind lebhaft, klug und anhänglich, mit Treib- und Rattenfängerinstinkt. Sie brauchen täglich Bewegung und geistige Beschäftigung. Manche „lächeln“, indem sie vor Freude die Lefzen zurückziehen.
+- **Passt hervorragend zu:** Aktiven, hundesportbegeisterten Menschen, die einen pflegeleichten, blitzgescheiten und anhänglichen Arbeitspartner (12–15 Jahre) im handlichen Format suchen.
+- **Passt eher nicht zu:** Gemütlichen Haushalten auf der Suche nach einem ruhigen Schoßhund, Familien mit unbeaufsichtigten Kleinkindern oder Haushalten mit Kleintieren.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Fell braucht wenig Pflege. Bekannte Gesundheitsprobleme sind die primäre Linsenluxation, für die es einen DNA-Test gibt, und Collie Eye Anomaly. Heeler werden oft 12–15 Jahre alt.
+Achte unbedingt auf DNA-Tests beider Eltern für **Primäre Linsenluxation (PLL)** und **Collie Eye Anomaly (CEA)** sowie auf reguläre **Augenuntersuchungen** und **Patellaluxation** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Liste gefährdeter einheimischer Rassen des Kennel Club.*
+*Quellen: AKC-Rassestandard; The Kennel Club Liste gefährdeter einheimischer Rassen.*

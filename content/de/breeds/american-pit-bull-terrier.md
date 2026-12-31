@@ -1,23 +1,23 @@
-Der American Pit Bull Terrier entstand aus Kreuzungen von Bulldoggen und Terriern, die Einwanderer aus Großbritannien und Irland im 19. Jahrhundert in die USA mitbrachten. Diese Hunde wurden für Hundekämpfe gezüchtet, die heute verboten sind, arbeiteten aber auch auf Farmen als Packer und Wachhunde und lebten als Familienhunde. Der United Kennel Club (UKC) erkannte die Rasse 1898 an. Der American Kennel Club erkennt den APBT selbst nicht an, wohl aber den eng verwandten American Staffordshire Terrier. Das Wort „Pitbull“ wird oft lose für eine ganze Gruppe ähnlich aussehender Hunde und Mischlinge verwendet, was viel Verwirrung stiftet.
+Im Amerika des 19. Jahrhunderts aus britischen und irischen Bulldog-und-Terrier-Kreuzungen hervorgegangen und seit 1898 vom UKC anerkannt, ist der American Pit Bull Terrier („APBT“) schlanker und etwas hochbeiniger als der showgezüchtete [American Staffordshire Terrier](/de/vergleich/american-pit-bull-terrier-vs-american-staffordshire-terrier/) und spürbar größer als der englische [Staffordshire Bullterrier](/de/vergleich/american-pit-bull-terrier-vs-staffordshire-bullterrier/) ([Pitbull-artige Hunde im Vergleich](/de/ratgeber/pitbull-artige-hunde-unterscheiden/)).
 
-### Was die Größe eines APBT im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der UKC-Standard nennt typische Bereiche: Rüden etwa 46–53 cm Schulterhöhe, einem Erwachsenen also etwa bis zum Knie, und 16–27 kg; Hündinnen etwa 43–51 cm und 13,5–23 kg. Er ist muskulös, sportlich und für seine Größe sehr kräftig, braucht einen mittelgroßen bis großen Kofferraum und meist eine Box von etwa 107 cm Länge (42 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=american-pit-bull-terrier). Leinenführigkeit von klein auf ist wichtig, denn ein kräftiger APBT kann stark ziehen.
+Ein gut gezüchteter, verantwortungsvoll aufgezogener APBT ist ausgesprochen **menschenfreundlich, verspielt, athletisch und hoch motiviert zur Zusammenarbeit mit seinem Menschen** – in der eigenen Familie oft enorm verschmust und loyal. Drinnen kuschelt er am liebsten dicht am Körper; draußen bringt er gewaltige Muskelkraft, Wendigkeit und Ausdauer für strukturiertes Training, Nasenarbeit und lange sportliche Touren mit – im praktisch pflegefreien Kurzhaarfell.
 
-### APBT, American Staffordshire und Staffordshire Bullterrier
+### Typische Herausforderungen
 
-Der [American Staffordshire Terrier](/compare/american-pit-bull-terrier-vs-american-staffordshire-terrier/) ist etwas kleiner, aber stämmiger und schwerer und wurde stärker auf Ausstellungen hin gezüchtet. Der [Staffordshire Bullterrier](/compare/american-pit-bull-terrier-vs-staffordshire-bull-terrier/) aus England ist deutlich kleiner und leichter.
+- **Strikte Rasselisten, Einfuhrverbote & Wohn-/Reisehürden:** In Deutschland besteht ein **bundesweites Einfuhrverbot** sowie in den meisten Bundesländern strikte **Listenhund-Auflagen** (Wesenstest, Sachkunde, Maulkorb-/Leinenpflicht, hohe Steuer); auch in Großbritannien, Teilen Österreichs/der Schweiz, bei Vermietern und Airlines gelten Verbote – **Rechtslage immer vorab lückenlos prüfen**.
+- **Artgenossen-Unverträglichkeit & hoher Jagdtrieb:** Große Menschenliebe heißt **nicht** Hundewiesen-Tauglichkeit – viele erwachsene APBTs sind gegenüber fremden Hunden selektiv bis unverträglich und jagen Kleintiere vehement; souveränes Leinenmanagement und ausbruchsichere Zäune sind Pflicht.
+- **Hohe Sportenergie & Kieferkraft:** Braucht tägliche gezielte körperliche und geistige Auslastung, frühe Leinenführigkeit und extrem stabiles Kauspielzeug.
+- **Hohe gesellschaftliche Verantwortung:** Vorbildliche Führung, tadellose Manieren und null Freilauf-Risiken sind bei dieser Rasse unverzichtbar.
 
-### Gesetzliche Einschränkungen
+### Passt gut vs. passt eher nicht
 
-Viele Länder und Städte beschränken oder verbieten Hunde vom Pitbull-Typ. In Deutschland ist die Einfuhr des American Pit Bull Terriers bundesweit verboten, und die meisten Bundesländer führen ihn als Listenhund mit strengen Auflagen bis hin zum Haltungsverbot; auch in Österreich, der Schweiz und Großbritannien gelten besondere Regeln. Halter brauchen je nach Ort eine Erlaubnis, eine Versicherung, einen Maulkorb in der Öffentlichkeit oder eine Sondergenehmigung. Bevor du einen solchen Hund aufnimmst, mit ihm reist oder umziehst, prüfe die aktuellen Gesetze an deinem Wohnort und am Zielort. Auch viele Airlines haben Regeln für „kräftige“ Rassen.
+- **Passt hervorragend zu:** Souveränen, aktiven, extrem verantwortungsbewussten Haltern mit rechtssicheren Wohnbedingungen und Freude an strukturiertem Training.
+- **Passt eher nicht zu:** Hundewiesen-Fans, unsicheren Haltern, Mietern oder Reisenden in Listenhund-Regionen sowie Haushalten mit freilaufenden Kleintieren.
 
-### Wesen und Erziehung
+### Gesundheit & Vorsorge
 
-Ein gut gezüchteter, gut aufgezogener APBT ist typischerweise anhänglich, arbeitswillig und sehr menschenbezogen. Viele gelten als sanft mit ihrer Familie. Wie jeder kraftvolle Hund braucht er frühe Sozialisierung, konsequente, belohnungsbasierte Erziehung und einen verantwortungsvollen Umgang. Manche vertragen andere Hunde nicht, daher sollten Begegnungen vorsichtig und unter Aufsicht stattfinden. APBTs sind energiegeladen und brauchen täglich Bewegung und geistige Aufgaben.
+Insgesamt robust und langlebig (12–14 Jahre); prüfe Eltern-Befunde für **Hüften (HD)**, **Hautallergien**, **Schilddrüse**, **Herzchecks**, **PRA / Augen** sowie **NCL-A-Ataxie** per DNA ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Das kurze Fell braucht kaum Pflege. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Hautallergien, Schilddrüsenunterfunktion sowie einige Herz- und Augenerkrankungen. APBTs werden oft 12–14 Jahre alt.
-
-*Quellen: Rassestandard des United Kennel Club (American Pit Bull Terrier); AKC-Rassestandard (American Staffordshire Terrier); deutsches Hundeverbringungs- und -einfuhrbeschränkungsgesetz; britischer Dangerous Dogs Act 1991.*
+*Quellen: UKC Rassestandard (APBT); deutsche Hundeverbringungs- und -einfuhrbeschränkungen; veterinärmedizinische Vorsorgestandards.*

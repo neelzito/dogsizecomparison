@@ -1,15 +1,23 @@
-Der große Podengo Português (Grande) ist die größte der drei Größen des portugiesischen Kaninchenjägers. Er wurde auf größeres Wild wie Hirsch und Wildschwein eingesetzt, oft in der Meute. Er ist die seltenste der drei Größen, selbst in Portugal. Wie seine kleineren Verwandten jagt er mit Augen, Ohren und Nase, mit großen Stehohren und keilförmigem Kopf. Die FCI führt [Pequeno](/breeds/portuguese-podengo-pequeno/), [Médio](/breeds/portuguese-podengo-medium/) und Grande als eine Rasse in drei Größen.
+Als seltenste der drei Größen des portugiesischen Nationalhundes – selbst in seiner Heimat – wurde der Podengo Português (groß) (*Grande*) zur Meutejagd auf Hirsche und Wildschweine in schroffem, buschigem Gelände gezüchtet. Mit 55–70 cm Schulterhöhe und 20–30 kg jagt dieser ursprüngliche Hund mit Augen, Ohren und Nase zugleich und vereint die drahtige Eleganz eines [Saluki](/de/vergleich/podengo-portugues-gross-vs-saluki/) mit dem robusten Jagdtrieb eines [American English Coonhound](/de/vergleich/american-english-coonhound-vs-podengo-portugues-gross/).
 
-### Was die Größe eines Podengo Grande im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard verlangt 55–70 cm Schulterhöhe und 20–30 kg. Einem Erwachsenen reicht ein Grande etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und kräftig. Wegen seiner Größe und der großen Ohren empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=portuguese-podengo-large) für einen durchschnittlichen Hund eine Box von etwa 137 cm Länge (54 Zoll).
+Ausgelastet zeigt sich der Grande im Haus erstaunlich ruhig, reinlich und innig an seine Familie gebunden, bleibt aber **Fremden gegenüber natürlich distanziert und wachsam**. Ob in Glatt- oder Rauhaar-Variante: Er besitzt eine uralte, eigenständige Intelligenz und blüht bei langen Wanderungen, Coursing oder Nasenarbeit wie [Mantrailing](/de/hundesport/#mantrailing) auf – ein mechanischer Befehlsempfänger wird er jedoch nie.
 
-### Podengo Grande und Saluki
+### Typische Herausforderungen
 
-Der [Saluki](/compare/portuguese-podengo-large-vs-saluki/) ist etwa gleich groß, mit befederten Ohren und feinerem Körperbau.
+- **Wuchtiger Großwild-Jagdtrieb:** Rehe, Füchse, Hasen und Katzen lösen sofortiges Hetzen aus; ungesicherter Freilauf ist abseits sicherer Ausläufe kaum vertretbar.
+- **Extreme Sprungkraft & Lauffreude:** Überwindet 1,80-m-Zäune fast aus dem Stand und braucht täglich ernsthafte Bewegung statt kurzer Leinenspaziergänge.
+- **Eigenwilliger Urtyp-Kopf:** Ermüdet rasch bei trockenem [Obedience](/de/hundesport/#obedience)-Drill und blockt bei Härte ab – Training muss abwechslungsreich, fair und belohnungsbasiert sein.
+- **Ausgeprägter Wachinstinkt:** Bewacht Hof und Familie selbstständig; gute frühe Sozialisierung mit Gästen und Alltagstrubel verhindert übermäßiges Misstrauen.
 
-### Wesen und Pflege
+### Passt gut vs. passt eher nicht
 
-Podengos Grandes sind wachsam, eigenständig und treu, Fremden gegenüber oft zurückhaltend. Sie haben einen starken Jagdtrieb und brauchen einen sicheren Garten und viel Bewegung. Das Fell kann glatt- oder rauhaarig sein und ist pflegeleicht. Sie sind im Allgemeinen robust und werden oft 12–15 Jahre alt.
+- **Passt hervorragend zu:** Erfahrenen, bewegungsfreudigen Haltern mit hoch eingezäuntem Grundstück im Grünen, die einen urwüchsigen, pflegeleichten Jagd- und Wachhund suchen.
+- **Passt eher nicht zu:** Hundeanfängern, engen Stadtwohnungen, entspannten Hundewiesen-Spaziergängen oder Haushalten mit Kleintieren und Katzen.
+
+### Gesundheit & Vorsorge
+
+Für seine Größe außergewöhnlich zäh und langlebig (**12–15 Jahre**). Wegen der sehr kleinen Zuchtbasis solltest du gezielt nach Befunden zu **Hüftdysplasie (HD)**, **Augenuntersuchungen**, **Schilddrüse** und genetischer Vielfalt fragen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
 *Quellen: FCI-Standard Nr. 94 (Podengo Português); Clube Português de Canicultura.*

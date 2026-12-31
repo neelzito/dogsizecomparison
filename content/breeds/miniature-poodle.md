@@ -1,23 +1,23 @@
-The Miniature Poodle is the second smallest of the four FCI Poodle sizes, and the middle of the three recognised in the US and UK. Poodles began as water retrievers, and smaller ones were bred down from the Standard Poodle by the 18th century. Miniature Poodles became favourites as companions, and they also worked as performers: their intelligence and trainability made them stars in circuses and as truffle hunters in France. Today the Miniature Poodle is a lively, clever and affectionate family dog, and the Poodle parent of many popular small crossbreeds.
+Scaled down from water-retrieving [Standard Poodles](/compare/miniature-poodle-vs-standard-poodle/) by the 18th century—where their razor-sharp brains made them celebrated circus performers and French truffle hunters—the Miniature Poodle packs big-dog athleticism, top-tier intelligence and a virtually non-shedding coat into a portable, agile small-medium frame.
 
-### What a Miniature Poodle's size means at home
+### Personality & everyday behaviour
 
-The FCI, the international kennel federation, puts a Miniature Poodle at over 28 and up to 35 cm (11–14 in) at the shoulder, between mid-shin and the knee on an adult. Most weigh about 4.5–7 kg (10–15 lb), a typical figure because the standard sets no weight. It suits flats and small cars well, and it usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-poodle).
+Miniature Poodles are wickedly bright, cheerful, people-oriented athletes that **excel in [Agility](/sports/#agility), obedience, tricks and family life**. They bond closely with their household, get along well with considerate children and other dogs, and bring far more stamina and sporting zip than most "lapdog" breeds. Note the naming split between Europe and North America: FCI puts Miniature Poodles at 28–35 cm between [Toy](/compare/toy-poodle-vs-miniature-poodle/) and [Medium Poodles](/compare/miniature-poodle-vs-medium-poodle/), while the AKC spans 25.5–38 cm ([Poodle Sizes Explained](/articles/poodle-sizes/)).
 
-### Can a Miniature Poodle fly in the cabin?
+### Common challenges to watch for
 
-Often. Most Miniature Poodles plus a light carrier stay within the 8 kg (17.6 lb) limit many airlines set, though bigger dogs may not. Check with the [airline cabin check](/calculators/airline-cabin/#breed=miniature-poodle).
+- **Brain boredom = alert barking:** Too clever to sit idle—without daily mental games, walks and training, they quickly invent noisy watchdog habits.
+- **Non-negotiable grooming budget:** Low-shedding curls mat down to the skin fast unless **brushed thoroughly several times a week and clipped every 4–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=miniature-poodle)).
+- **Sensitive velcro attachment:** Deeply tuned in to their people; harsh scolding hurts confidence and long daily isolation can trigger separation anxiety.
+- **High-energy surprise:** Often much perkier and more active than first-time owners expecting a sleepy lapdog realise.
 
-### Four Poodle sizes (or three)
+### Best fit vs. poor fit
 
-The [Toy Poodle](/compare/toy-poodle-vs-miniature-poodle/) is the smallest, at up to 28 cm. Above the Miniature come the [Medium Poodle](/compare/miniature-poodle-vs-medium-poodle/) (35–45 cm) and the [Standard Poodle](/compare/miniature-poodle-vs-standard-poodle/) (45–60 cm). The American Kennel Club has no Medium and calls everything over 10 in and up to 15 in (25.5–38 cm) a Miniature, so a US "Miniature" can be a European Medium. See [poodle sizes explained](/articles/poodle-sizes/).
+- **Thrives with:** Active apartments or homes, allergy-conscious families, first-time owners who love training, dog-sport fans and travellers (smaller individuals often fit [airline cabin rules](/calculators/airline-cabin/#breed=miniature-poodle)).
+- **Tough match for:** Owners avoiding salon visits, busy commuters away 8+ hours or people wanting a low-key couch ornament.
 
-### Coat care
+### Health watch-outs
 
-Miniature Poodles have the same curly, low-shedding coat as other Poodles. It keeps growing and mats easily, so it needs brushing several times a week, down to the skin, and a clip every 4–8 weeks. Many owners choose a short, easy "puppy" or "lamb" clip.
+Miniature Poodles are wonderfully long-lived (often 14–18 years). Ask breeders for parent **PRA-prcd** DNA results, annual **eye exams**, **patella** and **hip** checks, **Legg-Calvé-Perthes** screening and pedigree history for **epilepsy** ([Genetic Health Guide](/genetics-health/)).
 
-### Temperament and health
-
-Miniature Poodles are very bright, quick to learn and eager to please, and they excel at tricks, agility and obedience. They're lively and need daily walks and play. Without mental stimulation they can become barky. Known health problems include eye diseases such as progressive retinal atrophy (PRA), loose kneecaps, Legg-Calvé-Perthes disease (a hip condition) and epilepsy. Miniature Poodles are long-lived, often 14–18 years.
-
-*Sources: AKC breed standard; FCI standard No. 172 (Poodle); The Kennel Club breed standard.*
+*Sources: FCI standard 172; AKC & The Kennel Club breed standards.*

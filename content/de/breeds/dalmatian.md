@@ -1,27 +1,23 @@
-Der Dalmatiner ist nach Dalmatien benannt, der Küstenregion im heutigen Kroatien, die die FCI als Ursprungsland führt, auch wenn seine frühe Geschichte ungewiss ist. Seine eigentliche Bestimmung fand er im England des 18. und 19. Jahrhunderts als Kutschenhund. Dalmatiner liefen neben Pferdekutschen her, um Pferde und Reisende zu bewachen, und waren für ihre Ausdauer bekannt. In den USA wurden sie zu Maskottchen der Feuerwachen und liefen vor den pferdegezogenen Löschwagen her, um den Weg frei zu machen. Das gefleckte Fell, berühmt durch *101 Dalmatiner*, ist unter den Hunderassen einzigartig.
+Lange vor berühmten Zeichentrickfilmen wurde der Dalmatiner gezüchtet, um täglich 30–50 Kilometer neben Pferdekutschen herzutraben und Pferde samt Gepäck gegen Fremde und streunende Hunde zu bewachen. Dieses Kutschenhund-Erbe erklärt den Alltag mit einem Dalmatiner bis heute: gewaltige Laufausdauer, wache Aufmerksamkeit und ein deutlich sensiblerer, vielschichtigerer Charakter als im Film.
 
-### Was die Größe eines Dalmatiners im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Dalmatiner misst etwa 48–61 cm an der Schulter, reicht einem Erwachsenen also bis zum Knie oder etwas darüber, und wiegt etwa 20–32 kg. Er ist muskulös, sportlich und auf Ausdauer gebaut. Er braucht meist eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dalmatian)) und viel Bewegung. Für die Flugzeugkabine sind Dalmatiner zu schwer.
+Dalmatiner sind loyale, humorvolle, sehr menschenbezogene Hunde, die gern mittendrin sind (und oft mit dem typischen breiten „Dalmatiner-Grinsen“ begrüßen). Durch ihre **enorme Trab-Ausdauer** sind sie ideale Reitbegleit-, Lauf- und Wanderhunde. Anders als durchgehend fremdenfreundliche Retriever ([Labrador Retriever](/de/vergleich/dalmatiner-vs-labrador-retriever/)) reagieren viele Dalmatiner **Fremden gegenüber reservierter und gegenüber fremden Hunden wählerischer** – gute Sozialisierung im Welpenalter zahlt sich aus.
 
-### Dalmatiner und Labrador
+### Typische Herausforderungen
 
-Neben einem [Labrador](/compare/dalmatian-vs-labrador-retriever/) ist der Dalmatiner meist etwas kleiner und deutlich leichter, mit schmalerer Brust und längerem Schritt. Außerdem hat er viel mehr Laufausdauer.
+- **Dauerhaftes Haaren:** Die kurzen weißen und schwarzen Stichelhaare bohren sich das ganze Jahr über hartnäckig in Teppiche, Autositze und dunkle Kleidung.
+- **Hohe Lauf- & Kopfarbeitsansprüche:** Gebaut für stundenlanges Mitlaufen neben Kutschen – unterfordert wird er unruhig, gestresst oder überdreht.
+- **Sensibel & eigensinnig:** Klug, aber nachtragend bei grober Behandlung – reagiert bestens auf freundliche, klare Konsequenz.
+- **Enge Bindung:** Möchte nah bei seinen Menschen leben und tut sich mit langen einsamen Tagen schwer.
 
-### Flecken und Welpen
+### Passt gut vs. passt eher nicht
 
-Dalmatinerwelpen kommen rein weiß zur Welt, ihre Flecken erscheinen in den ersten Wochen. Die Flecken sind meist schwarz oder leberbraun. Für einen kurzhaarigen Hund haaren Dalmatiner überraschend viel, und das das ganze Jahr über.
+- **Passt gut zu:** Sportlichen Läufern, Reitern, Wanderern und engagierten Haltern, die einen sauberen, loyalen Ausdauer-Partner suchen und früh sauber sozialisieren.
+- **Schwierig für:** Familien, die einen selbstlaufenden Disney-Hund erwarten, gemütliche Haushalte oder Menschen, die weiße Haare überall stören.
 
-### Taubheit
+### Unverzichtbare Hör- & Harnstein-Vorsorge
 
-Taubheit hängt mit dem Gen zusammen, das das weiße Fell erzeugt. Studien fanden, dass etwa 18–30 % der Dalmatiner auf einem oder beiden Ohren taub sind. Verantwortungsvolle Züchter lassen das Gehör jedes Welpen mit einem BAER-Test prüfen, bevor er in ein neues Zuhause zieht. Auf einem Ohr taube Hunde leben meist ganz normal, völlig taube Hunde brauchen besondere Erziehung und Betreuung.
+Durch das ausgeprägte Weißscheckungs-Gen tritt **angeborene Taubheit** gehäuft auf – kaufe ausschließlich Welpen mit offiziellem **AEP-Hörtest (Audiometrie)**. Nahezu alle reinrassigen Dalmatiner tragen zudem das **HUU-Gen (Hyperurikosurie)** mit Neigung zu schmerzhaften Urat-Blasensteinen ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)) – eine **purinarme Ernährung** mit viel Flüssigkeit im Futter (oder gezielte LUA-Linien) ist entscheidend.
 
-### Harnsteine und Futter
-
-Fast alle Dalmatiner tragen eine Genvariante, durch die sie viel Harnsäure mit dem Urin ausscheiden, was schmerzhafte Harnsteine bilden kann, besonders bei Rüden. Ein nicht zu purinreiches Futter und reichlich frisches Wasser helfen vorzubeugen. Manche Züchter züchten „Low Uric Acid“-Dalmatiner (LUA), die auf eine Einkreuzung eines Pointers in den 1970er-Jahren zurückgehen und die Variante nicht tragen.
-
-### Wesen
-
-Dalmatiner sind freundlich, verspielt und energiegeladen, mit viel Ausdauer. Sie brauchen mindestens ein bis zwei Stunden Bewegung am Tag und haben Freude am Laufen, an Radtouren neben ihrem Menschen oder am Canicross. Ohne genug Bewegung können sie unruhig werden. Sie werden oft 11–13 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 153 (Dalmatiner); Rassestandard des Kennel Club; Gesundheitsinformationen des Dalmatian Club of America.*
+*Quellen: FCI-Standard 153; VDH, AKC & The Kennel Club.*

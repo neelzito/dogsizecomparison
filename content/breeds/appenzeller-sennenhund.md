@@ -1,19 +1,23 @@
-The Appenzeller Sennenhund comes from the Appenzell region of north-eastern Switzerland. It's one of the four Swiss mountain dog breeds, along with the Entlebucher, the Bernese and the Greater Swiss. Farmers used it to drive cattle, guard the farm and pull carts. It's the most energetic of the four, and it's recognisable by its tightly curled tail, carried over the back.
+Originating in north-eastern Switzerland's Appenzell Alps to drive stubborn cattle, pull farm carts and guard mountain homesteads—and unmistakable for its tightly curled "post-horn" tail—the **Appenzeller Sennenhund** (FCI No. 46) is by far the fastest, sharpest and most intense of the four Swiss mountain breeds. Forget the placid Bernese stereotype: at 22–32 kg, its daily drive and vigilance sit far closer to a working [Dutch Shepherd](/compare/appenzeller-sennenhund-vs-dutch-shepherd/).
 
-### What an Appenzeller's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 52–56 cm at the shoulder for males and 50–54 cm for females, and Appenzellers weigh about 22–32 kg (48–70 lb). An Appenzeller reaches roughly an adult's knee. It's square, muscular and agile. Its weight puts it at the lower end of the large size class on this site. The [crate size calculator](/calculators/crate-size/#breed=appenzeller-sennenhund) suggests a 42″ (107 cm) crate for an average adult.
+Fearless, lightning-quick and fiercely loyal to its family, the Appenzeller loves meaningful jobs—excelling in mountain hiking, [Agility](/sports/#agility), [Obedience](/sports/#obedience) and [Mantrailing](/sports/#mantrailing). With its own people it is affectionate and eager to collaborate; toward strangers it remains **naturally suspicious, territorial and razor-alert**.
 
-### Appenzeller vs other Swiss mountain dogs
+### Common challenges to watch for
 
-The Appenzeller is a little bigger than the [Entlebucher](/breeds/entlebucher-mountain-dog/) and much smaller than the [Bernese](/breeds/bernese-mountain-dog/) and the [Greater Swiss](/breeds/greater-swiss-mountain-dog/). Next to a [Dutch Shepherd](/compare/appenzeller-sennenhund-vs-dutch-shepherd/), it's shorter and about the same weight.
+- **Relentless watchdog voice:** Bred to bark clearly at cattle and intruders; without calm early boundaries it announces every passer-by, delivery and rustling leaf.
+- **Strong cattle-herding reflexes:** Fast-moving joggers, cyclists and running children can trigger circling or heel-nipping if impulse control is neglected.
+- **Inbred stranger mistrust:** Suspicion is written into the breed standard—structured, positive socialisation and clear guest protocols are mandatory from puppyhood.
+- **High daily workload:** Needs 90+ minutes of physical exercise plus demanding mental work; a bored Appenzeller invents its own noisy perimeter patrol.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Appenzellers are lively, confident and loyal, very attached to their family and wary of strangers. They're vocal watchdogs and true herders, with lots of energy. They need plenty of daily exercise and mental work, and consistent training and early socialisation.
+- **Thrives with:** Confident, active, experienced owners (especially hikers and dog-sport handlers) with fenced space who appreciate a crisp, loyal working herder.
+- **Tough match for:** First-time buyers expecting a scaled-down Bernese Mountain Dog, busy inner-city flats or casual, permissive households.
 
-### Care and health
+### Health watch-outs
 
-The short, dense double coat sheds seasonally and needs weekly brushing. Appenzellers are generally healthy. Known problems include hip and elbow dysplasia. They often live 13–15 years.
+One of the **healthiest, longest-lived** mid-to-large working breeds (13–15 years). Still verify parent **hip and elbow scores (HD/ED)**, **patellar luxation**, **eye exams** and **ectopic ureter** screening ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: FCI standard No. 46 (Appenzeller Sennenhund); AKC breed information; Appenzeller Sennenhunde Club (Switzerland).*
+*Sources: FCI standard No. 46; Schweizerischer Club für Appenzeller Sennenhunde (SCAS).*

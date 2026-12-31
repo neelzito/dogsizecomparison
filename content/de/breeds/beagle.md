@@ -1,19 +1,23 @@
-Der Beagle ist ein kleiner englischer Laufhund, gezüchtet, um in der Meute Kaninchen und Hasen zu jagen, während die Jäger zu Fuß folgen. Hunde dieser Art werden in England seit Jahrhunderten gehalten, und der moderne Beagle nahm im 19. Jahrhundert Gestalt an. Alles an ihm passt zur Meutearbeit: eine hervorragende Nase, Ausdauer, ein fröhliches, mit anderen Hunden geselliges Wesen und ein lauter, melodischer Jagdlaut, der den Jägern verrät, wo die Meute ist. Diese Eigenschaften machen ihn zum freundlichen Familienhund, aber auch zu einem, der zuerst seiner Nase folgt.
+Über Jahrhunderte in England gezüchtet, um Hasen in fröhlichen, spurlauten Meuten zu jagen, ist der Beagle im Kern eine hochentwickelte Nase auf vier kräftigen Beinen. Sein freundliches, sanftes Wesen macht ihn zu einem großartigen Familienhund – solange man weiß, dass bei einer spannenden Fährte die Ohren vorübergehend auf Durchzug schalten.
 
-### Zwei Größen in den USA
+### Wesen & Verhalten im Alltag
 
-Der AKC teilt Beagles nach der Schulterhöhe in zwei Varietäten: **bis 33 cm** und **über 33 bis 38 cm**. Die Standards von Kennel Club und FCI nennen einen Bereich von 33–40 cm. Diese Seite zeigt den AKC-Bereich von 33–38 cm. In dieser Größe reicht ein Beagle einem Erwachsenen bis knapp unter das Knie. Damit ist er ein handlicher mittelgroßer Hund für Wohnung und Familienauto. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=beagle).
+Beagles sind gut gelaunt, robust und **hervorragend verträglich mit Kindern und anderen Hunden** – Meutehunde wurden gezielt auf konfliktfreies Zusammenleben gezüchtet. Wachtrieb oder Schärfe gegenüber Menschen sind ihnen fast fremd. Draußen schaltet sich jedoch blitzschnell der ausdauernde Spürhund ein.
 
-### Schwerer, als er aussieht
+### Typische Herausforderungen
 
-Beagles wiegen etwa 9–14 kg, mehr als viele ähnlich große Hunde, weil sie kräftig gebaut sind und eine tiefe Brust haben. Das ist zu schwer für die meisten Flugzeugkabinen, in denen Hund und Tasche zusammen oft auf 8 kg begrenzt sind. Außerdem sind sie berühmt verfressen und Meister im Futterklauen, weshalb übergewichtige Beagles sehr häufig sind. Wiege Mahlzeiten ab, zähle Leckerli und halte Mülleimer und Küchenarbeitsflächen außer Reichweite.
+- **Freilauf & selektiver Rückruf:** Steckt die Nase erst auf einer Wildspur, ist der Rückruf oft wie weggeblasen – Schleppleine und Nasenarbeit sind auf Spaziergängen Gold wert.
+- **Lautes Bellen, Heulen & Alleinbleiben:** Als Meutehund leidet der Beagle schnell unter Einsamkeit und entwickelt eine erstaunlich weittragende Stimme.
+- **Dauer-Appetit:** Plündert blitzschnell Mülleimer, Tische und Essensreste am Wegesrand und neigt stark zu Übergewicht.
+- **Eigenständiges Lernen:** Klug und extrem futterbegeistert, arbeitet aber lieber für lohnende Belohnung als aus purem Gefallenwollen.
 
-### Die Nase bestimmt
+### Passt gut vs. passt eher nicht
 
-Ein Beagle auf einer Fährte kann alles andere vergessen, auch seinen Namen. Vielen Beagles kann man im offenen Gelände ohne Leine nicht trauen, und ein sicherer Gartenzaun ist Pflicht: Sie graben und zwängen sich durch Lücken. Außerdem bellen und heulen sie, was Nachbarn nicht immer lieben, besonders wenn der Hund allein ist. Beagles fühlen sich am wohlsten in Gesellschaft, ob Menschen zu Hause oder ein zweiter Hund, und mit täglichen Spaziergängen, die lang genug zum Schnüffeln sind.
+- **Passt gut zu:** Aktiven Familien, Mehrhundehaushalten, geduldigen Menschen mit Spaß an [Mantrailing & Nasenarbeit](/de/hundesport/#mantrailing) und Haushalten, in denen der Hund selten den ganzen Tag allein ist.
+- **Schwierig für:** Sehr lärmempfindliche Nachbarn, Wunsch nach entspanntem Freilauf im Wald oder Vollzeit-Abwesenheit ohne Betreuung.
 
-### Beagle, Basset Hound und Harrier
+### Gewicht & Gesundheit
 
-Der Beagle ist der kleinste der englischen Meutehunde. Der [Basset Hound](/compare/beagle-vs-basset-hound/) ist kleiner, aber viel schwerer und länger, und der [Harrier](/compare/beagle-vs-harrier/) sieht aus wie ein großer Beagle. Alle drei teilen dieselbe Nase und dasselbe gesellige Meutewesen.
+Schlankes Halten schützt Rücken und Gelenke ([Vitalwerte & Kalorienrechner](/de/rechner/vitalwerte-kalorien/)). Typische Themen sind Ohrenentzündungen durch die langen Hängeohren, Epilepsie, Schilddrüsenunterfunktion und **IVDD** ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard; Rassestandard des Kennel Club; FCI-Standard Nr. 161 (Beagle).*
+*Quellen: FCI-Standard 161; VDH, The Kennel Club & AKC.*

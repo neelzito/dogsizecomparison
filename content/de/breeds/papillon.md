@@ -1,23 +1,23 @@
-Der Papillon ist ein Zwergspaniel, dessen Name auf Französisch „Schmetterling“ bedeutet, nach seinen großen, befransten Stehohren. Kleine Spaniels wie er erscheinen ab dem 16. Jahrhundert auf europäischen Gemälden, oft auf dem Schoß adliger Damen, und sie waren Lieblinge am französischen Königshof. Frühe Zwergspaniels hatten Hängeohren. Dieser Typ existiert bis heute als Phalène („Nachtfalter“) und wird als Varietät mit Hängeohren derselben Rasse geführt; die FCI nennt beide zusammen „Kontinentaler Zwergspaniel“. Heute ist der Papillon ein lebhafter, kluger und freundlicher Begleiter und ein häufiger Sieger im Agility und in der Unterordnung.
+Benannt nach dem französischen Wort für „Schmetterling“ wegen seiner großen, befederten Stehohren – und schon seit dem 16. Jahrhundert an europäischen Königshöfen neben seiner hängeohrigen Schwestervariante Phalène („Nachtfalter“) geliebt –, sieht der Papillon zwar aus wie ein zarter Porzellan-Schoßhund, verbirgt darin aber **das Tempo und den messerscharfen Verstand eines Miniatur-Border-Collies**.
 
-### Was die Größe eines Papillons im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Papillon misst etwa 20–28 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 2,5–4,5 kg. Unter seinem seidigen Fell ist er feingliedrig und leicht. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=papillon). Wegen seiner geringen Größe kann er sich bei Stürzen von Möbeln oder vom Arm verletzen; bring Kindern also bei, sich zum Halten hinzusetzen.
+Papillons sind fröhliche, furchtlose und blitzgescheite kleine Energiebündel, die im Klein-Hunde-[Agility](/de/hundesport/#agility) und [Obedience](/de/hundesport/#obedience) regelmäßig ganz oben stehen. Sie lieben Menschen, verstehen sich prima mit rücksichtsvollen Kindern und anderen Hunden und lernen Tricks schneller als fast jede andere Zwergrasse – und ihr seidiges Einzelfell ohne Unterwolle verfilzt kaum und braucht nur 1–2× pro Woche sanftes Bürsten. Verglichen mit dem oft reservierteren [Chihuahua](/de/vergleich/papillon-vs-chihuahua/) und dem katzenhaften [Japan Chin](/de/vergleich/japan-chin-vs-papillon/) ist der Papillon spürbar sportlicher, offener und arbeitsfreudiger.
 
-### Fliegen mit einem Papillon
+### Typische Herausforderungen
 
-Ein Papillon hat die ideale Größe für die Kabine. Selbst mit Tasche bleibt er deutlich unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=papillon).
+- **Mehr Sportler als Sofakissen:** Braucht tägliche Spaziergänge, Spiel und Kopfarbeit – gelangweilte Papillons werden bellfreudig und erfinderisch.
+- **Zarte 2,5–4,5-kg-Knochen + großer Mut:** Legt sich furchtlos mit Riesenhunden an und springt hoch von Sofas – Spiel mit schweren Hunden immer sichern und Kindern beibringen, ihn nur im Sitzen zu halten.
+- **Wachsamkeit & Menschenbindung:** Meldet Besucher flink und hängt eng an seiner Familie – ruhiges Alleinbleiben und Abbruchsignale früh üben.
+- **Zahnpflege & kleine Blase:** Tägliches Zähneputzen schützt den kleinen Kiefer, und Welpen-Stubenreinheit braucht häufige, geduldige Runden.
 
-### Papillon, Chihuahua und Japan-Chin
+### Passt gut vs. passt eher nicht
 
-Der Papillon ist [größer als ein Chihuahua](/compare/papillon-vs-chihuahua/) und etwas schwerer, mit langem, seidigem Fell und befransten Schmetterlingsohren. Der [Japan-Chin](/compare/japanese-chin-vs-papillon/) ist ähnlich groß, hat aber ein flaches Gesicht und ein katzenhafteres Wesen.
+- **Passt hervorragend zu:** Stadtwohnungen, Hundesportfans, aktiven Senioren, trainingsbegeisterten Ersthaltern und Vielreisenden (erfüllt mühelos die [Kabinen-Gewichtsgrenzen](/de/rechner/flugzeugkabine/#breed=papillon)).
+- **Passt eher nicht zu:** Haushalten mit ruppigen Kleinkindern oder sehr schweren ungestümen Hunden sowie langen Arbeitstagen ohne Betreuung.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Papillons sind aufgeweckt, fröhlich und aktiv, sportlicher und weniger Schoßhund, als sie aussehen. Sie gehören zu den am leichtesten zu erziehenden Zwerghunden und lernen gern Tricks und Agility. Sie brauchen tägliche Spaziergänge und Spiel. Manche sind gegenüber größeren Hunden draufgängerisch, beaufsichtige das Spiel also, um Verletzungen zu vermeiden.
+Papillons sind erstaunlich robust und langlebig (oft 14–16 Jahre). Frage Züchter nach Eltern-DNA-Tests auf **PRA1** und **NAD (Neuroaxonale Dystrophie)**, **Patellaluxation**, **Herzauskultation**, jährlichen **Augenuntersuchungen** sowie geschlossener Fontanelle ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fell und Gesundheit
-
-Der Papillon hat langes, seidiges Haar ohne Unterwolle. Es haart mäßig, verfilzt aber selten und braucht nur ein- bis zweimal pro Woche Bürsten. Bekannte Gesundheitsprobleme sind Patellaluxation, Zahnerkrankungen, Augenkrankheiten wie progressive Retinaatrophie (PRA) und offene Fontanellen (weiche Stellen am Schädel). Papillons werden alt, oft 14–16 Jahre.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 77 (Kontinentaler Zwergspaniel); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 77 (Kontinentaler Zwergspaniel); AKC & The Kennel Club Rassestandards.*

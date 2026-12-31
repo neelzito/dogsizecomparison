@@ -1,19 +1,23 @@
-Der Berner Sennenhund ist ein Bauernhund aus dem Kanton Bern in der Schweiz. Bauern setzten diese großen, ruhigen, dreifarbigen Hunde ein, um den Hof zu bewachen, Vieh zu treiben und Milch- und Käsekarren zur Molkerei zu ziehen. Mit der Modernisierung der Landwirtschaft ging die Rasse zurück. Um 1900 begannen Schweizer Hundefreunde, darunter der Geologe Albert Heim, die besten verbliebenen Hunde zu sammeln, viele aus der Gegend um Dürrbach, und 1907 wurde der Rasseclub gegründet. Der Berner ist der einzige der vier Schweizer Sennenhunde mit langem Fell. Heute wird er als sanfter, gutmütiger Familienhund geliebt.
+Auf Schweizer Bauernhöfen im Kanton Bern gezüchtet, um Vieh zu treiben, Milchwagen zum Markt zu ziehen und den Hof ruhig im Blick zu behalten, ist der Berner Sennenhund der klassische sanfte Familienriese – gutmütig, anhänglich, winterbegeistert und leider mit einer schmerzhaft kurzen durchschnittlichen Lebenserwartung.
 
-### Was die Größe eines Berners im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Berner Rüde misst etwa 64–70 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 36–52 kg. Hündinnen messen etwa 59–66 cm und wiegen 32–43 kg. Sein dichtes Fell lässt ihn noch größer wirken. Er braucht viel Platz, einen Kombi oder Transporter, und der [Hundebox-Rechner](/calculators/crate-size/#breed=bernese-mountain-dog) empfiehlt für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll). Hitze macht einem Berner viel mehr zu schaffen als Kälte: Er liebt Schnee, braucht an heißen Tagen aber Schatten und Ruhe.
+Berner sind geduldige, sanftmütige Hunde mit geringem Jagdtrieb, die **Kinder lieben und meist gut mit anderen Hunden auskommen**. Ihr tiefes Bellen meldet fremde Autos eindrucksvoll, doch echte Schärfe ist ihnen fremd. Sie reifen langsam – viele bleiben bis knapp drei Jahre verspielte „Riesenwelpen“ – und suchen drinnen engen Familienanschluss, gern indem sie ihr volles Gewicht liebevoll an dein Bein lehnen.
 
-### Berner, Großer Schweizer, Bernhardiner und Bernedoodle
+### Typische Herausforderungen
 
-Der [Große Schweizer Sennenhund](/compare/bernese-mountain-dog-vs-greater-swiss-mountain-dog/) hat dieselben Farben, aber kurzes Fell, und ist etwas größer und deutlich schwerer. Der [Bernhardiner](/compare/bernese-mountain-dog-vs-saint-bernard/), eine weitere Schweizer Rasse, ist viel schwerer. Der [Bernedoodle](/compare/bernese-mountain-dog-vs-bernedoodle-standard/), eine Kreuzung aus Berner und Pudel, schwankt stärker in Größe und Fell.
+- **Kurze Lebenserwartung & Krebsrisiko:** Im Schnitt nur etwa 7–10 Jahre; bestimmte Krebsarten (besonders histiozytäres Sarkom) und Gelenkerkrankungen sind ernste Rasseprobleme.
+- **Hitzeempfindlichkeit & Bindung:** Das dichte schwarze Doppelfell überhitzt im Sommer rasch (er liebt Kälte und Schnee!), und lange einsame Stunden ohne Familie machen ihn unglücklich.
+- **Viel Haar & laufende Kosten:** Haart ganzjährig stark; Futter, Medikamente und Versicherungen liegen im Riesen-Segment ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=bernese-mountain-dog)).
+- **Körperkraft & Treppen:** Ein 45-kg-Hund braucht frühe Leinenführigkeit und möglichst ebenerdigen Wohnzugang.
 
-### Wachstum und Pflege
+### Passt gut vs. passt eher nicht
 
-Berner Welpen wachsen schnell, füttere also ein Welpenfutter für große Rassen und halte sie schlank. Vermeide lange Läufe, viel Springen und Treppen, solange sich die Gelenke entwickeln. Ihre Endgröße erreichen sie mit etwa 15–18 Monaten, ausgefüllt sind sie oft erst mit 2–3 Jahren. Das Fell haart stark, besonders im Frühjahr und Herbst, und sollte mindestens ein- bis zweimal pro Woche gebürstet werden.
+- **Passt gut zu:** Familien in kühleren Regionen mit Platz und Zeit, die einen sanften, loyalen, gut trainierbaren Riesen suchen und sorgfältig auf langlebige Zuchtlinien achten.
+- **Schwierig für:** Sehr heiße Regionen, Wohnungen im 4. Stock ohne Aufzug, knappes Tierarztbudget oder Haar-Empfindliche.
 
-### Gesundheit und Lebenserwartung
+### Gesundheit & Zuchtwahl
 
-Der Berner hat eine der kürzesten Lebenserwartungen aller Rassen, meist nur 7–10 Jahre. Hauptgrund ist Krebs: Studien aus mehreren europäischen Ländern fanden Krebs bei etwa einem Drittel bis mehr als der Hälfte der Berner als Todesursache, viel häufiger als bei Hunden insgesamt. Besonders häufig ist das histiozytäre Sarkom, ein aggressiver Tumor. Auch Hüft- und Ellbogendysplasie und Magendrehung kommen vor. Wenn du einen Welpen kaufst, frag nach den HD- und ED-Befunden der Eltern und danach, wie alt ihre Verwandten wurden.
+Achte unbedingt auf mehrgenerationale Langlebigkeitsdaten (z. B. **Berner-Garde** / VDH-SSV), offizielle **HD- und ED-Röntgenbefunde**, **Degenerative Myelopathie (`SOD1`)** sowie Herz- und Augenuntersuchungen ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)). Schlankes Gewicht entlastet die Gelenke ([Vitalwerte & Kalorien](/de/rechner/vitalwerte-kalorien/)). Vergleiche mit dem kurzhaarigen [Großen Schweizer Sennenhund](/de/vergleich/berner-sennenhund-vs-grosser-schweizer-sennenhund/) und dem [Bernhardiner](/de/vergleich/berner-sennenhund-vs-bernhardiner/).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 45 (Berner Sennenhund); dänische und schweizerische Studien zu Todesursachen beim Berner Sennenhund.*
+*Quellen: FCI-Standard 45; VDH/SSV & Berner-Garde Foundation.*

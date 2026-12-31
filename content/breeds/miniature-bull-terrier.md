@@ -1,19 +1,23 @@
-The Miniature Bull Terrier is the small version of the Bull Terrier. Small Bull Terriers were bred alongside the standard size from the 19th century, but they were only recognised as a separate breed later: by The Kennel Club in 1939 and the AKC in 1991. It has the same egg-shaped head, muscular build and clownish personality as its bigger cousin, in a body that fits more easily into modern homes.
+Bred alongside the standard Bull Terrier from the 19th century and recognised separately by The Kennel Club in 1939 and the AKC in 1991, the Miniature Bull Terrier packs the unmistakable egg-shaped head, dense muscle and fearless spirit of its bigger cousin into a compact frame. Roughly similar in weight to a [Sealyham Terrier](/compare/miniature-bull-terrier-vs-sealyham-terrier/) or [Cesky Terrier](/compare/cesky-terrier-vs-miniature-bull-terrier/), it brings far more raw physical horsepower and clownish intensity.
 
-### What a Mini Bull Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 10–14 in (25.5–35.5 cm) at the shoulder, with weight in proportion to height. Most weigh about 8–12.5 kg (18–28 lb). A Mini Bull reaches around mid-shin on an adult, but it's muscular and solid, heavy enough to put it in the medium size class on this site. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-bull-terrier). Most Mini Bulls are too heavy for the 8 kg (17.6 lb) cabin limit once you add a carrier.
+Often described as a boisterous toddler in a muscular dog suit, the Mini Bull is hilarious, relentlessly affectionate and glued to its people. It adores goofy zoomies, tug games and energetic daily exercise, and can surprise observers in [Agility](/sports/#agility) or [Obedience](/sports/#obedience) when kept motivated. Indoors it wants full physical contact on the sofa—and zero emotional distance.
 
-### Miniature vs standard Bull Terrier
+### Common challenges to watch for
 
-The [Bull Terrier](/breeds/bull-terrier/) has no height limits and is much bigger, typically about 53–56 cm and twice the weight or more. The Mini is the same in shape and temperament, just smaller. Next to a [Sealyham Terrier](/compare/miniature-bull-terrier-vs-sealyham-terrier/), a Mini Bull is a little taller and similar in weight.
+- **Stubborn bull-terrier willpower:** Independent and physically tough, it laughs off nagging; keep training short, upbeat, food-motivated and rock-solid consistent.
+- **Dog selectivity & high prey drive:** Many Mini Bulls grow intolerant of unfamiliar or same-sex dogs and chase small pets—early socialisation and careful management beat crowded dog parks.
+- **Compulsive behaviour risk:** Under-stimulated or stressed dogs are uniquely prone to repetitive tail-chasing, spinning or light-chasing; avoid laser pointers completely.
+- **Hates isolation & rough play:** Needs daily human company and structured outlets, or boredom turns into chewed furniture and chaotic indoor bowling.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Mini Bull Terriers are playful, funny and affectionate, very attached to their people. They have a lot of energy and need daily exercise and play. They can be stubborn and may not get on with other dogs, so early socialisation and consistent, reward-based training matter. Some develop compulsive behaviours such as tail chasing. They don't like being left alone for long.
+- **Thrives with:** Humour-loving, confident, active owners who want a fiercely devoted canine comedian and can offer daily exercise, training and company.
+- **Tough match for:** First-time owners expecting easy obedience, multi-dog/small-pet homes or households away from home all day.
 
-### Coat and health
+### Critical health watch-outs
 
-The short, flat coat needs very little grooming. White Mini Bulls are prone to sunburn and are more often deaf, so ask breeders whether puppies have been BAER hearing tested. Primary lens luxation (a displaced lens in the eye) is common in the breed, and a DNA test exists for it. Kidney disease and heart conditions are also known. Mini Bulls often live 11–13 years.
+Never buy without documented clearances: demand **Primary Lens Luxation (PLL)** DNA testing, **BAER hearing tests** (deafness and sunburn are common in white coats), **kidney (hereditary nephritis/PKD)** and **heart** screening, plus **Lethal Acrodermatitis (LAD)** DNA tests (lifespan 11–13 years; [Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 359 (Miniature Bull Terrier).*
+*Sources: FCI standard No. 359 (Miniature Bull Terrier); AKC & The Kennel Club breed standards.*

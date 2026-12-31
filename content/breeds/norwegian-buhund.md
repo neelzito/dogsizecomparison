@@ -1,19 +1,23 @@
-The Norwegian Buhund is an ancient Nordic farm dog. Dogs of this type have been found in Viking graves, including the Gokstad ship burial from about 900 AD. For centuries, Norwegian farmers used it to herd sheep, cattle and horses and to guard the farm. Its name comes from *bu*, the Norwegian word for farm or homestead. It's a cheerful, energetic spitz with a curled tail.
+Named after *bu*—the Norwegian word for homestead—and excavated from Viking graves including the ~900 AD Gokstad ship burial, the Norwegian Buhund is an ancient Nordic farm spitz built to herd sheep, cattle and horses while guarding the yard. Close in compact energy to herding peers like the [Puli](/compare/norwegian-buhund-vs-puli/), it pairs sunny Nordic friendliness with relentless working stamina and a booming watchdog voice.
 
-### What a Buhund's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 17–18.5 in (43–47 cm) at the shoulder for males and 16–17.5 in (40.5–44.5 cm) for females. Buhunds weigh about 14–18 kg (31–40 lb) for males and 12–16 kg for females. A Buhund reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=norwegian-buhund). It's too heavy for an airline cabin.
+Cheerful, affectionate and relentlessly upbeat, the Buhund adores human company and typically gets along warmly with children and household pets. Its quick brain and athletic springs make it a joy in [Agility](/sports/#agility), [Obedience](/sports/#obedience), herding and long-distance hiking—especially in crisp, cool weather. Expect an inquisitive shadow that greets every morning ready for a real job.
 
-### Buhund vs Puli and Icelandic Sheepdog
+### Common challenges to watch for
 
-The [Puli](/compare/norwegian-buhund-vs-puli/) is a little shorter and lighter, with a corded coat. The [Icelandic Sheepdog](/breeds/icelandic-sheepdog/) is a close relative and similar in size. Buhunds are wheaten or black.
+- **Loud, trigger-happy barking:** Historically alerted farmers to every visitor and predator; without structured "quiet" training, a Buhund will narrate the entire neighbourhood.
+- **High daily exercise & brainwork needs:** Casual block walks won't touch its Viking-era stamina—under-worked dogs become vocal, restless and inventive chewers.
+- **Massive seasonal coat blowouts:** The dense double coat sheds constantly in small amounts and erupts in clouds of undercoat twice a year.
+- **Spitz independence:** Loves pleasing you when training feels like a fast game, yet happily tunes out monotonous drills or slow handling.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Buhunds are friendly, affectionate and very energetic, good with children and other pets. They're vocal and make alert watchdogs. They need a lot of daily exercise and mental work, and they excel at herding and agility.
+- **Thrives with:** Outdoorsy, active families and dog-sport enthusiasts with fenced space who enjoy a cheerful, vocal Nordic partner in all weathers.
+- **Tough match for:** Thin-walled urban apartments, neat-freaks averse to dog hair or owners wanting a low-energy couch companion.
 
-### Care and health
+### Health watch-outs
 
-The thick double coat sheds heavily once or twice a year. Known health problems include hip dysplasia and eye conditions. Buhunds often live 12–15 years.
+A hardy, long-lived Nordic breed (12–15 years), though reputable breeders screen parents for **hip dysplasia (HD)** and inherited **eye conditions (cataracts, PRA)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 237 (Norsk Buhund); Norwegian Buhund Club of America.*
+*Sources: FCI standard No. 237 (Norsk Buhund); AKC breed standard; Norwegian Buhund Club of America.*

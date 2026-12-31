@@ -1,19 +1,23 @@
-Der Eurasier entstand in den 1960er-Jahren in Deutschland bei Julius Wipfel in Weinheim. Sein Ziel war ein ruhiger, familienfreundlicher Begleiter vom Spitz-Typ. Er kreuzte den Deutschen Wolfsspitz mit dem Chow-Chow, woraus zunächst der „Wolf-Chow“ entstand, und nahm später den Samojeden hinzu. Die FCI erkannte die Rasse 1973 als Eurasier an, ein Name, der ihre europäischen und asiatischen Wurzeln widerspiegelt. Er ist ein ausgeglichener, sanfter und ergebener Familienhund, in Deutschland und der Schweiz bis heute häufiger als anderswo.
+In den 1960er-Jahren in Deutschland von Julius Wipfel gezielt aus Wolfsspitz, Chow-Chow und Samojede gezüchtet, um **einen ruhigen, leisen, jagdarmen und tief familienverbundenen Spitz** zu schaffen, bietet der Eurasier eines der ausgeglichensten Temperamente der gesamten Spitzfamilie – würdevoll und sauber wie ein Chow, aber deutlich sanfter und menschenbezogener.
 
-### Was die Größe eines Eurasiers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der Rassestandard nennt etwa 52–60 cm Schulterhöhe für Rüden und 48–56 cm für Hündinnen. Die Werte auf dieser Seite, etwa 48,5–61 cm und 18–32 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Eurasier etwa bis zum Knie, und sein dichtes Fell lässt ihn größer wirken. Mit seinem Gewicht liegt er am unteren Ende der Klasse der großen Rassen auf dieser Website. Er braucht einen mittelgroßen bis großen Kofferraum, und der [Hundebox-Rechner](/calculators/crate-size/#breed=eurasier) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
+Eurasier sind gelassene, nervenstarke, auffallend leise (kaum kläffende) und tief an ihre Familie gebundene Begleiter, die nach moderaten täglichen Spaziergängen entspannt im Wohnzimmer ruhen und mit rücksichtsvollen Kindern sowie Artgenossen harmonisch leben. Anders als überschwängliche Wirbelwinde wie [Großpudel](/de/vergleich/eurasier-vs-grosspudel/) oder sportliche [Dalmatiner](/de/vergleich/dalmatiner-vs-eurasier/) bleiben Eurasier **Fremden gegenüber höflich distanziert – ohne Nervosität oder Aggression** –, ignorieren Passanten gelassen und bewachen ihr Zuhause still und aufmerksam.
 
-### Eurasier, Chow-Chow, Wolfsspitz und Samojede
+### Typische Herausforderungen
 
-Der Eurasier ist etwas größer als der Chow-Chow und weniger massig und Fremden gegenüber meist entspannter. Neben einem [Großpudel](/compare/eurasier-vs-standard-poodle/) oder einem [Dalmatiner](/compare/dalmatian-vs-eurasier/) ist er etwa gleich groß, mit dichtem Spitzfell und fuchsähnlichem Kopf. Eurasier gibt es in vielen Farben, darunter Rot, Falb, Wolfsgrau, Schwarz und Schwarz-Loh, und manche haben vom Chow eine blauschwarze oder gefleckte Zunge.
+- **Hohe Sensibilität & enges Familienbedürfnis:** Ausschließlich fürs Leben mitten in der Familie gezüchtet – verträgt Zwinger- oder reine Gartenhaltung absolut nicht, macht bei lautem Schimpfen sofort dicht und leidet bei 8+ Stunden täglicher Einsamkeit.
+- **Sanfter Spitz-Eigensinn:** Klug und kooperativ bei respektvoller, ruhiger Partnerschaft, schaltet bei öder Kommandowiederholung jedoch höflich ab.
+- **Gewaltiger Fellwechsel:** Das plüschige Doppelfell verlangt wöchentliches gründliches Bürsten (im Frühjahr/Herbst täglich, wenn ganze Wolken Unterwolle ausfallen) und mag schwüle Sommerhitze nicht.
+- **Gemäßigter Sporteifer:** Tolle Wander- und Familienbegleiter, aber selten verbissene Agility- oder Balljunkies.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Eurasier sind ruhig, ausgeglichen und sehr an ihre Familie gebunden. Fremden gegenüber sind sie oft zurückhaltend, aber selten aggressiv. Sie sind sensibel und kommen schlecht damit zurecht, lange allein gelassen oder draußen von ihren Menschen getrennt gehalten zu werden. Sie brauchen tägliche Spaziergänge und Spiel, haben aber nur mäßig Energie und sprechen am besten auf sanfte, konsequente Erziehung an.
+- **Passt hervorragend zu:** Ruhigen Familien, feinfühligen Ersthaltern, Häusern oder geräumigen Wohnungen auf der Suche nach einem leisen, sauberen, jagdarmen, verschmusten mittelgroßen Spitz.
+- **Passt eher nicht zu:** Groben Trainern, ehrgeizigen Hochleistungs-Hundesportlern, haarfreien Haushalten oder dauerhafter Außenhaltung.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das dichte, mittellange Doppelfell haart viel, besonders ein- bis zweimal im Jahr, und sollte mindestens wöchentlich gebürstet werden, im Fellwechsel öfter. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Patellaprobleme, Schilddrüsenunterfunktion und Lidprobleme (Entropium). Eurasier werden oft 12–16 Jahre alt.
+Langlebig (oft 12–16 Jahre) und durch strenge europäische Vereinszucht gut betreut – prüfe Eltern-Befunde für **Hüften (HD)**, **Patellaluxation**, **Augenlider (Entropium/Distichiasis)**, **Schilddrüse**, DNA-Test auf **DWLM (Dandy-Walker-Like Malformation)** sowie Linienhistorie zu **EPI (Pankreasinsuffizienz)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 291 (Eurasier); Rasseinformationen des AKC; Eurasier-Klub (Deutschland).*
+*Quellen: FCI-Standard Nr. 291; Eurasier Klub (Deutschland); AKC FSS Rasseprofil.*

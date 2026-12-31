@@ -1,23 +1,23 @@
-Der Pomsky ist eine Kreuzung aus Zwergspitz und Siberian Husky und eine der neuesten Designerkreuzungen. Anfang der 2010er-Jahre wurde er zum Internetphänomen, als Fotos von „Mini-Husky“-Welpen viral gingen, und um diese Zeit fielen die ersten gezielten Würfe. Wegen des enormen Größenunterschieds zwischen den Eltern entstehen Pomskys der ersten Generation meist durch künstliche Befruchtung, mit einer Husky-Hündin als Mutter. Als Mischling hat der Pomsky keinen offiziellen Standard, und Größe und Aussehen schwanken stark.
+Anfang der 2010er-Jahre als Designerkreuzung aus Zwergspitz (Pomeranian) und Siberian Husky entstanden – wegen des extremen Größenunterschieds meist per künstlicher Besamung mit einer Husky-Hündin –, besitzt der Pomsky keinen FCI- oder AKC-Standard. Mit etwa 7–14 kg liegt er zwischen [Zwergspitz](/de/vergleich/pomsky-vs-zwergspitz/) und [Siberian Husky](/de/vergleich/pomsky-vs-siberian-husky/) und vereint nordische Power und Spitz-Temperament in einer täuschend niedlichen Plüschoptik.
 
-### Wie groß wird ein Pomsky?
+### Wesen & Verhalten im Alltag
 
-Die meisten Pomskys messen etwa 25–38 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 7–14 kg. Pomskys der ersten Generation (je 50 % von jedem Elternteil) werden meist größer. Mehrgenerationen-Pomskys, also Pomsky mit Pomsky verpaart, sind oft vorhersehbarer. Anzeigen für „Teacup“- oder „Toy“-Pomskys versprechen meist zu viel. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=pomsky) als grobe Orientierung.
+Aufgeweckt, verspielt und menschenbezogen liebt der Pomsky aktive Familien, Suchspiele und flottes [Agility](/de/hundesport/#agility). Weil jeder Wurf zwei völlig unterschiedliche Rassen neu mischt, gerät ein Hund eher zum anschmiegsamen Spitz, während der nächste volle Schlittenhund-Eigenständigkeit, Jagdtrieb und dramatisches „Erzählen“ mitbringt – deutlich fordernder als gemütlichere Kreuzungen wie der [Puggle](/de/vergleich/pomsky-vs-puggle/).
 
-### Pomsky, Zwergspitz und Husky
+### Typische Herausforderungen
 
-Ein Pomsky ist [viel größer als ein Zwergspitz](/compare/pomsky-vs-pomeranian/), etwa vier- bis fünfmal so schwer, und [viel kleiner als ein Siberian Husky](/compare/pomsky-vs-siberian-husky/). Sein Aussehen, flauschiges Fell mit Husky-Zeichnung und oft blaue Augen, macht ihn beliebt, aber nicht jeder Welpe sieht aus wie ein „Mini-Husky“.
+- **Unberechenbare Größe, Optik & Trieb:** Selbst mehrgenerationale Würfe streuen stark; „Teacup“-Versprechen oder garantierte Mini-Huskys sind oft reine Werbung.
+- **Doppelte Stimmfreude:** Verbindet das Heulen und Kommentieren des Huskys mit der Wachsamkeit des Spitzes – in hellhörigen Wohnungen schnell konfliktträchtig.
+- **Ausbruchskünstler & Jagdlust:** Husky-Erbe bedeutet Buddeln, Durchschlüpfen und Hetzen bei Kleintieren; sicherer Freilauf gelingt nur selten ohne intensives Training.
+- **Heftiger Fellwechsel:** Das dicke Doppelkleid haart zweimal jährlich massiv ab und verlangt mehrmals pro Woche Bürsten gegen Filz.
 
-### Was die Größe eines Pomskys im Alltag bedeutet
+### Passt gut vs. passt eher nicht
 
-Ein Pomsky passt in Wohnungen und Häuser und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pomsky). Die meisten liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+- **Passt hervorragend zu:** Aktiven, geduldigen Haltern, die einen klugen, gesprächigen, bewegungsfreudigen Begleiter suchen und Zeit für Training und Fellpflege einplanen.
+- **Passt eher nicht zu:** Käufern, die nur die virale Optik suchen, lärmempfindlichen Mietshäusern oder Wunsch nach einem ruhigen Schoßhund (für die Kabine sind die meisten über 8 kg zu schwer – siehe [Flugzeugkabinen-Check](/de/rechner/flugzeugkabine/#breed=pomsky)).
 
-### Wesen und Pflege
+### Gesundheit & Vorsorge
 
-Pomskys sind meist lebhaft, klug und anhänglich, können aber die Eigenständigkeit, die Ausbruchskünste und das „Reden“ des Huskys erben und die Bellfreude des Zwergspitzes. Sie brauchen täglich Bewegung und geistige Beschäftigung und konsequente Erziehung. Das dichte Doppelfell haart stark, besonders ein- bis zweimal im Jahr, und muss mehrmals pro Woche gebürstet werden.
+Kann Erbkrankheiten beider Elternrassen erben. Bestehe auf untersuchten Eltern für **Patellaluxation**, **Hüftdysplasie (HD)**, **Augenerkrankungen (PRA, Katarakt)**, **Trachealkollaps** und **Zahnfehlstellungen** sowie seriöse Zuchtbedingungen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung meist **13–15 Jahre**.
 
-### Gesundheit
-
-Pomskys können Probleme beider Elternrassen erben, darunter Patellaluxation, Augenkrankheiten, Zahnprobleme und Hüftdysplasie. Wähle einen Züchter, der beide Elterntiere untersuchen lässt, gut behandelt und offen darüber spricht, wie die Würfe entstehen. Pomskys werden oft 13–15 Jahre alt.
-
-*Quellen: AKC-Rassestandards für Pomeranian und Siberian Husky; Vereinigungen von Pomsky-Züchtern.*
+*Quellen: AKC-Rassestandards für Pomeranian und Siberian Husky; Richtlinien der Pomsky-Zuchtverbände.*

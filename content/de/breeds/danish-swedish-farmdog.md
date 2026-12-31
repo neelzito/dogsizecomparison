@@ -1,11 +1,23 @@
-Der Dänisch-Schwedische Farmhund (*Dansk-Svensk Gårdshund*) ist ein kleiner, wendiger Hofhund aus Südschweden und Dänemark, verwandt mit alten europäischen Pinschern und glatthaarigen Terriern. Jahrhundertelang bewachte er Höfe, fing Ratten und Mäuse, half beim Vieh und lebte eng mit der Familie zusammen.
+Als jahrhundertealter Allround-Hofhund aus Südschweden und Dänemark – enger mit alten europäischen Pinschern als mit modernen Terriern verwandt – hielt der Dänisch-Schwedische Farmhund (*Dansk-Svensk Gårdshund*) Scheunen rattenfrei, meldete Besucher, half beim Vieh und wärmte abends die Kinderbetten. Deutlich kooperativer und menschenbezogener als ein spitzartiger [Alaskan Klee Kai](/de/vergleich/alaskan-klee-kai-vs-daenisch-schwedischer-farmhund/), vereint er Großhund-Vielseitigkeit in handlichen 7–9 kg.
 
-### Kleiner, robuster Arbeitshund
+### Wesen & Verhalten im Alltag
 
-Mit **32–37 cm** Schulterhöhe und **6,8–9,1 kg** Gewicht ist er etwas hochbeiniger und leichter als ein [Jack Russell Terrier](/breeds/jack-russell-terrier/), mit kompaktem, kräftigem Körperbau für Sprungkraft und Wendigkeit. Für zu Hause passt meist eine S- oder M-Box; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=danish-swedish-farmdog). Mit 7–9 kg liegen die meisten erwachsenen Hunde samt Tasche knapp über der 8-kg-Grenze für die Flugzeugkabine.
+Aufgeweckt, fröhlich, anhänglich und erstaunlich anpassungsfähig, glänzt der Dänisch-Schwedische Farmhund mit einer seltenen Stärke: einem echten **Ruheschalter im Haus**. Bekommt er täglich sinnvolle Auslastung – etwa [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Nasenarbeit, Tricks oder flotte Wanderungen –, kuschelt er danach entspannt auf dem Sofa und kommt meist wunderbar mit Kindern zurecht.
 
-### Anpassungsfähig und lernfreudig
+### Typische Herausforderungen
 
-Das kurze, glatte Fell haart wenig und ist sehr pflegeleicht. Obwohl ihn der AKC in der Gruppe der Arbeitshunde führt, kommt der Farmhund im Haus meist gut zur Ruhe, sobald er täglich ausreichend Bewegung und Kopfarbeit bekommt. Er ist kinderfreundlich, lernt schnell und begeistert sich für Hundesport wie Agility – ideal für aktive Familien und motivierte Anfänger.
+- **Schneller Rattenfänger- & Jagdtrieb:** Mäuse, Ratten, Eichhörnchen und Kleintiere wecken blitzschnelle Reaktionsfreude und Buddelspaß – im Haushalt mit Nagern kaum verlässlich.
+- **Wachsamer Hofmelder:** Kündigt Besuch und fremde Geräusche zuverlässig an – frühes, ruhiges Training verhindert Dauerbellen in Mehrfamilienhäusern.
+- **Sprungfreudiger Athlet:** Kompakt, aber federleicht und spritzig – gelangweilt überwindet er niedrige Zäune und denkt sich eigene Beschäftigungen aus.
+- **Kälteempfindlich & leichtes Haaren:** Das kurze, glatte Fell ist extrem pflegeleicht, haart jedoch konstant feine weiße Härchen und braucht bei Frost einen Wintermantel.
 
-*Quellen: AKC-Rassestandard; FCI-Standard Nr. 356 (Dansk-Svensk Gårdshund).*
+### Passt gut vs. passt eher nicht
+
+- **Passt hervorragend zu:** Aktiven Familien, engagierten Ersthaltern, Hundesport-Fans und unternehmungslustigen Menschen, die einen gesunden, lernfreudigen Allrounder suchen.
+- **Passt eher nicht zu:** Couch-Haushalten ohne Beschäftigungslust, Haushalten mit Kleintieren oder Vollzeit-Alleinbleiben über viele Stunden.
+
+### Gesundheit & Vorsorge
+
+Dank breitem skandinavischem Landrassen-Genpool zählt der Farmhund zu den **sehr gesunden, langlebigen Rassen** (12–15 Jahre). Prüfe dennoch Eltern-Befunde zu **Hüftdysplasie (HD)**, **Patellaluxation**, **Augen** und **PLL (Primäre Linsenluxation)** per DNA ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
+
+*Quellen: FCI-Standard Nr. 356; AKC-Rassestandard; Svenska Kennelklubben (SKK).*

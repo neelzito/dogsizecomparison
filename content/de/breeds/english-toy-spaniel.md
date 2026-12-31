@@ -1,19 +1,23 @@
-Der King Charles Spaniel heißt in den USA English Toy Spaniel. Er stammt von den kleinen Zwergspaniels ab, die der englische Adel liebte, besonders König Karl II. im 17. Jahrhundert. Mit der Zeit gaben Züchter ihm ein flacheres Gesicht und einen gewölbten Kopf. In den 1920er-Jahren schufen Züchter, die den älteren, langnasigeren Typ zurückholen wollten, den eigenständigen Cavalier King Charles Spaniel. Der King Charles Spaniel ist ein sanfter, anhänglicher und ruhiger Begleiter.
+Als direkte Nachfahren der kleinen höfischen Zwergspaniels des 17. Jahrhunderts – bevor Züchter in den 1920er-Jahren den längernäsigeren Cavalier King Charles Spaniel abtrennten – ist der King Charles Spaniel (in den USA „English Toy Spaniel“) ein klassischer, ruhiger Gesellschaftshund. Stiller und zurückhaltender als der quirlige [Coton de Tuléar](/de/vergleich/coton-de-tulear-vs-king-charles-spaniel/) und deutlich sanfter als ein temperamentvoller [Australian Silky Terrier](/de/vergleich/king-charles-spaniel-vs-australian-silky-terrier/), liebt er beschauliche Nähe statt Dauer-Action.
 
-### Was die Größe eines King Charles Spaniels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 3,5–6,5 kg. King Charles Spaniels messen etwa 23–25,5 cm an der Schulter und reichen einem Erwachsenen etwa bis zur Mitte des Schienbeins. Sie sind kompakt und gedrungen. Sie passen in jedes Zuhause und brauchen meist eine Box von etwa 46 cm Länge (18 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=english-toy-spaniel). Unter die Gewichtsgrenze für die Kabine passen sie; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=english-toy-spaniel).
+Sanftmütig, anhänglich und angenehm still, schließt sich der King Charles Spaniel eng an seine Menschen an und genießt nach gemütlichen täglichen Spaziergängen vor allem kuschelige Stunden auf dem Sofa. Anders als der überschwänglichere Cavalier bleibt er Fremden gegenüber oft höflich reserviert und blüht in ruhigen, harmonischen Haushalten auf.
 
-### King Charles Spaniel und Cavalier
+### Typische Herausforderungen
 
-Der [Cavalier King Charles Spaniel](/breeds/cavalier-king-charles-spaniel/) ist größer und schwerer, mit längerer Schnauze und flachem Schädel. Der [Coton de Tuléar](/compare/coton-de-tulear-vs-english-toy-spaniel/) und der [Australian Silky Terrier](/compare/english-toy-spaniel-vs-silky-terrier/) sind etwa gleich groß.
+- **Kurzschnäuzigkeit & Hitzeempfindlichkeit:** Der verkürzte Fang macht Sommerhitze und intensive Belastung riskant – Gassi in kühle Morgen- und Abendstunden verlegen; viele Airlines schließen kurzköpfige Rassen im Frachtraum aus (prüfe auch die [Kabinenregeln](/de/rechner/flugzeugkabine/#breed=english-toy-spaniel)).
+- **Sensibilität & Zurückhaltung:** Lauter Trubel, grobe Kinderhände oder strenge Töne verunsichern ihn sofort; behutsame Sozialisierung stärkt sein Selbstvertrauen.
+- **Gemütliche Stubenreinheit & Nähebedürfnis:** Bei Regen ungern draußen und ungern stundenlang allein – geduldige, freundliche Routine führt ans Ziel.
+- **Fell-, Augen- & Faltenpflege:** Das seidige Haarkleid verfilzt hinter den Ohren ohne 2–3-maliges Bürsten pro Woche; große Augen und Gesichtsfalten sanft sauber halten.
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-King Charles Spaniels sind sanft, ruhig und liebevoll, ihrer Familie ergeben und Fremden gegenüber oft zurückhaltend. Sie brauchen kurze tägliche Spaziergänge und Spiel. Sie sind sensibel und passen zu ruhigen Haushalten.
+- **Passt hervorragend zu:** Ruhigen Erwachsenen, Senioren, Homeoffice-Haushalten oder einfühlsamen Familien mit älteren Kindern in Wohnung oder Haus.
+- **Passt eher nicht zu:** Trubeligen Kleinkind-Haushalten, Bergwanderern, heißen Dachgeschosswohnungen ohne Kühlung oder Vollzeit-Alleinbleiben.
 
-### Fell und Gesundheit
+### Wichtige Herz- & Atemwegs-Vorsorge
 
-Das lange, seidige Fell sollte zweimal pro Woche gebürstet werden. Als flachgesichtige Rasse ist er hitzeempfindlich und kann Atemprobleme haben, und viele Airlines befördern ihn nicht im Frachtraum. Weitere bekannte Probleme sind Herzerkrankungen (Mitralklappenerkrankung), Augenprobleme und Patellaluxation. King Charles Spaniels werden oft 10–12 Jahre alt.
+Achte zwingend auf kardiologische Eltern-Befunde zu **Mitralklappeninsuffizienz (MVD)** sowie Prüfungen auf **freie Atmung (BOAS)**, **Patellaluxation**, **Augenerkrankungen** und **Syringomyelie (SM)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung meist 10–12 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club (King Charles Spaniel).*
+*Quellen: FCI-Standard Nr. 128; The Kennel Club (King Charles Spaniel); AKC-Rassestandard.*

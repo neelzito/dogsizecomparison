@@ -1,19 +1,23 @@
-The Tibetan Terrier isn't really a terrier. It's an ancient herding and companion dog from the monasteries and villages of Tibet, where it was kept as a good-luck charm, a watchdog and a herder. Tibetan Terriers were never sold, but were given as gifts. In the 1920s, a British doctor working in India, Agnes Greig, was given one as thanks for treating a patient, and she brought the breed to Britain. The name "terrier" came from its size and shaggy look.
+Not a terrier at all—its name came purely from its shaggy, medium-small build when first brought to Britain in the 1920s—the Tibetan Terrier is an ancient monastery watchdog, good-luck companion and snowshoe-footed mountain herder from Tibet, celebrated as **"the Little People"** for its uncanny human-like empathy and humour.
 
-### What a Tibetan Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 15–16 in (38–40.5 cm) at the shoulder, with weights of about 8–13.5 kg (18–30 lb). The figures on this page cover about 35.5–43 cm. A Tibetan Terrier reaches just below an adult's knee. It's square and sturdy, with large, flat, round feet that act like snowshoes. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tibetan-terrier). It's too heavy for most airline cabins.
+Tibetan Terriers are deeply affectionate, lively, clever and loyal family dogs that bond closely with children and their household while remaining **politely reserved with strangers at first**. Far more agile and athletic than their profuse coat suggests, they leap effortlessly on flat, snowshoe-like paws and enjoy [Agility](/sports/#agility), rally and long walks. Roughly the height of a [Shiba Inu](/compare/shiba-inu-vs-tibetan-terrier/) or [Medium Poodle](/compare/medium-poodle-vs-tibetan-terrier/), the "TT" pairs a herder's sensitivity with a charmingly mischievous streak.
 
-### Tibetan Terrier vs Lhasa Apso and Shiba
+### Common challenges to watch for
 
-The Lhasa Apso, another Tibetan breed, is smaller, lower and longer. The Tibetan Terrier is taller and squarer, with longer legs. It's about [the same size as a Shiba Inu](/compare/shiba-inu-vs-tibetan-terrier/), but a very different dog in coat and character.
+- **Serious coat upkeep (or regular clips):** Long, fine, low-shedding double coat mats rapidly down to the skin during adolescence unless **brushed thoroughly 3× a week**—many active families choose a practical shorter clip every 6–8 weeks ([Dog Cost Calculator](/calculators/dog-cost/#breed=tibetan-terrier)).
+- **Sensitive velcro attachment:** Strongly people-oriented and unhappy left isolated for full 8+ hour workdays.
+- **Independent thinker & alert barker:** Smart and sensitive—wilt under harsh scolding, yet quietly negotiate boring repetitive commands and love announcing doorstep arrivals.
+- **Agility & climbing:** Famous for hopping onto tables or garden walls to survey their kingdom.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Tibetan Terriers are affectionate, lively and loyal, devoted to their family and often reserved with strangers. They're clever and sensitive, so gentle, consistent training works best. They need daily walks and play, and many enjoy agility. They're adaptable and can live in flats or houses, but they don't like being left alone for long.
+- **Thrives with:** Families, active apartments or houses, first-time owners willing to groom (or clip) regularly, and people wanting a long-lived, cheerful, non-terrier-fiery companion.
+- **Tough match for:** Full-time commuters away all day, people skipping brushing/groomer budgets, or harsh, heavy-handed trainers.
 
-### Coat and health
+### Critical DNA screening watch-outs
 
-The long, double coat is fine and profuse. It sheds little but mats easily, so it needs thorough brushing, down to the skin, several times a week, or a shorter clip. Known health problems include eye diseases (primary lens luxation, progressive retinal atrophy), hip dysplasia and neuronal ceroid lipofuscinosis (a nerve disease), and DNA tests exist for several of these. Tibetan Terriers are long-lived, often 15–16 years.
+Tibetan Terriers regularly reach **15–16 years**, and reputable breeders eliminate several serious inherited diseases via mandatory DNA tests: **PLL (Primary Lens Luxation)**, **NCL (Neuronal Ceroid Lipofuscinosis)**, **PRA-rcd4 / PRA3**, plus **hips (HD)** and annual **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 209 (Tibetan Terrier); Tibetan Terrier Club of America.*
+*Sources: FCI standard 209; AKC & The Kennel Club breed standards; Tibetan Terrier Club of America.*

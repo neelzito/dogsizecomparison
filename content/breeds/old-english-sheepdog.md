@@ -1,23 +1,23 @@
-The Old English Sheepdog was developed in the west of England in the 18th and 19th centuries as a drover's dog, used to drive cattle and sheep to market. Drovers' dogs were exempt from a tax on dogs if their tails were docked, which is said to be how the breed got its nickname, the "Bobtail". In the UK it is famous as the long-running mascot of Dulux paint adverts. Today it's a cheerful, clownish and affectionate family dog with a huge shaggy coat.
+Developed in western England as a tough drover's dog driving cattle and sheep to market—where its tax-exempt docked tail earned the nickname "Bobtail" long before becoming the beloved Dulux paint mascot—the Old English Sheepdog ("OES") is a big, bouncy, bear-gaited clown with a heart of gold and **one of the heaviest grooming workloads in the dog world**.
 
-### What an Old English Sheepdog's size means at home
+### Personality & everyday behaviour
 
-The AKC standard sets minimum heights: 22 in (56 cm) and up for males, and 21 in (53.5 cm) and up for females. Most weigh about 27–45.5 kg (60–100 lb). An Old English Sheepdog reaches roughly an adult's mid-thigh, and its coat makes it look even bigger. It's a big, heavy-boned dog with a distinctive rolling, bear-like gait. It needs a large boot and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=old-english-sheepdog).
+Old English Sheepdogs are warm, affectionate, goofy, deeply family-oriented dogs that **adore children, welcome friendly visitors and generally get along well with other dogs**. They stay delightfully playful for years and announce arrivals with a famous deep, cracked-bell bark—offering friendly reassurance rather than edgy guarding. Many families drawn to the look also compare the curly-coated [Sheepadoodle](/breeds/sheepadoodle-standard/), though neither avoids heavy brushing.
 
-### OES, Bearded Collie and Sheepadoodle
+### Common challenges to watch for
 
-The Bearded Collie looks similar but is smaller and leaner, with a longer tail and a lighter build. The [Sheepadoodle](/breeds/sheepadoodle-standard/) is a cross between the Old English Sheepdog and the Poodle, often with a similar black-and-white look but a curlier coat.
+- **Industrial-scale grooming & mess:** In full coat, that shaggy double fleece mats into solid felt within days unless **brushed down to the skin 3–4× a week**, and drags mud, leaves and rainwater indoors—most busy families keep pet OES in a practical short clip every 6–8 weeks ([Dog Cost Calculator](/calculators/dog-cost/#breed=old-english-sheepdog)).
+- **Boisterous herding & bumping:** Big 30–45 kg adolescents stay bouncy for 2–3 years and affectionately shoulder-bump or herd running children—early impulse control matters!
+- **Strong family need & stubborn humour:** Hates backyard isolation and playfully tests half-hearted obedience commands.
+- **Heat sensitivity:** Dense woollen coat overheats fast in warm summer weather.
 
-### The coat
+### Best fit vs. poor fit
 
-The OES coat is its glory and its biggest commitment. The dense, shaggy double coat needs thorough brushing, down to the skin, several times a week, and it mats quickly if neglected. Many pet owners keep it in a shorter clip, which is much easier to manage. Hair over the eyes is often tied up or trimmed. The coat traps mud, leaves and water, so expect mess.
+- **Thrives with:** Active families with older kids, cool-climate spacious homes and humorous owners ready for either serious weekly brushing or regular salon bills.
+- **Tough match for:** Neat minimalists hating muddy beards/paws, people skipping grooming budgets, tiny hot flats or strict no-nonsense obedience fans.
 
-### Temperament and exercise
+### Critical DNA & health watch-outs
 
-Old English Sheepdogs are friendly, playful and gentle, usually good with children and other dogs, though their herding instinct may make them try to round up kids. They're clever but can be stubborn. They need daily exercise and mental stimulation. Puppies are boisterous, and adults stay playful for years.
+Always verify parent **MDR1** drug sensitivity DNA testing (critical before routine wormers/anaesthesia!), **PCD (Primary Ciliary Dyskinesia)** and **EIC** DNA, **hips (HD)**, **eye exams**, **BAER hearing** (white-headed lines carry deafness risk) and **thyroid** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Known health problems include hip dysplasia, hypothyroidism, eye diseases (cataracts, progressive retinal atrophy), deafness, and sensitivity to some medicines due to the MDR1 gene variant. A DNA test for MDR1 is worth doing. OES often live 10–12 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 16 (Old English Sheepdog).*
+*Sources: FCI standard 16; The Kennel Club & AKC breed standards.*

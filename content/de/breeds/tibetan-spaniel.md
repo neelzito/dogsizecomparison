@@ -1,19 +1,23 @@
-Der Tibet-Spaniel ist eigentlich kein Spaniel. Er ist ein uralter Begleithund aus den Klöstern Tibets, wo er als Ausguck auf den Mauern saß und „kleiner Löwe“ genannt wurde. Er wurde verschenkt statt verkauft. Anfang des 20. Jahrhunderts kam er nach Großbritannien. Er ist klein, wachsam und selbstbewusst, mit seidigem Fell und einer buschigen, über den Rücken gerollten Rute.
+Sein Name führt in die Irre, denn ein Jagdspaniel ist der Tibet-Spaniel nicht: Jahrhundertelang hielten tibetische Mönche die „kleinen Löwen“ als aufmerksame Wächter auf Klostermauern, die nahende Fremde meldeten und die größeren Doggen alarmierten. Im Vergleich zu lebhaften Kleinspitzen wie dem [Volpino Italiano](/de/vergleich/tibet-spaniel-vs-volpino-italiano/) wirkt der „Tibbie“ ruhiger, katzenhafter und weniger hektisch – aber keineswegs weniger eigenwillig.
 
-### Was die Größe eines Tibet-Spaniels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe, und Tibet-Spaniels wiegen etwa 4–7 kg. Einem Erwachsenen reicht ein Tibet-Spaniel etwa bis zur Mitte des Schienbeins. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=tibetan-spaniel). Leichtere Tibet-Spaniels passen womöglich unter die Kabinengrenze; Details im [Kabinen-Check](/calculators/airline-cabin/#breed=tibetan-spaniel).
+Zuhause erobert der Tibet-Spaniel zielstrebig die höchste Sofalehne oder das sonnigste Fensterbrett, um gelassen die Nachbarschaft im Blick zu behalten. Seiner Familie begegnet er liebevoll, schlau und feinfühlig, bleibt gegenüber Fremden jedoch **höflich reserviert und wählerisch**. Tägliche Spaziergänge und kleine Denkspiele reichen ihm völlig; leichtere Exemplare (4–7 kg) passen meist in die Kabine ([Flugzeugkabinen-Rechner](/de/rechner/flugzeugkabine/#breed=tibetan-spaniel)).
 
-### Tibet-Spaniel, Volpino und Pekingese
+### Typische Herausforderungen
 
-Der [Volpino Italiano](/compare/tibetan-spaniel-vs-volpino-italiano/) ist etwas größer und schwerer. Der Pekingese hat ein viel flacheres Gesicht und schwereres Fell.
+- **Katzenhafte Eigenständigkeit:** Begreift Signale rasch, prüft aber gern erst, ob sich das Mitmachen lohnt – freundliche, spielerische Motivation schlägt strengen Drill.
+- **Wachsames Meldeverhalten:** Jahrzehntelang auf Ausguck selektiert; ohne ruhiges Training werden Hausflur-Geräusche und Paketboten zuverlässig gemeldet.
+- **Wankelmütiger Rückruf:** Neugierig und selbstbewusst genug, eigene Wege zu gehen – sichere Zäune und Schleppleine schützen vor Straßenverkehr.
+- **Pflege des seidigen Doppelfells:** Besonders hinter den Ohren, an Rute und Hosen entstehen schnell Filzknoten, wenn nicht 2–3 Mal pro Woche gebürstet wird.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Tibet-Spaniels sind anhänglich, klug und eigenständig, ihrer Familie ergeben und Fremden gegenüber zurückhaltend. Sie mögen erhöhte Aussichtsplätze. Sie brauchen tägliche Spaziergänge und Spiel.
+- **Passt hervorragend zu:** Ruhigen Haushalten, Senioren, Wohnungsbewohnern oder Familien mit rücksichtsvollen älteren Kindern, die einen charmanten, charakterstarken Begleiter suchen.
+- **Passt eher nicht zu:** Ehrgeizigen [Obedience](/de/hundesport/#obedience)-Sportlern, sehr ungestümen Kleinkindern oder Menschen, die einen zu jedem sofort offenen Kuschelhund erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das seidige Doppelfell sollte zweimal pro Woche gebürstet werden. Bekannte Gesundheitsprobleme sind progressive Retinaatrophie (PRA) und Patellaluxation. Tibet-Spaniels werden oft 12–15 Jahre alt.
+Mit 12–15 Jahren langlebig und recht robust; dennoch sind Eltern-Checks auf **PRA (Progressive Retinaatrophie, PRA3-DNA-Test)**, **Patellaluxation**, **Lebershunt (PSS)** sowie **Augenuntersuchungen** unverzichtbar ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 231 (Tibet-Spaniel).*
+*Quellen: FCI-Standard Nr. 231 (Tibetan Spaniel); AKC-Rassestandard und Rassegeschichte.*

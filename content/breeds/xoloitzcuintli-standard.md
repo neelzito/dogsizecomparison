@@ -1,25 +1,23 @@
-The Xoloitzcuintli (pronounced "show-low-eets-QUEENT-lee"), or "Xolo", is the hairless dog of Mexico, with a history going back more than 3,000 years. The Aztecs linked it to Xolotl, the god of lightning and death, and believed it guided souls through the underworld. Xolos were also kept as companions and bed warmers, as their bare skin feels warm to the touch. Today the Xolo is Mexico's national dog, and one starred as Dante in the Pixar film *Coco* (2017).
+Revered in Mexico for more than 3,000 years as a sacred companion, living bed warmer and village watchdog—famously immortalised as Dante in Pixar's *Coco*—the Standard Xoloitzcuintli ("Xolo") is an ancient primitive breed with a dignified, watchful soul. Compared with fluffy extroverts like the [Standard Poodle](/compare/standard-poodle-vs-xoloitzcuintli-standard/) or the bouncy, vocal [Keeshond](/compare/keeshond-vs-xoloitzcuintli-standard/), the Standard Xolo is sleeker, quieter, far more reserved with strangers and unmistakably selective about who earns its trust.
 
-### Three sizes, two coats
+### Personality & everyday behaviour
 
-The AKC recognises three sizes, measured at the shoulder:
+Once mature, a Standard Xoloitzcuintli is calm, clean, poised and deeply devoted to its own household—often choosing one favourite person to shadow closely. Indoors it relaxes like a graceful sighthound; outdoors it stays alert, athletic and agile, enjoying brisk walks, hiking and [Agility](/sports/#agility). Litters naturally produce both **hairless** and **short-coated** puppies due to a dominant gene ([coat genetics guide](/coat-genetics/)).
 
-- **Toy:** 10–14 in (25.5–35.5 cm)
-- **Miniature:** over 14 in up to 18 in (35.5–45.5 cm)
-- **Standard:** over 18 in up to 23 in (45.5–58.5 cm)
+### Common challenges to watch for
 
-This page shows the Standard Xolo, which weighs about 13.5–25 kg (30–55 lb) and reaches roughly an adult's knee. Xolos come in a **hairless** variety and a **coated** variety with a short, flat coat. Both can be born in the same litter. The [crate size calculator](/calculators/crate-size/#breed=xoloitzcuintli-standard) suggests a 42″ (107 cm) crate for an average Standard Xolo.
+- **Serious bare-skin maintenance:** Hairless Xolos aren't maintenance-free—they require dog-safe sunscreen in strong sun, warm coats in cold weather, regular gentle bathing and moisturising, and frequently develop adolescent acne.
+- **Aloof watchdog nature:** Naturally suspicious of unfamiliar visitors and slow to warm up; thorough, positive early socialisation keeps dignified reserve from turning into sharp defensiveness.
+- **Primitive independence & adolescent energy:** Calm as adults, yet busy, inventive and boundary-testing as youngsters; consistent, calm leadership prevents guarding or chewing habits.
+- **Strong prey & jumping drive:** Lean, agile and quick after small wildlife—secure fencing and solid recall training are essential.
 
-### Xolo vs Peruvian Hairless and Chinese Crested
+### Best fit vs. poor fit
 
-The Xolo is one of several hairless breeds. The Peruvian Inca Orchid is a similar lean, hairless dog from South America. The Chinese Crested is much smaller and has silky hair on its head, feet and tail. Xolos are lean, elegant and athletic, a little like a hairless sighthound.
+- **Thrives with:** Calm, experienced, attentive owners who respect primitive dogs, enjoy daily skincare routines and want a clean, quiet, deeply loyal guardian-companion.
+- **Tough match for:** First-time buyers expecting a hairless Labrador, busy open-door households or anyone unwilling to manage sun and winter-coat care.
 
-### Caring for bare skin
+### Health watch-outs
 
-Hairless Xolos need sunscreen in strong sun, a coat or jumper in cold weather, and regular baths and moisturising to keep their skin healthy. Young Xolos often get acne, which usually clears with age. Coated Xolos need only occasional brushing. Hairless Xolos often have missing teeth, which is linked to the hairless gene.
+Thanks to millennia of natural selection, Xolos are notably hardy and long-lived (13–18 years). Note that the hairless gene is linked to **missing premolars and dental issues**; also verify **hips (HD)**, **patellas**, **eyes** and **heart** ([Genetic Health Guide](/genetics-health/)).
 
-### Temperament and health
-
-Xolos are calm, loyal and attentive, often bonding closely with their family and wary of strangers, which makes them good watchdogs. They're intelligent and fairly easy to train, but they need daily exercise and company. The breed is generally healthy and long-lived, often 13–18 years. Known problems include skin conditions and dental issues in hairless dogs.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 234 (Perro sin pelo mexicano / Xoloitzcuintle); Xoloitzcuintli Club of America.*
+*Sources: FCI standard No. 234 (Xoloitzcuintle); AKC breed standard; Xoloitzcuintli Club of America.*

@@ -1,19 +1,23 @@
-The Pumi is a Hungarian herding dog, developed in the 17th and 18th centuries by crossing the Puli with terrier-type dogs from France and Germany. It worked cattle, sheep and pigs on Hungarian farms, and also caught rats. It's known for its curly coat, its whimsical expression and its upright ears with tipped-over ends. The AKC recognised it in 2016.
+Developed in 17th- and 18th-century Hungary by crossing the corded Puli with French and German terrier-type farm dogs, the Pumi was built to drive cattle, sheep and pigs while keeping barns free of rats. Easily spotted by its whimsical semi-erect tipped ears and corkscrew curls, this 10–13 kg whirlwind blends the speed of the [Mudi](/compare/mudi-vs-pumi/) with a sharper, terrier-edged boldness than the softer [Icelandic Sheepdog](/compare/icelandic-sheepdog-vs-pumi/).
 
-### What a Pumi's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 16–18.5 in (40.5–47 cm) at the shoulder for males and 15–17.5 in (38–44.5 cm) for females, with weights of about 12–13 kg (27–29 lb) for males and 10–11 kg for females. A Pumi reaches just below an adult's knee. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=pumi). It's too heavy for an airline cabin.
+Electric, clever and fiercely devoted to its household, the Pumi lives to work alongside its handler and dominates sports like [Agility](/sports/#agility), [Obedience](/sports/#obedience), dog dancing and herding. Unlike plush companion curls, it has a **serious working drive and wary reserve toward strangers**, staying switched-on, expressive and eager for the next challenge from morning to night.
 
-### Pumi vs Mudi, Puli and Icelandic Sheepdog
+### Common challenges to watch for
 
-The [Mudi](/compare/mudi-vs-pumi/) is a little shorter and lighter. The Puli has a corded coat. The [Icelandic Sheepdog](/compare/icelandic-sheepdog-vs-pumi/) is a little taller and heavier.
+- **Relentlessly vocal communicator:** Pumik bark when excited, alerting, herding or bored—they are one of the loudest small herders and tough for thin-walled flats.
+- **Terrier-meets-herder intensity:** Combines herding sensitivity with terrier tenacity and ratting prey drive; needs structured outlets, firm-but-fair training and taught off-switches.
+- **Specific curl grooming:** The low-shedding coat is never brushed fluffy; it needs combing every 2–3 weeks, natural air-drying to reset curls, and regular scissor trims.
+- **Stranger wariness:** Naturally guarded with unfamiliar people and busy chaos; thoughtful, positive early socialisation prevents reactive snapping or frantic barking.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Pumik are lively, clever and vocal, devoted to their family and wary of strangers. They need a lot of exercise and mental work, and they excel at herding and agility.
+- **Thrives with:** Dog-sport enthusiasts, active hikers and experienced handlers who love an expressive, low-shedding, laser-focused working companion.
+- **Tough match for:** Noise-sensitive neighbours, laid-back first-time buyers charmed purely by the "teddy-bear" face, or low-exercise households.
 
-### Coat and health
+### Health watch-outs
 
-The curly coat sheds little and needs combing and trimming every few weeks. It's never brushed out. Known health problems include hip dysplasia and degenerative myelopathy. Pumik often live 12–13 years.
+Hardy and agile with a **12–13 year** typical lifespan. Check parent clearances for **hip dysplasia (HD)**, **DM (Degenerative Myelopathy)** DNA, **patellar luxation** and **Primary Lens Luxation (PLL)** eye testing ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 56 (Pumi).*
+*Sources: FCI standard 56 (Pumi); AKC breed standard; Hungarian Pumi Club of America.*

@@ -1,29 +1,23 @@
-The Miniature Dachshund is the small version of the German "badger dog". Smaller Dachshunds were bred from the 19th century onwards to go after smaller quarry, such as rabbits and stoats, in narrower burrows. Today the Miniature Dachshund is a hugely popular companion: brave, loyal, playful and full of character. Like the Standard Dachshund, it comes in three coats: smooth, wire-haired and long-haired.
+Scaled down from Germany's fearless badger hunter in the 19th century to slip into tighter burrows after rabbits and stoats, the Miniature Dachshund (*Zwergteckel*) packs a full-sized subterranean scent hound into a sub-5 kg body (or 30–35 cm FCI chest girth). Less than half the weight of a [Standard Dachshund](/compare/dachshund-miniature-vs-dachshund-standard/) and lower-slung than a [Portuguese Podengo Pequeno](/compare/dachshund-miniature-vs-portuguese-podengo-pequeno/), it never forgets it was bred to fight quarry underground alone.
 
-### How small is a Miniature Dachshund?
+### Personality & everyday behaviour
 
-Sizing depends on the kennel club:
+Available in smooth, wire-haired and long-haired coats—each subtly nudging temperament, with long-hairs often gentlest and wire-hairs cheekiest—Miniature Dachshunds are affectionate, witty, devoted shadow-dogs indoors and bold, nose-driven explorers outdoors. Compact enough for flats and the [airline cabin](/calculators/airline-cabin/#breed=dachshund-miniature), they still thrive on real sniffing walks and nosework.
 
-- **AKC (US):** a Miniature weighs 11 lb (5 kg) or less at 12 months or older.
-- **The Kennel Club (UK):** an ideal weight of about 4.5 kg (10 lb).
-- **FCI (Europe):** sized by chest circumference instead. A Miniature (*Zwergteckel*) measures 30–35 cm around the chest, and the even smaller Rabbit Dachshund (*Kaninchenteckel*) up to 30 cm.
+### Common challenges to watch for
 
-A Miniature typically stands only about 13–15 cm at the shoulder, around ankle height on an adult. Next to a [Standard Dachshund](/compare/dachshund-miniature-vs-dachshund-standard/), it is about 8 cm shorter and well under half the weight.
+- **Legendary underground stubbornness:** Bred to make split-second decisions out of human sight, they question pointless commands and despise wet grass—house-training takes patient consistency.
+- **Big-dog watchdog bark:** Hyper-alert to hallway footsteps, parcel couriers and garden movement; early quiet cues matter hugely in apartments.
+- **Relentless prey & digging drive:** Rabbits, rodents and garden flowerbeds trigger instant tunnel vision—secure fencing and careful off-lead judgement are essential.
+- **Stranger caution & small-dog handling:** Quick to snap if grabbed clumsily or crowded by rough toddlers; treat it with full working-dog respect.
 
-### What a Miniature Dachshund's size means at home
+### Best fit vs. poor fit
 
-A Miniature Dachshund fits any home and usually needs an 18″ (46 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dachshund-miniature). Because it's long rather than tall, a carrier needs enough length for it to lie stretched out.
+- **Thrives with:** Humorous, consistent owners in flats or houses who enjoy brisk daily sniffing walks, indoor cuddles and protecting a fragile spine.
+- **Tough match for:** Households with rough young children, multi-flight walk-up stairs without carrying, or buyers wanting effortless off-lead obedience.
 
-### Flying with a Miniature Dachshund
+### Critical spine & health watch-outs
 
-Most Miniature Dachshunds fit in the cabin, staying under the 8 kg (17.6 lb) limit many airlines set even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=dachshund-miniature).
+**Intervertebral disc disease (IVDD)** is the #1 threat: keep your dog lean, install sofa ramps, minimise stairs and support both chest and hindquarters when lifting (see a vet immediately for sudden pain or hind-leg wobbling). Also verify **PRA eye screening**, **dental care** and avoid double-dapple matings ([Coat Genetics Guide](/coat-genetics/), [Genetic Health Guide](/genetics-health/)). Lifespan reaches 12–16 years.
 
-### Protect the back
-
-Miniature Dachshunds share the breed's high risk of intervertebral disc disease (IVDD), where a disc in the spine bulges or bursts. To lower the risk, keep your dog lean, use ramps or steps instead of letting it jump on and off furniture, carry it on stairs where possible, and support its back and bottom when you lift it. If it suddenly cries out, refuses to move, or wobbles or drags its back legs, see a vet straight away.
-
-### Temperament
-
-Miniature Dachshunds are bold, curious and often stubborn, with a big bark for their size. They need patient, reward-based training and daily walks to sniff and explore. Some dig and chase small animals. They often live 12–16 years.
-
-*Sources: AKC breed standard; The Kennel Club breed standard; FCI standard No. 148 (Dachshund); Dachshund Breed Council (UK).*
+*Sources: FCI standard 148; AKC & The Kennel Club breed standards; Dachshund Breed Council (UK).*

@@ -1,23 +1,23 @@
-Der Chesapeake Bay Retriever ist eine amerikanische Rasse von den Ufern der Chesapeake Bay in Maryland. Der Rassegeschichte nach begann er 1807 mit zwei Welpen vom Neufundländer-Typ, Sailor und Canton, die von einem sinkenden englischen Schiff gerettet wurden. Sie wurden mit einheimischen Apportier- und Laufhunden verpaart, um einen zähen Hund zu bekommen, der den ganzen Tag Enten aus eisigem, rauem Wasser holen konnte. Er ist der Staatshund von Maryland. Mit seinem fettigen, welligen Fell und seinem starken Willen ist der „Chessie“ einer der härtesten Retriever.
+An der eisigen Chesapeake Bay in Maryland gezüchtet, um durch winterliche Brandung zu schwimmen und an einem einzigen Frosttag Hunderte Enten zu apportieren, mag der Chesapeake Bay Retriever („Chessie“) dem [Labrador Retriever](/de/vergleich/chesapeake-bay-retriever-vs-labrador-retriever/) in der Größe gleichen – doch wer einen unkomplizierten Jedermann-Labrador erwartet, erlebt sofort eine Überraschung.
 
-### Was die Größe eines Chessies im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 58,5–66 cm und 29,5–36,5 kg für Rüden sowie 53,5–61 cm und 25–32 kg für Hündinnen. Einem Erwachsenen reicht ein Chessie etwa bis zur Mitte des Oberschenkels. Er ist kraftvoll und kräftig gebaut. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chesapeake-bay-retriever).
+Chessies sind tief treue, mutige und zähe Arbeitshunde – und mit Abstand die **eigenständigsten, willensstärksten und wachsamsten Vertreter der Retriever-Familie**. Ihrer eigenen Familie gegenüber sind sie innig ergeben und zeigen bei Freude oft das berühmte zahnige „Chessie-Grinsen“, bleiben **Fremden gegenüber jedoch reserviert und schutzbereit** und bewachen Haus, Boot und Auto mit ruhiger Ernsthaftigkeit.
 
-### Chessie und Labrador
+### Typische Herausforderungen
 
-Der Chessie ist [ähnlich groß wie ein Labrador](/compare/chesapeake-bay-retriever-vs-labrador-retriever/), im Schnitt etwas höher und etwa gleich schwer. Er sieht aber anders aus und verhält sich anders: Sein Fell ist wellig und fettig, in Braun-, Schilf- oder „Deadgrass“-Tönen (Stroh bis Hellbraun), und seine Augen sind oft gelb oder bernsteinfarben. Außerdem ist er eigenständiger und beschützender als der meist unkomplizierte Labrador.
+- **Kein weicher automatischer Gefall-mir-Hund:** Klug und enorm arbeitswillig, sobald er dich respektiert, aber deutlich eigensinniger und grenzentestender als Labrador oder Golden – braucht ruhige, souveräne, absolut konsequente Führung ab dem Welpenalter.
+- **Wachinstinkt & Artgenossen-Selektivität:** Von Natur aus territorial gegenüber ungebetenem Besuch und bei fremden Hunden teils durchsetzungsstark; planvolle frühe Sozialisierung ist Pflicht.
+- **Hoher Arbeits- und Wassertrieb:** Braucht echte tägliche körperliche und geistige Auslastung (Dummyarbeit, Schwimmen, Nasenarbeit, lange Touren), sonst kippt die Energie in Unruhe.
+- **Öliges, wasserabweisendes Fell & Eigengeruch:** Das raue, gewellte Doppelfell hält eiskaltes Wasser ab – wöchentlich bürsten und **nicht zu oft baden** (sonst gehen die schützenden Hautöle verloren); leichter Eigengeruch und saisonaler Haarwechsel gehören dazu.
 
-### Das Fell
+### Passt gut vs. passt eher nicht
 
-Das Doppelfell des Chessies hat eine dichte, wollige Unterwolle und ein kurzes, harsches, welliges Deckhaar mit natürlichen Ölen, die es fast wasserdicht machen. Es braucht nur wöchentliches Bürsten und gelegentliche Bäder, denn zu viel Waschen entfernt die Öle. Es haart saisonal und hat einen typischen Hundegeruch.
+- **Passt hervorragend zu:** Erfahrenen, souveränen Outdoor-, Wasser- und Jagd-/Dummy-Fans, die einen wetterfesten, tief loyalen Retriever mit echtem Wachinstinkt suchen.
+- **Passt eher nicht zu:** Bequemen Ersthaltern auf der Suche nach entspannten Hundewiesen-Runden, ruhigen Stadtwohnungen oder geruchsempfindlichen Ordnungsfans.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Chessies sind intelligent, treu und arbeitsfreudig, aber eigenwilliger und Fremden gegenüber zurückhaltender als andere Retriever. Oft beschützen sie Familie und Grundstück. Sie brauchen täglich viel Bewegung und lieben Schwimmen und Apportieren, auch in kaltem Wasser. Frühe Sozialisierung und konsequente, souveräne Erziehung sind wichtig.
+Achte auf Eltern-DNA-Tests für **PRA-prcd**, **EIC (Exercise-Induced Collapse)**, **DM (Degenerative Myelopathie)** und **ED/SF (Ektodermale Dysplasie)** sowie **Hüften (HD)**, **Ellbogen (ED)** und jährliche **Augenuntersuchungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Augenkrankheiten wie progressive Retinaatrophie (PRA), degenerative Myelopathie und belastungsinduzierter Kollaps. Für mehrere davon gibt es DNA-Tests. Chessies werden oft 10–13 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 263 (Chesapeake Bay Retriever); American Chesapeake Club.*
+*Quellen: FCI-Standard Nr. 263; AKC Rassestandard; American Chesapeake Club.*

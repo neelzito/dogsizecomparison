@@ -1,23 +1,23 @@
-Der Foxterrier (Drahthaar) entstand im 19. Jahrhundert in England, um bei berittenen Fuchsjagden in den Bau zu gehen und Füchse herauszusprengen. Er musste klein genug sein, um einem Fuchs in den Bau zu folgen, schnell genug, um mit den Laufhunden mitzuhalten, und überwiegend weiß, damit man ihn nicht mit dem Fuchs verwechselte. Draht- und Glatthaar-Foxterrier wurden jahrelang als eine Rasse ausgestellt, bevor man sie trennte. Der Drahthaar-Foxterrier hat öfter „Best in Show“ auf der Westminster gewonnen als jede andere Rasse, und Struppi, der Begleiter von Tim, ist einer.
+Im England des 19. Jahrhunderts gezüchtet, um im Galopp mit Foxhound-Meuten mitzuhalten und furchtlos in enge Fuchsbaue einzuschliefen – überwiegend weiß, damit Reiter ihn nie mit dem Fuchs verwechselten –, ist der Foxterrier (Drahthaar) pure, hochgespannte Terrier-Energie. Auch wenn „Struppi“ aus *Tim und Struppi* und Rekord-Siege bei der Westminster-Schau ihn weltberühmt machten, steckt unter dem drahtigen Bart exakt dasselbe feurige Arbeitstier wie in seinem Zwillingsbruder, dem [Foxterrier (Glatthaar)](/de/vergleich/foxterrier-glatthaar-vs-foxterrier-drahthaar/).
 
-### Was die Größe eines Drahthaar-Foxterriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Laut AKC-Standard sollten Rüden 39,5 cm Schulterhöhe nicht überschreiten, bei etwa 8 kg für Rüden und 7–7,5 kg für Hündinnen. Einem Erwachsenen reicht ein Drahthaar-Foxterrier bis knapp unter das Knie. Er ist quadratisch, hochbeinig und sportlich. Er passt in die meisten Haushalte und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=wire-fox-terrier). Die meisten erwachsenen Hunde liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Hellwach, furchtlos, unermüdlich neugierig und voller schelmischem Selbstbewusstsein macht der Drahthaar-Foxterrier jeden Spaziergang zur Expedition. Er liebt Ballspiele, Sucharbeit, [Agility](/de/hundesport/#agility) und knackiges Training – und belohnt passende Menschen mit Witz und Loyalität, sofern Kopf und Beine täglich gefordert werden.
 
-### Drahthaar- und Glatthaar-Foxterrier
+### Typische Herausforderungen
 
-Der [Foxterrier (Glatthaar)](/compare/smooth-fox-terrier-vs-wire-fox-terrier/) hat dieselbe Größe und denselben Körperbau, aber kurzes, glattes Fell statt des dichten, drahtigen Fells.
+- **Explosiver Jagd- und Buddeltrieb:** Alles Kleine, das flitzt – Katzen, Eichhörnchen, Nager – löst sofortige Verfolgung aus; Freilauf in Wildnähe bleibt riskant, und Gärten müssen ausbruchsicher sein.
+- **Rauflust mit Artgenossen:** Mutig, kernig und selten bereit nachzugeben – souveräne frühe Sozialisierung und der Verzicht auf chaotische Hundewiesen vermeiden Ärger.
+- **Bellfreude & Langeweile-Chaos:** Sehr wachsam und reizoffen; ein unausgelasteter Drahthaar-Foxterrier kommentiert lautstark oder dekoriert eigenständig das Wohnzimmer um.
+- **Regelmäßige Trimm-Pflege:** Haart kaum, doch das harsche Drahthaar muss regelmäßig von Hand getrimmt (oder alle 6–8 Wochen geschoren, was das Fell weicher macht) und am Bart gebürstet werden.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Drahthaar-Foxterrier sind lebhaft, kühn, neugierig und voller Energie, echte Terrier in jeder Hinsicht. Sie graben, jagen und erkunden gern, brauchen also einen sicheren Garten, und in der Nähe von Kleintieren kann der Rückruf unzuverlässig sein. Sie brauchen täglich viel Bewegung und geistige Beschäftigung, sonst suchen sie sich ihre eigene Unterhaltung. Sie können laut sein und andere Hunde womöglich nicht dulden, deshalb ist frühe Sozialisierung wichtig. Beim richtigen Halter sind sie witzig, anhänglich und treu.
+- **Passt hervorragend zu:** Sportlichen, klaren, humorvollen Haltern, die tägliche Bewegung, geistige Herausforderung und einen furchtlosen kleinen Wirbelwind lieben.
+- **Passt eher nicht zu:** Ersthaltern mit verklärtem „Struppi“-Bild, Haushalten mit Katzen oder Kleintieren sowie Menschen, die einen gemütlichen Sofahund suchen.
 
-### Fellpflege
+### Gesundheit & Vorsorge
 
-Das drahtige Fell haart sehr wenig. Ausstellungshunde werden getrimmt, damit das Fell harsch und die Farben klar bleiben. Familienhunde werden meist alle 6–8 Wochen geschoren, wodurch das Fell weicher wird. Bart und Beinbehaarung müssen regelmäßig gebürstet werden.
+Zäh und langlebig (12–15 Jahre). Achte auf Zuchttests für **PLL (Primäre Linsenluxation)** per DNA, **angeborene Taubheit (AEP/BAER)**, **Patellaluxation**, **Legg-Calvé-Perthes** und **Hautallergien** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Drahthaar-Foxterrier sind im Allgemeinen gesund. Bekannte Probleme sind Augenerkrankungen wie Linsenluxation (eine verlagerte Augenlinse), Taubheit, Patellaluxation, Hautallergien und die Legg-Calvé-Perthes-Krankheit (eine Hüfterkrankung). Sie werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Ergebnisse des Westminster Kennel Club.*
+*Quellen: FCI-Standard Nr. 169 (Drahthaar-Foxterrier); AKC- & Kennel-Club-Standards; Westminster Kennel Club.*

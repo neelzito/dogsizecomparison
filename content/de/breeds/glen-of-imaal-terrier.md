@@ -1,19 +1,23 @@
-Der Irish Glen of Imaal Terrier stammt aus dem abgelegenen Glen of Imaal im County Wicklow in Irland. Bauern jagten dort mit ihm Dachse und Füchse und töteten Ratten. Der Überlieferung nach arbeitete er auch als Bratenwender, der in einem Laufrad lief, um den Spieß über dem Feuer zu drehen. Er ist niedrig, kräftig und ruhiger als viele Terrier, und selbst in Irland selten.
+Im abgelegenen irischen Glen of Imaal für die stille Jagd auf Dachs, Fuchs und Hofschädlinge gezüchtet – und der Überlieferung nach auch als „Bratspieß-Hund“ im Laufrad eingesetzt –, ist der Irish Glen of Imaal Terrier ein kompaktes 16-kg-Kraftpaket auf kurzen Beinen. Im Haus deutlich ruhiger und leiser als viele nervöse Kleinterrier, ähnelt er in stoischer Härte und Muskelkraft eher einem [Staffordshire Bullterrier](/de/vergleich/irish-glen-of-imaal-terrier-vs-staffordshire-bullterrier/) als einem quirligen Zwergterrier.
 
-### Was die Größe eines Glens im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 32–35,5 cm Schulterhöhe und etwa 16 kg für Rüden, Hündinnen sind etwas leichter. Einem Erwachsenen reicht ein Glen bis knapp unter das Knie, für seine Größe ist er aber sehr schwer, was ihn auf dieser Website in die mittlere Größenklasse stellt. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=glen-of-imaal-terrier). Für die Flugzeugkabine ist er zu schwer.
+Liebevoll, originell und bekannt dafür, wie ein Erdmännchen auf der Hinterhand zu sitzen („Glen-Sit“), wirkt dieser seltene Ire zuhause wie eine gelassene alte Seele. Er liebt zügige Spaziergänge, Suchspiele und entspanntes Dösen bei seiner Familie, ohne ständig Bespaßung einzufordern. Doch unter der zotteligen Ruhe steckt ein furchtloser Arbeitsterrier mit überraschend tiefer Stimme und eigenem Kopf.
 
-### Glen und Staffordshire Bullterrier
+### Typische Herausforderungen
 
-Der [Staffordshire Bullterrier](/compare/glen-of-imaal-terrier-vs-staffordshire-bull-terrier/) ist etwas größer und leichter, mit glattem Fell. Der Glen hat gebogene Vorderbeine und ein harsches, mittellanges Fell in Weizenfarben oder blau gestromt.
+- **Kernigkeit gegenüber Artgenossen:** Sucht selten Streit, weicht bei Provokationen – besonders unter Gleichgeschlechtlichen – aber keinen Zentimeter zurück; kluge Hundekontakte sind wichtig.
+- **Ausgeprägter Raubzeug- & Jagdtrieb:** Kaninchen, Ratten, Eichhörnchen und fremde Katzen wecken sofort den Jagdinstinkt; sicherer Garten und Leinenmanagement sind Pflicht.
+- **Sturer Terrierkopf:** Reagiert bestens auf humorvolle, ruhige Konsequenz und Motivation, schaltet bei Druck oder Hektik jedoch sofort auf stur.
+- **Trimmfell & Gelenkschutz:** Das raue Fell braucht regelmäßiges Bürsten und zweimal jährlich Handtrimmen; die kurzen, kräftigen Vorderläufe sollten im Wachstum vor wildem Springen geschont werden.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Glens sind ruhig, treu und anhänglich, aber dennoch mutige, eigenständige Terrier, die mit anderen Hunden raufen können. Sie brauchen tägliche Spaziergänge und Spiel.
+- **Passt hervorragend zu:** Entspannten, terriererfahrenen Menschen, die einen robusten, weniger kläffigen Begleiter mit Großhund-Charakter im kompakten Format suchen.
+- **Passt eher nicht zu:** Chaos-Hundewiesen, Haushalten mit Kleintieren oder Haltern, die mühelosen Gehorsam auf Zuruf erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Fell braucht regelmäßiges Bürsten und zweimal im Jahr Trimmen. Bekannte Gesundheitsprobleme sind progressive Retinaatrophie (PRA), für die es einen DNA-Test gibt, sowie Hüft- und Ellbogendysplasie. Glens werden oft 10–15 Jahre alt.
+Mit 10–15 Jahren recht langlebig, doch ein kleiner Genpool verlangt sorgfältige Zuchtauswahl. Prüfe unbedingt den DNA-Test auf **CRD3-PRA**, **HD- und ED-Befunde**, **Augenchecks** und **Allergieneigung** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 302 (Irish Glen of Imaal Terrier).*
+*Quellen: FCI-Standard Nr. 302 (Irish Glen of Imaal Terrier); AKC-Rassestandard; Glen of Imaal Terrier Club of America.*

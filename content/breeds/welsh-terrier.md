@@ -1,19 +1,23 @@
-The Welsh Terrier is one of the oldest terrier breeds, from the hills of Wales, where it was used to hunt foxes, badgers and otters, often running with packs of hounds. It's black and tan, square and wiry, and looks like a small Airedale Terrier. President John F. Kennedy's family had a Welsh Terrier called Charlie at the White House.
+Bred in the rugged hills of Wales to run alongside hound packs and bolt foxes, badgers and otters from rocky dens, the Welsh Terrier is one of Britain's oldest working earthdogs—looking like a compact, 9 kg black-and-tan Airedale with a slightly steadier, more sociable edge than many hot-wired terriers. Compared with the soft-coated [Bedlington Terrier](/compare/bedlington-terrier-vs-welsh-terrier/) or the [American Hairless Terrier](/compare/american-hairless-terrier-vs-welsh-terrier/), it is sturdier, more weatherproof and built for rough outdoor adventure.
 
-### What a Welsh Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 15 in (38 cm) at the shoulder and about 20 lb (9 kg) for males, with females a little smaller. A Welsh Terrier reaches just below an adult's knee. It's square, sturdy and athletic. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=welsh-terrier). It's too heavy for most airline cabins.
+Cheerful, game and genuinely fond of family life—famously exemplified by President Kennedy's White House Welshie, Charlie—the Welsh Terrier brings upbeat confidence without constant neurotic pacing. It loves brisk hikes, swimming, earthdog trials and [Agility](/sports/#agility), yet settles happily at home once its busy brain and legs have had real work.
 
-### Welsh Terrier vs Airedale and Bedlington
+### Common challenges to watch for
 
-The Airedale is much bigger, with the same colouring. The Lakeland Terrier is a little smaller and comes in more colours. The [Bedlington Terrier](/compare/bedlington-terrier-vs-welsh-terrier/) is a little taller and about the same weight, with a lamb-like curly coat.
+- **Stubborn terrier independence:** Clever enough to learn fast, independent enough to weigh your request against a far more interesting scent—keep training brisk, varied and reward-rich.
+- **High prey & digging drive:** Squirrels, rabbits, cats and garden moles trigger instant pursuit and trench-digging; secure fencing and long lines near wildlife are non-negotiable.
+- **Selective with unfamiliar dogs:** Generally calmer than a Wire Fox Terrier, yet still bold enough to answer a challenge—invest in structured early socialisation.
+- **Hand-stripping coat maintenance:** The harsh, low-shedding wiry coat stays weatherproof and richly black-and-tan only if hand-stripped 3–4 times a year; clipping softens the texture and fades the colour.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Welsh Terriers are friendly, spirited and confident, usually less fiery than some terriers but still independent. They need daily exercise and mental stimulation, and they love to dig and chase. They're clever but can be stubborn.
+- **Thrives with:** Active, humorous, consistent owners or outdoorsy families who want a hardy, portable, low-shedding terrier with real sporting spirit.
+- **Tough match for:** Homes with small furries (rabbits, guinea pigs, hamsters), hands-off trainers or anyone expecting effortless off-lead recall.
 
-### Coat and health
+### Health watch-outs
 
-The wiry coat sheds little and is traditionally hand-stripped a few times a year, or clipped for pets. Welsh Terriers are generally healthy. Known problems include eye conditions such as lens luxation and glaucoma, and allergies. They often live 12–15 years.
+A robust, long-lived terrier (12–15 years). Verify parent **eye exams** (specifically **Primary Lens Luxation / PLL** and **glaucoma**), **hypothyroidism** and ask about **skin allergies** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 78 (Welsh Terrier); Welsh Terrier Club of America.*
+*Sources: FCI standard No. 78 (Welsh Terrier); AKC breed standard; Welsh Terrier Club of America.*

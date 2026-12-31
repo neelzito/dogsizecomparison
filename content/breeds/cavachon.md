@@ -1,25 +1,23 @@
-The Cavachon is a cross between a Cavalier King Charles Spaniel and a Bichon Frise. It was first bred deliberately in the US in the 1990s and has become a popular small family dog in North America and the UK. It combines the Cavalier's gentle, affectionate nature with the Bichon's cheerfulness and often low-shedding coat. As a crossbreed, the Cavachon isn't recognised by the major kennel clubs and has no official standard.
+First bred intentionally in the 1990s US by crossing the Cavalier King Charles Spaniel with the Bichon Frise, the Cavachon was designed as a gentle, cheerful family companion with lower shedding than a pure Cavalier. Slightly calmer and softer than a [Cockapoo](/compare/cavachon-vs-cockapoo/) or [Miniature Schnoodle](/compare/cavachon-vs-schnoodle-miniature/), and closely matched in sweet lapdog appeal to the [Cavapoo](/compare/cavachon-vs-cavapoo/), it remains an unrecognised crossbreed with no official standard.
 
-### How big does a Cavachon get?
+### Personality & everyday behaviour
 
-Most Cavachons stand about 28–33 cm at the shoulder, around mid-shin on an adult, and weigh about 5.5–9 kg (12–20 lb). Because both parent breeds are small and fairly close in size, Cavachons vary less than doodle crosses, but puppies can still differ. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=cavachon) as a guide.
+Friendly, sunny and eager to please, most Cavachons get along warmly with children, visitors, other dogs and even cats. They enjoy moderate daily walks, trick games and curling straight onto the nearest lap. Because both parent breeds are devoted companions rather than high-drive working dogs, a Cavachon adapts smoothly to flats and first-time owners—provided it actually gets company.
 
-Next to a [Cavapoo](/compare/cavachon-vs-cavapoo/), a Cavachon is usually a little taller on average and similar in weight. A [Cockapoo](/compare/cavachon-vs-cockapoo/) and a [Miniature Schnoodle](/compare/cavachon-vs-schnoodle-miniature/) are similar in size.
+### Common challenges to watch for
 
-### What a Cavachon's size means at home
+- **Pronounced separation anxiety:** Combining two velcro companion breeds means long solo workdays routinely trigger barking, pacing or distress.
+- **Unpredictable coat & grooming costs:** Not genuinely hypoallergenic—coats vary from silky Cavalier waves to dense Bichon curls that mat rapidly without frequent brushing, ear cleaning, tear-stain wiping and professional trims every 6–8 weeks.
+- **Borderline travel weight:** At 5.5–9 kg, only smaller individuals slip under typical 8 kg [airline cabin limits](/calculators/airline-cabin/#breed=cavachon) once a carrier is included.
+- **Puppy-mill & backyard breeding risk:** Lack of kennel-club oversight means unethical breeders often skip expensive parent health testing.
 
-A Cavachon suits flats, small houses and small cars. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cavachon). It enjoys daily walks and play but doesn't need a lot of exercise, and it loves being close to its people.
+### Best fit vs. poor fit
 
-### Can a Cavachon fly in the cabin?
+- **Thrives with:** First-time owners, families with gentle kids, retirees and work-from-home households wanting a sweet, sociable, medium-energy companion.
+- **Tough match for:** Long solo commutes, allergy sufferers expecting guaranteed zero shedding or owners unwilling to budget for regular salon grooming.
 
-Sometimes. A lighter Cavachon in a light carrier may stay within the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Heavier ones won't. Check with the [airline cabin check](/calculators/airline-cabin/#breed=cavachon).
+### Critical health watch-outs
 
-### Coat care
-
-Cavachon coats are soft and usually wavy or curly, often white, cream, apricot or with Blenheim (chestnut and white) markings. They shed little but mat easily, so brush several times a week and book a trim every 6–8 weeks. Keep the ears clean, and wipe tear stains around the eyes. No dog is truly hypoallergenic.
-
-### Temperament and health
-
-Cavachons are friendly, gentle and sociable, usually good with children, other dogs and cats. They're eager to please and fairly easy to train, but many struggle when left alone. They can inherit health problems from both parents, especially the Cavalier's mitral valve disease (a heart condition), along with eye problems, loose kneecaps and allergies. Choose a breeder who heart-tests the Cavalier parent. Cavachons often live 12–15 years.
+Hybrid vigour does **not** erase parent-breed disease. Over a 12–15 year lifespan, insist on documented parent checks for **Cavalier heart disease (MVD—mitral valve disease)** via cardiologist auscultation, **CM/SM**, **patellas**, **eye exams** and **skin/ear allergies** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: AKC breed standards for the Cavalier King Charles Spaniel and the Bichon Frise.*

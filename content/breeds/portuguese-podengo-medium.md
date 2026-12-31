@@ -1,15 +1,23 @@
-The Portuguese Podengo Médio is the medium size of the Portuguese warren hound, used in Portugal mainly to hunt rabbits, often in packs. It's the most common of the three sizes in Portugal. Like the [Pequeno](/breeds/portuguese-podengo-pequeno/) and the [Grande](/breeds/portuguese-podengo-large/), it hunts by sight, sound and scent and has large upright ears and a wedge-shaped head.
+The classic rabbit hunter of rural Portugal—and the most widespread of the three Portuguese Podengo sizes—the Portuguese Podengo Médio (*Podengo Português Médio*) was forged to work rocky brush in packs using sight, hearing and scent together. Weighing 16–20 kg in smooth or wire coat, it closely parallels the [medium Podenco Andaluz](/compare/podenco-andaluz-medium-vs-portuguese-podengo-medium/) and [Podenco Orito Español](/compare/podenco-orito-espanol-vs-portuguese-podengo-medium/) in rustic athleticism and tireless hunting grit.
 
-### What a Podengo Médio's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 40–54 cm at the shoulder and 16–20 kg. A Médio reaches roughly an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=portuguese-podengo-medium) suggests a 42″ (107 cm) crate for an average dog. It's too heavy for an airline cabin.
+Lively, clever and deeply affectionate with its own people, the Médio brings infectious outdoor zest paired with a tidy, cat-like calm on the sofa once exercised. Compared with the aloof [Basenji](/compare/portuguese-podengo-medium-vs-basenji/), it is generally more expressive and keen to engage with its handler—shining in [Agility](/sports/#agility), lure coursing and [Mantrailing](/sports/#mantrailing)—while staying **alert, vocal and reserved around strangers**.
 
-### Podengo Médio vs Podenco Andaluz, Orito and Basenji
+### Common challenges to watch for
 
-The [medium Podenco Andaluz](/compare/podenco-andaluz-medium-vs-portuguese-podengo-medium/) and the [Podenco Orito Español](/compare/podenco-orito-espanol-vs-portuguese-podengo-medium/) are about the same size. The [Basenji](/compare/portuguese-podengo-medium-vs-basenji/) is shorter and lighter.
+- **Relentless small-game prey drive:** Rabbits, squirrels, birds and outdoor cats flip an ancient hunting switch; recall in open countryside is rarely 100% reliable without a long line.
+- **Spring-loaded escape artist:** Compact 40–54 cm frame hides serious leaping and digging ability—secure, tall fencing is mandatory.
+- **Quick-trigger watchdog barking:** Bred to stay hyper-alert to movement and sound, it readily announces deliveries, neighbours and passing dogs.
+- **Independent, sensitive streak:** Dislikes harsh handling or monotonous repetition; thrives on varied, game-based training and consistent boundaries.
 
-### Temperament and care
+### Best fit vs. poor fit
 
-Podengos Médios are lively, alert and loyal, devoted to their family and wary of strangers. They have a strong prey drive and need a secure garden and daily exercise. The coat can be smooth or wire and is easy to care for. They're generally hardy and often live 12–15 years.
+- **Thrives with:** Active, outdoorsy owners with fenced gardens who want a tough, low-grooming, witty primitive hound for hiking, running or dog sports.
+- **Tough match for:** Casual off-lead walkers, multi-pet homes with small animals, noise-sensitive apartment blocks, or sedentary households.
 
-*Sources: FCI standard No. 94 (Podengo Português); Clube Português de Canicultura.*
+### Health watch-outs
+
+One of Europe's hardiest native breeds, routinely living **12–15 years** with low vet costs ([Dog Cost Calculator](/calculators/dog-cost/#breed=portuguese-podengo-medium)). Still check parent results for **hip dysplasia (HD)**, **patellar luxation** and **hereditary eye exams** ([Genetic Health Guide](/genetics-health/)).
+
+*Sources: FCI standard 94 (Podengo Português); Clube Português de Canicultura.*

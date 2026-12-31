@@ -1,23 +1,23 @@
-The Anatolian Shepherd Dog is a livestock guardian from the Anatolian plateau of central Turkey, where shepherds have used large guardian dogs for thousands of years to protect sheep and goats from wolves, bears and jackals. It's bred to live with the flock, patrol large areas and make its own decisions. Since the 1990s, Anatolians and Kangals have been used in Namibia and other African countries to protect livestock from cheetahs, which reduces farmers' need to shoot the endangered cats.
+Forged across Turkey's vast Anatolian plateau for thousands of years to live outdoors with sheep and goats—deterring wolves, bears and African cheetahs entirely on its own judgment—the Anatolian Shepherd Dog shares ancient heritage with the [Kangal Shepherd Dog](/compare/kangal-shepherd-dog-vs-anatolian-shepherd-dog/) (recognised separately by the AKC in a wider colour palette) and carries **the exact same fiercely independent, serious livestock-guardian wiring**.
 
-### Anatolian or Kangal?
+### Personality & everyday behaviour
 
-The relationship between the Anatolian Shepherd and the [Kangal Shepherd Dog](/compare/kangal-shepherd-dog-vs-anatolian-shepherd-dog/) is debated. In Turkey, the Kangal is seen as a distinct, pure breed, and the FCI renamed its Anatolian Shepherd standard "Kangal Shepherd Dog" in 2018. The AKC and some other clubs still recognise the Anatolian Shepherd as a breed, with a wider range of colours. In size, the two are very similar.
+With its own family and bonded animals, an Anatolian is calm, watchful, deeply loyal and quietly affectionate without clinginess. Toward outsiders, however, it is **suspicious, possessive of territory and astonishingly fast** for a 45–68 kg dog—behaving far more like an autonomous farm sentinel than a biddable companion, much like the longer-coated [Great Pyrenees](/compare/great-pyrenees-vs-anatolian-shepherd-dog/).
 
-### What an Anatolian's size means at home
+### Common challenges to watch for
 
-The AKC standard sets minimum heights of 29 in (73.5 cm) for males and 27 in (68.5 cm) for females, with weights of about 50–68 kg (110–150 lb) for males and 36.5–54.5 kg (80–120 lb) for females. An Anatolian reaches roughly an adult's mid-thigh. It's tall, powerful and athletic, heavy enough to put it in the giant size class on this site. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=anatolian-shepherd-dog)) and a large, securely fenced property.
+- **Independent mind & poor off-leash recall:** Bred to outthink predators without human cues; stubborn in routine obedience and prone to roaming miles if unfenced.
+- **Nocturnal patrolling & deep barking:** Most alert after dark, booming at distant coyotes, cars or footsteps—major friction in suburban neighbourhoods.
+- **Formidable guarding & regional regulations:** Strongly protective against uninvited visitors and strange dogs; demands an experienced handler, tall heavy-duty fencing, early socialisation and checking **regional guardian-breed laws**.
+- **Seasonal coat blows:** Weatherproof short double coat handles heat and cold well, yet sheds thick clumps twice a year.
 
-### Anatolian vs Great Pyrenees
+### Best fit vs. poor fit
 
-The [Great Pyrenees](/compare/great-pyrenees-vs-anatolian-shepherd-dog/) is a similar size, a little taller on average but usually lighter, with a long white coat. The Anatolian is short-coated, often fawn with a black mask.
+- **Thrives with:** Farms, ranches and large securely fenced rural properties with experienced, calm, consistent owners who appreciate true livestock-guardian independence.
+- **Tough match for:** First-time dog owners, apartments or tight suburbs, busy visitor-heavy homes or off-leash dog parks.
 
-### A guardian, not a pet for everyone
+### Health watch-outs
 
-Anatolians are calm, loyal and devoted to their family and animals, but suspicious of strangers and strongly protective. They're independent, bred to think for themselves, so training takes patience, and recall is often unreliable. They need early socialisation, an experienced owner, a secure fence and preferably a job, such as guarding livestock. They're often more active at night and may bark at perceived threats.
+Hardy and impressively long-lived for its size (**11–13 years**). Verify parent **hips (HD)**, **elbows (ED)**, **eyelid entropion** and **hypothyroidism**, and confirm your vet adjusts for **anaesthesia sensitivity** ([Genetic Health Guide](/genetics-health/)).
 
-### Care and health
-
-The short double coat sheds heavily once or twice a year. Anatolians are generally hardy. Known problems include hip and elbow dysplasia, entropion, hypothyroidism and sensitivity to anaesthesia. They often live 11–13 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 331 (Kangal Shepherd Dog); Cheetah Conservation Fund.*
+*Sources: AKC breed standard; FCI standard 331; Cheetah Conservation Fund.*

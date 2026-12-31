@@ -1,19 +1,23 @@
-Der American Water Spaniel entstand im 19. Jahrhundert rund um die Großen Seen, vor allem in Wisconsin, wo Jäger einen kompakten Apportierhund brauchten, der aus kleinen Booten arbeiten, Vögel aufscheuchen und Enten aus kaltem Wasser holen konnte. Er ist der Staatshund von Wisconsin. Mit seinem dichten, lockigen, leberbraunen Fell sieht er aus wie ein kleiner Irish Water Spaniel, sein wahrscheinlicher Vorfahr.
+Im 19. Jahrhundert in den Sümpfen Wisconsins gezüchtet, um aus winzigen Jagdbooten heraus Niederwild aufzustöbern und Enten aus eiskaltem Wasser zu apportieren – heute Staatshund Wisconsins und unter FCI-Nr. 301 geführt –, ist der **American Water Spaniel** ein kompakter, 11,5–20,5 kg schwerer Allround-Jagdhund. Etwas kräftiger als der [Boykin Spaniel](/de/vergleich/american-water-spaniel-vs-boykin-spaniel/) und deutlich spritziger als der behäbigere [Sussex Spaniel](/de/vergleich/american-water-spaniel-vs-sussex-spaniel/), verbindet er Arbeitsfreude mit robuster Wasserpassion.
 
-### Was die Größe eines American Water Spaniels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 38–45,5 cm Schulterhöhe, bei etwa 13,5–20,5 kg für Rüden und 11,5–18 kg für Hündinnen. Einem Erwachsenen reicht er bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=american-water-spaniel). Für die Flugzeugkabine ist er zu schwer.
+Anhänglich, fröhlich und eng an seine Bezugspersonen gebunden, blüht der AWS bei Schwimmen, Dummyarbeit, Wanderungen, [Agility](/de/hundesport/#agility) und [Obedience](/de/hundesport/#obedience) auf. Anders als viele überschwängliche Retriever bleibt er **Fremden gegenüber oft reservierter und im Umgang feinfühlig** – er arbeitet begeistert für Menschen, denen er vertraut.
 
-### American Water Spaniel, Boykin und Sussex Spaniel
+### Typische Herausforderungen
 
-Der [Boykin Spaniel](/compare/american-water-spaniel-vs-boykin-spaniel/) ist etwa gleich groß und etwas leichter. Der [Sussex Spaniel](/compare/american-water-spaniel-vs-sussex-spaniel/) ist kleiner, aber schwerer und langgestreckter.
+- **Starker Vogel- und Wassertrieb:** Teiche, Schilf und Enten wecken sofortigen Stöber- und Apportierdrang – sicherer Rückruf erfordert konsequentes Anti-Jagd- und Impulstraining.
+- **Sensibel mit eigenem Kopf:** Grobe Korrekturen lassen ihn blockieren oder bockig werden; faire, abwechslungsreiche Motivation bringt dagegen Bestleistungen.
+- **Mitteilungsbedürfnis bei Unterforderung:** Neigt bei Langeweile zu Fiepen oder Bellen und braucht täglich 60–90+ Minuten echte Bewegung plus Nasen- oder Apportierarbeit.
+- **Öliges, gelocktes Doppelfell:** Haart mäßig, riecht nach Wasserarbeit typisch nach Jagdhund und verlangt wöchentliches Bürsten sowie sorgfältige Ohrenpflege.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-American Water Spaniels sind eifrig, freundlich und energiegeladen, ihrer Familie ergeben und Fremden gegenüber manchmal zurückhaltend. Sie brauchen täglich viel Bewegung und lieben Schwimmen und Apportieren.
+- **Passt hervorragend zu:** Jägern, Wasserratten, Dummy-Sportlern und aktiven Outdoor-Familien, die einen zähen, mittelgroßen Allwetter-Begleiter suchen.
+- **Passt eher nicht zu:** Bequemen Stadthaushalten ohne Auslastung, Geruchsempfindlichen oder strengen, ungeduldigen Trainern.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lockige, leicht fettige Fell haart mäßig und sollte wöchentlich gebürstet werden. Bekannte Gesundheitsprobleme sind Hüftdysplasie und Augenerkrankungen. Sie werden oft 10–14 Jahre alt.
+Mit 10–14 Jahren recht robust; prüfe dennoch Eltern-Befunde für **Hüften (HD)**, **Augen (PRA/Katarakt)**, **Herz (Mitralklappe)**, **DM-DNA** sowie familiäre Neigung zu **saisonalem Haarausfall (Alopezie)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; American Water Spaniel Club.*
+*Quellen: FCI-Standard Nr. 301; AKC-Rassestandard; American Water Spaniel Club.*

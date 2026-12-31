@@ -1,19 +1,23 @@
-The Standard Schnauzer is the original Schnauzer, from which the Miniature and Giant breeds were later developed. It comes from southern Germany, where farmers used it for centuries as an all-round farm dog: catching rats, guarding the yard and travelling with carts to market. Dogs of this type appear in paintings by Albrecht Dürer and Rembrandt. The name comes from the German *Schnauze*, "snout", after its famous bearded muzzle. Today the Standard Schnauzer is a clever, lively and loyal companion.
+The original southern German farm all-rounder from which both the [Miniature Schnauzer](/compare/miniature-schnauzer-vs-standard-schnauzer/) and [Giant Schnauzer](/compare/standard-schnauzer-vs-giant-schnauzer/) were later bred, the Standard Schnauzer spent centuries catching barn rats, escorting market carts and guarding farmyards—leaving behind a sharp, fearless, fiercely loyal medium dog with a wicked sense of humour and a mind of its own.
 
-### What a Standard Schnauzer's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18.5–19.5 in (47–49.5 cm) at the shoulder for males and 17.5–18.5 in (44.5–47 cm) for females. Standards weigh about 16–22.5 kg (35–50 lb) for males and 13.5–20.5 kg (30–45 lb) for females. A Standard reaches roughly an adult's knee. It's square, robust and medium-sized. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=standard-schnauzer). It's too heavy for an airline cabin.
+Robust, athletic and alert, the Standard Schnauzer is deeply devoted to its family—including sturdy kids—while staying naturally watchful and polite rather than gushy with strangers. It closely parallels the smooth-coated [German Pinscher](/compare/german-pinscher-vs-standard-schnauzer/) in historic farm roots and spirited intelligence, excelling in [Obedience](/sports/#obedience), [Agility](/sports/#agility), tracking and hiking when paired with a leader it respects.
 
-### Three Schnauzer sizes
+### Common challenges to watch for
 
-The [Miniature Schnauzer](/compare/miniature-schnauzer-vs-standard-schnauzer/) is much smaller, about 15 cm shorter and less than half the weight. The [Giant Schnauzer](/compare/standard-schnauzer-vs-giant-schnauzer/) is much bigger, about 19 cm taller and twice the weight. All three share the wiry coat, beard and eyebrows, but they are separate breeds, and the Standard sits in the middle in size and energy.
+- **Notoriously clever & opinionated:** Learns commands in minutes, then tests whether you really mean them—demands firm, upbeat, ultra-consistent boundaries without repetitive boredom.
+- **Strong watchdog & territorial drive:** Quick to announce visitors and guard property; early socialisation prevents over-suspicion or bossiness toward unfamiliar dogs.
+- **High energy & ratting prey drive:** Small vermin, squirrels and cats trigger brisk pursuit, and an under-worked Standard invents loud, destructive projects of its own.
+- **Wiry coat & beard upkeep:** Low-shedding, yet requires regular hand-stripping (or clipping every 6–8 weeks) plus frequent combing and beard wiping after meals.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Standard Schnauzers are intelligent, spirited and devoted to their family. They make good watchdogs, alert and wary of strangers without being aggressive. They need daily exercise and mental work, and they excel at obedience, agility and tracking. They can be headstrong, so consistent training and early socialisation are important. A bored Standard Schnauzer may find its own jobs.
+- **Thrives with:** Confident, active, humorous owners who enjoy an interactive, sturdy working dog and commit to structured daily exercise and training.
+- **Tough match for:** Passive first-time owners expecting easy Golden-Retriever compliance, sedentary homes or households unwilling to maintain grooming.
 
-### Coat and health
+### Health watch-outs
 
-The harsh, wiry double coat sheds little. Show dogs are hand-stripped, and pets are often clipped every 6–8 weeks. The beard needs regular cleaning. Standard Schnauzers are generally healthy. Known problems include hip dysplasia, eye conditions and hypothyroidism. They're long-lived, often 13–16 years.
+One of the healthiest, longest-lived medium working breeds (often 13–16 years). Still verify parent **hip dysplasia (HD)** scores, annual **eye exams**, **cardiac (DCM)** screening and **thyroid** checks ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 182 (Schnauzer); Standard Schnauzer Club of America.*
+*Sources: FCI standard No. 182 (Schnauzer); AKC & Standard Schnauzer Club of America.*

@@ -1,19 +1,23 @@
-The Löwchen ("little lion dog") is a small European companion dog, related to the Bichon family. It appears in European paintings from the Renaissance onwards. It's traditionally clipped in a "lion trim", with the hindquarters shaved and a full mane at the front. By the 1960s it was so rare that Guinness listed it as the world's rarest breed. Breeders have since built up its numbers. It's a lively, affectionate and confident little dog.
+Known as the "little lion dog" and pictured in European Renaissance art, the Löwchen is a historic Bichon-family companion that was once listed by Guinness in the 1960s as the world's rarest breed. Beneath its traditional lion trim—shaved hindquarters and flowing front mane—sits a bold, upbeat extrovert that rivals small spitz companions like the [Japanese Spitz](/compare/japanese-spitz-vs-lowchen/) for charm and energy.
 
-### What a Löwchen's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 12–14 in (30.5–35.5 cm) at the shoulder, and Löwchen weigh about 6.5–7 kg (15 lb). A Löwchen reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lowchen). With a carrier it's usually just over the 8 kg (17.6 lb) cabin limit.
+Cheerful, clever and unapologetically people-centric, the Löwchen thrives on being right in the middle of household life. It is sturdier and less fragile than many toy breeds, eager to join brisk walks, learn tricks or try [Agility](/sports/#agility) and [Obedience](/sports/#obedience). Indoors it switches cleanly from playful clown to attentive lap warmer, greeting familiar faces with boundless enthusiasm.
 
-### Löwchen vs Japanese Spitz and Bichon
+### Common challenges to watch for
 
-The [Japanese Spitz](/compare/japanese-spitz-vs-lowchen/) is about the same height and a little heavier. The Löwchen is related to the Bichon Frise but has a wavier, longer coat and comes in many colours.
+- **Alert, vocal watchdog:** Quick to announce doorbells, delivery vans and hallway footsteps—early "quiet" cues prevent it from becoming a persistent barker in apartments.
+- **Dislikes long solitude:** Bred purely as a close companion, it can become anxious, clingy or noisy if left alone for full workdays.
+- **Coat upkeep & grooming costs:** The long, wavy, low-shedding coat mats quickly without brushing several times a week and routine trimming—factor grooming into your budget with our [dog cost calculator](/calculators/dog-cost/#breed=lowchen).
+- **Borderline cabin weight:** At 6.5–7 kg, adding a carrier often pushes it past the 8 kg flight limit—verify with the [airline cabin check](/calculators/airline-cabin/#breed=lowchen).
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Löwchen are cheerful, playful and very attached to their people. They're alert watchdogs and can be vocal. They need daily walks and play, and they enjoy learning tricks.
+- **Thrives with:** Attentive owners, remote workers and families with gentle children who want a lively, long-lived (13–15 yr) shadow up for tricks and walks.
+- **Tough match for:** Full-time office commuters away all day, noise-sensitive thin-walled flats or anyone unwilling to maintain a long coat.
 
-### Coat and health
+### Health watch-outs
 
-The long, wavy coat sheds little but needs brushing several times a week. Löwchen are generally healthy. Known problems include loose kneecaps and eye conditions. They often live 13–15 years.
+A generally healthy, long-lived companion. Still check breeder clearances for **patellar luxation** and inherited **eye conditions (PRA, cataracts)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 233 (Petit Chien Lion); The Kennel Club breed standard.*
+*Sources: FCI standard No. 233 (Petit Chien Lion); AKC breed standard; The Kennel Club.*

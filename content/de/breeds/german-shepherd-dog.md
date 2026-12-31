@@ -1,19 +1,23 @@
-Der Deutsche Schäferhund ist eine der jüngsten unter den berühmten Arbeitsrassen. 1899 trug Rittmeister Max von Stephanitz einen Rüden namens Horand von Grafrath als ersten Deutschen Schäferhund ein und gründete den Verein für Deutsche Schäferhunde (SV). Sein Ziel war ein einheitlicher deutscher Hütehund, intelligent, gehorsam und unermüdlich. Als immer weniger Schafe gehütet werden mussten, warb er für den Einsatz der Rasse bei Polizei und Militär, und diese Vielseitigkeit machte sie berühmt. Heute arbeiten Deutsche Schäferhunde als Polizei-, Blindenführ-, Rettungs- und Spürhunde und sind zugleich beliebte Familienhunde. In Großbritannien hieß die Rasse lange „Alsatian“, ein Name, der nach dem Ersten Weltkrieg gewählt wurde, um das Wort „German“ zu vermeiden.
+Um 1900 in Deutschland als vielseitiger Hüte- und Gebrauchshund geschaffen, steht der Deutsche Schäferhund für Mut, Loyalität und außergewöhnliche Arbeitsbereitschaft. Er ist kein nebenher laufender Familienhund: Mit ruhiger, klarer Führung ist er ein verlässlicher, nervenstarker Partner; ohne Aufgabe und gute Sozialisierung können sein Schutz- und Beutetrieb schnell schwierig werden.
 
-### Was die Größe eines Deutschen Schäferhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Schäferhund-Rüde misst etwa 61–66 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Hündinnen sind etwa 5 cm kleiner und spürbar leichter. Mit seinem langen Körper braucht ein Schäferhund einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=german-shepherd-dog). Er ist ein großer Hund, der nah bei seinen Menschen sein will, rechne also damit, dass er dir von Raum zu Raum folgt.
+Ein gut gezogener Deutscher Schäferhund hängt eng an seiner Familie, beobachtet seine Umgebung wachsam und arbeitet begeistert bei anspruchsvollen Aufgaben – von Rettungshundearbeit und Mantrailing bis IGP. Fremden begegnet er typischerweise **distanziert bis wachsam**, und gegenüber **fremden Hunden ist er oft wählerisch**. **Leistungslinien** sind meist gerader im Rücken, reaktionsschneller und triebstärker als viele **Hochzucht-/Showlinien**.
 
-### Showlinien und Arbeitslinien
+### Typische Herausforderungen
 
-Deutsche Schäferhunde unterscheiden sich je nach Linie stark. **Showlinien** (Hochzucht, besonders amerikanische und kanadische Ausstellungshunde) sind oft größer, mit stärker abfallendem Rücken und stark gewinkelter Hinterhand. **Arbeitslinien** (Leistungszucht) sind meist kompakter und gerader im Rücken und haben oft noch mehr Arbeitseifer. Der abfallende Rücken mancher Showhunde wurde kritisiert, weil er das Gangwerk beeinträchtigen kann, und mehrere Zuchtverbände halten Richter inzwischen an, gesunde, ausgewogene Hunde zu bevorzugen. Egal welcher Typ: Achte auf einen Hund, der locker steht und sich frei bewegt.
+- **Mitteilsam & wachsam:** Viele Schäferhunde bellen deutlich bei Besuch und fiepen vor Erwartung, wenn es losgeht.
+- **Leinenreaktivität & Artgenossen:** Ohne ruhige, frühe Sozialisierung schlagen Wach- und Beutetrieb leicht in Leinenpöbeln um.
+- **Kopf- und Körperarbeit nötig:** Ein Garten ersetzt kein Training – der Schäferhund braucht tägliche gemeinsame Aufgaben.
+- **Extremes Haaren:** Das dichte Doppelfell haart ganzjährig stark, besonders im Fellwechsel.
 
-### Bewegung und Erziehung
+### Passt gut vs. passt eher nicht
 
-Dieser Hund wurde gezüchtet, um den ganzen Tag mit Menschen zu arbeiten. Er braucht täglich Bewegung und dazu Kopfarbeit: Training, Fährtenspiele, Unterordnung oder Hundesport. Ein gelangweilter Schäferhund kann laut, zerstörerisch oder übertrieben beschützend werden. Frühe Sozialisierung hilft ihm zu lernen, dass Besuch normal ist.
+- **Passt gut zu:** Konsequenten, aktiven Halterinnen und Haltern mit Freude an Training, Hundesport oder Fährtenarbeit, die einen loyalen, wachsamen Partner suchen.
+- **Schwierig für:** Unerfahrene Ersthundehalter mit Wunsch nach einem unkomplizierten Hundewiesen-Hund, hellhörige Mehrfamilienhäuser oder Menschen mit geringer Haartoleranz.
 
-### Wachstum und Gesundheit
+### Gesundheit & Vorsorge
 
-Deutsche Schäferhunde erreichen ihre Endgröße mit etwa 12–18 Monaten und legen bis etwa 2–3 Jahre noch zu. Sie haaren stark und das ganze Jahr, mit zwei großen saisonalen Fellwechseln. Hüft- und Ellbogendysplasie sind bekannte Probleme, frag Züchter also nach den HD- und ED-Befunden beider Elterntiere. Auch die degenerative Myelopathie, eine Rückenmarkserkrankung älterer Hunde, kommt in der Rasse vor. Ein DNA-Test zeigt, ob die Eltern eines Welpen das Gen dafür tragen.
+Unverzichtbar beim Züchter sind offizielle **HD- und ED-Röntgenauswertungen** beider Eltern sowie ein DNA-Test auf **Degenerative Myelopathie (DM / `SOD1`)** ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)). Wegen der tiefen Brust gehört der Schäferhund zudem zu den Risikogruppen für Magendrehung – nach dem Fressen Ruhe einhalten ([Vitalwerte & BCS](/de/rechner/vitalwerte-kalorien/)). Vergleiche auch mit dem leichteren, noch reaktionsschnelleren [Belgischen Malinois](/de/vergleich/deutscher-schaeferhund-vs-malinois/).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 166 (Deutscher Schäferhund); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard 166 (SV Deutschland); VDH & AKC.*

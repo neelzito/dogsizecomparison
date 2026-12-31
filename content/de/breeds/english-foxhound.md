@@ -1,19 +1,23 @@
-Der English Foxhound wurde ab dem 16. Jahrhundert in Großbritannien gezüchtet, um in der Meute Füchse zu jagen, gefolgt von Reitern zu Pferd. Die Jagden führten sorgfältige Zuchtbücher, sodass viele Meuten ihre Abstammung bis ins 18. Jahrhundert zurückverfolgen können. Die Fuchsjagd mit Hunden wurde 2002 in Schottland und 2005 in England und Wales verboten, und heute folgen die Meuten künstlich gelegten Spuren. English Foxhounds werden selten als Familienhunde gehalten, sind aber freundliche, gesellige Hunde.
+Seit dem 16. Jahrhundert in Großbritannien mit akribisch geführten Zuchtbüchern für die ausdauernde Meutejagd hinter Reitern selektiert, gehört der English Foxhound zu den urtümlichsten Laufhunden überhaupt. Kräftiger und knochenstärker als sein hochbeinigerer Verwandter [American Foxhound](/de/vergleich/american-foxhound-vs-english-foxhound/) – und auf stundenlange Geländeläufe statt auf den Kurzstrecken-Sprint eines [Greyhound](/de/vergleich/english-foxhound-vs-greyhound/) gebaut –, lebt er bis heute deutlich seltener als Familienhund denn als Arbeitshund in Meuten.
 
-### Was die Größe eines English Foxhounds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 61 cm Schulterhöhe, und English Foxhounds wiegen etwa 27–34 kg. Einem Erwachsenen reicht ein English Foxhound etwa bis zur Mitte des Oberschenkels. Er ist kräftig, schwer in den Knochen und sportlich. Der [Hundebox-Rechner](/calculators/crate-size/#breed=english-foxhound) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll).
+Freundlich, ausgeglichen und außergewöhnlich verträglich, kennt der English Foxhound kaum Aggression gegenüber Menschen oder Artgenossen – Jahrhunderte im Meutezwinger haben Streitlust ausgemerzt. Im Haus kommt er allerdings erst nach echten Kilometern zur Ruhe: Langstrecken-Joggen, Canicross oder Nasenarbeit wie [Mantrailing](/de/hundesport/#mantrailing) treffen sein Wesen am besten, idealerweise mit einem Zweithund.
 
-### English Foxhound, American Foxhound und Greyhound
+### Typische Herausforderungen
 
-Der [American Foxhound](/compare/american-foxhound-vs-english-foxhound/) ist etwa gleich groß und schwer, aber leichter in den Knochen und hochbeiniger. Der [Greyhound](/compare/english-foxhound-vs-greyhound/) ist viel größer und etwa gleich schwer.
+- **Extremer Ausdauerbedarf:** Für 30+ Kilometer Tagespensum konstruiert; gemütliche Runden um den Block wärmen ihn nicht einmal auf – unausgelastet wird er unruhig und erfinderisch.
+- **Kaum verlässlicher Freilauf:** Sobald die Nase eine frische Spur aufnimmt, schalten die Ohren ab – ohne Schleppleine oder hoch eingezäuntes Gelände verfolgt er Fährten meilenweit.
+- **Stimmgewaltiges Geläut & Einsamkeitsstress:** Als echtes Rudeltier erträgt er langes Alleinsein schlecht und macht seinem Frust mit weittragendem Laufhund-Spurlaut Luft.
+- **Eigenständiges Lernen:** Gutartig und futterbegeistert, aber nicht auf engen Kadavergehorsam gezüchtet – Training gelingt nur geduldig, kurz und belohnungsbasiert.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-English Foxhounds sind freundlich, sanft und sehr gesellig, gezüchtet, um in der Meute zu leben und zu arbeiten, daher verstehen sie sich gut mit anderen Hunden. Sie brauchen sehr viel Bewegung, am besten lange Läufe, und folgen ihrer Nase, weshalb der Rückruf oft unzuverlässig ist. Sie geben laut Laut und bleiben ungern allein.
+- **Passt hervorragend zu:** Ausdauersportlern, ländlichen Mehrhundehaushalten oder erfahrenen Laufhund-Fans mit hohem, sicherem Zaun und Zeit für tägliche Kilometer.
+- **Passt eher nicht zu:** Stadtwohnungen, dicht bebauten Wohngebieten, Einzelhaltung mit langem Bürotag oder Fans von freiem Park-Freilauf.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, harte Fell braucht nur wöchentliches Bürsten. English Foxhounds sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie und Nierenerkrankungen. Sie werden oft 10–13 Jahre alt.
+Dank jahrhundertelanger Leistungsauslese zählt der English Foxhound zu den **sehr robusten, gesunden Rassen** (10–13 Jahre). Achte dennoch auf **Hüftdysplasie (HD)**, seltene **Nierenerkrankungen** und regelmäßige Pflege der langen Schlappohren ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Masters of Foxhounds Association; britischer Hunting Act 2004.*
+*Quellen: FCI-Standard Nr. 159; AKC-Rassestandard; Masters of Foxhounds Association.*

@@ -1,19 +1,23 @@
-Der Shikoku ist ein mittelgroßer japanischer Spitz aus den Bergen der Präfektur Kōchi auf der Insel Shikoku. Gezüchtet wurde er für die Jagd auf Wildschwein und Hirsch in steilem, bewaldetem Gelände, und er ist für seine Ausdauer, Wendigkeit und Entschlossenheit bekannt. 1937 wurde er zum japanischen Naturdenkmal erklärt, und in Japan heißt er manchmal Kōchi-Ken. Er ist eine der sechs einheimischen japanischen Spitzrassen, in der Größe zwischen Shiba und Akita, und außerhalb Japans noch selten.
+In den steilen Bergwäldern der Präfektur Kōchi auf der japanischen Insel Shikoku für die Jagd auf Wildschweine und Hirsche gezüchtet – und 1937 zum japanischen Naturdenkmal erklärt –, ist der Shikoku (auch Kōchi-ken) ein **wolfsähnlicher, extrem athletischer 16–25-kg-Jagdspitz**, deutlich ursprünglicher und eigenständiger als ein kooperativer Arbeitshund wie der [Portugiesische Wasserhund](/de/vergleich/portugiesischer-wasserhund-vs-shikoku/).
 
-### Was die Größe eines Shikokus im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der FCI-Standard nennt etwa 52 cm Schulterhöhe für Rüden und 46 cm für Hündinnen, mit geringer Toleranz. Die Werte auf dieser Seite, etwa 43–56 cm und 16–25 kg, gelten für beide Geschlechter. Einem Erwachsenen reicht ein Shikoku etwa bis zum Knie. Er ist gut bemuskelt, wendig und kompakt. Der [Hundebox-Rechner](/calculators/crate-size/#breed=shikoku) empfiehlt für einen durchschnittlichen erwachsenen Hund eine Box von etwa 107 cm Länge (42 Zoll). Für die Flugzeugkabine ist er zu schwer.
+Ruhig, reinlich, würdevoll und seiner engen Familie tief ergeben, wirkt der Shikoku im Haus bei guter Auslastung erstaunlich gelassen – schaltet draußen auf Waldwegen jedoch augenblicklich in den konzentrierten Jagdmodus. Er gilt als etwas führiger als manche andere japanische Urhunde und blüht beim Bergwandern, Canicross oder [Mantrailing](/de/hundesport/#mantrailing) auf, sobald echtes Vertrauen steht.
 
-### Shikoku, Shiba, Kai Ken und Akita
+### Typische Herausforderungen
 
-Der Shikoku ist größer und schwerer als der Shiba Inu und viel kleiner als der Akita. Der Kai Ken, ein weiterer japanischer Jagdspitz, ist ähnlich groß, aber leichter und meist gestromt. Den Shikoku gibt es in Sesam, Schwarz-Sesam und Rot-Sesam. Neben einem [Portugiesischen Wasserhund](/compare/portuguese-water-dog-vs-shikoku/) ist er etwas kleiner und leichter.
+- **Ausgeprägter Großwild-Jagdtrieb:** Auf die Hetze im unwegsamen Gelände selektiert, ist der Rückruf bei Wild, Eichhörnchen oder Katzen kaum verlässlich – außerhalb sicherer Einzäunungen bleibt die Leine dran.
+- **Zurückhaltung & Artgenossen-Schärfe:** Fremden Menschen gegenüber meist reserviert und oft unverträglich mit fremden – besonders gleichgeschlechtlichen – Hunden; frühe, kluge Sozialisierung ist Pflicht.
+- **Eigenständiger Urhund-Kopf:** Reagiert hervorragend auf ruhige, faire Zusammenarbeit, blockt aber bei Härte, Druck oder sturem Drill sofort ab.
+- **Massiver Fellwechsel & hohe Ausdauer:** Wirft seine dichte Unterwolle zweimal jährlich büschelweise ab und verlangt täglich 60–90+ Minuten flotte Bewegung.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Shikokus sind treu, wachsam und energiegeladen, ihrer Familie ergeben und Fremden gegenüber oft zurückhaltend. Sie sind intelligent, aber eigenständig, mit starkem Jagdtrieb. Der Rückruf kann unzuverlässig sein, und Kleintiere sind womöglich nicht sicher. Sie brauchen täglich viel Bewegung und wandern und laufen gern. Anderen Hunden gegenüber können sie misstrauisch sein, deshalb ist frühe Sozialisierung wichtig. Sie passen zu erfahrenen Haltern, die Spitzrassen kennen.
+- **Passt hervorragend zu:** Hundeerfahrenen, naturverbundenen Spitz-Kennern mit sicher eingezäuntem Grundstück, die ruhige Loyalität, lange Touren und respektvolle Führung schätzen.
+- **Passt eher nicht zu:** Ersthaltern, vollen Hundewiesen, Haushalten mit Kleintieren oder Katzen sowie kurzen Stadtrunden.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das dichte Doppelfell haart ein- bis zweimal im Jahr stark und muss regelmäßig gebürstet werden, im Fellwechsel täglich. Shikokus sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie, Allergien und Augenerkrankungen. Sie werden oft 10–12 Jahre alt.
+Als ursprüngliche Rasse insgesamt robust (10–12 Jahre), dennoch sollten Elterntiere auf **Hüftdysplasie (HD)**, **Augenerkrankungen (Katarakt/Glaukom)**, **Patellaluxation** und **Allergien** untersucht sein ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: FCI-Standard Nr. 319 (Shikoku); Rasseinformationen des AKC; Nihon Ken Hozonkai (NIPPO).*
+*Quellen: FCI-Standard Nr. 319 (Shikoku); AKC-Rasseinformationen; Nihon Ken Hozonkai (NIPPO).*

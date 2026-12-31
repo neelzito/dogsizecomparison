@@ -1,19 +1,23 @@
-The American Cocker Spaniel (just called the Cocker Spaniel in the US) descends from English Cocker Spaniels brought to America in the 19th century. American breeders gradually developed a smaller dog with a rounder head, a shorter muzzle and a much fuller coat. The AKC recognised the English and American Cockers as separate breeds in 1946. The American Cocker was the most popular breed in the US for many years in the mid-20th century, helped by Disney's *Lady and the Tramp* (1955), whose Lady is an American Cocker.
+Developed in the United States from English Cocker stock into a smaller, more domed-headed, luxuriously coated companion and flushing spaniel, the American Cocker Spaniel is gentle, expressive and deeply people-oriented. Compared with the taller, sportier [English Cocker Spaniel](/compare/english-cocker-spaniel-vs-american-cocker-spaniel/), the American variety is typically a touch softer in energy and much higher in coat-care demands.
 
-### What an American Cocker's size means at home
+### Personality & everyday behaviour
 
-The AKC standard sets ideal heights of 15 in (38 cm) for males and 14 in (35.5 cm) for females, with a small tolerance. Most stand about 34.5–39.5 cm at the shoulder, just below an adult's knee. Males weigh about 11.5–13.5 kg (25–30 lb), females 9–11.5 kg (20–25 lb). It suits flats and houses and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=american-cocker-spaniel). It is too heavy for an airline cabin.
+American Cockers are sweet, sensitive, affectionate dogs that **adore children, greet guests warmly and get along well with other dogs**. They love daily walks, fetch and trick training, yet settle happily beside you on the sofa afterward. Because they are emotionally soft, they respond wonderfully to gentle, treat-based training and wilt under yelling or harsh corrections.
 
-### American vs English Cocker
+### Common challenges to watch for
 
-The two are separate breeds. The [English Cocker Spaniel](/compare/english-cocker-spaniel-vs-american-cocker-spaniel/) is taller and a little heavier, with a longer muzzle, a flatter head and less coat. It is still widely used as a working gundog. The American Cocker is now mostly a companion and show dog. In the UK and Europe, "Cocker Spaniel" usually means the English breed.
+- **Heavy grooming commitment & cost:** That flowing silky coat collects burrs, mud and snowballs and mats quickly without **brushing several times a week plus salon clipping every 6–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=american-cocker-spaniel)).
+- **Chronic ear-care attention:** Long, heavy, thickly feathered ears restrict airflow—regular cleaning and keeping ear canals dry helps prevent painful infections.
+- **Velcro sensitivity:** Strongly family-attached; can bark or whine if left alone for long stretches.
+- **Submissive piddling & sensitivity:** Some soft puppies leak a few drops of urine during excited greetings until confidence matures.
 
-### Coat care
+### Best fit vs. poor fit
 
-The American Cocker's long, silky coat is its most striking feature and its biggest chore. It needs brushing several times a week and professional grooming every 6–8 weeks. Many pet owners choose a shorter clip. The long, low-set ears trap moisture, so check and clean them weekly to prevent infection, which is common in the breed.
+- **Thrives with:** Gentle families, first-time owners and apartment or suburban households wanting a loving, trainable, cheerful companion who don't mind regular grooming.
+- **Tough match for:** Owners avoiding salon bills, busy homes away all day, or rough loud environments.
 
-### Temperament and health
+### Health watch-outs
 
-American Cockers are gentle, cheerful and affectionate, and usually good with children. They enjoy walks and play but don't need as much exercise as working spaniels. Known health problems include ear infections, eye diseases (glaucoma, cataracts, progressive retinal atrophy), skin problems and autoimmune diseases. American Cockers often live 10–14 years.
+Prioritise breeders testing parents for **PRA-prcd**, hereditary cataracts/glaucoma, hips, patellas, **PFK** (Phosphofructokinase deficiency) and **IVDD** back issues ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; American Spaniel Club; FCI standard No. 167 (American Cocker Spaniel).*
+*Sources: FCI standard 167; AKC & The Kennel Club breed standards.*

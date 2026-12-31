@@ -1,23 +1,23 @@
-The Brussels Griffon started out as a stable dog in 19th-century Brussels, kept by coachmen to catch rats. Crosses with the Pug, the King Charles Spaniel and the Affenpinscher gave it its flat face and big personality, and it became a favourite of Belgian royalty, especially Queen Marie Henriette. Its almost human expression, with large eyes and a bearded, monkey-like face, made it a film star in *As Good as It Gets* (1997). Today it's an affectionate, sensitive and confident companion.
+Started as a 19th-century Brussels stable ratter before crosses with Pugs, King Charles Spaniels and Affenpinschers won over Belgian Queen Marie Henriette, the Brussels Griffon packs an unmistakable, almost human expression into a 3.5–4.5 kg frame. FCI divides the type into three varieties—rough red **Griffon Bruxellois**, rough black/black-and-tan **Griffon Belge** and smooth **Petit Brabançon**—all livelier and cheekier than a [Pekingese](/compare/brussels-griffon-vs-pekingese/) or [Japanese Chin](/compare/brussels-griffon-vs-japanese-chin/).
 
-### One breed or three?
+### Personality & everyday behaviour
 
-The FCI recognises three related breeds: the **Griffon Bruxellois** (rough, red coat), the **Griffon Belge** (rough coat in black or black and tan) and the **Petit Brabançon** (smooth coat). The AKC and The Kennel Club treat them as one breed, the Brussels Griffon, with rough and smooth coats and several colours.
+A Griffon doesn't merely live with you; it supervises your every move with comic self-importance. Deeply devoted—often bonding tightest to one favourite person—it is clever, playful and surprisingly nimble in small-dog [Agility](/sports/#agility) or trick training, yet happiest perched right next to you on the sofa.
 
-### What a Brussels Griffon's size means at home
+### Common challenges to watch for
 
-The AKC standard calls for about 8–10 lb (3.5–4.5 kg). Brussels Griffons stand about 18–25 cm at the shoulder, around mid-shin on an adult. They're square, sturdy little dogs with a short back. A Griffon suits any home and usually needs an 18″ (46 cm) crate or carrier. Check with the [crate size calculator](/calculators/crate-size/#breed=brussels-griffon).
+- **Intense velcro attachment:** Hates long solo hours; separation distress, shadowing and vocal protesting are common if left alone all workday.
+- **Brachycephalic heat & flight limits:** Flat faces restrict cooling in warm weather and rule out airline cargo holds—fortunately its small size easily qualifies for most [airline cabin limits](/calculators/airline-cabin/#breed=brussels-griffon).
+- **Sensitive yet opinionated:** Quick to pout under stern corrections and equally quick to turn bossy if spoiled without clear boundaries.
+- **Coat & facial-fold upkeep:** Rough coats require regular brushing and hand-stripping to keep texture; smooth coats shed noticeably more, and eye creases need daily wiping.
 
-### Flying with a Brussels Griffon
+### Best fit vs. poor fit
 
-A Griffon easily fits in the cabin, staying far under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=brussels-griffon). Because of its flat face, many airlines won't accept it in the hold anyway.
+- **Thrives with:** Attentive singles, couples, work-from-home owners and apartment dwellers who enjoy a quirky, deeply attached comedy sidekick.
+- **Tough match for:** Rough toddler households (fragile eyes and small bones), full-time commuters or hot-climate joggers.
 
-### Griffon vs Pekingese and Japanese Chin
+### Critical health watch-outs
 
-The [Pekingese](/compare/brussels-griffon-vs-pekingese/) and the [Japanese Chin](/compare/brussels-griffon-vs-japanese-chin/) are similar in size and also flat-faced. The Peke is lower and longer, with a long coat, and the Chin is more elegant, with a silky coat.
+Long-lived (12–15 yr), yet serious structural risks demand ethical breeding: screen strictly for **BOAS (airway/nostril width)**, **CM/SM (Chiari-like malformation & syringomyelia)** via MRI, **patellas** and **corneal eye trauma/cataracts** ([Genetic Health Guide](/genetics-health/)).
 
-### Temperament and health
-
-Griffons are very attached to their people, often one person in particular. They're sensitive, alert and sometimes stubborn, with a lot of self-importance. They need gentle training and don't like being left alone. Rough coats need regular brushing and hand-stripping, while smooth coats shed more but need less care. Health issues include breathing problems from the flat face, eye injuries, loose kneecaps, and syringomyelia, a condition affecting the spinal cord. Griffons often live 12–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standards No. 80, 81 and 82 (Griffon Bruxellois, Griffon Belge, Petit Brabançon).*
+*Sources: FCI standards No. 80, 81 and 82 (Griffon Bruxellois, Griffon Belge, Petit Brabançon); AKC breed standard.*

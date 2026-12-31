@@ -1,19 +1,23 @@
-The Australian Terrier is one of the smallest working terriers and one of the first breeds developed in Australia. In the 19th century, settlers crossed British terriers, including the Cairn, Skye, Yorkshire and Dandie Dinmont, to create a tough little dog that could kill rats and snakes, guard the homestead and cope with harsh conditions. It's a confident, spirited companion with a ruff around its neck and a bold, upright stance.
+Developed by 19th-century Australian settlers from rugged British working terriers (including Cairn, Skye, Dandie Dinmont and Yorkshire Terrier stock) to dispatch snakes and rodents and guard outback homesteads, the Australian Terrier packs serious working grit into a compact 7–9 kg frame. Often more people-focused and biddable than flashier cousins like the [West Highland White Terrier](/compare/australian-terrier-vs-west-highland-white-terrier/) or [Teddy Roosevelt Terrier](/compare/australian-terrier-vs-teddy-roosevelt-terrier/), it stays every inch a fearless earthdog underneath its scruffy neck ruff.
 
-### What an Aussie Terrier's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 10–11 in (25.5–28 cm) at the shoulder, and Australian Terriers weigh about 7–9 kg (15–20 lb). One reaches around mid-shin on an adult. It's sturdy and a little longer than tall. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=australian-terrier). Most adults are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+Alert, self-assured and deeply attached to its family, the Aussie Terrier loves joining everyday routines—from brisk hikes and [Agility](/sports/#agility) to curling up on the sofa afterwards. Unlike more aloof terriers, it checks in frequently with its owner, reads moods quickly and makes a sharp, vocal watchdog without being needlessly snappy toward welcome guests.
 
-### Australian Terrier vs Westie and Silky
+### Common challenges to watch for
 
-The [West Highland White Terrier](/compare/australian-terrier-vs-west-highland-white-terrier/) is about the same size. The Australian Terrier comes in blue and tan, or sandy or red, and has a softer topknot. The Silky Terrier, its close relative, is smaller and lighter, with a long, silky coat.
+- **Relentless prey & digging drive:** Bred to hunt rats and snakes—small pets (rodents, birds, outdoor cats) are never safe unattended, and unsecured gardens quickly get excavated.
+- **Alert barking:** Notices every delivery, squirrel and hallway footstep; early quiet-cue training keeps flat living neighbour-friendly.
+- **Terrier stubbornness:** Clever and eager for food rewards, yet loses interest fast in repetitive drills or heavy-handed corrections.
+- **Same-sex friction:** Confident with people, but bold enough to stand its ground if another dog crowds or challenges it.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Australian Terriers are alert, brave and affectionate, devoted to their family and good watchdogs. Like most terriers, they love to dig and chase, so a secure garden is essential, and they may not get on with small pets. They need daily walks and play. They're clever and fairly easy to train for a terrier, but they can be stubborn.
+- **Thrives with:** Active singles, couples or families with older children—in flats or houses with terrier-proof fencing—who want a sturdy, affectionate, low-shedding companion with real working spirit.
+- **Tough match for:** Homes with free-roaming small pets, anyone wanting a mute lapdog, or hands-off owners expecting reliable off-lead recall around wildlife.
 
-### Coat and health
+### Health watch-outs
 
-The harsh, weatherproof coat sheds little and needs weekly brushing and occasional hand-stripping. Known health problems include diabetes, loose kneecaps, allergies and Legg-Calvé-Perthes disease (a hip condition). Australian Terriers often live 11–15 years.
+A generally hardy, long-lived terrier (11–15 years), though the breed has an elevated risk of **diabetes mellitus**. Also check breeder records for **patellar luxation**, **Legg-Calvé-Perthes disease**, **allergies** and **thyroid** issues ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 8 (Australian Terrier); Australian Terrier Club of America.*
+*Sources: FCI standard No. 8 (Australian Terrier); AKC breed standard; Australian Terrier Club of America.*

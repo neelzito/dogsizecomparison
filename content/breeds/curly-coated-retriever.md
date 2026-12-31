@@ -1,19 +1,23 @@
-The Curly-Coated Retriever is one of the oldest retriever breeds, developed in England by the late 18th century, probably from the St. John's water dog, the old English Water Spaniel and possibly the Poodle. Gamekeepers and poachers alike prized it for retrieving birds from water and thick cover. It's covered in tight, crisp curls that shed water, and it's the tallest of the retrievers. It's less common than the Labrador and the Golden, but a loyal, capable working dog.
+One of England's oldest retriever breeds—forged in the late 18th century from the St. John's Water Dog, English Water Spaniel and likely Poodle to haul birds from icy rivers and thorny cover—the Curly-Coated Retriever is the tallest, proudest and most independent of the retrievers. Matching a [Weimaraner](/compare/curly-coated-retriever-vs-weimaraner/) in stature and stamina, it feels far less puppy-eager than a Labrador or Golden.
 
-### What a Curly's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 25–27 in (63.5–68.5 cm) at the shoulder for males and 23–25 in (58.5–63.5 cm) for females. Curlies weigh about 27–43 kg (60–95 lb). A Curly reaches roughly an adult's mid-thigh. It's tall, athletic and elegant. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=curly-coated-retriever).
+Dignified, athletic and deeply loyal to its inner circle, the "Curly" combines tireless water-and-field endurance with calm, watchful composure at home. It excels in dummy work, retrieving trials, swimming and [Obedience](/sports/#obedience), yet keeps a cool, discerning distance from strangers—acting as a credible, level-headed watchdog without unwarranted aggression.
 
-### Curly vs Labrador and Weimaraner
+### Common challenges to watch for
 
-The Curly is taller than a Labrador, with a longer leg and a more elegant outline. The [Weimaraner](/compare/curly-coated-retriever-vs-weimaraner/) is about the same height and weight. Curlies come in black or liver.
+- **Slow 3-year maturity & wilfulness:** Curlies stay goofy adolescents far longer than most dogs while thinking for themselves—they bore rapidly with repetitive drills and demand varied, respectful leadership.
+- **High daily exercise appetite:** Needs 90+ minutes of brisk running, swimming and brain work; under-exercised Curlies turn restless, mouthy or inventive.
+- **Aloofness with strangers:** Unlike ever-friendly Labradors, Curlies are naturally reserved—early, positive socialisation prevents aloofness from tipping into wariness.
+- **Counter-intuitive coat care:** Those tight black or liver curls shed seasonally and must **never be brushed dry** (which explodes them into frizz); occasional dampening, light trimming and thorough drying keep the waterproof coat crisp.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Curlies are confident, intelligent and independent, more reserved with strangers than most retrievers and slow to mature. They need a lot of daily exercise, especially swimming and retrieving, and plenty of mental work. They're affectionate with their family but can be strong-willed, so consistent training matters.
+- **Thrives with:** Active, outdoorsy, confident owners—especially hunters, dummy-sport handlers or swimmers—who appreciate a thinking, independent retriever.
+- **Tough match for:** First-time buyers expecting a Golden-style social butterfly, sedentary households or impatient drill-sergeant trainers.
 
-### Coat and health
+### Health watch-outs
 
-The tight curls need little grooming: they shouldn't be brushed, which turns them into frizz. Occasional wetting and trimming keep the coat neat. The coat sheds seasonally. Known health problems include hip and elbow dysplasia, bloat, eye problems, and exercise-induced collapse and glycogen storage disease, both of which have DNA tests. Curlies often live 10–12 years.
+Verify parent screening for **hip and elbow dysplasia (HD/ED)**, **eye exams**, **EIC (Exercise-Induced Collapse)** and **GSD IIIa (Glycogen Storage Disease)** DNA tests, plus **bloat (GDV)** awareness ([Genetic Health Guide](/genetics-health/)). Typical lifespan is 10–12 years.
 
-*Sources: AKC breed standard and breed history; FCI standard No. 110 (Curly Coated Retriever); Curly-Coated Retriever Club of America.*
+*Sources: FCI standard 110; AKC breed standard; Curly-Coated Retriever Club of America.*

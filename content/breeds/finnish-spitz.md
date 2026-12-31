@@ -1,19 +1,23 @@
-The Finnish Spitz is the national dog of Finland, an ancient hunting breed used to find game birds such as capercaillie and black grouse. When it spots a bird in a tree, it barks continuously, in a rhythmic yodelling voice, to hold the bird's attention while the hunter approaches. In Finland, Finnish Spitzes compete in barking contests, and the winner is crowned "King of Barkers". With its fox-red coat, pointed ears and curled tail, it looks very fox-like.
+Finland's national dog was shaped over centuries to locate capercaillie and black grouse in boreal forests—then bark rhythmically up to 160 times a minute to hypnotise the bird while the hunter sneaks close. That single working skill explains everything about the fox-red Finnish Spitz (*Suomenpystykorva*): brighter and more independent than an [American Eskimo Dog](/compare/american-eskimo-dog-vs-finnish-spitz/), it is a spirited, fast-thinking hunting spitz with an unforgettable voice.
 
-### What a Finnish Spitz's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 17.5–20 in (44.5–51 cm) at the shoulder for males and 15.5–18 in (39.5–45.5 cm) for females. Males weigh about 11.5–15 kg (25–33 lb), females about 9–12.5 kg (20–28 lb). A Finnish Spitz reaches roughly an adult's knee. It's square, lean and agile. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=finnish-spitz). It's too heavy for an airline cabin.
+Lively, clean and almost cat-like in its fastidious grooming, the Finnish Spitz bonds warmly with its family and is typically playful and patient with respectful children. With strangers it is politely aloof until it decides you are worthy. Out in the woods it comes alive, quartering ahead with nose, eyes and ears locked onto wildlife—and indoors it stays alert to every rustle outside the window.
 
-### Finnish Spitz vs American Eskimo and Shiba
+### Common challenges to watch for
 
-The [American Eskimo Dog](/compare/american-eskimo-dog-vs-finnish-spitz/) is a little shorter and about the same weight, and always white. The Shiba Inu looks similar but is smaller.
+- **"King of Barkers" heritage:** Literally competes in barking championships in Finland; its sharp, yodelling bark can quickly strain neighbour relations if unmanaged.
+- **Strong prey drive & unreliable recall:** Squirrels, birds and cats trigger an ancient hunting reflex—off-leash walks are safe only in fenced areas unless extensively trained.
+- **Sensitive, independent mind:** Harsh scolding destroys trust, while dull obedience drills earn a blank stare; keep training upbeat, brief and puzzle-based.
+- **High daily exercise & seasonal coat blows:** Needs brisk daily walks plus mental stimulation, and blows its dense double undercoat heavily twice a year.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Finnish Spitzes are lively, friendly and independent, good with children and usually other dogs. They are very vocal, which may not suit flats or close neighbours. They need plenty of daily exercise. They're clever but easily bored, so training should be varied and fun.
+- **Thrives with:** Active, patient owners in detached homes with securely fenced gardens who admire independent Nordic hunting dogs and have a sense of humour about vocal dogs.
+- **Tough match for:** Thin-walled flats, noise-sensitive neighbourhoods, off-leash beach dreamers or buyers wanting robotic obedience.
 
-### Coat and health
+### Health watch-outs
 
-The double coat sheds heavily once or twice a year and needs weekly brushing. Finnish Spitzes are generally healthy. Known problems include hip dysplasia, epilepsy and diabetes. They often live 13–15 years.
+Generally one of the healthier, longer-lived Nordic breeds (13–15 years). Check breeder records for **hip dysplasia**, **patellar luxation**, **idiopathic epilepsy**, **eye exams** and **diabetes** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 49 (Suomenpystykorva); Finnish Spitz Club of America.*
+*Sources: FCI standard No. 49 (Suomenpystykorva); AKC breed standard; Finnish Spitz Club of America.*

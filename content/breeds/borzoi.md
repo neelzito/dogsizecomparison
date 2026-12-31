@@ -1,19 +1,23 @@
-The Borzoi, also known as the Russian Wolfhound, was the hunting dog of the Russian aristocracy. For centuries, nobles kept large packs of Borzois on their estates and held huge hunts, in which pairs or trios of Borzois chased down wolves, foxes and hares across open country. After the Russian Revolution of 1917, many estates and kennels were destroyed, and the breed survived largely thanks to dogs that had been exported to Western Europe and America. Today the Borzoi is an elegant, gentle and quiet companion.
+Kept in grand packs on Russian imperial estates for centuries to course wolves, foxes and hares across vast snowy steppes, the Borzoi ("Russian Wolfhound") pairs breath-taking aristocratic height with **the quiet, polite, low-drama indoor manners of a giant house cat**.
 
-### What a Borzoi's size means at home
+### Personality & everyday behaviour
 
-The AKC standard sets minimum heights only: 28 in (71 cm) for males and 26 in (66 cm) for females. Most males stand about 71–85 cm at the shoulder, roughly an adult's hip, and weigh about 34–47.5 kg (75–105 lb). Females weigh about 27–38.5 kg (60–85 lb). A Borzoi is tall and narrow, with a long, slim head, and it is surprisingly light for its height. Because of its height, the [crate size calculator](/calculators/crate-size/#breed=borzoi) suggests a 54″ (137 cm) crate for an average male.
+Inside the home, Borzois are extraordinarily **calm, gentle, silent (rarely barking) and deeply affectionate with their family**, folding their towering frames neatly onto sofas for long peaceful naps. With strangers they stay dignified and politely reserved rather than bouncy or aggressive. Compared with the wiry-coated [Scottish Deerhound](/compare/borzoi-vs-scottish-deerhound/), the Borzoi carries a silky flowing coat, slightly narrower profile and the same serene, soulful sighthound composure—capable of blistering [sprint speeds](/speed/) the instant it hits open ground.
 
-### Borzoi vs Scottish Deerhound
+### Common challenges to watch for
 
-The [Scottish Deerhound](/compare/borzoi-vs-scottish-deerhound/) is about the same height but a little heavier, with a wiry grey coat instead of the Borzoi's long, silky, often white-based coat. Both are gentle, quiet giants with a strong urge to chase.
+- **Lethal sighthound chase instinct:** Centuries of wolf-and-hare coursing survive intact—small fast-moving animals (including outdoor cats and tiny running dogs) trigger instant high-speed pursuit, making secure fencing and on-lead walking near roads essential.
+- **Quiet stubbornness & sensitivity:** Intelligent yet independent; harsh voices shut a Borzoi down completely—keep training gentle, brief and respectful.
+- **Space & counter height:** Shoulder height near an adult's hip means kitchen counters sit right at nose level, and cars/beds must fit a giant frame.
+- **Silky shedding:** Long flowing coat tangles behind ears/feathering without brushing 1–2× a week and sheds heavily in seasonal moults.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Borzois are calm, affectionate and quiet indoors, and often reserved with strangers. They're independent and sensitive, so gentle, patient training works best. Like all sighthounds, they have a strong prey drive and can reach high speeds. They need regular chances to run in a safe, enclosed area and shouldn't be let off the lead near roads or livestock.
+- **Thrives with:** Quiet, spacious homes, calm owners with fenced sprint access and sighthound admirers wanting a silent, clean, dignified giant companion.
+- **Tough match for:** Homes with loose small prey pets, chaotic loud households, off-leash woodland hikers or obedience-drill fans.
 
-### Coat and health
+### Critical bloat, heart & anaesthesia watch-outs
 
-The long, silky coat sheds seasonally and needs brushing once or twice a week, more during moults. Borzois are deep-chested, so they're at risk of bloat (gastric dilatation-volvulus). Feed smaller meals and avoid exercise right after eating. Like other sighthounds, they can be sensitive to some anaesthetics, so choose a vet who knows the breed. Heart problems and bone cancer also occur. Borzois often live 9–14 years.
+Borzois carry substantial risk of **GDV (gastric dilatation-volvulus / bloat)**—feed smaller meals and enforce post-meal rest—plus verify parent **cardiac screening (DCM / arrhythmia)**, **DM (Degenerative Myelopathy)** DNA, **eye exams** and **thyroid**, and always use a **sighthound-aware vet** for anaesthesia ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 193 (Russian Hunting Sighthound); The Kennel Club breed standard.*
+*Sources: FCI standard 193 (Russian Hunting Sighthound); AKC & The Kennel Club breed standards.*

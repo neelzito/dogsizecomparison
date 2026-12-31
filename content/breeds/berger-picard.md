@@ -1,19 +1,23 @@
-The Berger Picard (say "bare-ZHAY pee-CAR") is one of France's oldest herding dogs, from the Picardy region in the north. It herded sheep and cattle for centuries, but both World Wars, fought across Picardy, nearly wiped it out. It's still rare, but it became better known after a Berger Picard starred in the film *Because of Winn-Dixie* (2005). It's known for its tousled coat, upright ears and big personality.
+One of France's oldest farm shepherds—nearly wiped out twice when both World Wars tore across Picardy—the Berger Picard (*bare-ZHAY pee-CAR*) was bred to drive sheep and cattle across unfenced fields all day and guard the farmyard at night. Its scruffy, movie-star charm (*Because of Winn-Dixie*) hides a serious rustic herder: slightly softer and more humorous than a [Belgian Malinois](/compare/belgian-malinois-vs-berger-picard/), [Belgian Laekenois](/compare/belgian-laekenois-vs-berger-picard/) or [Dutch Shepherd](/compare/berger-picard-vs-dutch-shepherd/), yet far more opinionated and independent than most pet buyers expect.
 
-### What a Picard's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 23.5–25.5 in (60–65 cm) at the shoulder for males and 21.5–23.5 in (55–60 cm) for females. Picards weigh about 22.5–32 kg (50–70 lb). A Picard reaches roughly an adult's mid-thigh. It's lean, athletic and a little longer than tall. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=berger-picard).
+Loyal, athletic and brimming with quirky humour, the Picard thrives when included in active family adventures—excelling at long trail hikes, herding, [Agility](/sports/#agility) and [Mantrailing](/sports/#mantrailing). Devoted to its own household, it loves leaning in for affection after work, while maintaining a cool, watchful distance from strangers until it decides they belong.
 
-### Picard vs Malinois and Dutch Shepherd
+### Common challenges to watch for
 
-The [Belgian Malinois](/compare/belgian-malinois-vs-berger-picard/) is a little taller and heavier. The [Dutch Shepherd](/compare/berger-picard-vs-dutch-shepherd/) is a little shorter and about the same weight. The Picard's rough, shaggy coat in fawn or brindle makes it look more relaxed than either.
+- **Stubborn, sensitive independence:** Smart enough to solve puzzles in seconds, yet famously asks "why?" before complying; harsh corrections wreck trust, while weak boundaries invite cheeky pushing.
+- **Aloofness toward strangers:** Naturally reserved and protective; extensive, positive puppy socialisation across varied people and environments is mandatory to prevent shyness or suspicion.
+- **High daily stamina:** Built to trot beside flocks for hours—needs brisk exercise plus real mental tasks every day, or adolescent boredom erupts into chewing and barking.
+- **Strong herding & chase urges:** May circle running children, cyclists or joggers unless taught clear impulse control early.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Berger Picards are loyal, lively and intelligent, with a good sense of humour. They're devoted to their family, often reserved with strangers, and can be stubborn and sensitive. They need plenty of daily exercise and mental work, and they enjoy herding, agility, tracking and long hikes. They're happiest as part of family life.
+- **Thrives with:** Active, confident, humorous owners (ideally with herding-breed experience) who want an athletic, low-grooming rustic shepherd that stays a true individual.
+- **Tough match for:** First-time owners charmed by its scruffy Disney look, strict drill-style trainers, or busy families with little time for daily exercise and socialisation.
 
-### Coat and health
+### Health watch-outs
 
-The harsh, wiry coat sheds moderately and needs only occasional brushing. It shouldn't be trimmed into a neat shape. Known health problems include hip dysplasia and progressive retinal atrophy (PRA). Picards often live 12–13 years.
+Still relatively rare with a small gene pool, though generally hardy (12–13 years). Insist on parent screening for **hip dysplasia (HD)**, **progressive retinal atrophy (PRA)**, **retinal dysplasia** and **elbow/eye clearances** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 176 (Berger Picard); Berger Picard Club of America.*
+*Sources: FCI standard No. 176 (Berger Picard); AKC breed standard; Berger Picard Club of America.*

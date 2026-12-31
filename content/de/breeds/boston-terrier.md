@@ -1,25 +1,23 @@
-Der Boston Terrier entstand in den 1870er-Jahren in Boston, Massachusetts. Er stammt von einem Rüden namens Hooper's Judge ab, einer Kreuzung aus Englischer Bulldogge und dem heute ausgestorbenen weißen English Terrier. Die Züchter machten die Hunde nach und nach kleiner und sanfter, und der Boston Terrier wurde zu einer der ersten in den USA entwickelten Rassen; der AKC erkannte ihn 1893 an. Sein adrettes schwarz-weißes Fell brachte ihm den Spitznamen „American Gentleman“ ein. Heute ist er ein freundlicher, lebhafter Begleiter, der in einer Wohnung ebenso glücklich ist wie in einem Haus mit Garten.
+Im Boston des 19. Jahrhunderts aus English Bulldogs und weißen englischen Terriern gezüchtet – und gezielt zum charmanten „American Gentleman“ im Smoking-Muster verfeinert –, verbindet der Boston Terrier ruhige Wohnungsmanieren, pflegeleichtes Kurzhaarfell und fröhliche Sportlichkeit ohne die extreme Massigkeit schwererer Bulldoggen.
 
-### Drei Gewichtsklassen
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard teilt Boston Terrier nach Gewicht statt nach Größe ein:
+Boston Terrier sind wache, anhängliche und urkomische kleine Begleiter, die **Kinder lieben, Fremde fröhlich begrüßen und meist gut mit anderen Hunden auskommen**. Anders als viele kleine Terrier sind sie **erstaunlich leise** (kaum Kläffneigung), lernen mit positiver Motivation sehr gern und brauchen fast keine Fellpflege. Im Vergleich zu [Französischer Bulldogge](/de/vergleich/franzoesische-bulldogge-vs-boston-terrier/) und [Mops](/de/vergleich/mops-vs-boston-terrier/) sind Bostons oft etwas hochbeiniger, wendiger und begeisterungsfähiger für kleine Hundesportarten wie Agility oder Rally Obedience.
 
-- **unter 6,8 kg** (unter 15 lb)
-- **6,8 bis unter 9 kg** (15 bis unter 20 lb)
-- **9 bis 11,3 kg** (20 bis 25 lb)
+### Typische Herausforderungen
 
-Bostons wiegen also etwa 5,5 bis 11,5 kg. Eine genaue Größe nennt der AKC nicht. Die Größen auf dieser Seite (etwa 38–43 cm an der Schulter) sind typische Werte, kleinere Bostons sind oft auch niedriger. In dieser Größe reicht ein Boston einem Erwachsenen bis knapp unter das Knie. Wegen seiner Größe empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=boston-terrier) für einen durchschnittlichen Hund eine Box von etwa 91 cm Länge (36 Zoll); ein kleinerer Boston passt womöglich in eine 76-cm-Box.
+- **Kurzschnäuzigkeit & Kälteempfindlichkeit:** Die kurze Nase führt bei schwüler Sommerhitze schnell zu Überhitzung (kein intensives Laufen an heißen Tagen), während das glatte Einzelfell im Winter schnell friert.
+- **Hohe Menschenbindung:** Liebt engen Familienkontakt und mag lange Alleinzeiten ohne schrittweises Training nicht.
+- **Empfindliche, vorstehende Augen:** Die großen Augen sind anfällig für Kratzer durch Dornen oder wildes Spiel – Zukneifen immer rasch tierärztlich abklären.
+- **Abend-Zoomies, Schnorcheln & Blähungen:** Herrliche kurze Spiel-Sprints gehören ebenso zum Alltag wie gelegentliches Schnarchen und Pupsen.
 
-### Darf ein Boston Terrier in die Flugzeugkabine?
+### Passt gut vs. passt eher nicht
 
-Kleinere Bostons manchmal schon. Ein Hund unter etwa 6,5 kg in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Größere Bostons nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=boston-terrier). Wie andere kurznasige Rassen lehnen viele Airlines Bostons im Frachtraum ab.
+- **Passt hervorragend zu:** Stadtwohnungen, Ersthaltern und Familien, die einen ruhigen, klugen, pflegeleichten kleinen Clown suchen (leichtere Vertreter liegen sogar innerhalb der [Kabinen-Gewichtsgrenzen](/de/rechner/flugzeugkabine/#breed=boston-terrier) – stets Airline-Regeln für kurzschnäuzige Rassen prüfen!).
+- **Passt eher nicht zu:** Ambitionierten Sommer-Joggern, reiner Außenhaltung oder Vollzeitpendlern ohne Betreuung.
 
-### Boston, Französische Bulldogge und Mops
+### Gesundheit & Vorsorge
 
-Der Boston ist größer und hochbeiniger als beide. Die [Französische Bulldogge](/compare/french-bulldog-vs-boston-terrier/) ist kleiner, aber schwerer und muskulöser. Der [Mops](/compare/pug-vs-boston-terrier/) ist kleiner und runder, mit flacherem Gesicht. Bostons haben außerdem eine etwas längere Schnauze, sodass viele leichter atmen als Möpse oder Frenchies; hitzeempfindlich sind sie trotzdem.
+Achte auf Züchter, die Eltern auf **BOAS**-Atemwegsfreiheit, Patellaluxation, **JHC** (juvenilen erblichen Katarakt), BAER-Hörtest (besonders bei hohem Weißanteil), Wirbelsäulen-Keilwirbel und Allergien prüfen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Schlank halten und unbedingt am Geschirr führen.
 
-### Wesen und Pflege
-
-Boston Terrier sind freundlich, klug und verspielt und meist gut mit Kindern, anderen Hunden und Besuch. Sie haben mehr Energie, als ihre Größe vermuten lässt, und mögen Spaziergänge, Spiele und Training. Das kurze Fell haart wenig und braucht kaum Pflege. Achte auf Augenverletzungen, denn ihre großen, runden Augen stehen etwas hervor. Bostons werden oft 11–13 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Boston Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 140; AKC & The Kennel Club Rassestandards.*

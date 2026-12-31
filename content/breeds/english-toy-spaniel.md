@@ -1,19 +1,23 @@
-The English Toy Spaniel is called the King Charles Spaniel in the UK. It descends from the small toy spaniels loved by English royalty, especially King Charles II in the 17th century. Over time, breeders gave it a flatter face and a domed head. In the 1920s, breeders who wanted to bring back the older, longer-nosed type created the separate Cavalier King Charles Spaniel. The English Toy Spaniel is a gentle, affectionate and calm companion.
+Known in Britain and Europe as the King Charles Spaniel—descended from the miniature court spaniels adored by 17th-century royalty, before 1920s breeders spun off the longer-nosed Cavalier King Charles Spaniel—the English Toy Spaniel is a true aristocratic lap companion. Quieter and more reserved than the buoyant [Coton de Tuléar](/compare/coton-de-tulear-vs-english-toy-spaniel/) and far softer than a spirited [Silky Terrier](/compare/english-toy-spaniel-vs-silky-terrier/), it asks for gentle company over nonstop action.
 
-### What an English Toy Spaniel's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 8–14 lb (3.5–6.5 kg). English Toy Spaniels stand about 23–25.5 cm at the shoulder, around mid-shin on an adult. They're compact and cobby. They suit any home and usually need an 18″ (46 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=english-toy-spaniel). They fit the airline cabin weight limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=english-toy-spaniel).
+Sweet-natured, serene and deeply devoted, the English Toy Spaniel forms an intimate bond with its chosen household and is happiest curled beside you on the sofa after short, pleasant neighbourhood walks. Unlike its more extroverted Cavalier cousin, it tends to be politely shy with strangers and thrives on quiet routines, soft voices and affectionate indoor life.
 
-### English Toy vs Cavalier King Charles Spaniel
+### Common challenges to watch for
 
-The [Cavalier King Charles Spaniel](/breeds/cavalier-king-charles-spaniel/) is taller and heavier, with a longer muzzle and a flat head. The [Coton de Tuléar](/compare/coton-de-tulear-vs-english-toy-spaniel/) and the [Silky Terrier](/compare/english-toy-spaniel-vs-silky-terrier/) are about the same size.
+- **Brachycephalic heat & exercise limits:** Its shortened muzzle makes hot, humid days and strenuous exercise genuinely risky—keep summer walks to cool mornings and evenings, and note that many airlines ban flat-faced breeds from cargo (check [cabin rules](/calculators/airline-cabin/#breed=english-toy-spaniel) too).
+- **Sensitivity & shyness:** Loud chaos, harsh corrections or grabby toddlers overwhelm this delicate companion quickly; gentle early socialisation builds confidence.
+- **Stubborn house-training & velcro attachment:** Quietly opinionated about wet weather and unhappy when left alone for long shifts—patience and indoor-out consistency pay off.
+- **Regular coat & facial-fold upkeep:** Its silky coat tangles behind the ears and feathering without 2–3 weekly brushings, while prominent eyes and facial creases need gentle wiping.
 
-### Temperament
+### Best fit vs. poor fit
 
-English Toy Spaniels are gentle, quiet and loving, devoted to their family and often reserved with strangers. They need short daily walks and play. They're sensitive and suit calm homes.
+- **Thrives with:** Calm adult households, seniors, remote workers or gentle families with older children in flats or houses who prize a quiet, loving lapdog.
+- **Tough match for:** Boisterous toddler homes, endurance hikers, hot climates without air conditioning or buyers leaving a companion dog alone all day.
 
-### Coat and health
+### Critical heart & brachycephalic watch-outs
 
-The long, silky coat needs brushing a couple of times a week. As a flat-faced breed, it's sensitive to heat and can have breathing problems, and many airlines won't carry it in the hold. Other known problems include heart disease (mitral valve disease), eye problems and loose kneecaps. English Toy Spaniels often live 10–12 years.
+Prioritise cardiologist-tested parents for **mitral valve disease (MVD)**, alongside screening for **BOAS (breathing airway health)**, **patellar luxation**, **eye disease (cataracts/dry eye)** and **syringomyelia (SM)** ([Genetic Health Guide](/genetics-health/)). Typical lifespan is 10–12 years.
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard (King Charles Spaniel).*
+*Sources: FCI standard 128; AKC breed standard; The Kennel Club (King Charles Spaniel).*

@@ -1,23 +1,23 @@
-Das Italienische Windspiel ist ein Windhund im Kleinformat, der seit über zweitausend Jahren als Begleiter gehalten wird. Kleine Windhunde finden sich schon in der antiken Mittelmeerkunst, und im Italien der Renaissance waren sie Lieblinge von Adel und Königshäusern. Zu den berühmten Haltern gehörten Katharina die Große, Friedrich der Große, der in Sanssouci neben seinen Windspielen begraben liegt, und Königin Victoria. Trotz seiner geringen Größe ist es ein echter Windhund: schnell, anmutig und zum Jagen gebaut.
+Seit über zwei Jahrtausenden vom Adel geschätzt – von Katharina der Großen über Friedrich den Großen bis zu Königin Victoria – ist das Italienische Windspiel der kleinste echte Windhund: Es vereint zarte Porzellan-Eleganz, tiefes Deckenkuscheln und plötzliche Hochgeschwindigkeits-Sprints in einem federleichten 3–6-kg-Körper.
 
-### Was die Größe eines Italienischen Windspiels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Italienisches Windspiel misst etwa 33–38 cm an der Schulter und reicht einem Erwachsenen bis knapp unter das Knie, wiegt aber nur etwa 3–6,5 kg, sehr wenig für seine Größe. Es ist schlank und hochbeinig, deshalb empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=italian-greyhound) wegen der Beinlänge eine Box von etwa 76 cm Länge (30 Zoll). Es passt in Wohnungen und kleine Häuser und liebt ein weiches Sofa und eine Decke.
+Italienische Windspiele sind sanfte, feinfühlige, saubere und kaum riechende Begleithunde, die **stundenlang unter Decken neben ihren Menschen schlafen, wenig bellen und bei ruhigen Erwachsenen sowie anderen kleinen Hunden wunderbar sanft bleiben**. Verglichen mit dem robusteren, dreimal schwereren [Whippet](/de/vergleich/whippet-vs-italienisches-windspiel/) (und dem ähnlich leichten [Chinesischen Schopfhund](/de/vergleich/chinesischer-schopfhund-vs-italienisches-windspiel/)) ist das Windspiel körperlich deutlich zerbrechlicher, draußen aber ebenso jagdfreudig bei schnellen Bewegungen.
 
-### Fliegen mit einem Italienischen Windspiel
+### Typische Herausforderungen
 
-Ein Windspiel passt meist in die Kabine. Selbst mit Tasche bleibt es unter der 8-kg-Grenze vieler Airlines. Prüfe die Taschenmaße mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=italian-greyhound) und such eine Tasche, die hoch genug für die langen Beine ist.
+- **Extrem zerbrechliche Beinknochen:** Die bleistiftdünnen Vorderläufe brechen – besonders zwischen **4 und 18 Monaten** – erschreckend leicht bei Sprüngen vom Sofa, beim Herunterfallen vom Arm oder im Spiel mit größeren Hunden; Hundetreppen, Teppiche und ruhige Aufsicht sind Pflicht.
+- **Legendäre Regen-Abneigung bei der Stubenreinheit:** Viele Windspiele weigern sich schlicht, nasses Gras oder Schnee zu betreten – plane wasserdichte Mäntel, überdachte Löseplätze oder Indoor-Backup ein.
+- **Hohe Trennungssensibilität & Frieren:** Stark auf seine Menschen fixiert und friert schon bei kühlem Herbstwind ohne Pullover.
+- **Sichtjagdtrieb & Zahnpflege:** Kann fliegenden Blättern oder Kleintieren blitzschnell hinterherjagen (sicheres Windhundhalsband/Geschirr!) und braucht **tägliches Zähneputzen** gegen frühe Parodontose.
 
-### Italienisches Windspiel und Whippet
+### Passt gut vs. passt eher nicht
 
-Der [Whippet](/compare/whippet-vs-italian-greyhound/) ist die nächste Größe: etwa 15 cm größer und ungefähr dreimal so schwer. Der Greyhound ist noch viel größer. Alle drei teilen dieselbe Form, dasselbe sanfte Wesen und denselben Drang zu sprinten. Der [Chinesische Schopfhund](/compare/chinese-crested-vs-italian-greyhound/) ist etwas kleiner und ein ganz anderer, überwiegend nackter Hund.
+- **Passt hervorragend zu:** Ruhigen Erwachsenen- oder Teenager-Wohnungen, Homeoffice-Haltern, sanften Windhundfans und Flugreisenden (meist innerhalb der [Kabinen-Gewichtsgrenzen](/de/rechner/flugzeugkabine/#breed=italian-greyhound) – auf ausreichend hohe Tasche für lange Beine achten).
+- **Passt eher nicht zu:** Haushalten mit stürmischen Kleinkindern oder schweren Hunden, ungeduldigen Stubenreinheits-Trainern bei Regenwetter oder langen Tagen allein.
 
-### Zerbrechliche Beine
+### Gesundheit & Vorsorge
 
-Die feinen Beinknochen von Italienischen Windspielen brechen leicht, besonders bei jungen Hunden zwischen etwa 4 und 18 Monaten. Häufige Ursachen sind Sprünge von Möbeln oder vom Arm oder ungeschickte Landungen beim Rennen. Nutze Rampen oder Hundetreppen, verhindere große Sprünge und bring Kindern bei, sich zum Halten hinzusetzen.
+Windspiele werden oft 14–15 Jahre alt. Frage Züchter nach Eltern-Tests auf **Patellaluxation**, **PRA / Augenuntersuchungen**, **FEH (Zahnschmelz-Hypoplasie)** per DNA, **Epilepsie** und **Legg-Calvé-Perthes** – und wähle für Narkosen unbedingt einen windhunderfahrenen Tierarzt ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Leben mit einem Italienischen Windspiel
-
-Italienische Windspiele sind anhänglich, sensibel und verspielt und sehr an ihre Menschen gebunden. Sie brauchen täglich die Gelegenheit, auf einem sicheren, eingezäunten Gelände zu rennen, schlafen aber auch viel. Sie frieren leicht, im Winter sind Mantel oder Pullover Pflicht. Viele hassen Regen, was die Stubenreinheit verzögern kann. Zahnerkrankungen sind häufig, putz ihnen also regelmäßig die Zähne. Sie werden oft 14–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 200 (Piccolo Levriero Italiano); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 200 (Piccolo Levriero Italiano); AKC & The Kennel Club Rassestandards.*

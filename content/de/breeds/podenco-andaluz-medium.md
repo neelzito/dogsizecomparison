@@ -1,27 +1,23 @@
-Der Podenco Andaluz (Andalusischer Podenco) ist ein schlanker, schneller Jagdhund aus Südspanien mit großen Stehohren und feiner Nase. Jäger in Andalusien setzen ihn seit Jahrhunderten ein, vor allem zur Kaninchenjagd in der Meute. Er nutzt Nase, Augen und Ohren zugleich und scheucht Kaninchen aus dichtem Gestrüpp und felsigem Gelände. Wie der Podenco Ibicenco und der Pharaonenhund gehört er zum alten Typ der mediterranen Kaninchenjäger.
+Der klassische Allrounder unter den andalusischen Kaninchenjägern: Der **Podenco Andaluz (mittel)** (*Podenco Andaluz mediano*, RSCE-Standard Nr. 401, nicht FCI-anerkannt) tritt in Glatt-, Rau- und Langhaar auf und stöbert mit Auge, Ohr und Nase zugleich durch Dornengestrüpp. Im Haus erwartet dich ein **feinfühliger, leiser Kuschelhund**, draußen ein hellwacher, blitzschneller Jäger.
 
-### Drei Größen und drei Haararten
+### Wesen & Verhalten im Alltag
 
-Der spanische Zuchtverband (RSCE) erkennt den Podenco Andaluz in drei Größen an:
+Handlicher als der [Podenco Andaluz (groß)](/de/vergleich/podenco-andaluz-mittel-vs-podenco-andaluz-gross/) und ähnlich meuteverträglich wie der [Podengo Português (mittel)](/de/vergleich/podenco-andaluz-mittel-vs-podengo-portugues-mittel/), versteht sich der mittlere Andaluz fast immer blendend mit anderen Hunden. Anders als ein reiner Sichtjäger wie der [Whippet](/de/vergleich/podenco-andaluz-mittel-vs-whippet/) setzt er intensiv seine Nase ein – [Mantrailing](/de/hundesport/#mantrailing) und Suchspiele lasten ihn wunderbar aus.
 
-| Größe | Schulterhöhe | Gewicht |
-|---|---|---|
-| [Groß (grande)](/breeds/podenco-andaluz-large/) | 53–64 cm | etwa 21–33 kg |
-| Mittel (mediano) | 42–53 cm | etwa 10–22 kg |
-| [Klein (chico)](/breeds/podenco-andaluz-small/) | 32–42 cm | etwa 5–11 kg |
+### Typische Herausforderungen
 
-Jede Größe gibt es in drei Haararten: glatt und kurz (*liso*), drahtig (*duro*) und lang (*sedeño*). Das ergibt neun Varietäten derselben Rasse. Die Größen spiegeln unterschiedliches Jagdgelände wider: Die kleinen arbeiten sich in dichte Brombeerhecken vor, in denen sich Kaninchen verstecken, die großen wurden auch auf größeres Wild eingesetzt. Die Rasse ist von der RSCE anerkannt, nicht aber von der FCI, auf den meisten internationalen Ausstellungen siehst du sie also nicht.
+- **Dreifacher Jagdtrieb:** Nutzt Nase, Sicht und Gehör zugleich – Freilauf im Wildgebiet ist meist tabu, und Katzen oder Kleintiere sind selten sicher.
+- **Akrobat & Türöffner:** Überspringt 1,80-m-Zäune, klettert über Maschendraht und öffnet Klinken; Sicherheitsgeschirr und sicherer Zaun sind Pflicht.
+- **Häufiger Tierschutzhund:** Viele mittlere Podencos stammen nach der Jagdsaison aus spanischen Tierheimen und brauchen anfangs Zeit, Ruhe und liebevollen Vertrauensaufbau.
+- **Frierkatze & Mimose bei Härte:** Kurzhaarige Vertreter brauchen im Winter einen Mantel; lautes Schimpfen oder Druck zerstören die sensible Bindung sofort.
 
-### Was die Größe eines mittleren Podencos im Alltag bedeutet
+### Passt gut vs. passt eher nicht
 
-Mit etwa 48 cm Schulterhöhe reicht ein mittlerer Podenco einem Erwachsenen etwa bis zum Knie. Er ist schlank und feingliedrig und wiegt daher weniger, als seine Größe vermuten lässt. Auf dem Sofa rollt er sich klein zusammen, ist aber ein starker Läufer und Springer: Ein Gartenzaun muss oft 1,8 m hoch sein, und viele Podencos können Türen öffnen und klettern.
+- **Passt hervorragend zu:** Einfühlsamen, aktiven Haltern (gern mit Zweithund) und sicher eingezäuntem Auslauf, die Schleppleinen-Touren, Nasenarbeit und sanfte Sofabegleitung schätzen.
+- **Passt eher nicht zu:** Haushalten mit frei laufenden Katzen oder Kleintieren, strengen Hundetrainern oder Fans von sicherem Wald-Freilauf.
 
-### Leben mit einem Podenco
+### Gesundheit & Vorsorge
 
-Podencos sind sanft und anhänglich mit ihren Menschen, Fremden gegenüber oft zurückhaltend und verstehen sich meist gut mit anderen Hunden, da sie für die Jagd in der Meute gezüchtet sind. Ihr Jagdtrieb ist stark, daher kann der Rückruf ohne Leine überall dort unzuverlässig sein, wo es Kaninchen, Katzen oder Vögel gibt. Eine Schleppleine und ein sicheres Gelände zum Rennen funktionieren gut. Sie brauchen täglich Bewegung, sind im Haus aber meist ruhig, wenn dieser Bedarf gedeckt ist.
+Robust und häufig 12–14 Jahre alt. Bei Tierschutz-Importen aus Spanien gehören vollständige **Mittelmeerkrankheiten-Tests** (**Leishmaniose**, **Ehrlichiose**, **Anaplasmose**, **Herzwürmer**) sowie der Hinweis auf mögliche **Narkose-Empfindlichkeit** unbedingt zur Vorsorge ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Einen Podenco adoptieren
-
-Viele Podencos landen in spanischen Tierheimen, oft nach der Jagdsaison, und Tierschutzvereine vermitteln sie in ganz Europa; in Deutschland sind Podencos aus dem Tierschutz inzwischen ein vertrauter Anblick. Wenn du über einen Podenco nachdenkst, ist die Adoption ein häufiger Weg. Frag die Organisation nach Größe und Wesen des Hundes und danach, wie er mit Katzen zurechtkommt, denn Podencos aus Tierheimen sind oft Mischungen verschiedener Größen und Haararten.
-
-*Quellen: RSCE-Rassestandard Nr. 401 (Podenco Andaluz); Studie der Universität Córdoba zu den Haararten des Podenco Andaluz.*
+*Quellen: RSCE-Rassestandard Nr. 401 (Podenco Andaluz); Studien der Universität Córdoba zu den Fellvarietäten.*

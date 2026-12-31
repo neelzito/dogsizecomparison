@@ -1,23 +1,23 @@
-The Chow Chow is one of the oldest dog breeds, from northern China, where it was used for centuries as a guard dog, hunting dog and cart puller. Genetic studies place it among the breeds closest to the ancient ancestors of modern dogs. Chows arrived in Britain in the late 18th century, and Queen Victoria helped make them fashionable. The breed's lion-like mane, scowling expression, stilted gait and blue-black tongue make it instantly recognisable.
+One of the world's oldest basal dog breeds—guarding palaces, pulling carts and hunting in northern China for millennia—the lion-maned, blue-tongued Chow Chow looks like a huggable teddy bear yet behaves far closer to **a proud, private, fiercely territorial house cat**.
 
-### What a Chow's size means at home
+### Personality & everyday behaviour
 
-A Chow Chow stands about 43–51 cm at the shoulder, roughly an adult's knee, and weighs about 20–32 kg (45–70 lb). Its heavy coat makes it look much bigger than it is. It is square and solid, with a broad head and straight, stiff hind legs. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chow-chow). Chows are too heavy for an airline cabin.
+Chows are calm, spotless, quiet (they rarely bark without cause) and deeply loyal to their immediate household—yet **naturally aloof, suspicious of strangers and rarely fond of hugging or rough handling**. They need only moderate daily walks, housetrain with astonishing ease and tolerate solo hours far better than needy companion breeds. Alongside its fellow blue-tongued Chinese cousin, the wrinkled [Chinese Shar-Pei](/compare/chinese-shar-pei-vs-chow-chow/), the Chow shares quiet dignity and strong guarding instinct under a far heavier coat.
 
-### Chow Chow vs Shar-Pei
+### Common challenges to watch for
 
-The Chow and the [Chinese Shar-Pei](/compare/chinese-shar-pei-vs-chow-chow/) are both ancient Chinese breeds, and both have a blue-black tongue. They're similar in height, but the Shar-Pei is a little lighter, with its famous wrinkles and a short, harsh coat instead of the Chow's mane.
+- **Don't expect a cuddly teddy bear:** Many Chows actively dislike strangers reaching over their head, noisy toddlers or unsolicited petting—teach guests to give them space.
+- **Natural guarding & dog selectivity:** Protective of home and family and often intolerant of pushy or same-sex dogs; thorough, positive early socialisation is vital.
+- **Independent stubbornness:** Will not perform tricks endlessly just to please you—calm, consistent, respectful leadership beats confrontation every time.
+- **Heat intolerance & thick double coat:** Dense rough coats overheat quickly in summer and mat down to the skin without brushing 3× a week (smooth-coated Chows shed just as much seasonally, with less tangling).
 
-### Rough or smooth coat
+### Best fit vs. poor fit
 
-Chows come in two coats: the familiar rough coat, long and dense with a mane, and the shorter smooth coat. Both have a thick double coat that sheds heavily, especially seasonally, and needs brushing several times a week. Chows struggle in the heat, so they need shade, cool floors and rest on warm days.
+- **Thrives with:** Quiet, calm adult households or experienced owners with moderate routines who want a spotless, dignified, low-barking guardian that respects personal space.
+- **Tough match for:** Families with boisterous young children expecting a fluffy cuddle-toy, busy dog-park lovers or hot humid climates without air conditioning.
 
-### Temperament
+### Health watch-outs
 
-Chows are dignified, independent and often aloof, more cat-like than most dogs. They're very loyal to their family but reserved with strangers and can be protective. They don't usually enjoy rough play or a lot of handling. Early socialisation and calm, consistent training are essential. A Chow isn't a dog that lives to please, and it suits owners who respect its independence. Chows need only moderate exercise and are usually clean and easy to house-train.
+Prioritise breeders screening parents for **hips (HD)**, **elbows (ED)**, **patellar luxation**, **eyelid entropion** (very common due to heavy facial folds—avoid extreme over-wrinkled faces!), **thyroid** and **glaucoma** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Known health problems include hip and elbow dysplasia, eyelid problems (entropion), and hypothyroidism. Because of the deep-set eyes and heavy face, eye checks are important. Chows often live 8–12 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 205 (Chow Chow); The Kennel Club breed standard.*
+*Sources: FCI standard 205; AKC & The Kennel Club breed standards.*

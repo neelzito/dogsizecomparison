@@ -1,19 +1,23 @@
-The Shetland Sheepdog, or "Sheltie", comes from the Shetland Islands north of mainland Scotland, where small, hardy animals, from Shetland ponies to small sheep, were the norm. Island farmers used small herding dogs to keep sheep and ponies away from crops. In the early 20th century, breeders crossed these dogs with Rough Collies and other breeds, giving the Sheltie its Collie-like look. Although it looks like a miniature Rough Collie, it is a separate breed with its own history. Today it is a gentle, clever and sensitive companion, and a star at agility and obedience.
+Bred on Scotland's windswept Shetland Islands to herd small sheep and keep birds and ponies out of family gardens, the Shetland Sheepdog ("Sheltie") looks like a miniature [Rough Collie](/compare/shetland-sheepdog-vs-rough-collie/)—yet packs a noticeably sharper, quicker, more vocal working spark.
 
-### What a Sheltie's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 13–16 in (33–40.5 cm) at the shoulder, around just below an adult's knee. Most weigh about 7–11.5 kg (15–25 lb). Its thick coat makes it look bigger than it is. It suits flats and houses and usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=shetland-sheepdog). Most Shelties are too heavy for the cabin once you add a carrier.
+Shelties are extraordinarily bright, deeply loyal and emotionally tuned in to every sigh or movement of their family. They routinely dominate small-dog [Agility](/sports/#agility) and [Obedience](/sports/#obedience) rings because they learn cues almost effortlessly. Unlike universally extroverted spaniels, Shelties are **naturally reserved or shy with strangers** and **very vocal**, announcing every doorbell, passing cyclist or backyard bird with a high, enthusiastic bark.
 
-### Sheltie vs Rough Collie
+### Common challenges to watch for
 
-The [Rough Collie](/compare/shetland-sheepdog-vs-rough-collie/) is much bigger: about 20–25 cm taller and roughly three times as heavy. The Sheltie is more compact, often more energetic, and quicker to bark. Both have the same long, double coat and come in sable, tricolour and blue merle.
+- **Relentless barking:** One of the most vocal herding breeds—early, calm "quiet" training is vital, especially in flats or semi-detached homes.
+- **High sensitivity & shyness:** Loud arguments, rough kids or harsh training quickly make a Sheltie anxious or skittish; calm, positive confidence-building from puppyhood matters hugely.
+- **Motion chasing & herding:** Passing joggers, cars and running children can trigger barking and circling.
+- **Heavy double coat:** Thick mane and feathering need thorough weekly brushing (especially behind ears and elbows) and blow heavy undercoat twice a year.
 
-### Temperament and training
+### Best fit vs. poor fit
 
-Shelties are very intelligent, eager to please and among the easiest breeds to train. They're devoted to their families and often reserved with strangers. Many are barkers, which made them useful as farm alarms. They're sensitive and respond best to gentle, reward-based training. They need daily exercise and mental work, and they love dog sports.
+- **Thrives with:** Calm, attentive owners, dog-sport enthusiasts (agility, rally, tricks) and quieter households wanting a brilliant, devoted, portable medium-small companion.
+- **Tough match for:** Thin-walled apartments sensitive to barking, chaotic loud homes with rough toddlers, or owners wanting a bold extrovert with strangers.
 
-### Coat and health
+### Critical DNA screening watch-outs
 
-The Sheltie's long double coat sheds a lot, especially seasonally. It needs brushing several times a week, with extra attention behind the ears and on the "trousers" where it mats. Like Collies, many Shelties carry the MDR1 gene variant, which makes them sensitive to some common medicines, so a DNA test is worth doing. Collie eye anomaly, hip dysplasia, hypothyroidism and dermatomyositis (a skin and muscle disease) are also known. Shelties often live 12–14 years.
+Shelties are a high-priority breed for **MDR1** drug sensitivity, **CEA** (Collie Eye Anomaly), **vWD3**, **DMS** (Dermatomyositis) and hip/eye checks ([Genetic Health Guide](/genetics-health/)). Never breed two merle Shelties together due to **Double-Merle** deafness/blindness risk ([Coat Colour & Merle Calculator](/coat-genetics/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; American Shetland Sheepdog Association; Washington State University Veterinary Clinical Pharmacology Lab (MDR1).*
+*Sources: FCI standard 88; The Kennel Club & AKC breed standards.*

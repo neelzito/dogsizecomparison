@@ -1,33 +1,23 @@
-Der Goldendoodle ist eine Kreuzung aus Golden Retriever und Pudel. Züchter in den USA und Australien begannen in den 1990er-Jahren nach dem Erfolg des Labradoodles damit, und die Kreuzung wurde schnell zu einem der beliebtesten Familienhunde. Viele lieben das freundliche, sanfte Wesen des Golden Retrievers in Verbindung mit einem lockigen oder welligen Fell, das oft weniger haart. Wie andere Doodles ist er ein Mischling ohne offiziellen Rassestandard, Größe und Fell sind daher unterschiedlich.
+Aus der Kreuzung des überschwänglichen [Golden Retrievers](/de/vergleich/golden-retriever-vs-goldendoodle/) mit dem hochintelligenten [Großpudel](/de/vergleich/grosspudel-vs-goldendoodle/) hervorgegangen, gehört der Goldendoodle aus gutem Grund zu den beliebtesten Familienhunden weltweit: Er verbindet meist **grenzenlose Menschenfreundlichkeit mit leichter Trainierbarkeit** – doch viele Käufer unterschätzen seine enorme Energie, die unberechenbare Fellgenetik und hohe Salonkosten.
 
-### Wie groß wird ein Goldendoodle?
+### Wesen & Verhalten im Alltag
 
-Die Größe hängt vor allem vom Pudel-Elternteil ab:
+Die meisten Standard-Goldendoodles sind fröhliche, verspielte, menschenverliebte Gute-Laune-Hunde, die **Kinder lieben, jeden Fremden wie einen alten Freund begrüßen und sich bestens mit anderen Hunden verstehen**. Da hier zwei sportliche Wasser-Apportierhunde zusammenkommen, steckt dahinter ein **lebhafter, ausdauernder Sporthund** – kein ruhiger Wohnzimmer-Teddy –, der oft 2–3 Jahre lang stürmisch welpenhaft bleibt. Neben dem [Labradoodle](/de/vergleich/goldendoodle-vs-labradoodle/) sind Goldendoodles oft minimal hochbeiniger, weicher im Fell und emotional eine Spur feinfühliger.
 
-- **Standard-Goldendoodle** (Großpudel als Elternteil): Rüden etwa 55–61 cm Schulterhöhe und 23–34 kg
-- **Medium:** etwa 43–53 cm
-- **Miniatur:** etwa 33–43 cm
+### Typische Herausforderungen
 
-Züchter verwenden auch Begriffe wie „Petite“ oder „Toy“ für sehr kleine Hunde, diese sind aber nicht einheitlich. Diese Seite zeigt den Standard-Goldendoodle, der einem Erwachsenen etwa bis zur Mitte des Oberschenkels reicht. Er ist in der Größe nah an einem [Golden Retriever](/compare/golden-retriever-vs-goldendoodle-standard/) und im Schnitt etwas größer als ein [Labradoodle](/compare/goldendoodle-standard-vs-labradoodle-standard/). Der [Welpen-Rechner](/calculators/puppy-weight/#breed=goldendoodle-standard) gibt eine grobe Schätzung, frag den Züchter aber auch nach der Größe beider Elterntiere.
+- **Unberechenbares Fell & hohe Salonkosten:** Kein Hund ist wirklich allergiefrei – **F1**-Würfe (50/50) haaren häufig deutlich, während lockigere **F1B-/Multigen**-Felle ohne **mehrmaliges Durchbürsten bis auf die Haut pro Woche plus professionelles Scheren alle 6–8 Wochen** auf Großhunde-Preisniveau blitzschnell verfilzen ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=goldendoodle-standard)).
+- **Hohe Sprungkraft & Bewegungsdrang:** Braucht täglich rund 90 Minuten Auslastung, Apportieren und Kopfarbeit; unterforderte 30-kg-Doodles springen Gäste stürmisch an, klauen Essen und kauen.
+- **Hohe Anhänglichkeit:** Sehr menschenbezogen und anfällig für Trennungsstress bei langen Arbeitstagen allein.
+- **Extreme Züchter-Qualitätsunterschiede:** Ohne einheitlichen Zuchtverband versteckt „Hybrid-Vitalität“-Marketing oft ungeprüfte Elterntiere – prüfe Züchter doppelt so genau!
 
-### Was die Größe eines Goldendoodles im Alltag bedeutet
+### Passt gut vs. passt eher nicht
 
-Ein Standard-Goldendoodle ist ein großer, quirliger Hund. Er braucht einen großen Kofferraum, eine Box von etwa 107 cm Länge (42 Zoll; prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=goldendoodle-standard)) und täglich viel Bewegung. Goldendoodles sind zu fast allen freundlich und keine guten Wachhunde. Für die Flugzeugkabine sind sie zu schwer.
+- **Passt hervorragend zu:** Aktiven Familien und engagierten Ersthaltern mit Spaß an täglicher Bewegung, Impulskontroll-Training und festem Pflegebudget.
+- **Passt eher nicht zu:** Käufern mit Erwartung an pflegefreies oder garantiert allergiefreies Fell, ruhigen Sofaroutinen oder Vollzeitpendlern mit 8+ Stunden Abwesenheit.
 
-### F1, F1B und Multigen
+### Gesundheit & Vorsorge
 
-Diese Bezeichnungen findest du in Züchteranzeigen:
+Mischlinge können Erbkrankheiten **beider** Ausgangsrassen erben statt sie magisch zu vermeiden. Bestehe auf dokumentierten Eltern-Befunden für **Hüften (HD)**, **Ellbogen (ED)**, **Herzultraschall (SAS)**, **PRA-prcd / GR-PRA**, **Ichthyose**, **vWD1**, **Morbus Addison / Krebs-Historie** und kenne Warnzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-- **F1:** eine Kreuzung der ersten Generation, 50 % Golden Retriever und 50 % Pudel. Das Fell variiert am stärksten, und viele haaren.
-- **F1B:** ein F1 zurückgekreuzt mit einem Pudel (etwa 75 % Pudel). Das Fell ist öfter lockig und wenig haarend.
-- **Multigen:** Doodle mit Doodle über mehrere Generationen, meist einheitlicher in Größe und Fell.
-
-### Fellpflege
-
-Lockiges und welliges Goldendoodle-Fell haart wenig, verfilzt aber leicht, besonders hinter den Ohren, unter den Beinen und am Halsband. Plane mehrmals pro Woche Bürsten bis auf die Haut und alle 6–8 Wochen einen Termin beim Hundefriseur ein. Kein Hund ist wirklich hypoallergen, Allergiker sollten die Elterntiere des Welpen also zuerst kennenlernen.
-
-### Gesundheit
-
-Ein Goldendoodle kann Probleme beider Elternrassen erben, darunter Hüft- und Ellbogendysplasie und Augenkrankheiten. Golden Retriever haben zudem ein hohes Krebsrisiko. Such nach Züchtern, die beide Elterntiere gesundheitlich untersuchen lassen, nicht nach „Doodle“-Züchtern, die Hybridvitalität versprechen.
-
-*Quellen: Goldendoodle Association of North America; AKC-Rassestandards für Golden Retriever und Pudel.*
+*Quellen: GANA Richtlinien; AKC Golden-Retriever- & Pudel-Gesundheitsstandards.*

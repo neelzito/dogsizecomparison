@@ -1,23 +1,23 @@
-Der Basset Hound stammt aus Frankreich, wo *bas* „niedrig“ bedeutet. Kurzbeinige Laufhunde wurden gezüchtet, damit Jäger zu Fuß mithalten konnten, während die Hunde der Fährte von Kaninchen und Hasen folgten. Die Rasse stammt vermutlich vom Saint-Hubert-Hund ab, dem Vorfahren des Bloodhounds, was ihre hervorragende Nase erklärt. In den 1860er-Jahren kamen Bassets nach Großbritannien und wurden in der ganzen englischsprachigen Welt beliebt, unterstützt durch die Werbung der Schuhmarke „Hush Puppies“. Heute ist er ein sanfter, gelassener und berühmt sturer Familienhund.
+In Frankreich (*bas* = „niedrig“) aus dem St.-Hubertus-Schweißhund gezüchtet, damit Jäger zu Fuß mit der langsamen, aber unbeirrbaren Hasen- und Kaninchensuche Schritt halten konnten, vereint der Basset Hound eine der besten Nasen der Hundewelt mit einem urkomischen, sanften und völlig unhektischen Gemüt.
 
-### Was die Größe eines Bassets im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Laut AKC-Standard sollte ein Basset nicht höher als 35,5 cm an der Schulter sein. Die meisten messen etwa 28–38 cm und reichen einem Erwachsenen bis knapp unter das Knie, sind für ihre Größe aber sehr schwer: etwa 18–29,5 kg. Das ist mehr als ein Border Collie, der fast 20 cm größer ist. Bassets sind lang, tiefbrüstig und schwer in den Knochen, deshalb empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=basset-hound) wegen ihrer Länge eine Box von etwa 107 cm (42 Zoll). Einen Basset ins Auto zu heben ist anstrengend, eine Rampe hilft, und für die Flugzeugkabine ist er zu schwer.
+Bassets sind herzensgute, gesellige Meutehunde, die **Kinder lieben, Fremde entspannt begrüßen und sich bestens mit anderen Hunden verstehen**. Im Haus sind sie tiefenentspannte Sofagenossen, die nach einer ausgedehnten Schnüffelrunde zufrieden vor sich hindösen. Im Vergleich zum lebhafteren, spritzigeren [Beagle](/de/vergleich/beagle-vs-basset-hound/) ist der Basset rund doppelt so schwer, im Wohnzimmer deutlich ruhiger und noch gemütlicher beim Ausführen von Kommandos.
 
-### Basset und Beagle
+### Typische Herausforderungen
 
-Der [Beagle](/compare/beagle-vs-basset-hound/) ist etwa gleich groß, doch ein Basset ist viel länger und etwa doppelt so schwer. Beide sind freundliche, verfressene Laufhunde, die gern ihrer Nase folgen.
+- **Nase schlägt Ohren:** Sobald eine spannende Spur in der Luft liegt, schaltet der Basset komplett auf Durchzug – Schleppleine im offenen Gelände und Hobbys wie [Mantrailing](/de/hundesport/#mantrailing) oder Nasenarbeit sind ideal.
+- **Charmanter Sturkopf & lautes Geläut:** Arbeitet für Käse oder Hühnchen gern mit, ignoriert Druck aber gelassen – und verfügt über ein tiefes, weit tragendes Heulen, das hellhörige Nachbarn rasch hören.
+- **Lange Ohren, Sabber & typischer Laufhund-Geruch:** Bodennahe Behänge sammeln Schmutz und Hefepilze (wöchentlich reinigen!), Lefzen tropfen beim Trinken, und die leicht ölige Haut riecht ohne gelegentliche Bäder typisch „hundig“.
+- **Schwerer Rücken auf kurzen Beinen:** Überraschend schwer (20–30 kg) – unbedingt schlank halten, Autorampen statt Sprüngen nutzen und beim Hochheben Brust und Hinterhand abstützen.
 
-### Die Nase zuerst
+### Passt gut vs. passt eher nicht
 
-Die Nase bestimmt das Leben eines Bassets. Auf einer Fährte ignoriert er dich womöglich völlig, deshalb dürfen viele im offenen Gelände nicht ohne Leine laufen. Sie gelten als berühmt langsam im Gehorchen, eher aus Sturheit als aus Mangel an Verstand. Geduldiges Training mit Futterbelohnung funktioniert am besten. Sie geben laut Laut, was Nachbarn nicht unbedingt schätzen.
+- **Passt hervorragend zu:** Entspannten Familien, geduldigen Ersthaltern mit Humor, Mehrhundehaushalten und ebenerdigen Häusern mit Garten.
+- **Passt eher nicht zu:** Hellhörigen Wohnungen ohne Belltoleranz, oberen Etagen ohne Aufzug (25 kg Treppensteigen!), peniblen Ordnungsfans oder Joggern mit Wunsch nach perfektem Freilauf.
 
-### Ohren, Augen und Gewicht
+### Gesundheit & Vorsorge
 
-Die langen Ohren schleifen am Boden, daher solltest du sie wöchentlich kontrollieren und reinigen, um Entzündungen vorzubeugen. Die hängenden Unterlider können Schmutz sammeln und sich entzünden. Bassets lieben Futter, und Übergewicht belastet ihren langen Rücken und die kurzen Beine, halte deinen Basset also schlank. Nutze Rampen statt Springen und stütze Rücken und Brust beim Hochheben.
+Achte auf Züchter mit Eltern-Befunden für **Glaukom / POAG** (DNA), **Augenlid-Fehlstellungen (Ektropium/Entropium)**, **Thrombopathie**, **Lafora-Epilepsie**, **Ellbogen-/Hüftchecks** sowie **Bandscheiben-Vorsorge (IVDD)**; wegen des tiefen Brustkorbs auch **Magendrehung (GDV)** im Blick behalten ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Ohrenentzündungen, Augenprobleme (Ektropium, grüner Star), Rückenprobleme, Ellbogendysplasie und, wie bei anderen tiefbrüstigen Rassen, Magendrehung. Bassets werden oft 12–13 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 163 (Basset Hound); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 163; AKC & The Kennel Club Rassestandards.*

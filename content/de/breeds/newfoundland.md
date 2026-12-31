@@ -1,19 +1,23 @@
-Der Neufundländer stammt von der Insel Neufundland vor der Ostküste Kanadas. Fischer setzten diese riesigen, kräftigen Hunde ein, um Netze einzuholen, Lasten zu tragen und Karren zu ziehen, und vor allem, um Menschen aus dem kalten Atlantik zu retten. Schwimmhäute, ein wasserabweisendes Doppelfell und kraftvolle Schwimmzüge machen den „Neufi“ zum geborenen Wasserrettungshund, und in mehreren Ländern wird er bis heute dafür ausgebildet. Berühmt ist die Rasse für ihr sanftes, geduldiges Wesen. Der Dichter Lord Byron schrieb eine berühmte Grabinschrift für seinen Neufundländer Boatswain.
+An der eisigen Küste Neufundlands dafür gezüchtet, schwere Fischernetze an Land zu ziehen und Menschen aus dem kalten Nordatlantik zu retten, genießt der Neufundländer weltweit den Ruf als ultimativer **sanfter Riese** – er vereint schwimmhäutige Wasserkraft mit außergewöhnlicher Geduld und Sanftmut gegenüber Kindern.
 
-### Was die Größe eines Neufundländers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Neufundländer-Rüde misst etwa 71 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt etwa 59–68 kg. Hündinnen messen etwa 66 cm und wiegen 45–55 kg. Mit seinem massigen Kopf, dem breiten Körper und dem dichten Fell wirkt ein Neufi riesig und füllt einen Raum. Er braucht ein großes Auto, eine Box von etwa 137 cm Länge (54 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=newfoundland)) und viel Platz im Haus. Rechne mit Sabber: auf Hemden, Wänden und an der Decke.
+Neufundländer sind berühmt für ihr gelassenes, gutmütiges und menschenfreundliches Wesen: Sie **lieben Kinder, begrüßen freundliche Besucher entspannt und kommen meist friedlich mit anderen Hunden und Haustieren aus**. Statt scharfem Schutztrieb bieten sie ruhige Wachsamkeit und beeindruckende Präsenz; sie lieben moderate tägliche Spaziergänge, Wasserarbeit oder Zughundesport und liegen ansonsten am liebsten zufrieden zu Füßen ihrer Familie. Im Trio der großen Sanftmütigen neben [Bernhardiner](/de/vergleich/neufundlaender-vs-bernhardiner/) und [Leonberger](/de/vergleich/leonberger-vs-neufundlaender/) ist der Neufundländer der unangefochtene Wasserspezialist.
 
-### Neufundländer, Bernhardiner und Leonberger
+### Typische Herausforderungen
 
-Diese drei sanften Riesen werden oft verglichen. Der [Bernhardiner](/compare/newfoundland-vs-saint-bernard/) ist etwas größer und kann schwerer sein. Der [Leonberger](/compare/leonberger-vs-newfoundland/) ist größer, ähnlich schwer und hat eine löwenartige Mähne. Alle drei brauchen viel Platz, viel Fellpflege und kräftige Halter.
+- **Sabber & Schlamm im Großformat:** Speichelfäden landen an Hosen, Wänden und Türrahmen – ein „Sabbertuch“ gehört zur Grundausstattung, und nasse Pfoten bringen den halben See mit ins Wohnzimmer.
+- **Hohe Hitzeempfindlichkeit:** Das extrem dichte, wasserabweisende Doppelfell macht warme Sommertage rasch gefährlich; Bewegung gehört in die kühlen Morgen- und Abendstunden mit Schatten und Schwimmgelegenheit.
+- **Fellpflege, Haaren & Riesenrasse-Kosten:** Gründliches Bürsten 3× pro Woche verhindert schmerzhaften Filz hinter Ohren und Hosen, während Futter, Tierarztmedikamente und Salonpflege auf Riesenrasse-Niveau liegen ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=newfoundland)).
+- **Langsames Wachstum & kurze Lebenserwartung:** Erst mit rund 2 Jahren körperlich ausgereift (Welpengelenke vor Treppen und Toben schützen!) bei einer typischen Lebenserwartung von 9–10 Jahren.
 
-### Wasser, Hitze und Bewegung
+### Passt gut vs. passt eher nicht
 
-Neufis lieben Wasser und sind an einem See oder am Meer am glücklichsten. Sie brauchen mäßige tägliche Bewegung statt langer Läufe. Ihr dichtes schwarzes, braunes oder schwarz-weißes Fell macht sie sehr hitzeempfindlich, im Sommer brauchen sie also Schatten, Wasser und Ruhe. Das Fell haart stark, besonders zweimal im Jahr, und muss mehrmals pro Woche gebürstet werden.
+- **Passt hervorragend zu:** Kühleren Regionen mit ebenerdigem Platz, Familien mit Kindern, See- und Küstenfans sowie entspannten Haltern, die Haare, Sabber und hohe Fixkosten gelassen nehmen.
+- **Passt eher nicht zu:** Heißen Sommerregionen, Etagenwohnungen ohne Aufzug, makellosen Haushalten mit Allergie gegen Sabber oder ambitionierten Marathonläufern.
 
-### Wachstum und Gesundheit
+### Wichtige Gesundheitsvorsorge
 
-Neufundländer-Welpen wachsen enorm schnell, füttere also ein Welpenfutter für große oder sehr große Rassen, halte sie schlank und vermeide harte Belastung und viele Treppen, solange sich die Gelenke entwickeln. Ihre volle Größe erreichen sie meist mit etwa 2 Jahren. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, eine Herzerkrankung namens Subaortenstenose (SAS) und Zystinurie, eine Störung mit Nieren- und Blasensteinen, für die es einen DNA-Test gibt. Wie die meisten sehr großen Rassen leben Neufundländer nicht lange, typischerweise 9–10 Jahre.
+Achte zwingend auf Züchter mit **Herzultraschall auf SAS** (Subaortenstenose – ein zentrales Rasserisiko), DNA-Test auf **Cystinurie**, **Hüft- (HD)** und **Ellbogen-Röntgen (ED)** sowie Augen-/Lidkontrollen – und kenne die Warnzeichen einer akuten **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 50 (Neufundländer); Newfoundland Club of America.*
+*Quellen: FCI-Standard Nr. 50; AKC & The Kennel Club Rassestandards; Newfoundland Club of America.*

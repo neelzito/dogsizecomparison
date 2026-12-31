@@ -1,19 +1,23 @@
-Der Griffon Korthals wurde in den 1870er-Jahren von Eduard Korthals entwickelt, einem Niederländer, der in Deutschland und später in Frankreich arbeitete. Er wollte den „ultimativen Jagdhund“: einen vielseitigen Hund, der an Land und im Wasser vorsteht, apportiert und Fährten arbeitet, in einem Tempo, das zu Jägern zu Fuß passt. In den USA heißt er Wirehaired Pointing Griffon. Sein harsches, drahtiges Fell mit Bart und Augenbrauen gibt ihm ein raues, verwegenes Aussehen.
+In den 1870er-Jahren vom Niederländer Eduard Korthals in Deutschland und Frankreich als vielseitiger „Vollgebrauchs-Jagdhund“ für Jäger zu Fuß geschaffen, steht der Griffon Korthals (Wirehaired Pointing Griffon) vor, spurt und apportiert gleichermaßen leidenschaftlich im dichten Gestrüpp wie im eisigen Wasser. Im Vergleich zu weiträumigeren Vorstehhunden wie [Magyar Vizsla](/de/vergleich/magyar-vizsla-vs-griffon-korthals/) oder [Irish Red and White Setter](/de/vergleich/irish-red-and-white-setter-vs-griffon-korthals/) arbeitet er deutlich führernäher – ähnlich kooperativ wie der [Kleine Münsterländer](/de/vergleich/kleiner-muensterlaender-vs-griffon-korthals/) und ebenso wasserverrückt wie der [Barbet](/de/vergleich/barbet-vs-griffon-korthals/).
 
-### Was die Größe eines Griffon Korthals im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 56–61 cm Schulterhöhe für Rüden und 51–56 cm für Hündinnen. Rüden wiegen etwa 22,5–32 kg, Hündinnen 16–22,5 kg. Einem Erwachsenen reicht ein Griffon etwa bis zur Mitte des Oberschenkels. Er ist kräftig und etwas länger als hoch. Der [Hundebox-Rechner](/calculators/crate-size/#breed=wirehaired-pointing-griffon) empfiehlt eine Box von etwa 107 cm Länge (42 Zoll).
+Hinter dem struppigen Bart und den buschigen Brauen schlägt ein bemerkenswert sanftes, humorvolles und menschenbezogenes Herz. Der Griffon Korthals gilt als ausgesprochen kinderlieb, leichtführig und entspannt im Familienverbund. Draußen zeigt er unermüdliche Jagdpassion und glänzt bei Dummyarbeit, Schwimmen, [Mantrailing](/de/hundesport/#mantrailing) und [Obedience](/de/hundesport/#obedience).
 
-### Griffon Korthals, Magyar Vizsla und Kleiner Münsterländer
+### Typische Herausforderungen
 
-Der [Magyar Vizsla](/compare/vizsla-vs-wirehaired-pointing-griffon/) ist etwa gleich groß, mit kurzem, goldenem Fell. Der [Kleine Münsterländer](/compare/small-munsterlander-vs-wirehaired-pointing-griffon/) ist etwas kleiner und leichter. Der [Irish Red and White Setter](/compare/irish-red-and-white-setter-vs-wirehaired-pointing-griffon/) ist größer und leichter.
+- **Echter Vollgebrauchs-Anspruch:** Für ganztägige Revierarbeit gezüchtet; braucht täglich 90+ Minuten Bewegung plus Nasen- oder Apportierarbeit statt nur kurzer Leinenrunden.
+- **Starke Bindung ans Rudel:** Sensibel und sehr anhänglich – häufiges, langes Alleinsein führt rasch zu Trennungsstress, Fiepen oder Zerstörung.
+- **Unwiderstehlicher Wasser- und Wildreiz:** Teiche, Schlammpfützen und Federwild wirken magnetisch; konsequenter Rückruf und Impulskontrolle sind ab dem Welpenalter Pflicht.
+- **Tropfender Bart & Trimmfell:** Haart erfreulich wenig, verlangt aber wöchentliches Bürsten, gelegentliches Trimmen und täglich ein Handtuch für Bart und Pfoten nach Trinken und Matsch.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Griffons sind freundlich, arbeitswillig und ihrer Familie ergeben und gut mit Kindern. Sie brauchen viel Bewegung und Kopfarbeit und lieben Wasser.
+- **Passt hervorragend zu:** Jägern, Wanderern, Hundesportlern und aktiven Familien, die Matschpfoten, nasse Bärte und tägliche Zusammenarbeit in der Natur lieben.
+- **Passt eher nicht zu:** Peniblen Sauberkeitsfans, Vollzeit-Pendlern, bewegungsarmen Haushalten oder harten Ausbildern.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das drahtige Fell haart wenig und braucht wöchentliches Bürsten und gelegentliches Trimmen. Bekannte Gesundheitsprobleme sind Hüftdysplasie und Augenerkrankungen. Griffons werden oft 12–15 Jahre alt.
+Eine überwiegend robuste, langlebige Rasse (12–15 Jahre). Achte auf Eltern-Befunde zu **Hüften und Ellbogen (HD/ED)**, **Augen (PRA/Ektropium)**, **Schilddrüse** sowie regelmäßige **Ohrenkontrollen** nach dem Schwimmen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 107 (Griffon Korthals).*
+*Quellen: FCI-Standard Nr. 107 (Griffon d'arrêt à poil dur Korthals); AKC-Rassestandard.*

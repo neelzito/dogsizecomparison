@@ -1,19 +1,23 @@
-The Patterdale Terrier is a working terrier from the Lake District in north-west England, named after the village of Patterdale near Ullswater. Farmers and huntsmen bred it in the 20th century to tackle foxes in rocky fell country, where it had to work underground and stand up to tough quarry. It's bred for working ability rather than looks, and The Kennel Club doesn't recognise it. Breed clubs such as the Patterdale Terrier Club of America and the UKC keep standards.
+Forged in the rocky fells around Patterdale in England's Lake District to bolt tough foxes underground, the Patterdale Terrier was never softened for the show ring—neither the FCI nor The Kennel Club recognises it. In a compact 5–6.5 kg body sits **one of the hardest-driving working terriers alive**, far grittier and higher-octane than its cousin the [Border Terrier](/compare/border-terrier-vs-patterdale-terrier/).
 
-### What a Patterdale's size means at home
+### Personality & everyday behaviour
 
-Patterdales typically stand about 25.5–38 cm at the shoulder, around mid-shin on an adult, and weigh about 5–6.5 kg (11–14 lb). Their narrow chest lets them squeeze into fox earths. A Patterdale usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=patterdale-terrier). It fits the airline cabin weight limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=patterdale-terrier).
+Laser-focused, fearless and endlessly energetic, a Patterdale is deeply loyal and affectionate with an owner who earns its respect and gives it a real job. Smooth, broken or rough coats in black, red or chocolate shed dirt easily. Structured outlets—[Agility](/sports/#agility), scent work, barn hunt or long rugged hikes—channel its tenacity into joyful partnership, and its compact frame easily fits [airline cabins](/calculators/airline-cabin/#breed=patterdale-terrier).
 
-### Patterdale vs Border Terrier
+### Common challenges to watch for
 
-The [Border Terrier](/compare/border-terrier-vs-patterdale-terrier/) is a little taller and heavier and usually calmer. Patterdales are often black, red or chocolate, with a smooth, broken or rough coat.
+- **Extreme, non-negotiable prey drive:** Bred to dispatch quarry without hesitation—cats, rabbits, chickens and rodents are targets, and recall vanishes the second game moves.
+- **Dog-selectivity & scrappiness:** Often quick to pick fights or refuse to back down from much larger dogs; busy dog parks are a poor idea.
+- **Relentless stamina & chewing power:** A bored Patterdale shreds tough toys, furniture and plasterboard in record time and needs daily physical plus mental work.
+- **Fortress-level fencing required:** Climbs, digs and squeezes through narrow gaps—standard garden fencing rarely holds a determined Patterdale.
 
-### A working terrier
+### Best fit vs. poor fit
 
-Patterdales are intense, energetic and fearless, with a very strong prey drive. They need a lot of exercise and mental work, and a very secure garden. They can be scrappy with other dogs and aren't usually safe with small pets. With an active, experienced owner, they're loyal and affectionate.
+- **Thrives with:** Experienced, active, no-nonsense terrier people or working-dog handlers who respect high drive and can provide rugged daily exercise and secure containment.
+- **Tough match for:** First-time dog owners, multi-pet homes with cats or small animals, casual off-lead park walkers or sedentary families.
 
-### Care and health
+### Health watch-outs
 
-The coat is easy to care for. Patterdales are generally hardy. Known problems include eye conditions and skin allergies. They often live 13–15 years.
+Selected strictly for function, Patterdales are remarkably tough and often live 13–15 years. Because formal registries are limited, ask breeders closely about **eye health** (lens luxation, glaucoma, cataracts), **patellas** and **skin allergies** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: Patterdale Terrier Club of America breed standard; United Kennel Club.*
+*Sources: Patterdale Terrier Club of America breed standard; United Kennel Club (UKC).*

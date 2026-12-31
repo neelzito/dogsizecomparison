@@ -1,19 +1,23 @@
-The Plott Hound is named after Johannes Plott, a German immigrant who brought hunting dogs to North Carolina around 1750. The Plott family bred these dogs for generations to hunt bears and wild boar in the Great Smoky Mountains. Unlike most American coonhounds, which descend from English foxhounds, the Plott has German roots. It's the state dog of North Carolina, and it's known for its brindle coat and bold, determined nature.
+North Carolina's official state dog—developed from German Hanoverian-type scent hounds brought by Johannes Plott around 1750 to track and bay bears and wild boar in the Great Smoky Mountains—the brindle-coated Plott Hound stands apart from every English-rooted American coonhound. Behind its affectionate family loyalty beats the **fearless, relentless drive of a big-game cold-trailer**.
 
-### What a Plott's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 20–25 in (51–63.5 cm) at the shoulder and 50–60 lb (22.5–27 kg) for males, and 20–23 in (51–58.5 cm) and 40–55 lb (18–25 kg) for females. A Plott reaches roughly an adult's knee. The [crate size calculator](/calculators/crate-size/#breed=plott-hound) suggests a 42″ (107 cm) crate for an average male.
+Athletic, bold and deeply devoted to its household, a Plott is steadier and heavier-boned than a [Pharaoh Hound](/compare/pharaoh-hound-vs-plott-hound/) and more pack-oriented than a [Thai Ridgeback](/compare/plott-hound-vs-thai-ridgeback/). It thrives when given serious endurance hikes, running partners or structured [Mantrailing](/sports/#mantrailing). Properly worked every day, it transforms into a warm, affectionate, low-grooming companion indoors.
 
-### Plott vs Pharaoh Hound and Thai Ridgeback
+### Common challenges to watch for
 
-The [Pharaoh Hound](/compare/pharaoh-hound-vs-plott-hound/) is taller and a little lighter. The [Thai Ridgeback](/compare/plott-hound-vs-thai-ridgeback/) is about the same size.
+- **Relentless big-game scent drive:** Bred to stay on cold trails for hours and hold dangerous quarry—unreliable off-lead around wildlife and unsafe with cats or small pets.
+- **Ringing, carry-for-miles bay:** Its booming hound voice announces trails, visitors and boredom loudly enough to clash with apartment or tight suburban living.
+- **High stamina & slow mental fatigue:** Casual strolls barely warm up a 22–27 kg working Plott; under-exercised dogs chew, pace and test boundaries.
+- **Strong-willed & occasionally dog-selective:** Courageous and assertive enough to stand its ground with pushy dogs—requires confident, fair, reward-based leadership and early socialisation.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Plotts are loyal, brave and intelligent, affectionate with their family. They need a lot of exercise, and their nose and hunting drive are strong. They have a loud, ringing bay.
+- **Thrives with:** Active, outdoorsy, experienced hound owners, trail runners or tracking enthusiasts with secure fencing and space where a real hound voice is welcome.
+- **Tough match for:** Urban apartments, sedentary households, multi-pet homes with cats or owners wanting quiet, off-lead compliance.
 
-### Care and health
+### Health watch-outs
 
-The short, glossy coat needs only weekly brushing. Known health problems include bloat and hip dysplasia. Plotts often live 12–14 years.
+Generally sturdy with a 12–14 year lifespan. Prioritise parent **hip dysplasia** clearances, keep floppy ears clean against infections, and manage **bloat (GDV)** risk in this deep-chested breed through split meals and post-meal rest ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: AKC breed standard and breed history; National Plott Hound Association.*

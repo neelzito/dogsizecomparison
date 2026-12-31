@@ -1,19 +1,23 @@
-Der Gordon Setter ist der Setter Schottlands, benannt nach dem 4. Herzog von Gordon, der in den 1820er-Jahren auf Gordon Castle schwarz-lohfarbene Setter züchtete. Schwarz-lohfarbene Setter gab es in Schottland schon vorher, doch der Zwinger des Herzogs machte sie berühmt. Gordons wurden auf Ausdauer und gute Nase statt auf Tempo gezüchtet, um den ganzen Tag im Moor nach Moorhühnern zu suchen. Er ist der kräftigste der Setter und ein treuer, anhänglicher Familienhund für aktive Haushalte.
+Für endlose Jagdtage im schottischen Hochmoor auf Moorhühner gezüchtet – auf Ausdauer und feine Nase statt bloßes Tempo –, ist der schwarz-lohfarbene Gordon Setter der kräftigste, überlegteste und familienbezogenste aller Setter. Während der [Irish Red Setter](/de/vergleich/gordon-setter-vs-irish-red-setter/) feurigen Überschwang und der [English Setter](/de/vergleich/english-setter-vs-gordon-setter/) offene Freundlichkeit für alle mitbringt, bleibt der Gordon ein innig treuer Ein-Familien-Jagdhund mit leichter Wachsamkeit.
 
-### Was die Größe eines Gordons im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 61–68,5 cm und 25–36,5 kg für Rüden sowie 58,5–66 cm und 20,5–32 kg für Hündinnen. Einem Erwachsenen reicht ein Gordon etwa bis zur Mitte des Oberschenkels. Er ist kräftig, gut bemuskelt und sportlich. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=gordon-setter).
+Ist er körperlich und geistig ausgelastet, zeigt sich der Gordon Setter im Haus ruhig, würdevoll und extrem anhänglich. Fremden gegenüber verhält er sich oft höflich reserviert und meldet Besuch zuverlässig – wachsamer als seine Setter-Vettern. Draußen jedoch läuft sein Ausdauermotor auf Hochtouren: lange Wanderungen, Joggen, Feldarbeit oder [Mantrailing](/de/hundesport/#mantrailing) lasten seine feine Nase und seinen muskulösen 25–36-kg-Körper ideal aus.
 
-### Gordon, Irish und English Setter
+### Typische Herausforderungen
 
-Der [Irish Red Setter](/compare/gordon-setter-vs-irish-setter/) ist etwas größer und ähnlich schwer, mit mahagonirotem Fell. Der [English Setter](/compare/english-setter-vs-gordon-setter/) ist im Schnitt etwas größer und schwerer, mit gesprenkeltem Belton-Fell. Der Gordon ist immer schwarz-lohfarben, mit kräftigerem Körper und Kopf als die anderen Setter.
+- **Spätentwickler (2–3 Jahre):** Bleibt deutlich länger pubertär und stürmisch als gedacht und braucht geduldige, verlässliche Begleitung durch die Jugendjahre.
+- **Weiträumiger Vogel-Jagdtrieb:** Sucht im Feld weit voraus und blendet bei Federwild leicht alles aus; Pfeifen-Rückruf und Antijagdtraining gehören von klein auf dazu.
+- **Eigenwillige Dickköpfigkeit:** Selbstständiger als ein Labrador – arbeitet motiviert und partnerschaftlich mit, sperrt sich aber gegen harten Drill.
+- **Hohes Laufpensum & Pflege:** Benötigt täglich 90–120 Minuten echte Bewegung sowie mehrmals wöchentliches Bürsten der seidigen Befederung.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Gordons sind treu, anhänglich und selbstbewusst, ihrer Familie ergeben und Fremden gegenüber manchmal zurückhaltend. Sie sind bessere Wachhunde als andere Setter. Sie werden spät erwachsen und bleiben ein paar Jahre welpenhaft. Sie brauchen jeden Tag mindestens ein bis zwei Stunden Bewegung, am besten mit freiem Laufen auf sicherem Gelände. Ihr Jagdtrieb auf Vögel ist stark, der Rückruf braucht also viel Training. Sie können stur sein, daher funktioniert geduldige, konsequente Erziehung am besten.
+- **Passt hervorragend zu:** Naturverbundenen, sportlichen Familien, Wanderern, Läufern oder Jägern mit Platz, die einen loyalen, ausdauernden Begleiter suchen.
+- **Passt eher nicht zu:** Bequemen Haushalten, kleinen Stadtwohnungen oder Haltern, die ohne Trainingsaufwand entspannten Freilauf erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange, seidige Fell mit Befederung braucht mehrmals pro Woche Bürsten und regelmäßiges Schneiden an Pfoten und Ohren. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Magendrehung, Schilddrüsenunterfunktion sowie progressive Retinaatrophie (PRA) und zerebelläre kortikale Degeneration (eine Nervenerkrankung), für die es jeweils DNA-Tests gibt. Gordons werden oft 12–13 Jahre alt.
+Achte auf **HD- und ED-Auswertungen**, **Schilddrüsen-Checks**, **Augenuntersuchungen** sowie DNA-Tests auf **rcd4-PRA** und **Zerebelläre Ataxie (CCA)**; informiere dich zudem über **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung: rund 12–13 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 6 (Gordon Setter); Gordon Setter Club of America.*
+*Quellen: FCI-Standard Nr. 6 (Gordon Setter); AKC-Rassestandard; Gordon Setter Club of America.*

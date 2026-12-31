@@ -1,23 +1,23 @@
-The Tosa (or Tosa Inu) is a large Japanese mastiff from the former Tosa province, now Kōchi Prefecture, on the island of Shikoku. It was developed in the late 19th century by crossing native Japanese dogs with Western breeds such as the Mastiff, Bulldog, Great Dane and Saint Bernard, specifically for Japanese dog fighting. Tosas are still used in this way in parts of Japan. Outside Japan, the breed is rare and widely restricted.
+Created in late 19th-century Shikoku by crossing native Japanese fighting dogs with Western Mastiffs, Bulldogs, Great Danes and Saint Bernards, the Tosa (Tosa Inu) was purpose-bred for silent, ritualised sumo-style dog fighting—and remains legally restricted or outright banned across much of the world. Compared with massive guardians like the [Boerboel](/compare/boerboel-vs-tosa/) or [Caucasian Shepherd Dog](/compare/caucasian-shepherd-dog-vs-tosa/), the Tosa is eerily quiet, stoic and intensely focused rather than loudly demonstrative.
 
-### Laws and restrictions
+### Personality & everyday behaviour
 
-The Tosa is banned or restricted in many countries. In the UK, it's one of the four types banned under the Dangerous Dogs Act 1991. Many other countries, regions and cities ban it or require special permits, insurance or muzzles. Check the current laws where you live, and where you plan to travel or move, before considering one.
+Inside a calm, structured home, a well-bred Tosa is surprisingly gentle, dignified and deeply loyal to its immediate family, rarely barking without real cause. Outside, however, it carries the immense physical leverage of a 45–90 kg fighting molosser combined with **serious guarding instincts and deep suspicion of unfamiliar dogs and trespassers**.
 
-### What a Tosa's size means at home
+### Common challenges to watch for
 
-Tosas vary a lot in size. Japanese fighting lines can be much smaller than Western show lines. The figures on this page cover about 55–82 cm at the shoulder and 45.5–90.5 kg (100–200 lb). A Tosa reaches roughly an adult's mid-thigh. It's massive and powerful, and its weight puts it in the giant size class on this site. It needs a large vehicle and a 54″ (137 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=tosa).
+- **Strict legal bans & restrictions:** Banned outright under the **UK Dangerous Dogs Act 1991** and listed on strict breed-specific **Rasselisten** across Germany, Austria and Switzerland (import bans, permits, mandatory muzzle/lead, higher taxes and liability insurance). Always verify national and local law first.
+- **High dog-on-dog aggression risk:** Specifically selected to fight other dogs silently without warning signals—dog parks and off-lead encounters are completely unsuitable.
+- **Overwhelming physical power:** Even a calm lunge from a giant molosser requires rock-solid management, secure high fencing and a handler capable of absolute control.
+- **Substantial lifetime costs:** Giant-breed food bills, specialist insurance and orthopaedic veterinary care add up quickly ([dog cost calculator](/calculators/dog-cost/#breed=tosa)).
 
-### Tosa vs Boerboel and Caucasian Shepherd
+### Best fit vs. poor fit
 
-The [Boerboel](/compare/boerboel-vs-tosa/) is shorter on average but usually heavier. The [Caucasian Shepherd](/compare/caucasian-shepherd-dog-vs-tosa/) is a little shorter and lighter on average, with a thick coat.
+- **Thrives with:** Rare, highly experienced giant-molosser specialists living legally on private, securely fenced rural property with zero illusions about management.
+- **Tough match for:** First-time owners, multi-dog homes, urban apartments, casual walkers or anyone living in restricted jurisdictions.
 
-### Temperament
+### Health watch-outs
 
-A well-bred, well-raised Tosa can be calm and quiet with its family. But it was bred for fighting and guarding, so it needs a very experienced owner, extensive socialisation and secure handling. Many are intolerant of other dogs. It's not a breed for first-time owners.
-
-### Care and health
-
-The short coat needs little grooming. Known health problems include hip and elbow dysplasia, bloat and heart problems. Tosas often live 10–12 years.
+Average lifespan is 10–12 years. Prioritise breeders testing for **hip and elbow dysplasia (HD/ED)**, **cardiac disease (DCM)**, **eyelid issues (entropion/ectropion)** and learn emergency **gastric dilatation-volvulus (bloat/GDV)** prevention ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: FCI standard No. 260 (Tosa); UK Dangerous Dogs Act 1991; AKC breed information.*

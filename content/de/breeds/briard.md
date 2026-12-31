@@ -1,23 +1,23 @@
-Der Briard (*Berger de Brie*) ist eine alte französische Hütehunderasse aus der Brie, östlich von Paris. Er hütete und bewachte Schafe und arbeitete dabei oft selbstständig über große Flächen. Im Ersten Weltkrieg diente er der französischen Armee als Wach-, Melde- und Suchhund und fand Verwundete auf dem Schlachtfeld. Mit seinem langen, zotteligen Fell, Bart und Augenbrauen wurde er als „ein Herz im Pelz“ beschrieben. Wie der Beauceron hat er doppelte Afterkrallen an den Hinterbeinen, die der Standard verlangt.
+Ein uralter französischer Schäferhund aus der Brie-Region – im Ersten Weltkrieg als Melde- und Sanitätshund berühmt geworden und poetisch **„ein Herz, eingewickelt in Fell“** genannt –, ist der langhaarige, doppelt bekrallte Briard (*Berger de Brie*) seiner eigenen Familie tief und zärtlich ergeben, im Alltag aber spürbar **willensstärker, wachsamer und pflegeintensiver**, als es sein zotteliger Märchenlook vermuten lässt.
 
-### Was die Größe eines Briards im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 58,5–68,5 cm Schulterhöhe für Rüden und 56–65 cm für Hündinnen. Briards wiegen typischerweise etwa 25–45,5 kg. Einem Erwachsenen reicht ein Briard etwa bis zur Mitte des Oberschenkels, und sein Fell lässt ihn noch größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=briard).
+In seinem eigenen vertrauten Haushalt zeigt sich der Briard grenzenlos loyal, humorvoll, feinfühlig und mit einem Elefantengedächtnis ausgestattet (er merkt sich Güte wie Ungerechtigkeit jahrelang!), und glänzt beim Hüten, [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience) und Fährten. Verglichen mit dem weicheren, gefälligeren [Weißen Schweizer Schäferhund](/de/vergleich/briard-vs-weisser-schweizer-schaeferhund/) ist der Briard spürbar **eigenständiger, territorialer und reservierter gegenüber Fremden** und behält Kinder wie Haus aufmerksam im Blick.
 
-### Briard, Weißer Schweizer Schäferhund und Saarloos-Wolfhund
+### Typische Herausforderungen
 
-Der [Weiße Schweizer Schäferhund](/compare/briard-vs-white-swiss-shepherd-dog/) ist etwa gleich groß, mit glatterem weißem Fell. Der [Saarloos-Wolfhund](/compare/briard-vs-saarloos-wolfdog/) ist größer und etwas schwerer. Das lange Fell des Briards kann schwarz, grau oder falbfarben sein.
+- **Gewaltiger Fellpflege-Aufwand & nasser Bart:** Das lange, leicht gewellte Ziegenhaar haart kaum, verfilzt aber zu solidem Panzerfilz ohne **gründliches Durchbürsten bis auf die Haut 2–3× pro Woche** (mehrere Stunden Arbeit!), sammelt Zweige, Matsch und Schnee und tropft nach jedem Trinken ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=briard)).
+- **Eigenständiger Hüte- und Wächterkopf:** Willensstark und spätreifend – verlangt ruhige, geduldige, absolut konsequente positive Führung und frühe Sozialisierung, damit Fremden-Vorsicht souverän bleibt.
+- **Kinder hüten & Durchsetzungsstärke bei Artgenossen:** Neigt dazu, rennende Kinder einzukreisen und gegenüber fremden Hunden selbstbewusst aufzutreten.
+- **Hoher täglicher Auslastungsbedarf:** Braucht rund 90 Minuten flotte Bewegung plus echte Kopfarbeit täglich.
 
-### Wesen und Erziehung
+### Passt gut vs. passt eher nicht
 
-Briards sind treu, intelligent und beschützend, sehr ihrer Familie ergeben und Fremden gegenüber oft zurückhaltend. Sie haben einen starken Hütetrieb und versuchen womöglich, Kinder oder andere Haustiere zu hüten. Sie können eigenständig und eigenwillig sein, deshalb brauchen sie frühe Sozialisierung und konsequente, positive Erziehung. Sie brauchen täglich Bewegung und Kopfarbeit und glänzen beim Hüten, im Agility und in der Unterordnung.
+- **Passt hervorragend zu:** Souveränen, aktiven, humorvollen Haltern mit Freude an regelmäßiger Fellpflege auf der Suche nach einem tief loyalen, wachsamen französischen Hütehund.
+- **Passt eher nicht zu:** Ersthaltern auf der Suche nach einem pflegeleichten Jedermann-Hund, Ordnungsfans ohne Toleranz für nasse Bärte oder Bürst-Muffeln.
 
-### Fellpflege
+### Wichtige DNA- & Gesundheitsvorsorge
 
-Das lange, leicht gewellte Fell des Briards ist eine große Verpflichtung. Es muss mindestens zweimal pro Woche gründlich bis auf die Haut gebürstet werden, damit es nicht verfilzt. Der Bart sammelt Futter, Wasser und Schmutz und muss regelmäßig gesäubert werden. Das Fell haart wenig, fängt aber alles ein, von Laub bis Schnee, rechne also mit Dreck.
+Verlange Eltern-DNA-Tests für **CSNB (Kongenitale Stationäre Nachtblindheit)** – durch Testung sicher vermeidbar! – sowie **Hüften (HD)**, **Schilddrüse**, **eU (ektopische Ureteren)**-Vorsorge und achte auf die Warnzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Doppelte Afterkrallen an den Hinterläufen sind vom Standard vorgeschrieben.
 
-### Gesundheit
-
-Bekannte Gesundheitsprobleme sind Hüftdysplasie, Magendrehung, Schilddrüsenunterfunktion und die kongenitale stationäre Nachtblindheit, eine erbliche Augenkrankheit, für die es einen DNA-Test gibt. Briards werden oft etwa 12 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 113 (Berger de Brie); Briard Club of America.*
+*Quellen: FCI-Standard Nr. 113 (Berger de Brie); AKC & Briard Club of America.*

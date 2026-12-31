@@ -1,19 +1,23 @@
-Der Petit Basset Griffon Vendéen, kurz PBGV, ist ein kleiner französischer Laufhund aus der Vendée an der Atlantikküste. Sein Name beschreibt ihn: *petit* (klein), *basset* (niedrig), *griffon* (rauhaarig) und *Vendéen* (aus der Vendée). Gezüchtet wurde er, um Kaninchen und Hasen durch dichtes Brombeergestrüpp und raues Gelände zu jagen, oft in der Meute. Ein PBGV namens Buddy Holly gewann 2023 „Best in Show“ auf der Westminster.
+An der rauen französischen Atlantikküste gezüchtet, um Kaninchen und Hasen in der Meute durch dichtes Dornengestrüpp zu stöbern – *petit* (klein), *basset* (niedrig), *griffon* (rauhaarig) –, erlangte der Petit Basset Griffon Vendéen (PBGV) spätestens mit dem Westminster-Gesamtsieg 2023 Weltruhm. Hinter dem wuscheligen Pony steckt ein **unverbesserlich fröhlicher Meute-Clown** mit eigenständiger Laufhund-Nase.
 
-### Was die Größe eines PBGV im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 33–38 cm Schulterhöhe, und PBGVs wiegen etwa 11,5–18 kg. Einem Erwachsenen reicht ein PBGV bis knapp unter das Knie. Er ist länger als hoch, robust und rauhaarig. Er braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=petit-basset-griffon-vendeen). Für die Flugzeugkabine ist er zu schwer.
+Offen, menschenfreundlich und bestens gelaunt blüht der PBGV in Gesellschaft von Familie und Artgenossen auf. Etwas rauhaariger als der [Basset Fauve de Bretagne](/de/vergleich/basset-fauve-de-bretagne-vs-petit-basset-griffon-vendeen/), begeistert er auf ausgiebigen Schnüffelrunden und beim [Mantrailing](/de/hundesport/#mantrailing) und schaltet nach ordentlicher Nasenarbeit entspannt auf Familienmodus um.
 
-### PBGV, Grand Basset Griffon Vendéen und Basset Fauve
+### Typische Herausforderungen
 
-Der Grand Basset Griffon Vendéen (GBGV) ist sein größerer Vetter. Der [Basset Fauve de Bretagne](/compare/basset-fauve-de-bretagne-vs-petit-basset-griffon-vendeen/) ist etwa gleich groß, mit kurzem, falbfarbenem Fell. Der PBGV ist hochbeiniger und weniger schwer als der Basset Hound.
+- **Nase am Boden, Rückruf aus:** Sobald Wildgeruch lockt, schaltet er auf Durchzug – Schleppleine und ein ausbruchsicherer Garten gehören zum Alltag.
+- **Mitteilsamer Spurlaut:** Als Meutehund kommentiert er Aufregung, Alleinsein oder Wildspuren gern mit melodischem, kräftigem Gebell.
+- **Charmanter Eigenkopf:** Zu schlau für stupiden Drill – er reagiert auf fröhliches, futterbelohntes Training mit Humor, niemals auf Härte.
+- **Strubbelfell & Buddel-Leidenschaft:** Das raue Fell braucht wöchentliches Bürsten, gelegentliches Trimmen und regelmäßige Ohrenpflege; gelangweilt gestaltet er Beete um.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-PBGVs sind fröhlich, neugierig und freundlich, gut mit Kindern und anderen Hunden. Als Laufhunde folgen sie ihrer Nase, und der Rückruf kann unzuverlässig sein. Außerdem sind sie lautfreudig. Sie brauchen tägliche Spaziergänge, die lang genug zum Schnüffeln und Erkunden sind, und einen sicher eingezäunten Garten.
+- **Passt hervorragend zu:** Humorvollen, aktiven Familien oder Mehrhundehaushalten, die ausgedehnte Schnüffelspaziergänge lieben und einen extrem sozialen, fröhlichen Laufhund schätzen.
+- **Passt eher nicht zu:** Lärmempfindlichen Mietwohnungen, Haltern mit Wunsch nach absolutem Freilauf-Gehorsam oder Vollzeit-Alleinbleiben.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das raue, zerzauste Fell braucht wöchentliches Bürsten und gelegentliches Trimmen. Bekannte Gesundheitsprobleme sind Augenkrankheiten (primäre Linsenluxation, persistierende Pupillarmembran), Hüftdysplasie und Rückenprobleme. PBGVs werden oft 14–16 Jahre alt.
+Die Rasse wird häufig 14–16 Jahre alt. Achte bei Züchtern auf den **POAG-DNA-Test (Primäres Offenwinkelglaukom)**, **Primäre Linsenluxation (PLL)**, jährliche **Augenuntersuchungen (PPM)**, **Hüften (HD)**, **Rücken (Bandscheiben)** und **Ohrenentzündungen** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 67 (Petit Basset Griffon Vendéen); Westminster Kennel Club.*
+*Quellen: FCI-Standard Nr. 67; AKC Rassestandard; Westminster Kennel Club.*

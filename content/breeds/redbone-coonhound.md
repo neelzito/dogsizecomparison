@@ -1,19 +1,23 @@
-The Redbone Coonhound is an American scent hound bred in the southern states to hunt raccoons and, sometimes, larger game. It descends from red foxhounds brought to America by Scottish and Irish immigrants. It's known for its solid red coat, its sweet, pleading expression and its melodious bay. It was made famous by Wilson Rawls's novel *Where the Red Fern Grows* (1961), about two Redbones.
+Bred in the American South from Scottish and Irish red foxhounds to trail and tree raccoons and larger game—and immortalised in Wilson Rawls's *Where the Red Fern Grows* (1961)—the Redbone Coonhound blends a **mellow, affectionate homebody** indoors with an **unstoppable scent-driven athlete** the instant its paws hit grass, closely paralleling the [Treeing Walker Coonhound](/compare/redbone-coonhound-vs-treeing-walker-coonhound/).
 
-### What a Redbone's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 21–26 in (53.5–66 cm) for females. Redbones weigh about 20.5–32 kg (45–70 lb). A Redbone reaches roughly an adult's mid-thigh. It's lean, athletic and fast. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=redbone-coonhound).
+Beneath that gleaming mahogany coat and soulful expression sits a warm, easy-going, pack-oriented hound that adores family company, gets along effortlessly with other dogs and happily naps on the sofa after real work. Outdoors, a switch flips: Redbones lock onto cold trails with astonishing stamina, excelling at [Mantrailing](/sports/#mantrailing), nosework, hiking and long-distance running.
 
-### Redbone vs Treeing Walker and Bluetick
+### Common challenges to watch for
 
-The [Treeing Walker Coonhound](/compare/redbone-coonhound-vs-treeing-walker-coonhound/) is about the same size, tricoloured. The Bluetick is similar in height but heavier.
+- **Selective deafness on scent:** Once a Redbone's nose catches wildlife, recall vanishes—never trust one off-lead in unfenced woodland or near roads.
+- **Resonant, carrying bay:** Their musical bawl was built to echo across valleys; bored or isolated hounds quickly alienate close neighbours.
+- **Relentless counter-surfing & food drive:** Tall, agile and deeply food-motivated, they raid unattended kitchens and swallow unsafe items on walks.
+- **Real stamina demands:** A quick block walk won't touch a 21–32 kg hunting hound; they need 60–90+ minutes of brisk exercise plus scent games daily.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Redbones are easy-going and affectionate at home, and determined hunters outdoors. They need plenty of daily exercise, and their nose leads them, so recall is unreliable. They bay loudly and love food.
+- **Thrives with:** Outdoorsy, active families or runners with a high, securely fenced garden who enjoy scent sports and don't mind hound music.
+- **Tough match for:** Thin-walled flats, off-lead walkers expecting Labrador-style recall, or sedentary households.
 
-### Care and health
+### Health watch-outs
 
-The short, smooth coat needs only weekly brushing, and the ears need regular cleaning. Known health problems include hip dysplasia and ear infections. Redbones often live 12–15 years.
+Generally robust and long-lived (12–15 years), Redbones still warrant parent screening for **hip dysplasia (HD)**, **eye conditions (PRA)** and **coonhound paralysis** awareness, plus regular cleaning of those long drop ears to prevent chronic infections ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; United Kennel Club breed standard.*
+*Sources: AKC breed standard and breed history; United Kennel Club (UKC) breed standard.*

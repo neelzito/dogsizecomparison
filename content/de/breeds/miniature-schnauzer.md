@@ -1,23 +1,23 @@
-Der Zwergschnauzer entstand Ende des 19. Jahrhunderts in Deutschland aus dem Mittelschnauzer, einem Hofhund, der Ratten fing und den Hof bewachte. Die Bauern wollten einen kleineren Rattenfänger, also verpaarten sie kleine Mittelschnauzer miteinander und nahmen wahrscheinlich Affenpinscher und möglicherweise Pudel hinzu. Das Ergebnis behielt das Aussehen des Schnauzers mit drahtigem Fell, buschigen Augenbrauen und Bart in kompakter Größe. Der Name kommt von der berühmten bärtigen Schnauze. Heute ist der Zwergschnauzer ein beliebter, fröhlicher und wachsamer Familienhund.
+Auf deutschen Bauernhöfen aus Mittelschnauzern, Affenpinschern und Pudeln gezüchtet, um Hof und Stall rattenfrei zu halten und Fremde zu melden, trifft der Zwergschnauzer einen seltenen Sweetspot: **kaum haarend, ausgesprochen lernfreudig, robust für echte Wanderungen und tief loyal** – mit einer sehr wachen Stimme, die man früh lenken sollte.
 
-### Was die Größe eines Zwergschnauzers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Zwergschnauzer misst etwa 30–36 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegt etwa 5–9 kg. Er ist robust und quadratisch, klein genug für eine Wohnung, aber zäh genug für lange Spaziergänge und eine aktive Familie. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=miniature-schnauzer).
+Anders als viele eigenständige britische Terrier ist der Zwergschnauzer **deutlich menschenbezogener und kooperationsbereiter** – er glänzt in Obedience, Agility und Rally, behält dabei aber seinen wachen, kernigen Rattenfänger-Esprit. Er liebt seine Familie, passt gut in Wohnung oder Haus und steckt moderates Alleinbleiben nach Auslastung meist besser weg als reine „Klettenhunde“. Fremde an der Tür meldet er lautstark, taut aber schnell auf, sobald sie hereingebeten werden.
 
-### Darf ein Zwergschnauzer in die Flugzeugkabine?
+### Typische Herausforderungen
 
-Manchmal. Ein leichter Hund mit etwa 5–6 kg in einer leichten Tasche passt womöglich unter die 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere Zwergschnauzer nicht. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=miniature-schnauzer) für deinen Hund.
+- **Wachsamer Beller:** Meldet Paketboten, Passanten und Eichhörnchen prompt – frühes Ruhe-Training ist in Mietwohnungen unverzichtbar.
+- **Kleintier-Jagdtrieb:** Als Mäuse- und Rattenjäger gezüchtet; bei Kaninchen, Nagern und Wild zuverlässig sichern.
+- **Regelmäßige Fellpflege (Trimmen / Scheren):** Kaum Haaren auf Möbeln bedeutet regelmäßiges Kämmen von Bart und Beinen plus **Trimmen alle 6–8 Wochen** ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=miniature-schnauzer)).
+- **Selbstbewusst gegenüber Hunden:** Meist gut führbar, lässt sich von stürmischen großen Hunden aber nicht alles gefallen.
 
-### Drei Schnauzergrößen
+### Passt gut vs. passt eher nicht
 
-Der Zwergschnauzer ist der kleinste von drei verwandten Rassen. Der [Mittelschnauzer](/compare/miniature-schnauzer-vs-standard-schnauzer/) ist der ursprüngliche, mittelgroße Hofhund, der [Riesenschnauzer](/compare/standard-schnauzer-vs-giant-schnauzer/) ein großer, kraftvoller Arbeitshund. Sie sehen sich ähnlich, sind aber eigene Rassen mit sehr unterschiedlicher Größe und Energie. In den USA zählt der Zwergschnauzer zu den Terriern, die FCI ordnet ihn bei den Pinschern und Schnauzern ein.
+- **Passt gut zu:** Aktiven Familien, engagierten Ersthundehaltern, Wohnungshaushalten mit Wunsch nach einem robusten, kaum haarenden Kleinhund mit echtem Charakter und Hundesport-Fans.
+- **Schwierig für:** Sehr lärmempfindliche Häuser ohne Trainingslust oder Haushalte mit frei laufenden Kleintieren.
 
-### Fellpflege
+### Ernährung & Gesundheit
 
-Das drahtige Doppelfell des Zwergschnauzers haart sehr wenig. Es braucht mehrmals pro Woche Bürsten und regelmäßiges Schneiden. Ausstellungshunde werden getrimmt (das abgestorbene Haar wird ausgezupft), damit das Fell harsch und die Farbe satt bleibt. Die meisten Familienhunde werden stattdessen alle 6–8 Wochen geschoren, wodurch das Fell weicher wird.
+Zwergschnauzer haben eine klare Veranlagung zu **Hyperlipidämie (erhöhte Blutfette) und akuter Bauchspeicheldrüsenentzündung** – niemals fettige Essensreste füttern ([Giftige Lebensmittel & Pflanzen](/de/giftige-lebensmittel-pflanzen/)) und konsequent schlank halten ([BCS & Kalorien](/de/rechner/vitalwerte-kalorien/)). Weitere Vorsorge-Punkte: Blasensteine, Diabetes, Katarakt/PRA und **MAC**-Gentest.
 
-### Gesundheit und Futter
-
-Zwergschnauzer neigen zu erhöhten Blutfettwerten (Hyperlipidämie), die zu einer Bauchspeicheldrüsenentzündung führen können. Vermeide fettiges Futter und Essensreste und halte deinen Hund auf einem gesunden Gewicht. Auch Blasensteine und bestimmte Augenkrankheiten kommen in der Rasse vor. Zwergschnauzer werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 183 (Zwergschnauzer); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard 183 (PSK Deutschland); VDH & AKC.*

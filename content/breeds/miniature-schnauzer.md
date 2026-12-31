@@ -1,23 +1,23 @@
-The Miniature Schnauzer was developed in Germany in the late 19th century from the Standard Schnauzer, a farm dog used to catch rats and guard the yard. Farmers wanted a smaller ratter, so they bred small Standard Schnauzers together and probably added the Affenpinscher and possibly the Poodle. The result kept the Schnauzer's look, with its wiry coat, bushy eyebrows and beard, in a compact size. *Schnauze* is German for "snout", after that famous whiskered muzzle. Today the Miniature Schnauzer is a popular, cheerful and alert family dog.
+Bred on German farms by crossing Standard Schnauzers with Affenpinschers and Poodles to create a tough, compact ratter and yard watchdog, the Miniature Schnauzer hits a rare sweet spot: **low-shedding, genuinely trainable, sturdy enough for real hikes and deeply loyal**, with a lively watchdog voice you need to channel early.
 
-### What a Miniature Schnauzer's size means at home
+### Personality & everyday behaviour
 
-A Miniature Schnauzer stands about 30–36 cm at the shoulder, around mid-shin on an adult, and weighs about 5–9 kg (11–20 lb). It is sturdy and square, small enough for a flat but tough enough for long walks and an active family. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-schnauzer).
+Unlike many independent British terriers, the Miniature Schnauzer is **noticeably more biddable and people-oriented**—excelling in obedience, agility and rally while still keeping that alert, bold ratter sparkle. It loves its family, adapts well to apartments or houses, and generally handles moderate alone time better than anxious velcro toy breeds once exercised. Toward strangers at the door, it announces loudly first and warms up once invited.
 
-### Can a Miniature Schnauzer fly in the cabin?
+### Common challenges to watch for
 
-Sometimes. A light dog of about 5–6 kg in a light carrier may fit under the 8 kg (17.6 lb) limit many airlines set for dog and carrier, but bigger Miniature Schnauzers won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=miniature-schnauzer) for your dog.
+- **Vocal watchdog:** One of the quickest small breeds to bark at deliveries, passers-by and backyard squirrels—early calm-alert training is essential in flats.
+- **Strong small-animal prey drive:** Bred to catch rats and mice; keep securely leashed around wildlife, rabbits or hamsters.
+- **Regular grooming (trimming or hand-stripping):** Minimal shedding onto furniture trades for brushing the beard/leg furnishings several times a week plus clipping or hand-stripping every 6–8 weeks ([Dog Cost Calculator](/calculators/dog-cost/#breed=miniature-schnauzer)).
+- **Opinionated with pushy dogs:** Usually manageable, though can be feisty if rushed by large unfamiliar dogs.
 
-### Three sizes of Schnauzer
+### Best fit vs. poor fit
 
-The Miniature is the smallest of three related breeds. The [Standard Schnauzer](/compare/miniature-schnauzer-vs-standard-schnauzer/) is the original, medium-sized farm dog, and the [Giant Schnauzer](/compare/standard-schnauzer-vs-giant-schnauzer/) is a big, powerful working dog. They look alike but are separate breeds with very different sizes and energy levels. In the US, the Miniature is classed as a terrier, while the FCI groups it with the pinschers and schnauzers.
+- **Thrives with:** Active families, first-time owners willing to train calmly, apartment dwellers wanting a sturdy, low-shedding small dog with real personality, and dog-sport fans.
+- **Tough match for:** Ultra-quiet buildings where any alert barking is a dealbreaker, or homes with free-roaming small rodents/rabbits.
 
-### Coat care
+### Critical diet & health watch-outs
 
-The Miniature Schnauzer's wiry double coat sheds very little. It needs brushing a few times a week and regular trimming. Show dogs are hand-stripped (the dead hair is plucked out) to keep the coat harsh and the colour rich. Most pet dogs are clipped every 6–8 weeks instead, which makes the coat softer.
+Miniature Schnauzers have a well-documented predisposition to **hyperlipidaemia (high blood fats) and acute pancreatitis**—never feed fatty table scraps ([Toxic Foods & Plants](/toxic-foods-plants/)) and keep body condition lean ([Vitals & BCS Calculator](/calculators/vitals-calories/)). Also watch for bladder stones, diabetes, cataracts/PRA and **MAC** (Mycobacterium avium complex) DNA screening.
 
-### Health and diet
-
-Miniature Schnauzers are prone to high levels of fat in the blood (hyperlipidaemia), which can lead to pancreatitis. Avoid fatty foods and table scraps, and keep your dog at a healthy weight. Bladder stones and certain eye diseases also occur in the breed. Miniature Schnauzers often live 12–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 183 (Zwergschnauzer); The Kennel Club breed standard.*
+*Sources: FCI standard 183 (PSK Germany); AKC & The Kennel Club standards.*

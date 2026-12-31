@@ -1,19 +1,23 @@
-The German Shepherd Dog is one of the youngest of the famous working breeds. In 1899 Captain Max von Stephanitz registered a dog called Horand von Grafrath as the first German Shepherd and founded the breed club. His aim was a single, standardised German herding dog that was intelligent, obedient and tireless. As fewer sheep needed herding, he promoted the breed for police and military work, and that versatility made it famous. Today German Shepherds work as police, guide, search-and-rescue and detection dogs, and they are also popular family dogs. In the UK the breed was long called the Alsatian, a name chosen after the First World War to avoid the word "German".
+Created in Germany at the turn of the 20th century as the ultimate versatile herding and utility dog, the German Shepherd Dog is defined by courage, loyalty and an extraordinary willingness to work with its handler. It is not a casual family pet: in capable hands it is steady, protective and endlessly trainable; under-socialised or under-stimulated, its drive and guarding instincts can become difficult to manage.
 
-### What a German Shepherd's size means at home
+### Personality & everyday behaviour
 
-A male German Shepherd stands about 61–66 cm at the shoulder, roughly an adult's mid-thigh. Females are about 5 cm smaller and noticeably lighter. With their long body, a German Shepherd needs a big boot and usually a 48″ (122 cm) crate. See the [crate size calculator](/calculators/crate-size/#breed=german-shepherd-dog). It is a large dog that wants to be close to its people, so expect it to follow you from room to room.
+A good German Shepherd is deeply devoted to its household, watchful without panic, and eager to learn complex tasks—which is why it remains the benchmark for police, search-and-rescue and service work. Naturally **aloof with strangers** and **selective with unfamiliar dogs**, it takes its job as guardian seriously. **Working lines** (DDR, Czech, West German working) are sharper, more driven and straighter-backed than many **show lines**, which tend to be heavier-coated and somewhat calmer.
 
-### Show lines and working lines
+### Common challenges to watch for
 
-German Shepherds vary a lot depending on their lines. **Show lines** (especially American and Canadian show dogs) are often bigger, with a more strongly sloping back and a deeply angled hindquarter. **Working lines** are usually more compact and straighter in the back, and often have even more drive. The sloping back of some show dogs has been criticised for affecting movement, and several kennel clubs now ask judges to favour sound, balanced dogs. Whatever the type, look for a dog that stands and moves easily.
+- **Vocal & alert:** Many German Shepherds are surprisingly vocal—barking at passers-by and whining excitedly when anticipating work or walks.
+- **Leash reactivity & dog selectivity:** Without calm, structured socialisation from puppyhood, protective instincts can tip into barking or lunging at strange dogs or visitors.
+- **High mental + physical needs:** Needs consistent daily training, scentwork or structured exercise—not just backyard time.
+- **Year-round shedding:** Nicknamed the "German Shedder" for good reason; blows massive amounts of undercoat twice a year.
 
-### Exercise and training
+### Best fit vs. poor fit
 
-This is a dog bred to work with people all day. It needs daily exercise plus mental work: training, tracking games, obedience or dog sports. A bored German Shepherd may become noisy, destructive or overprotective. Early socialisation helps it learn that visitors are normal.
+- **Thrives with:** Confident, consistent owners who enjoy daily training, tracking, obedience or active outdoor routines and want a loyal, protective partner.
+- **Tough match for:** First-time owners wanting an easy, automatically dog-park-friendly breed, crowded apartment buildings with strict noise rules, or owners who dislike shedding.
 
-### Growth and health
+### Health & screening watch-outs
 
-German Shepherds reach adult height at about 12–18 months and fill out until about 2–3 years. Their shedding is heavy and year-round, with two big seasonal moults. Hip and elbow dysplasia are known problems, so ask breeders for hip and elbow scores for both parents. Degenerative myelopathy, a spinal cord disease in older dogs, also occurs in the breed. A DNA test can show whether a puppy's parents carry the gene for it.
+Prioritise breeders with official parent **hip & elbow X-rays (HD/ED)** and **Degenerative Myelopathy (DM / `SOD1`)** DNA results ([Genetic Health Guide](/genetics-health/)). Deep-chested German Shepherds are also at elevated risk of bloat/GDV—feed calm meals rather than right around intense running, and check normal resting vitals in our [Vitals & BCS Guide](/calculators/vitals-calories/). Compare closely with the lighter, higher-octane [Belgian Malinois](/compare/german-shepherd-dog-vs-belgian-malinois/).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 166 (Deutscher Schäferhund); The Kennel Club breed standard.*
+*Sources: FCI standard 166 (SV Germany); AKC breed standard; OFA/VDH health registries.*

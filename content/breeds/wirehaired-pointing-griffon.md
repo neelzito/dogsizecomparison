@@ -1,19 +1,23 @@
-The Wirehaired Pointing Griffon was developed in the 1870s by Eduard Korthals, a Dutchman who worked in Germany and later France. He wanted the "supreme gundog": a versatile hunting dog that points, retrieves and tracks on land and in water, at a pace suited to hunters on foot. In Europe it's often called the Korthals Griffon. Its harsh, wiry coat, beard and eyebrows give it a rugged, unkempt look.
+Created in the 1870s by Dutch breeder Eduard Korthals working in Germany and France to build the "supreme all-purpose gundog" for hunters on foot, the Wirehaired Pointing Griffon (Korthals Griffon) points, tracks and retrieves equally eagerly across briars and icy marshes. Compared with wider-ranging pointers like the [Vizsla](/compare/vizsla-vs-wirehaired-pointing-griffon/) or [Irish Red and White Setter](/compare/irish-red-and-white-setter-vs-wirehaired-pointing-griffon/), it works closer to its handler—closer in collaborative field style to the [Small Munsterlander](/compare/small-munsterlander-vs-wirehaired-pointing-griffon/) and sharing a water-loving shaggy charm with the [Barbet](/compare/barbet-vs-wirehaired-pointing-griffon/).
 
-### What a Griffon's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 22–24 in (56–61 cm) at the shoulder for males and 20–22 in (51–56 cm) for females. Males weigh about 22.5–32 kg (50–70 lb), females 16–22.5 kg (35–50 lb). A Griffon reaches roughly an adult's mid-thigh. It's sturdy and a little longer than tall. The [crate size calculator](/calculators/crate-size/#breed=wirehaired-pointing-griffon) suggests a 42″ (107 cm) crate.
+Beneath its rugged eyebrows and unkempt beard beats a remarkably gentle, goofy, people-oriented heart. Griffons are famously good-natured with children, eager to please and happiest right beside their family. Outdoors they shift smoothly into tireless, methodical athletes—shining in fieldwork, swimming, [Mantrailing](/sports/#mantrailing) and [Obedience](/sports/#obedience).
 
-### Griffon vs Vizsla and Small Munsterlander
+### Common challenges to watch for
 
-The [Vizsla](/compare/vizsla-vs-wirehaired-pointing-griffon/) is about the same size, with a short, golden coat. The [Small Munsterlander](/compare/small-munsterlander-vs-wirehaired-pointing-griffon/) is a little shorter and lighter. The [Irish Red and White Setter](/compare/irish-red-and-white-setter-vs-wirehaired-pointing-griffon/) is taller and lighter.
+- **Genuine sporting workload:** Bred to hunt thick cover all day; needs 90+ minutes of active running, retrieving or nosework daily—casual leash strolls leave it restless and mischievous.
+- **Intense Velcro attachment:** Sensitive and deeply family-bonded; regular long stretches alone can trigger anxiety, whining or destructive chewing.
+- **High bird & water obsession:** Ponds, muddy ditches and upland birds exert magnetic pull—invest early in steady recall and impulse control.
+- **Messy beard & harsh-coat upkeep:** Sheds very little, yet needs weekly brushing, occasional hand-stripping and daily towel-wiping after drinking or muddy swims.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Griffons are friendly, eager to please and devoted to their family, and good with children. They need plenty of exercise and mental work, and they love water.
+- **Thrives with:** Hunters, hikers, trail runners and active families who embrace muddy boots, wet beards and daily outdoor partnership.
+- **Tough match for:** House-proud neat freaks, long-hour commuters, urban apartment minimalists or harsh, heavy-handed trainers.
 
-### Coat and health
+### Health watch-outs
 
-The wiry coat sheds little and needs weekly brushing and occasional hand-stripping. Known health problems include hip dysplasia and eye conditions. Griffons often live 12–15 years.
+A generally hardy, long-lived gundog (12–15 years). Check parent **hips and elbows (HD/ED)**, **eye exams (PRA/ectropion)**, **thyroid** and clean feathered **ear canals** routinely after swimming ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 107 (Korthals Griffon).*
+*Sources: FCI standard No. 107 (Korthals Griffon); AKC breed standard and breed history.*

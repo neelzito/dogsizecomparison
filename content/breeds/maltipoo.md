@@ -1,25 +1,23 @@
-The Maltipoo is a cross between a Maltese and a Toy or Miniature Poodle. It first became popular in the US in the 1990s and 2000s, when small "designer" crosses were in fashion, and it has stayed one of the most popular small crossbreeds. People love its affectionate, playful nature and its soft, often low-shedding coat. As a crossbreed, the Maltipoo isn't recognised by the major kennel clubs and has no official standard, so size and coat vary more than in a purebred.
+Crossing the affectionate white Maltese with a Toy or Miniature Poodle, the Maltipoo is a tiny, bright, plush-faced companion built purely for close human partnership—typically smaller and lighter than a [Cavapoo](/compare/cavapoo-vs-maltipoo/) and tailor-made for flats, laps and city life.
 
-### How big does a Maltipoo get?
+### Personality & everyday behaviour
 
-Most Maltipoos stand about 20–30 cm at the shoulder, around mid-shin on an adult, and weigh about 2.5–7 kg (5–15 lb). Size depends mainly on the Poodle parent: Maltipoos from a Toy Poodle are smaller, those from a Miniature Poodle bigger. Breeders sometimes advertise "teacup", "toy" or "mini" Maltipoos. These are informal terms, and very small dogs tend to have more health problems. Ask about both parents' size, and use the [puppy weight calculator](/calculators/puppy-weight/#breed=maltipoo) as a rough guide.
+Maltipoos are sweet, playful, clever, deeply people-focused companions that **greet friendly visitors warmly, learn tricks quickly and adapt effortlessly to small apartments**. They need lively daily neighbourhood walks and interactive indoor play rather than marathon hikes, settling happily onto your lap afterward. Avoid "teacup" or "micro" marketing: ultra-tiny puppies face sharply higher fracture and metabolic risks.
 
-Next to a [Cavapoo](/compare/cavapoo-vs-maltipoo/), a Maltipoo is usually smaller and lighter.
+### Common challenges to watch for
 
-### What a Maltipoo's size means at home
+- **Severe velcro separation distress:** Both parent breeds live to be right beside their humans—leaving a Maltipoo alone for full 8+ hour workdays commonly leads to persistent barking and anxiety.
+- **Alert barking & fragile bones:** Quick to announce apartment hallway noises unless calm quiet cues are taught early, and fine 2.5–5 kg bones can fracture from sofa leaps or rough toddler handling.
+- **High grooming & dental upkeep:** Low-shedding silky-curly coats mat tightly without **brushing several times a week plus salon clips every 4–8 weeks** ([Dog Cost Calculator](/calculators/dog-cost/#breed=maltipoo)), white faces often show tear stains, and tiny crowded jaws need **daily tooth brushing**.
+- **Unregulated breeder quality:** Never rely on "hybrid vigour" claims—verify actual parent screening.
 
-A Maltipoo suits small flats and city life, fits on a lap and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=maltipoo). Smaller Maltipoos can be hurt by falls from furniture or arms, so teach children to sit down when holding one.
+### Best fit vs. poor fit
 
-### Can a Maltipoo fly in the cabin?
+- **Thrives with:** Work-from-home owners, seniors, calm apartments, attentive first-time owners and frequent flyers (most meet [airline cabin weight rules](/calculators/airline-cabin/#breed=maltipoo)).
+- **Tough match for:** Full-time commuters away all day, rough toddler households or owners avoiding regular salon bills and dental care.
 
-Usually yes. Most Maltipoos plus a carrier stay under the 8 kg (17.6 lb) limit many airlines set, though the largest may not. Check with the [airline cabin check](/calculators/airline-cabin/#breed=maltipoo).
+### Health watch-outs
 
-### Coat care
+Ask breeders for both parents' clearances for **patellar luxation**, **PRA-prcd** DNA, annual **eye exams**, **Legg-Calvé-Perthes**, **white dog shaker syndrome** / **liver shunt (PSS)** awareness and **tracheal collapse** vigilance (always walk on a harness!) ([Genetic Health Guide](/genetics-health/)).
 
-Maltipoo coats range from soft and wavy to curly like a Poodle's, usually white, cream or apricot. They shed little but mat easily, so brush several times a week and book a trim every 4–8 weeks. Tear staining around the eyes is common, and gentle daily cleaning helps. No dog is truly hypoallergenic, so people with allergies should meet the puppy's parents first.
-
-### Temperament and health
-
-Maltipoos are affectionate, people-focused and playful. They often struggle when left alone, and some bark a lot without training. They need daily walks and play but not long hikes. Like both parent breeds, they're prone to dental disease, loose kneecaps and eye problems, so choose a breeder who health-tests both parents. Maltipoos often live 10–15 years.
-
-*Sources: AKC breed standards for the Maltese and the Poodle; North American Maltipoo Club and Registry.*
+*Sources: AKC Maltese & Poodle health benchmarks; North American Maltipoo Club.*

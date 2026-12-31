@@ -1,19 +1,23 @@
-Der Mudi (gesprochen „Mudi“ mit langem u) ist ein ungarischer Hütehund, einer von drei ungarischen Hütehunden neben Puli und Pumi. Er entstand ganz natürlich auf Höfen aus Kreuzungen von Hütehunden und wurde erst in den 1930er-Jahren als Rasse beschrieben. Er arbeitet an Schafen und Rindern mit Energie und Eigenständigkeit und wurde auch zur Jagd und zum Bewachen eingesetzt. Er ist selten, doch sein lockiges Fell, die Stehohren und die Merle-Farben machen ihn auffällig.
+Natürlich auf ungarischen Bauernhöfen entstanden und in den 1930er-Jahren neben Puli und [Pumi](/de/vergleich/mudi-vs-pumi/) erstmals beschrieben, ist der Mudi ein seltener, blitzschneller Hüte- und Hofhund für Rinder, Schafe, Hofschutz und sogar Wildschweinjagd. Im Arbeitsfeuer steht er dem [Pyrenäen-Schäferhund](/de/vergleich/mudi-vs-pyrenaeen-schaeferhund/) deutlich näher als einem sanfteren [Shetland Sheepdog](/de/vergleich/mudi-vs-shetland-sheepdog/).
 
-### Was die Größe eines Mudis im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 38–47 cm Schulterhöhe, und Mudis wiegen etwa 8–13 kg. Einem Erwachsenen reicht ein Mudi bis knapp unter das Knie. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=mudi). Für die Flugzeugkabine ist er zu schwer.
+Hellwach, pfeilschnell im Kopf und bedingungslos loyal gegenüber seiner Bezugsperson, ist der Mudi wie geschaffen für Präzision und Tempo. Im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), [Mantrailing](/de/hundesport/#mantrailing) und beim Hüten brilliert er mit enormer Wendigkeit. Nach echter Auslastung ruht er im Haus zuverlässig – bleibt dabei aber stets ein aufmerksamer Wächter.
 
-### Mudi, Pumi, Pyrenäen-Schäferhund und Sheltie
+### Typische Herausforderungen
 
-Der [Pumi](/compare/mudi-vs-pumi/) ist etwas größer und schwerer, mit Korkenzieherlocken. Der [Pyrenäen-Schäferhund](/compare/mudi-vs-pyrenean-shepherd/) ist etwa gleich groß. Der [Shetland Sheepdog](/compare/mudi-vs-shetland-sheepdog/) ist kleiner.
+- **Sehr stimmfreudiger Beller:** Nutzte traditionell seine Stimme zum Treiben und Melden – sein lautes, schrilles Bellen sorgt in hellhörigen Stadtwohnungen rasch für Ärger.
+- **Natürliches Misstrauen gegenüber Fremden:** Reagiert auf fremde Menschen und Hunde oft reserviert bis skeptisch; sorgfältige, positive Sozialisierung beugt Unsicherheit vor.
+- **Hohes Erregungsniveau & Hütetrieb:** Radfahrer, Jogger oder rennende Kinder lösen ohne trainierte Impulskontrolle und Ruhe-Routine schnell Hetzen oder Zwicken aus.
+- **Merle-Genetik beachten:** Die beliebten Merle-Farben verlangen strikte Zuchtverantwortung – Merle × Merle darf wegen schwerer Augen- und Hörschäden niemals verpaart werden ([Fellfarben-Genetik](/de/fellfarben-genetik/)).
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Mudis sind intelligent, energiegeladen und treu, ihrer Familie ergeben und Fremden gegenüber misstrauisch. Sie brauchen viel Bewegung und Kopfarbeit und glänzen beim Hüten, im Agility und in der Unterordnung. Sie sind bellfreudig.
+- **Passt hervorragend zu:** Ambitionierten Hundesportlern, aktiven Landbewohnern und Hütehund-Kennern, die tägliche Zusammenarbeit und Tempo lieben.
+- **Passt eher nicht zu:** Lärmempfindlichen Mietwohnungen, gemütlichen Ersthundehaltern oder Familien, die einen ruhigen, fremdenfreundlichen Begleiter suchen.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das wellige oder lockige Fell ist pflegeleicht. Bekannte Gesundheitsprobleme sind Hüftdysplasie und Epilepsie. Mudis werden oft 12–14 Jahre alt.
+Grundsätzlich athletisch und robust (12–14 Jahre). Prüfe dennoch Elterntier-Befunde zu **Hüften (HD)**, **Ellbogen (ED)**, **Patellaluxation**, **Augen** und **Epilepsie** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 238 (Mudi).*
+*Quellen: FCI-Standard Nr. 238 (Mudi); AKC.*

@@ -1,27 +1,23 @@
-The Dutch Shepherd (*Hollandse Herder*) was developed in the Netherlands in the 19th century as an all-round farm dog. It herded sheep, kept cows out of crops, guarded the farm and pulled carts. As farming changed, the breed became rare, and it now works mainly as a police, military and search-and-rescue dog, especially in the Netherlands. It's closely related to the Belgian and German Shepherds and is famous for its brindle coat.
+Developed on 19th-century Dutch farms as an all-round herder, cart-puller and yard guard—and today working side-by-side with the [Belgian Malinois](/compare/belgian-malinois-vs-dutch-shepherd/) in police, military and search-and-rescue units worldwide ([Belgian & Dutch Shepherds Compared](/articles/belgian-shepherd-types/))—the brindle-coated Dutch Shepherd (*Hollandse Herder*) is **an elite, ultra-athletic, high-voltage working dog** built strictly for committed handlers.
 
-### What a Dutch Shepherd's size means at home
+### Personality & everyday behaviour
 
-The breed standard gives about 55–62 cm at the shoulder, and Dutch Shepherds weigh about 19–34 kg (42–75 lb). A Dutch Shepherd reaches roughly an adult's mid-thigh. It's lean, athletic and agile. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=dutch-shepherd).
+Coming in short-haired (most common), long-haired and rare rough-haired brindle coats, Dutch Shepherds are fearless, whip-smart, fiercely loyal partners that excel in [Obedience](/sports/#obedience), [Agility](/sports/#agility), tracking, IGP/KNPV protection sports and search-and-rescue. Many FCI-bred Dutch Shepherds are a touch more independent and slightly steadier-nerved than extreme-drive Malinois, while KNPV working lines match the Malinois watt-for-watt in intensity.
 
-### Dutch Shepherd vs Malinois, Berger Picard and Appenzeller
+### Common challenges to watch for
 
-The [Belgian Malinois](/compare/belgian-malinois-vs-dutch-shepherd/) is very similar in build and work, but usually a little taller and heavier, with a fawn coat and black mask. The [Berger Picard](/compare/berger-picard-vs-dutch-shepherd/) is a little taller and similar in weight, with a rough coat. The [Appenzeller Sennenhund](/compare/appenzeller-sennenhund-vs-dutch-shepherd/) is shorter and stockier.
+- **Relentless working drive & bitey enthusiasm:** Needs **2+ hours daily** of real training, scentwork and vigorous exercise—under-worked Dutchies quickly turn mouthy, hyper-aroused, noisy and destructive.
+- **Guarding edge & prey/motion drive:** Naturally watchful and territorial with strangers, highly reactive to chasing joggers, cyclists and wildlife, and sometimes assertive with unfamiliar dogs without structured early socialisation.
+- **High athleticism & fence clearing:** Easily scales 1.8 m fences when bored or chasing prey.
+- **Line choice matters enormously:** Always distinguish FCI family/sport lines from hard KNPV police-working lines before buying a puppy.
 
-### Three coats
+### Best fit vs. poor fit
 
-Dutch Shepherds come in three coat types, all brindle (gold or silver brindle):
+- **Thrives with:** Experienced working-dog or dog-sport handlers, K9/SAR professionals and ultra-active owners who genuinely love daily structured training.
+- **Tough match for:** First-time dog owners, casual family pet shoppers, apartment commuters or anyone hoping exercise alone replaces mental work.
 
-- **Short-haired:** the most common, and easy to groom.
-- **Long-haired:** straight and harsh, with feathering.
-- **Rough-haired:** wiry and tousled, the rarest.
+### Health watch-outs
 
-### Temperament and exercise
+Notably tough and healthy (often 11–14 years). Verify parent **hips (HD)**, **elbows (ED)**, **back/spondylosis**, **DM** and **SDCA1/2** DNA where relevant—and in **rough-haired** lines, mandatory screening for **goniodysgenesis** (linked to glaucoma) ([Genetic Health Guide](/genetics-health/)).
 
-Dutch Shepherds are intelligent, alert, loyal and very driven. They need hours of exercise and mental work every day, such as herding, obedience, tracking, protection sports or agility. They're eager to work with their owner, but without enough to do they can become restless or destructive. They're watchful with strangers and need early socialisation. They suit experienced, active owners.
-
-### Health
-
-Dutch Shepherds are generally healthy. Known problems include hip dysplasia and, in rough-coated dogs, goniodysgenesis, an eye condition linked to glaucoma. They often live 11–14 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 223 (Hollandse Herdershond); Dutch Shepherd Club (NHC).*
+*Sources: FCI standard 223 (Hollandse Herdershond); AKC FSS & Nederlandse Herdershonden Club (NHC).*

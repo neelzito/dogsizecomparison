@@ -1,19 +1,23 @@
-Der Berger de Picardie (gesprochen etwa „Bärschee de Pikardie“) ist einer der ältesten Hütehunde Frankreichs und stammt aus der Picardie im Norden. Jahrhundertelang hütete er Schafe und Rinder, doch beide Weltkriege, die quer durch die Picardie tobten, rotteten ihn fast aus. Er ist bis heute selten, wurde aber bekannter, nachdem ein Berger de Picardie die Hauptrolle im Film *Winn-Dixie – Mein zotteliger Freund* (2005) spielte. Typisch sind sein struppiges Fell, die Stehohren und seine große Persönlichkeit.
+Als eine der ältesten französischen Schäferhundrassen – in beiden Weltkriegen in der Picardie fast ausgelöscht – hütete der Berger de Picardie jahrhundertelang selbstständig Schafe und Rinder und bewachte abends den Hof. Sein struppiger Filmstar-Charme (*Winn-Dixie*) täuscht über einen kernigen Arbeitshund hinweg: Zwar etwas weniger extrem und humorvoller als [Malinois](/de/vergleich/malinois-vs-berger-de-picardie/), [Laekenois](/de/vergleich/laekenois-vs-berger-de-picardie/) oder [Holländischer Schäferhund](/de/vergleich/berger-de-picardie-vs-hollaendischer-schaeferhund/), aber deutlich eigenköpfiger und sensibler, als Laien vermuten.
 
-### Was die Größe eines Picards im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 60–65 cm Schulterhöhe für Rüden und 55–60 cm für Hündinnen. Picards wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht ein Picard etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und etwas länger als hoch. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=berger-picard).
+Loyal, athletisch und voller verschmitztem Humor blüht der Berger de Picardie im aktiven Familienalltag auf – ob auf langen Bergtouren, beim Hüten, im [Agility](/de/hundesport/#agility) oder beim [Mantrailing](/de/hundesport/#mantrailing). Seinen eigenen Menschen schenkt er tiefe Anhänglichkeit, während er Fremden gegenüber eine kühle, abwartende Distanz bewahrt, bis er Vertrauen fasst.
 
-### Picard, Malinois und Holländischer Schäferhund
+### Typische Herausforderungen
 
-Der [Malinois](/compare/belgian-malinois-vs-berger-picard/) ist etwas größer und schwerer. Der [Holländische Schäferhund](/compare/berger-picard-vs-dutch-shepherd/) ist etwas kleiner und etwa gleich schwer. Mit seinem rauen, zotteligen Fell in Falb oder gestromt wirkt der Picard lässiger als beide.
+- **Sensibler Dickkopf:** Blitzgescheit, hinterfragt aber gern den Sinn jedes Kommandos – grobe Strenge zerstört die Zusammenarbeit, Inkonsequenz nutzt er sofort charmant aus.
+- **Ausgeprägte Fremden-Zurückhaltung:** Von Natur aus misstrauisch und wachsam; geduldige, positive Umweltsozialisierung ab dem Welpenalter ist Pflicht, damit keine Unsicherheit entsteht.
+- **Hoher Bewegungs- & Kopfbedarf:** Für stundenlanges Traben an der Herde gezüchtet – ohne tägliche körperliche und geistige Aufgaben sucht er sich laute oder zerstörerische Ersatzjobs.
+- **Hüte- und Bewegungsreiz:** Neigt ohne klare Impulskontrolle dazu, rennende Kinder, Jogger oder Radfahrer einzukreisen.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Berger de Picardie sind treu, lebhaft und intelligent, mit viel Humor. Sie sind ihrer Familie ergeben, Fremden gegenüber oft zurückhaltend und können stur und sensibel sein. Sie brauchen täglich viel Bewegung und Kopfarbeit und haben Freude an Hüten, Agility, Fährtenarbeit und langen Wanderungen. Am glücklichsten sind sie mitten im Familienleben.
+- **Passt hervorragend zu:** Aktiven, souveränen, humorvollen Haltern (gern mit Hütehunde-Erfahrung), die einen naturbelassenen, pflegeleichten Individualisten für Sport und Abenteuer suchen.
+- **Passt eher nicht zu:** Ersthaltern, die nur den zottigen „Struppi“-Look suchen, strengen Drill-Ausbildern oder Zeitmangel-Haushalten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das harte, drahtige Fell haart mäßig und muss nur gelegentlich gebürstet werden. Es sollte nicht in Form geschnitten werden. Bekannte Gesundheitsprobleme sind Hüftdysplasie und progressive Retinaatrophie (PRA). Picards werden oft 12–13 Jahre alt.
+Trotz kleinem Genpool grundsätzlich eine zähe, vitale Rasse (12–13 Jahre). Bestehe bei seriösen Züchtern auf Eltern-Untersuchungen zu **Hüftdysplasie (HD)**, **PRA (Progressive Retinaatrophie)**, **Retinadysplasie** und umfassenden **Augenchecks** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 176 (Berger de Picardie); Berger Picard Club of America.*
+*Quellen: FCI-Standard Nr. 176 (Berger de Picardie); AKC-Rassestandard; Berger Picard Club of America.*

@@ -1,19 +1,23 @@
-Der Kurzhaarcollie ist die kurzhaarige Ausgabe des Collies und entstand aus denselben schottischen Hütehunden wie der Langhaarcollie. Kurzhaarcollies wurden oft als Treiberhunde eingesetzt, um Vieh zum Markt zu bringen. In den USA führt der AKC Lang- und Kurzhaar als zwei Varietäten einer Rasse, Kennel Club und FCI als getrennte Rassen. Abgesehen vom Fell sind sie derselbe Hund.
+Mit denselben schottischen Hüte- und Treibhund-Wurzeln wie der [Langhaarcollie](/de/vergleich/collie-langhaar-vs-collie-kurzhaar/) – bei FCI und Kennel Club eine eigene Rasse, beim AKC eine Varietät – verbindet der Collie (Kurzhaar) Intelligenz, Sensibilität und Familientreue mit einem alltagstauglichen, pflegeleichten Kurzhaarkleid.
 
-### Was die Größe eines Kurzhaarcollies im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe und 27–34 kg für Rüden sowie 56–61 cm und 22,5–29,5 kg für Hündinnen. Einem Erwachsenen reicht ein Kurzhaarcollie etwa bis zur Mitte des Oberschenkels. Die Standards von Kennel Club und FCI sind etwas kleiner. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=smooth-collie).
+Aufmerksam, sportlich und feinfühlig auf die Stimmung seiner Menschen abgestimmt, ist der Kurzhaarcollie ein freundlicher, spielfreudiger Begleiter, der oft dynamischer auftritt als das ruhige „Lassie“-Klischee vermuten lässt. Er begeistert im [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), beim Hüten, in der Nasenarbeit und als Therapiehund – ganz ohne die Härte mancher Gebrauchshunde.
 
-### Kurzhaar- und Langhaarcollie
+### Typische Herausforderungen
 
-Der [Langhaarcollie](/compare/rough-collie-vs-smooth-collie/) hat dieselbe Größe und denselben Körperbau, aber langes, fließendes Fell. Das kurze, dichte Fell des Kurzhaarcollies ist viel leichter zu pflegen.
+- **Mitteilungsbedürfnis:** Collies kommentieren Aufregung, Spiel und Türklingeln gern lautstark – frühes Ruhe- und Abbruchtraining zahlt sich aus.
+- **Kräftiger Fellwechsel:** Zwar verfilzt nichts wie beim Langhaar, doch die dichte Unterwolle haart zweimal im Jahr ordentlich ab.
+- **Ausgeprägte Sensibilität:** Laute Konflikte, grobe Korrekturen oder ständige Hektik verunsichern ihn rasch; wohlwollende Sozialisierung stärkt sein Selbstvertrauen.
+- **Hüte- und Bewegungstrieb:** Ohne tägliche Auslastung neigt er dazu, Radfahrer, Jogger oder rennende Kinder einzukreisen.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Kurzhaarcollies sind sanft, treu und intelligent und meist gut mit Kindern. Sie sind sensibel und mit Freundlichkeit leicht zu erziehen. Sie brauchen täglich Bewegung und Kopfarbeit und haben Freude an Hüten, Agility und Unterordnung.
+- **Passt hervorragend zu:** Aktiven Familien, einfühlsamen Einsteigern in die Hütehundwelt und Hundesportlern, die einen klugen, pflegeleichten Partner suchen.
+- **Passt eher nicht zu:** Lauten, rauen Haushalten, extrem lärmempfindlichen Mietwohnungen oder Menschen mit minimalem Bewegungsprogramm.
 
-### Pflege und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze Doppelfell haart saisonal und braucht wöchentliches Bürsten. Wie Langhaarcollies tragen viele die MDR1-Genvariante, die sie empfindlich gegenüber manchen Medikamenten macht, ein DNA-Test lohnt sich also. Auch Collie Eye Anomaly und progressive Retinaatrophie kommen vor. Kurzhaarcollies werden oft 12–14 Jahre alt.
+Unverzichtbar sind Gentests und Zuchtbefunde für den **MDR1-Gendefekt** (Arzneimittelunverträglichkeit), **Collie Eye Anomaly (CEA)**, **PRA**, **Degenerative Myelopathie (DM)** sowie Risikoabwägung für **Dermatomyositis (DMS)** bei 12–14 Jahren Lebenserwartung ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard (Collie); Rassestandard des Kennel Club (Collie Smooth); FCI-Standard Nr. 296.*
+*Quellen: FCI-Standard Nr. 296 (Collie Kurzhaar); AKC & The Kennel Club.*

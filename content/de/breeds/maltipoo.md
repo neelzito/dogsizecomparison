@@ -1,25 +1,23 @@
-Der Maltipoo ist eine Kreuzung aus Malteser und Toy- oder Zwergpudel. In den USA wurde er in den 1990er- und 2000er-Jahren beliebt, als kleine „Designer“-Kreuzungen in Mode waren, und er gehört bis heute zu den beliebtesten kleinen Mischlingen. Viele lieben sein anhängliches, verspieltes Wesen und sein weiches, oft wenig haarendes Fell. Als Mischling ist der Maltipoo von den großen Zuchtverbänden nicht anerkannt und hat keinen offiziellen Standard, Größe und Fell schwanken daher stärker als bei einer reinen Rasse.
+Aus der Kreuzung des anhänglichen weißen Maltesers mit einem Toy- oder Zwergpudel entstanden, ist der Maltipoo ein winziger, kluger Plüsch-Begleiter, der voll und ganz auf enge Menschennähe lebt – meist kleiner und leichter als der [Cavapoo](/de/vergleich/cavapoo-vs-maltipoo/) und wie gemacht für Stadtwohnungen und Schoßkuscheln.
 
-### Wie groß wird ein Maltipoo?
+### Wesen & Verhalten im Alltag
 
-Die meisten Maltipoos messen etwa 20–30 cm an der Schulter, reichen einem Erwachsenen also etwa bis zur Mitte des Schienbeins, und wiegen etwa 2,5–7 kg. Die Größe hängt vor allem vom Pudel-Elternteil ab: Maltipoos von einem Toypudel sind kleiner, solche von einem Zwergpudel größer. Züchter werben manchmal mit „Teacup“-, „Toy“- oder „Mini“-Maltipoos. Das sind informelle Begriffe, und sehr kleine Hunde haben oft mehr Gesundheitsprobleme. Frag nach der Größe beider Elterntiere und nutze den [Welpen-Rechner](/calculators/puppy-weight/#breed=maltipoo) als grobe Orientierung.
+Maltipoos sind sanfte, verspielte, lernfreudige und extrem menschenbezogene Kleinhunde, die **freundliche Besucher herzlich begrüßen, Tricks im Nu verstehen und mühelos in kleine Wohnungen passen**. Sie genießen flotte tägliche Gassirunden und Suchspiele im Wohnzimmer statt stundenlanger Gewaltmärsche und rollen sich danach glücklich auf dem Schoß zusammen. Finger weg von „Teacup“- oder „Micro“-Werbung: Winzigstzuchten tragen drastisch erhöhte Knochen- und Stoffwechselrisiken.
 
-Neben einem [Cavapoo](/compare/cavapoo-vs-maltipoo/) ist ein Maltipoo meist kleiner und leichter.
+### Typische Herausforderungen
 
-### Was die Größe eines Maltipoos im Alltag bedeutet
+- **Ausgeprägte Trennungsangst:** Beide Elternrassen wurden für dauerhafte Menschennähe gezüchtet – volle 8+-Stunden-Arbeitstage allein führen häufig zu anhaltendem Bellen und Stress.
+- **Meldebellen & zerbrechliche Knochen:** Kommentiert Treppenhausgeräusche gern, wenn Ruhe nicht früh geübt wird, und die feinen 2,5–5-kg-Knochen verletzen sich leicht bei Sofasprüngen oder ruppigem Kleinkindspiel.
+- **Hohe Fell- und Zahnpflege:** Das kaum haarende seidig-lockige Fell verfilzt ohne **mehrmaliges Bürsten pro Woche plus Scheren alle 4–8 Wochen** ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=maltipoo)), helle Gesichter neigen zu Tränenflecken, und der enge Kiefer braucht **tägliches Zähneputzen**.
+- **Unregulierte Zucht:** Verlass dich niemals auf „Hybrid-Vitalität“ – prüfe echte Eltern-Befunde.
 
-Ein Maltipoo passt in kleine Wohnungen und ins Stadtleben, auf den Schoß und meist in eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=maltipoo). Kleinere Maltipoos können sich bei Stürzen von Möbeln oder vom Arm verletzen; bring Kindern bei, sich zum Halten hinzusetzen.
+### Passt gut vs. passt eher nicht
 
-### Darf ein Maltipoo in die Flugzeugkabine?
+- **Passt hervorragend zu:** Homeoffice-Haltern, Senioren, ruhigen Stadtwohnungen, liebevollen Ersthaltern und Vielreisenden (erfüllt meist die [Kabinen-Gewichtsgrenzen](/de/rechner/flugzeugkabine/#breed=maltipoo)).
+- **Passt eher nicht zu:** Vollzeitpendlern ohne Tagesbetreuung, ruppigen Kleinkindhaushalten oder Menschen ohne Lust auf Salonpflege und Zähneputzen.
 
-Meistens ja. Die meisten Maltipoos bleiben mit Tasche unter der 8-kg-Grenze vieler Airlines, die größten womöglich nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=maltipoo).
+### Gesundheit & Vorsorge
 
-### Fellpflege
+Frage Züchter nach Eltern-Befunden für **Patellaluxation**, **PRA-prcd** (DNA), jährliche **Augenuntersuchungen**, **Legg-Calvé-Perthes**, **White-Dog-Shaker-Syndrom** / **Lebershunt (PSS)** sowie **Trachealkollaps**-Vorsorge (unbedingt am Geschirr führen!) ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-Das Fell von Maltipoos reicht von weich und wellig bis lockig wie beim Pudel, meist weiß, creme oder apricot. Es haart wenig, verfilzt aber leicht, daher solltest du mehrmals pro Woche bürsten und alle 4–8 Wochen einen Schnitt einplanen. Tränenspuren um die Augen sind häufig, behutsames tägliches Reinigen hilft. Kein Hund ist wirklich hypoallergen, Allergiker sollten also zuerst die Elterntiere des Welpen kennenlernen.
-
-### Wesen und Gesundheit
-
-Maltipoos sind anhänglich, menschenbezogen und verspielt. Oft tun sie sich schwer, allein zu bleiben, und manche bellen ohne Training viel. Sie brauchen tägliche Spaziergänge und Spiel, aber keine langen Wanderungen. Wie beide Elternrassen neigen sie zu Zahnerkrankungen, Patellaluxation und Augenproblemen; wähle also einen Züchter, der beide Elterntiere untersuchen lässt. Maltipoos werden oft 10–15 Jahre alt.
-
-*Quellen: AKC-Rassestandards für Malteser und Pudel; North American Maltipoo Club and Registry.*
+*Quellen: AKC Malteser- & Pudel-Gesundheitsstandards; North American Maltipoo Club.*

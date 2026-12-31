@@ -1,28 +1,23 @@
-The Chinese Crested is a small, elegant companion breed, famous for its mostly hairless body with silky hair on the head (the crest), feet (the socks) and tail (the plume). Its origins are uncertain. A popular story says Chinese sailors kept these dogs on ships as ratters, but hairless dogs probably came from Africa or the Americas. The breed was developed in Europe and America from the late 19th century. A Chinese Crested named Sam won the "World's Ugliest Dog" contest three years running in the 2000s, but most Cresteds are dainty and graceful.
+Steeped in seafaring legend yet refined in 19th-century Europe and America as an ultra-devoted lap companion, the Chinese Crested appears in two varieties from the very same litter: the nearly bare **Hairless** (silky crest, socks and tail plume) and the fully coated, velvety **Powderpuff**. More cuddly and heat-seeking than a [Miniature Pinscher](/compare/chinese-crested-vs-miniature-pinscher/) and slightly sturdier than a fine-boned [Italian Greyhound](/compare/chinese-crested-vs-italian-greyhound/), it is a playful, intensely people-oriented shadow.
 
-### Hairless and Powderpuff
+### Personality & everyday behaviour
 
-Chinese Cresteds come in two varieties, often born in the same litter:
+Beneath its exotic look sits an affectionate, sensitive, goofy companion that loves burrowing under blankets, curling in laps and performing tricks for applause. Surprisingly nimble and eager to please, many Cresteds shine in small-dog [Agility](/sports/#agility), [Obedience](/sports/#obedience) and therapy work, while remaining wonderfully compact for flats and frequent travel (easily meeting [airline cabin limits](/calculators/airline-cabin/#breed=chinese-crested)).
 
-- **Hairless:** mostly bare skin, with silky hair on the head, feet and tail.
-- **Powderpuff:** covered in a soft, long double coat.
+### Common challenges to watch for
 
-The hairless gene is dominant, and puppies inheriting two copies don't survive. That's why Hairless dogs are always bred with Powderpuffs in the background.
+- **Dedicated skin or coat care:** Hairless skin burns in sunlight, chills fast in winter (requiring sunscreen and jumpers) and develops blackheads or acne without gentle bathing; Powderpuffs need frequent brushing to stop mats.
+- **Strong separation distress:** Bred to live glued to its humans—long solo workdays frequently cause howling, anxiety or house-training setbacks.
+- **Sensitive & potentially shy:** Responds enthusiastically to gentle rewards, yet turns timid around rough handling, loud chaos or rushed stranger introductions.
+- **Missing teeth in Hairless lines:** The dominant hairless gene directly alters tooth development, making lifelong dental vigilance essential.
 
-### What a Chinese Crested's size means at home
+### Best fit vs. poor fit
 
-The AKC standard calls for 11–13 in (28–33 cm) at the shoulder. Most Cresteds weigh about 3.5–5.5 kg (8–12 lb). A Crested reaches around mid-shin on an adult. It's fine-boned and light, and it suits any home. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=chinese-crested). It easily fits the airline cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=chinese-crested).
+- **Thrives with:** Attentive singles, couples, apartment dwellers and work-from-home owners who enjoy nurturing a quirky, deeply affectionate lapdog.
+- **Tough match for:** Full-time away-from-home schedules, boisterous toddler homes or low-maintenance outdoor lifestyles.
 
-### Crested vs Italian Greyhound and Min Pin
+### Critical genetics & health watch-outs
 
-The [Italian Greyhound](/compare/chinese-crested-vs-italian-greyhound/) is a little taller and similar in weight, with a short coat. The [Miniature Pinscher](/compare/chinese-crested-vs-miniature-pinscher/) is about the same size but sturdier and more terrier-like.
+Exceptionally long-lived (13–18 yr). Because the dominant *FOXI3* hairless mutation is lethal in double dose, ethical breeders never ignore coat genetics ([Coat & Colour Genetics](/coat-genetics/)). Insist on DNA tests for **PLL (primary lens luxation)** and **prcd-PRA**, plus **patella** and **dental/skin** checks ([Genetic Health Guide](/genetics-health/)).
 
-### Caring for bare skin
-
-Hairless Cresteds need sunscreen in sunny weather, coats and jumpers in the cold, and regular baths to prevent blackheads and acne. Their skin can be sensitive to some products. Powderpuffs need regular brushing to prevent mats, like any long-coated dog. Neither variety sheds much.
-
-### Temperament and health
-
-Cresteds are affectionate, playful and very attached to their people. They like to cuddle and often struggle when left alone. They're gentle and sensitive, so they need gentle handling. Known health problems include dental problems (common in Hairless dogs, which often have missing teeth), loose kneecaps, eye diseases such as progressive retinal atrophy (PRA) and lens luxation, and skin problems. Cresteds are long-lived, often 13–18 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 288 (Chinese Crested Dog); The Kennel Club breed standard.*
+*Sources: FCI standard No. 288 (Chinese Crested Dog); AKC breed standard; The Kennel Club.*

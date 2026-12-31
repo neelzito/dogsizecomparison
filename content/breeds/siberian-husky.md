@@ -1,19 +1,23 @@
-The Siberian Husky was bred by the Chukchi people of north-eastern Siberia as a sled dog that could pull light loads over long distances in extreme cold while eating little. Huskies were brought to Alaska in the early 20th century for sled racing. They became famous in 1925, when relay teams of sled dogs carried diphtheria serum to Nome, Alaska. Togo ran the longest leg and Balto the final one. Today the Husky is popular for its wolf-like looks, blue or bi-coloured eyes and friendly nature, but it is still a working sled dog at heart.
+Bred by the Chukchi people of northeastern Siberia to pull light sleds across vast frozen distances in tight packs, the Siberian Husky is one of the most misunderstood dogs in the world: striking wolf-like looks paired with an extraordinarily friendly, independent, escape-artist temperament that is the opposite of an obedient guard dog.
 
-### What a Husky's size means at home
+### Personality & everyday behaviour
 
-A Siberian Husky is a medium-sized dog: males stand about 53–60 cm at the shoulder, roughly knee height on an adult, and weigh 20–27 kg (45–60 lb). It is built for speed and endurance, not strength: light, athletic and lean. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=siberian-husky). Huskies are too heavy for an airline cabin.
+Huskies are upbeat, social pack animals that **welcome almost every stranger** (making them terrible watchdogs) and usually thrive alongside other dogs. They are famously vocal—not typical barkers, but expressive "talkers" and howlers. Because sled dogs had to think independently when reading thin ice, a Husky evaluates whether your cue makes sense before deciding whether to comply. Compare closely with the heavier, quieter, more dog-selective [Alaskan Malamute](/compare/siberian-husky-vs-alaskan-malamute/).
 
-### Husky vs Malamute
+### Common challenges to watch for
 
-People often mistake the two. The [Alaskan Malamute is much bigger and heavier](/compare/siberian-husky-vs-alaskan-malamute/), a freight dog built to haul heavy loads, with brown eyes and a plumed tail carried over the back. The Siberian Husky is the lighter racing dog. The [Alaskan Klee Kai](/compare/alaskan-klee-kai-vs-siberian-husky/) is a much smaller dog bred to look like a miniature Husky.
+- **Unreliable off-leash recall & extreme prey drive:** A running squirrel, cat or deer overrides almost all recall training; keep Huskies leashed or in securely fenced areas.
+- **Master escape artists:** Can dig under or clear high fences with ease when bored or left alone.
+- **Separation distress & howling:** Pack-wired dogs that hate isolation—leaving a Husky alone in a quiet apartment often triggers dramatic howling or shredded furniture.
+- **Explosive endurance & shedding:** Built to trot miles every day (ideal for [Canicross](/sports/#canicross) in cool weather) and blows mountains of undercoat twice a year.
 
-### Exercise, escapes and heat
+### Best fit vs. poor fit
 
-Huskies were bred to run for hours, and they need plenty of daily exercise: long walks, running, canicross or bikejoring. Many Huskies are expert escape artists. They dig, jump and climb, so they need a secure garden with a high fence. Their urge to run and their strong prey drive mean many can't be trusted off the lead. Their thick double coat sheds massively ("blowing the coat") once or twice a year. Huskies cope badly with heat, so exercise them in the cool part of the day in summer, and never shave the coat, because it insulates against heat as well as cold.
+- **Thrives with:** Active, outdoorsy, patient owners with a secure yard or cool-weather running routine who appreciate humour and independence over robotic obedience.
+- **Tough match for:** Anyone dreaming of casual off-leash woodland walks, homes with free-roaming cats or small pets, hot climates without AC, or quiet noise-sensitive flats.
 
-### Temperament
+### Health & coat watch-outs
 
-Huskies are friendly with people, including strangers, and usually get along with other dogs. That makes them poor guard dogs. They are independent thinkers and not especially eager to please, so training takes patience. They rarely bark much, but many howl and "talk".
+Huskies are generally hardy and long-lived for a medium-large breed, with primary screening focused on inherited eye conditions (cataracts, corneal dystrophy, PRA) and hips. Never shave a Husky's double coat—it insulates against heat as well as cold.
 
-*Sources: AKC breed standard and breed history; FCI standard No. 270 (Siberian Husky); The Kennel Club breed standard.*
+*Sources: FCI standard 270; AKC & Siberian Husky Club of America.*

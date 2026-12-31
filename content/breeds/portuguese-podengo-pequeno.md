@@ -1,23 +1,23 @@
-The Portuguese Podengo Pequeno is the smallest of the Portuguese warren hounds, used for centuries in Portugal to hunt rabbits in rocky, overgrown terrain and to catch rats on farms and ships. Like the Spanish Podencos and the Ibizan Hound, it hunts by sight, sound and scent, with large upright ears and a wedge-shaped head. The FCI treats the Portuguese Podengo as one breed in three sizes: Pequeno (small), [Médio (medium)](/breeds/portuguese-podengo-medium/) and [Grande (large)](/breeds/portuguese-podengo-large/). The AKC recognises the Pequeno as a separate breed.
+Bred for centuries in Portugal to bolt rabbits from rocky burrows and clear rats from farms and merchant ships, the Portuguese Podengo Pequeno is no fragile toy dog. Weighing just 4–6 kg in smooth or bearded wire coat (recognised as a separate AKC breed and under FCI 94), it packs big-hound grit into a travel-friendly frame—more athletic than a [Chihuahua](/compare/portuguese-podengo-pequeno-vs-chihuahua/) and nimbler than a [Miniature Dachshund](/compare/dachshund-miniature-vs-portuguese-podengo-pequeno/).
 
-### What a Pequeno's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 8–12 in (20.5–30.5 cm) at the shoulder and about 9–13 lb (4–6 kg). A Pequeno reaches around mid-shin on an adult. It's a little longer than tall, sturdy and agile. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=portuguese-podengo-pequeno).
+Bright, cheeky and overflowing with curiosity, the Pequeno bonds warmly with its household and adores interactive games, hiking and [Agility](/sports/#agility). Unlike heavier spitz hunters such as the [Norwegian Lundehund](/compare/norwegian-lundehund-vs-portuguese-podengo-pequeno/), it stays compact enough for most airline cabins ([Airline Cabin Calculator](/calculators/airline-cabin/#breed=portuguese-podengo-pequeno)), yet keeps a **bold watchdog attitude** and sharp alertness around strangers and sudden noises.
 
-### Flying with a Pequeno
+### Common challenges to watch for
 
-A Pequeno is a good size for cabin travel, staying under the 8 kg (17.6 lb) limit many airlines set, even with a carrier. Check with the [airline cabin check](/calculators/airline-cabin/#breed=portuguese-podengo-pequeno).
+- **Genuine hunter's prey drive:** Small size doesn't dull instinct—squirrels, rabbits, hamsters and birds trigger fast chases, making off-lead recall unreliable near wildlife.
+- **Digger & fence-squeezer:** Built to enter rabbit warrens and scramble rocks; even tiny garden gaps or soft soil under fencing become instant escape routes.
+- **Vocal alarm system:** Loves alerting the household to footsteps, doorbells and passing dogs—teach a reliable "quiet" cue early in apartments.
+- **Clever, slightly stubborn streak:** Learns tricks rapidly with food rewards, but loses interest in dull repetition and tests loose rules with terrier-like cheek.
 
-### Pequeno vs Chihuahua, Miniature Dachshund and Lundehund
+### Best fit vs. poor fit
 
-The Pequeno is [taller and heavier than a Chihuahua](/compare/portuguese-podengo-pequeno-vs-chihuahua/), and [taller than a Miniature Dachshund](/compare/dachshund-miniature-vs-portuguese-podengo-pequeno/) of similar weight. The [Norwegian Lundehund](/compare/norwegian-lundehund-vs-portuguese-podengo-pequeno/) is taller and heavier. It comes in two coats: **smooth** (short and dense) and **wire** (rough, with a beard).
+- **Thrives with:** Active flat or house dwellers, frequent travellers and sport-minded owners wanting a hardy, low-grooming, portable small dog with real outdoor stamina.
+- **Tough match for:** Buyers wanting a passive lap warmer, homes with free-roaming pet rodents or birds, or very noise-sensitive neighbours.
 
-### Temperament and exercise
+### Health watch-outs
 
-Pequenos are lively, curious, playful and affectionate, devoted to their family and often watchful with strangers. They're true hunting dogs, with a strong prey drive and a love of digging and chasing, so they need a secure garden, and recall can be unreliable near small animals. They need daily walks and games, and they're clever and quick to learn with reward-based training. They can be vocal.
+Remarkably sturdy and long-lived (**12–15 years**). Ask breeders for parent checks on **patellar luxation**, **eye exams (PRA)** and **Legg-Calvé-Perthes disease** ([Genetic Health Guide](/genetics-health/)).
 
-### Care and health
-
-Both coats are easy to care for and need only weekly brushing. The breed is generally healthy and hardy. Known problems include loose kneecaps and some eye conditions. Pequenos often live 12–15 years.
-
-*Sources: AKC breed standard (Portuguese Podengo Pequeno); FCI standard No. 94 (Podengo Português); Clube Português de Canicultura.*
+*Sources: FCI standard 94 (Podengo Português); AKC breed standard (Portuguese Podengo Pequeno); Clube Português de Canicultura.*

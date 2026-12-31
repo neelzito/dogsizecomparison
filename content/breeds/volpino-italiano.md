@@ -1,19 +1,23 @@
-The Volpino Italiano is a small Italian spitz, kept for centuries as a watchdog in palaces and on farms, especially in Tuscany. Its name means "little fox". It was so rare by the 1960s that breeders feared it had died out, but the Italian kennel club revived it in the 1980s. It's lively, alert and very vocal, usually white with a fluffy stand-off coat.
+For centuries, the Volpino Italiano ("little Italian fox") stood guard beside Tuscan farm carts and Renaissance palace doors alike—small enough to ride on a driver's lap, loud enough to wake the whole courtyard at the first alien footstep. Nearly extinct by the 1960s before Italian breeders revived it, it brings sharper spitz fire than the calmer [Tibetan Spaniel](/compare/tibetan-spaniel-vs-volpino-italiano/) and matches the feisty watchdog energy of the [Schipperke](/compare/schipperke-vs-volpino-italiano/).
 
-### What a Volpino's size means at home
+### Personality & everyday behaviour
 
-The FCI standard calls for 27–30 cm at the shoulder for males and 25–28 cm for females. Volpini weigh about 4.5–7.5 kg (10–16 lb). A Volpino reaches around mid-shin on an adult. It suits any home and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=volpino-italiano). Lighter dogs may fit the cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=volpino-italiano).
+Cheerful, intensely devoted and bursting with expressive charm, the Volpino Italiano bonds tightly to its family and wants to participate in every household activity. Quick-witted and nimble, it loves trick training, [Agility](/sports/#agility) and brisk daily walks. Weighing roughly 4.5–7.5 kg, lighter individuals easily fit under-seat cabin rules ([airline cabin calculator](/calculators/airline-cabin/#breed=volpino-italiano)).
 
-### Volpino vs Schipperke and Tibetan Spaniel
+### Common challenges to watch for
 
-The [Schipperke](/compare/schipperke-vs-volpino-italiano/) is a little taller and about the same weight, always black. The [Tibetan Spaniel](/compare/tibetan-spaniel-vs-volpino-italiano/) is a little shorter and lighter. The Volpino is closely related to the German Spitz.
+- **Hair-trigger watchdog barking:** Bred explicitly as an acoustic alarm—doorbells, passing joggers and hallway stairs provoke bright, persistent barking unless calm "quiet" cues are taught early.
+- **Big-dog bravado:** Bold and territorial despite its 5 kg frame; may challenge much larger dogs if not carefully socialised and protected from bad encounters.
+- **Velcro attachment:** Thrives on constant human company and quickly develops vocal frustration if routinely left alone for full workdays.
+- **Fluffy double-coat shedding:** Its dazzling stand-off white (or rare red) coat blows heavily twice a year and needs brushing two or three times weekly to prevent mats behind the ears.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Volpini are cheerful, affectionate and alert, excellent watchdogs that bark at anything unusual. They need daily walks and play.
+- **Thrives with:** Engaged owners, active retirees or families with gentle children who love lively spitz personalities, interactive training and a loyal little shadow.
+- **Tough match for:** Thin-walled apartments with strict noise rules, busy owners away nine hours a day or anyone expecting a silent lapdog.
 
-### Coat and health
+### Health watch-outs
 
-The double coat sheds seasonally and needs brushing a couple of times a week. Primary lens luxation is known in the breed, and a DNA test exists. Volpini often live 12–15 years.
+A hardy, long-lived spitz (12–15 years), though a small revived gene pool makes screening essential: verify **PLL (Primary Lens Luxation)** DNA, **patellar luxation** and annual **eye exams** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: FCI standard No. 195 (Volpino Italiano); ENCI (Italian kennel club).*

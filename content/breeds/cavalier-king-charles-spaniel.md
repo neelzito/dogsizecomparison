@@ -1,19 +1,23 @@
-The Cavalier King Charles Spaniel is named after King Charles II of England, who was famous for his small spaniels in the 17th century. Over the following centuries, those toy spaniels were bred to have flatter faces, and became today's King Charles Spaniel. In the 1920s an American, Roswell Eldridge, offered prize money at Crufts for spaniels that looked like the longer-nosed dogs in old paintings. Breeders took up the challenge, and the result was recognised as the Cavalier King Charles Spaniel. It is a gentle, affectionate companion that gets on with almost everyone.
+Refined from the royal toy spaniels of 17th-century Britain into the ultimate gentle companion, the Cavalier King Charles Spaniel is widely considered one of the sweetest, easiest-natured dog breeds on earth. Its behaviour is genuinely beginner-friendly—making heart and neurological health screening the decisive factor when choosing one.
 
-### What a Cavalier's size means at home
+### Personality & everyday behaviour
 
-A Cavalier stands about 30–33 cm at the shoulder, around mid-shin on an adult, and weighs about 6–8 kg (13–18 lb). That makes it a small, easy dog for a flat, a small car or a lap. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=cavalier-king-charles-spaniel). It's sturdier than many toy breeds and happy on long walks.
+Cavaliers combine the affectionate lap-loving calm of a toy breed with the cheerful, upbeat stroll-readiness of a spaniel. They are **quiet, gentle with children, welcoming to strangers and wonderfully social with other dogs**, rarely showing guarding or sharp territorial behaviour. They adapt easily to apartments or country homes and respond eagerly to soft, positive training.
 
-### Can a Cavalier fly in the cabin?
+### Common challenges to watch for
 
-Sometimes. Many airlines limit dog and carrier together to 8 kg (17.6 lb), so a light Cavalier of about 6 kg in a light carrier may fit, but heavier dogs won't. Use the [airline cabin check](/calculators/airline-cabin/#breed=cavalier-king-charles-spaniel) for your dog and airline.
+- **True velcro dog:** Cavaliers were bred to sit with humans all day and struggle deeply with long hours left alone—separation anxiety is a real risk in full-time commuting households.
+- **Spaniel chase instinct outdoors:** Although gentle and low-prey indoors, many Cavaliers will happily dart after a fluttering bird or butterfly if off-leash near roads.
+- **Silky feathering & ear care:** Long ears trap moisture (check regularly for infections), and feathered ears, chest and tail mat without brushing 2–3 times a week.
+- **Zero guarding instinct:** Expect enthusiastic tail wags for every visitor.
 
-### Cavalier vs King Charles Spaniel and Cavapoo
+### Best fit vs. poor fit
 
-The King Charles Spaniel (called the English Toy Spaniel in the US) is slightly smaller, with a domed head and a much flatter face. The [Cavapoo](/compare/cavalier-king-charles-spaniel-vs-cavapoo/), a cross between a Cavalier and a Poodle, varies more in size and coat, depending on the Poodle parent.
+- **Thrives with:** First-time dog owners, families with gentle kids, retirees, remote workers and therapy-dog handlers looking for a calm, quiet, deeply affectionate companion.
+- **Tough match for:** Households where the dog is alone 8+ hours a day, or buyers unwilling to research cardiologist-screened breeders thoroughly.
 
-### Health: heart and brain
+### Critical health screening watch-outs
 
-The Cavalier's biggest health problem is mitral valve disease (MVD), a heart valve disease. It usually starts with a murmur, and it starts much earlier in Cavaliers than in other breeds. More than half of Cavaliers have a murmur by about age five, and almost all do by age ten. Many Cavaliers also have syringomyelia, where fluid-filled cavities form in the spinal cord because the skull is too small for the brain. In one MRI study it was found in a quarter of one-year-olds and about 70% of dogs over six. Signs include scratching at the neck and shoulders, and pain. If you're buying a puppy, look for breeders who follow heart-testing and MRI screening schemes and can show the parents' results.
+Because **Mitral Valve Disease (MVD)** and **Syringomyelia (SM)** are widespread in the breed, never buy a Cavalier on impulse. Insist on breeders who follow veterinary cardiologist auscultation/echocardiogram protocols (clear parents at mature ages) and MRI/DNA screening (Episodic Falling Syndrome, Curly Coat/Dry Eye) plus patella and eye checks ([Genetic Health Guide](/genetics-health/)). Compare with the [Pug](/compare/cavalier-king-charles-spaniel-vs-pug/) and [Cavapoo](/compare/cavalier-king-charles-spaniel-vs-cavapoo/).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Parker et al. (2011) MRI study of syringomyelia prevalence in Cavalier King Charles Spaniels; Cavalier Health (cavalierhealth.net).*
+*Sources: FCI standard 136; The Kennel Club & AKC breed standards; Cavalier health screening protocols.*

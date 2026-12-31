@@ -1,19 +1,23 @@
-The Mastiff (often called the English Mastiff, or the Old English Mastiff) is one of the largest and heaviest dog breeds in the world. Massive mastiff-type dogs were kept in Britain for over two thousand years as guard dogs, war dogs and, sadly, for blood sports. By the end of the Second World War, the breed had almost died out in Britain and was rebuilt with dogs from North America. A Mastiff called Zorba held the Guinness record for the heaviest dog in 1989, at about 155 kg (343 lb). Today's Mastiff is a calm, dignified and gentle family guardian.
+One of the [heaviest dog breeds on Earth](/articles/heaviest-dog-breeds/)—weighing as much as a grown adult at 70–100+ kg, with two thousand years of British estate-guarding heritage behind it—the English Mastiff is the ultimate study in quiet majesty: **an immovable, gentle, sofa-loving family guardian that deters intruders by sheer presence alone**.
 
-### What a Mastiff's size means at home
+### Personality & everyday behaviour
 
-The AKC standard sets minimum heights of 30 in (76 cm) for males and 27.5 in (70 cm) for females and gives no maximum. Most males stand about 76–91 cm at the shoulder, roughly an adult's hip, and weigh about 73–105 kg (160–230 lb). Females weigh about 55–77 kg (120–170 lb). That's as heavy as a grown man. An average male is too big for standard crates, as the [crate size calculator](/calculators/crate-size/#breed=mastiff-english) shows. It needs a van or very large car, a ramp, and a home with plenty of space. Food, vet and medicine bills are giant-sized too.
+Inside their family circle, Mastiffs are famously calm, patient, deeply affectionate and gentle with respectful children, happily spending most of the day snoozing near their people after moderate daily walks. Rather than barking frantically or rushing guests aggressively, they rely on quiet watchfulness—standing calmly between their family and any newcomer until you signal all is well. Compared with fellow titans, the Mastiff is heavier and broader than the taller [Great Dane](/compare/great-dane-vs-mastiff-english/) and alpine [Saint Bernard](/compare/mastiff-english-vs-saint-bernard/), and far lower-drive and calmer indoors than the athletic [Cane Corso](/compare/cane-corso-vs-mastiff-english/).
 
-### Mastiff vs Great Dane, Saint Bernard and Cane Corso
+### Common challenges to watch for
 
-The [Great Dane](/compare/great-dane-vs-mastiff-english/) is a little shorter on average and much lighter and leaner. The [Saint Bernard](/compare/mastiff-english-vs-saint-bernard/) is shorter and lighter. The [Cane Corso](/compare/cane-corso-vs-mastiff-english/) is much smaller and more athletic. The [Spanish Mastiff](/compare/mastiff-english-vs-spanish-mastiff/) is similar in size, with a longer coat.
+- **Non-negotiable early obedience at 80+ kg:** Sweet as they are, an untrained adult Mastiff that pulls toward a squirrel or leans on guests is physically unstoppable—socialise gently and teach rock-solid leash manners while still a puppy.
+- **Heavy drool, thunderous snoring & gas:** Loose jowls sling thick slobber across walls and trousers; keep drool rags in every room.
+- **Giant-breed costs, heat sensitivity & logistics:** Needs a van or huge hatchback with a ramp, ground-floor living, air conditioning in summer and a substantial budget for food and weight-based vet meds ([Dog Cost Calculator](/calculators/dog-cost/#breed=mastiff-english)).
+- **Sensitive soul & short lifespan:** Soft emotionally (melts under yelling), needs strict puppy joint protection for 18–24 months and sadly averages just **6–10 years**.
 
-### Temperament
+### Best fit vs. poor fit
 
-Mastiffs are calm, good-natured and very affectionate with their families. They're naturally protective but not usually aggressive, and they tend to deter intruders by size alone. They're happy with moderate exercise and spend much of the day asleep. Early training and socialisation are essential, because an untrained 80 kg dog that pulls or jumps up is hard to manage. Expect drool and loud snoring.
+- **Thrives with:** Spacious ground-floor homes, relaxed families with large vehicles and calm owners seeking a quiet, low-energy, low-barking gentle guardian.
+- **Tough match for:** Walk-up apartments, compact cars, hot climates without cooling, tidy slobber-haters or endurance runners.
 
-### Growth and health
+### Critical health watch-outs
 
-Mastiff puppies grow very fast and need a giant-breed puppy food, a lean body and protection from hard exercise and stairs until about 18–24 months. Known health problems include hip and elbow dysplasia, bloat, heart disease, eyelid problems and bone cancer. Like many giant breeds, Mastiffs have a short life, usually 6–10 years.
+Prioritise breeders screening parents for **hips (HD)**, **elbows (ED)**, **PRA (Dominant PRA)** and **CMR1** DNA tests, **cardiac echo**, **eyelid entropion/ectropion** and family longevity for **osteosarcoma**, and stay vigilant for **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 264 (Mastiff); The Kennel Club breed standard; Guinness World Records.*
+*Sources: FCI standard 264 (Mastiff); AKC & The Kennel Club breed standards; Guinness World Records.*

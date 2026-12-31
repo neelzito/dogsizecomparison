@@ -1,23 +1,23 @@
-Der Mops ist eine alte chinesische Rasse, die jahrhundertelang von Kaisern als Begleiter gehalten wurde. Niederländische Händler brachten Möpse im 16. Jahrhundert nach Europa, und die Rasse wurde mit dem niederländischen Königshaus Oranien verbunden: Der Legende nach rettete ein Mops Wilhelm von Oranien, indem er vor nahenden Attentätern bellte. Später wurden Möpse Lieblinge europäischer Königshäuser, darunter Königin Victoria. Das lateinische Motto *multum in parvo*, „viel in wenig“, fasst die Rasse zusammen: ein kleiner, kompakter, charmanter Hund mit großer Persönlichkeit.
+Über zweitausend Jahre in China als Palast-Begleithund gezüchtet und später an europäischen Fürstenhöfen beliebt, hat der Mops eine einzige Berufung: seine Menschen zum Lachen bringen und immer in Armreichweite bleiben. Er bietet eines der freundlichsten, ruhigsten Gemüter überhaupt – bringt aber ernste anatomische Gesundheitsgrenzen mit sich, die man vorab ehrlich abwägen muss.
 
-### Was die Größe eines Mopses im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Mops misst etwa 25–33 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber kompakt und für seine Größe schwer, mit etwa 6,5–8 kg. Er passt in Wohnungen und ins Stadtleben und braucht nicht viel Bewegung. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=pug). Möpse lieben Futter, und Übergewicht verschlechtert ihre Atmung, halte deinen also schlank.
+Möpse sind charmante, gutmütige Clowns, die in der Regel **Kinder, Fremde und andere Hunde lieben**. Anders als Terrier oder Spitze sind sie **erstaunlich bellarm**, besitzen kaum Jagd- oder Wachtrieb und begnügen sich mit gemütlichen täglichen Runden statt Ausdauersport. Sie folgen ihren Menschen wie ein kleiner Schatten durch die Wohnung.
 
-### Darf ein Mops fliegen?
+### Typische Herausforderungen
 
-In der Kabine manchmal. Ein leichterer Mops in einer leichten Tasche passt womöglich unter die 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Nutze den [Kabinen-Check](/calculators/airline-cabin/#breed=pug). Im Frachtraum oft nicht: Wegen ihrer flachen Gesichter nehmen viele Airlines Möpse und andere kurznasige Rassen dort gar nicht mit.
+- **Starke Hitze- & Belastungsempfindlichkeit:** Durch die extreme Kurzköpfigkeit (Brachycephalie) überhitzt ein Mops im Sommer lebensgefährlich schnell – bei Hitze nur kurze Runden in den kühlen Morgen- oder Abendstunden, niemals Joggen.
+- **Starkes Haaren:** Trotz kurzen, glatten Fells haaren besonders beige Möpse das ganze Jahr über enorm.
+- **Unbändiger Appetit & Übergewicht:** Jedes Gramm zu viel verschärft Atemnot und Gelenkprobleme massiv.
+- **Alleinbleiben & Schnarchen:** Hassen lange einsame Tage; deutliches Röcheln oder Atemgeräusche in Ruhe sind ein tierärztliches Warnsignal (BOAS), kein niedliches Rassemerkmal.
 
-### Mops, Französische Bulldogge und Boston Terrier
+### Passt gut vs. passt eher nicht
 
-Diese drei flachgesichtigen Begleiter werden oft verglichen. Die [Französische Bulldogge](/compare/french-bulldog-vs-pug/) ist etwa gleich groß, aber schwerer und muskulöser, mit Fledermausohren. Der [Boston Terrier](/compare/pug-vs-boston-terrier/) ist größer und hochbeiniger, mit smokingartigem Fell und etwas längerer Schnauze.
+- **Passt gut zu:** Gemütlichen Familien, Ersthundehaltern und Stadthaushalten, die einen lieben, ruhigen Begleiter suchen, sorgfältig auf freiatmende Zucht achten und höhere Tierarzt-Rücklagen einplanen.
+- **Schwierig für:** Sportler, Wanderer, heiße Regionen, Allergiker/Haar-Empfindliche oder Vielreisende im Flugzeug.
 
-### Atmung, Augen und Hitze
+### Atemwege, Augen & Gesundheit
 
-Das sehr flache Gesicht des Mopses verkürzt seine Atemwege. Viele Möpse schnarchen, bekommen bei Bewegung schlecht Luft und überhitzen bei warmem Wetter schnell. Geh in den kühlen Tagesstunden mit ihnen spazieren und lass sie nie in einem warmen Auto. Ihre großen, hervorstehenden Augen verletzen sich leicht, geh also schnell zur Tierärztin oder zum Tierarzt, wenn ein Auge rot, trüb oder schmerzhaft aussieht. Reinige die tiefe Nasenfalte regelmäßig, um Entzündungen vorzubeugen. Wenn du einen Welpen kaufst, such nach Züchtern, die auf offene Nasenlöcher und ein weniger extremes Gesicht selektieren, und frag nach Atemtests der Elterntiere. In Deutschland gibt es inzwischen auch Zuchtprogramme für Möpse mit längerer Nase („Retromops“).
+Hohes Risiko für **BOAS** (Atemwegssyndrom), Hornhautverletzungen der vorstehenden Augen, Hautfaltenentzündungen, Mops-Enzephalitis (PDE) und Wirbelsäulen-/Patellaprobleme ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)). Nur seriöse Zuchtlinien mit Belastungstest und freieren Nasenlöchern wählen, strikt schlank halten ([BCS & Kalorien](/de/rechner/vitalwerte-kalorien/)) und immer ein Geschirr nutzen. Vergleiche mit der [Französischen Bulldogge](/de/vergleich/franzoesische-bulldogge-vs-mops/) und dem [Cavalier King Charles Spaniel](/de/vergleich/cavalier-king-charles-spaniel-vs-mops/).
 
-### Wesen
-
-Möpse sind anhänglich, witzig und gesellig und meist gut mit Kindern und anderen Haustieren. Sie wollen bei ihren Menschen sein und bleiben ungern allein. Für lange Läufe sind sie nicht gebaut, kurze Spaziergänge und Spiel mögen sie aber. Möpse werden oft 13–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; FCI-Standard Nr. 253 (Mops).*
+*Quellen: FCI-Standard 253; VDH, The Kennel Club (RFG/BOAS) & AKC.*

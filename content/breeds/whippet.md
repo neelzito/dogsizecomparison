@@ -1,23 +1,23 @@
-The Whippet was developed in the north of England in the 19th century, mainly by working-class people in mining and mill towns. It was used to catch rabbits and for racing, and it earned the nickname "the poor man's racehorse". It is essentially a smaller Greyhound, probably with some terrier blood added. Whippets are the fastest dogs of their size and can reach speeds of around 55 km/h (35 mph). At home, though, they're calm, gentle and famously fond of sofas.
+Bred in northern England's 19th-century mining and mill towns as "the poor man's racehorse" for rabbit coursing and straight-track racing, the Whippet sits right in the middle of the sighthound nesting dolls—half the weight of a [Greyhound](/compare/greyhound-vs-whippet/) and far sturdier than a fragile [Italian Greyhound](/compare/whippet-vs-italian-greyhound/).
 
-### What a Whippet's size means at home
+### Personality & everyday behaviour
 
-A male Whippet stands about 48–56 cm at the shoulder, roughly an adult's knee, and both sexes weigh about 11–18 kg (25–40 lb). It is lean and long-legged, so it looks bigger than its weight suggests, and it curls up surprisingly small. The [crate size calculator](/calculators/crate-size/#breed=whippet) suggests a 42″ (107 cm) crate because of its long legs and height. A Whippet is too heavy for an airline cabin.
+Indoors, Whippets are **quiet, clean, low-odour, deeply affectionate sofa-burrowers** that rarely bark and love curling under duvets with their family. Outdoors, they transform into joyous 55 km/h (35 mph) athletes ([Dog Speed Comparison](/speed/)) that live for short, explosive sprints in a safe fenced field—then happily switch right back off for hours of peaceful napping. They are gentle with considerate children, friendly with other dogs and far easier to motivate with gentle play than many larger sighthounds.
 
-### Whippet vs Greyhound and Italian Greyhound
+### Common challenges to watch for
 
-The three are like a set of nesting dolls. The [Greyhound](/compare/greyhound-vs-whippet/) is much taller and about twice as heavy. The [Italian Greyhound](/compare/whippet-vs-italian-greyhound/) is far smaller, a toy breed of about 3–6 kg. All three share the same build, gentle temperament and need to sprint.
+- **High visual prey drive:** Small, fast-moving wildlife—rabbits, squirrels, outdoor cats—can trigger an instant chase; reliable off-leash recall takes careful management and enclosed sprint spots are gold.
+- **Cold & rain aversion:** Paper-thin coat and minimal body fat mean winter coats are non-negotiable, and thin skin scratches easily in thorny undergrowth.
+- **Narrow head slips flat collars:** Always use a snug **martingale / wide sighthound collar** or Y-harness.
+- **Emotional sensitivity:** Harsh corrections shut a Whippet down immediately—keep training light, upbeat and reward-based.
 
-### Exercise and recall
+### Best fit vs. poor fit
 
-Whippets need a daily chance to run flat-out in a safe, enclosed area. Short, fast sprints matter more to them than long, slow walks. Their instinct to chase small, fast-moving animals is strong, and at full speed they can't hear you calling, so be careful about letting them off the lead near roads, livestock or wildlife. Many owners use a well-fitted martingale or sighthound collar, because a Whippet's narrow head can slip out of a normal collar.
+- **Thrives with:** Apartments or houses, calm active owners, first-time sighthound lovers and lure-coursing or agility fans wanting a clean, quiet, low-grooming sprinter.
+- **Tough match for:** Homes with small free-roaming prey pets, harsh training styles or owners who expect effortless off-leash recall around wildlife.
 
-### Thin coat, thin skin
+### Health watch-outs
 
-The short coat sheds little and needs almost no grooming, but it offers little protection from cold and rain. Most Whippets wear a coat in winter and love soft beds and blankets. Their thin skin tears easily on barbed wire or brambles, and small cuts are common.
+Whippets are among the healthiest, longest-lived medium breeds (often 12–15 years). Check breeders for **heart auscultation/echo** (mitral valve disease), **eye exams**, **BAER hearing** and **myostatin ("bully whippet")** testing where relevant; like all sighthounds, confirm your vet adjusts anaesthesia protocols for low body fat ([Genetic Health Guide](/genetics-health/)).
 
-### Temperament and health
-
-Whippets are affectionate, quiet and gentle, and good with children and other dogs. They rarely bark. They are sensitive, so gentle training works best. They're generally healthy and long-lived, often 12–15 years. Known problems include heart conditions and eye diseases. Because sighthounds react differently to some anaesthetics, it's worth making sure your vet knows the breed.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 162 (Whippet).*
+*Sources: FCI standard 162; AKC & The Kennel Club breed standards.*

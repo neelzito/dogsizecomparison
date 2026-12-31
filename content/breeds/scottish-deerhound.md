@@ -1,19 +1,23 @@
-The Scottish Deerhound is an ancient sighthound from the Scottish Highlands, bred to course and bring down red deer. For centuries, it was the dog of Highland chiefs, and according to tradition no one below the rank of earl was allowed to own one. The breed declined when deer hunting with guns replaced coursing and the clan system collapsed after 1745, but enthusiasts revived it in the 19th century. Sir Walter Scott called his Deerhound, Maida, "the most perfect creature of heaven". Today it's a gentle, quiet and dignified giant.
+Bred for centuries in the Scottish Highlands to course and bring down red deer—traditionally reserved for earls and Highland chiefs, and praised by Sir Walter Scott as "the most perfect creature of heaven"—the Scottish Deerhound is a **serene, aristocratic sofa giant** indoors and an **explosive sighthound sprinter** outdoors, lighter and more streamlined than the [Irish Wolfhound](/compare/irish-wolfhound-vs-scottish-deerhound/) and rougher-coated than the [Borzoi](/compare/borzoi-vs-scottish-deerhound/).
 
-### What a Deerhound's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 30–32 in (76–81.5 cm) and above at the shoulder and 85–110 lb (38.5–50 kg) for males, and from 28 in (71 cm) and 75–95 lb (34–43 kg) for females. A Deerhound reaches roughly an adult's hip. It's very tall but slim and light for its height. It needs a big vehicle and, because of its height, the [crate size calculator](/calculators/crate-size/#breed=scottish-deerhound) suggests a 54″ (137 cm) crate for an average male. A Deerhound's head is easily level with a kitchen worktop, so keep food out of reach.
+Gentle, polite, remarkably quiet and almost impossibly dignified, an adult Deerhound spends much of the day stretched gracefully across the softest sofa it can claim. Friendly with people and peaceful with other dogs, it makes a terrible guard dog—yet turn it loose in a large, safely enclosed field and you witness breathtaking [top-end sighthound speed](/speed/).
 
-### Deerhound vs Irish Wolfhound and Borzoi
+### Common challenges to watch for
 
-The [Irish Wolfhound](/compare/irish-wolfhound-vs-scottish-deerhound/) looks like a bigger, heavier Deerhound: taller and much more solid. The [Borzoi](/compare/borzoi-vs-scottish-deerhound/) is about the same height and a little lighter, with a silky coat. The Deerhound's coat is harsh and wiry, usually blue-grey, grey or brindle.
+- **Unstoppable sight-chase & zero off-lead recall:** Once a Deerhound locks onto a deer, hare or distant plastic bag, it accelerates to full gallop and literally cannot hear you—never unclip near roads or open wildlife.
+- **Boisterous, breakable 2-year adolescence:** Puppies grow huge fast and need carefully controlled exercise on soft ground to protect developing joints, plus spacious housing and padded bedding to prevent elbow calluses.
+- **Eye-level counter access:** Standing 71–81+ cm at the shoulder, an effortless stretch clears kitchen worktops and dining tables.
+- **High upkeep & short lifespan:** Giant-breed food, vet bills and medication add up quickly—estimate them with our [dog cost calculator](/calculators/dog-cost/#breed=scottish-deerhound)—for a companion whose lifespan averages only 8–11 years.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Deerhounds are gentle, friendly and calm, quiet at home and good with children and other dogs. They're too friendly to make good guard dogs. Like all sighthounds, they love to run and have a strong prey drive, so they need regular chances to sprint in a large, secure area. They can't hear you at full speed. They're sensitive and respond best to gentle training.
+- **Thrives with:** Calm, gentle owners with a big vehicle, soft sofas and regular access to large, securely fenced running fields who treasure quiet companionship.
+- **Tough match for:** Small flats, owners wanting reliable off-lead hiking or snappy obedience, or budgets stretched by giant-breed veterinary care.
 
-### Care and health
+### Health watch-outs
 
-The rough, wiry coat needs only weekly brushing and occasional tidying. Deerhounds need soft bedding, as their bony joints are prone to calluses. Known health problems include bloat, heart disease (cardiomyopathy), bone cancer and cystinuria, a bladder stone disorder. Like many giant breeds, Deerhounds have a short life, usually 8–11 years.
+Seriously screen lines for **dilated cardiomyopathy (DCM)**, **bloat (GDV)**, **osteosarcoma (bone cancer)**, **Factor VII deficiency** and **cystinuria** (bladder stones), and ensure your vet uses sighthound-safe anaesthetic protocols ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 164 (Deerhound); Scottish Deerhound Club of America.*
+*Sources: FCI standard No. 164 (Deerhound); AKC breed standard; Scottish Deerhound Club of America.*

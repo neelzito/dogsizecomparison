@@ -1,19 +1,23 @@
-Der Entlebucher Sennenhund ist der kleinste der vier Schweizer Sennenhunde. Benannt ist er nach dem Entlebuch, einem Tal im Kanton Luzern, wo Bauern ihn einsetzten, um Vieh auf die Alpweiden zu treiben und den Hof zu bewachen. Anfang des 20. Jahrhunderts war die Rasse fast verschwunden, doch Schweizer Liebhaber belebten sie neu, und 1926 wurde der erste Rasseclub gegründet. Er hat das dreifarbige Fell des Berners und des Großen Schweizer Sennenhunds, in einem kompakten, energiegeladenen Format.
+Als kleinster und quirligster der vier Schweizer Sennenhunde – aus dem Luzerner Entlebuch stammend, wo er eigenständige Rinder auf Hochalmen trieb und Haus wie Hof bewachte – ist der Entlebucher Sennenhund ein hochmotivierter Treib- und Arbeitshund in kompakten, muskulösen 20–28 kg. Etwas kleiner, aber ähnlich temperamentvoll und arbeitsintensiv wie ein [Australian Shepherd](/de/vergleich/australian-shepherd-vs-entlebucher-sennenhund/), bringt er deutlich mehr Pfeffer mit als der gemütlichere Berner Sennenhund.
 
-### Was die Größe eines Entlebuchers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 44,5–52 cm Schulterhöhe für Rüden und 42–49,5 cm für Hündinnen. Entlebucher wiegen etwa 22,5–29,5 kg (Rüden) und 18–25 kg (Hündinnen). Einem Erwachsenen reicht ein Entlebucher etwa bis zum Knie. Er ist kompakt, muskulös und etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=entlebucher-mountain-dog). Für die Flugzeugkabine ist er zu schwer.
+Seiner Familie tief ergeben, blitzgescheit und stets einsatzbereit, blüht der Entlebucher Sennenhund mit echten täglichen Aufgaben auf: [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), [Mantrailing](/de/hundesport/#mantrailing), Zughundesport oder stramme Bergtouren liegen ihm im Blut. Drinnen bei guter Auslastung anhänglich und fröhlich, bleibt er Fremden gegenüber natürlich wachsam und reserviert.
 
-### Die vier Schweizer Sennenhunde
+### Typische Herausforderungen
 
-Vom kleinsten zum größten: Entlebucher, Appenzeller, [Berner Sennenhund](/breeds/bernese-mountain-dog/) und [Großer Schweizer Sennenhund](/breeds/greater-swiss-mountain-dog/). Der Entlebucher ist viel kleiner als Berner und Großer Schweizer und eher ein Treibhund. Neben einem [Australian Shepherd](/compare/australian-shepherd-vs-entlebucher-mountain-dog/) ist er etwas kleiner, aber etwa gleich schwer.
+- **Ausgeprägter Treib- & Hütetrieb:** Zwicken in die Fersen, Umkreisen rennender Kinder oder Stoppen von Joggern stecken tief im Erbe – frühe Impulskontrolle ist Pflicht.
+- **Hoher Energie- & Kopfbedarf:** Eine gemütliche Gassirunde reicht bei weitem nicht – unterforderte Entlebucher werden schnell laut, hibbelig oder suchen sich eigene Aufgaben.
+- **Wachsames, stimmfreudiges Misstrauen:** Meldet fremde Besucher lautstark und prüft Neulinge kritisch; ruhige, durchdachte Welpen-Sozialisierung hält den Schutztrieb im Lot.
+- **Selbstbewusster Dickkopf:** Erkennt Inkonsequenz sofort und übernimmt sonst das Ruder – verlangt klare, faire, sportlich-konsequente Führung ohne Härte.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Entlebucher sind lebhaft, klug, selbstbewusst und ihrer Familie sehr treu, Fremden gegenüber oft misstrauisch. Sie sind echte Treibhunde, mit viel Energie und einer Neigung, in die Fersen zu zwicken. Sie brauchen täglich viel Bewegung und Kopfarbeit, etwa Hüten, Agility, Unterordnung oder lange Spaziergänge. Sie können eigenwillig sein, deshalb sind konsequente, positive Erziehung und frühe Sozialisierung wichtig.
+- **Passt hervorragend zu:** Sportlichen, naturverbundenen, konsequenten Haltern – besonders Hundesportlern und Bergwanderern –, die einen pflegeleichten, zähen Arbeitspartner suchen.
+- **Passt eher nicht zu:** Ersthaltern, die einen „Mini-Berner“ erwarten, ruhigen Couch-Haushalten, engen Stadtwohnungen oder unruhigem Kleinkind-Trubel.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das kurze, dichte, glänzende Doppelfell haart saisonal und braucht nur wöchentliches Bürsten. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, progressive Retinaatrophie (PRA), für die es einen DNA-Test gibt, und das Entlebucher-Harnwegssyndrom mit Fehlbildungen der Harnwege. Entlebucher werden oft 11–13 Jahre alt.
+Achte auf geprüfte Eltern-Befunde zu **Hüft- und Ellbogendysplasie (HD/ED)**, **PRA (Progressive Retinaatrophie)** per DNA, **Augenuntersuchungen (Katarakt/Glaukom)** sowie das rassespezifische Screening auf **ektopische Ureteren (EU / Harnleiter-Fehlmündung)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung 11–13 Jahre.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 47 (Entlebucher Sennenhund); National Entlebucher Mountain Dog Association.*
+*Quellen: FCI-Standard Nr. 47; Schweizerischer Klub für Entlebucher Sennenhunde (SKES); AKC.*

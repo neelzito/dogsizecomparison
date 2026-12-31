@@ -1,19 +1,23 @@
-The Smooth Collie is the short-coated version of the Collie, developed from the same Scottish herding dogs as the Rough Collie. Smooth Collies were often used as drovers' dogs, driving livestock to market. In the US, the AKC treats the Rough and Smooth as two varieties of one breed. The Kennel Club and the FCI treat them as separate breeds. Apart from the coat, they're the same dog.
+Sharing its Scottish herding and livestock-droving heritage with the [Rough Collie](/compare/rough-collie-vs-smooth-collie/)—classified as two varieties by the AKC and separate breeds by the FCI and The Kennel Club—the Smooth Collie offers all the intelligence, grace and devotion of a classic Collie wrapped in a practical, low-tangle short coat.
 
-### What a Smooth Collie's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 24–26 in (61–66 cm) at the shoulder and 60–75 lb (27–34 kg) for males, and 22–24 in (56–61 cm) and 50–65 lb (22.5–29.5 kg) for females. A Smooth Collie reaches roughly an adult's mid-thigh. The UK and FCI standards are a little smaller. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=smooth-collie).
+Alert, agile and remarkably attuned to human mood, the Smooth Collie is a gentle, playful family partner that is typically more active and sporty than people assume from Lassie stereotypes. It shines in [Agility](/sports/#agility), [Obedience](/sports/#obedience), herding, scent work and therapy roles, staying polite and attentive without the intense edge of harsher working shepherds.
 
-### Smooth vs Rough Collie
+### Common challenges to watch for
 
-The [Rough Collie](/compare/rough-collie-vs-smooth-collie/) is the same size and build, with a long, flowing coat. The Smooth's short, dense coat is much easier to care for.
+- **Vocal commentary:** Collies love to use their voice—excited barking during play, herding games or doorbell arrivals needs calm early interruption.
+- **Heavy seasonal shedding:** No tangles or mats like the Rough variety, yet the dense double undercoat still blows heavily twice a year.
+- **High emotional sensitivity:** Loud arguments, rough corrections or frantic environments can make a Smooth Collie anxious or shy; gentle, upbeat socialisation is vital.
+- **Herding & movement instinct:** Unchannelled energy can turn into chasing joggers, bikes or circling running children without clear daily exercise and training.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Smooth Collies are gentle, loyal and intelligent, usually good with children. They're sensitive and easy to train with kindness. They need daily exercise and mental work, and they enjoy herding, agility and obedience.
+- **Thrives with:** Active families, first-time herding-breed owners and dog-sport enthusiasts who want a sensitive, trainable, easy-to-groom partner.
+- **Tough match for:** Very loud or harsh households, strict zero-bark apartment settings or owners expecting a couch-bound pet.
 
-### Care and health
+### Health watch-outs
 
-The short double coat sheds seasonally and needs weekly brushing. Like Rough Collies, many carry the MDR1 gene variant, which makes them sensitive to some medicines, so a DNA test is worth doing. Collie eye anomaly and progressive retinal atrophy are also known. Smooth Collies often live 12–14 years.
+Always verify DNA clearances for the **MDR1 drug-sensitivity mutation** (vital for safe veterinary medications), **Collie Eye Anomaly (CEA)**, **progressive retinal atrophy (PRA)**, **DM** and **dermatomyositis (DMS)** risk lines across its 12–14-year lifespan ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard (Collie); The Kennel Club breed standard (Collie Smooth); FCI standard No. 296.*
+*Sources: FCI standard No. 296 (Collie Smooth); AKC & The Kennel Club.*

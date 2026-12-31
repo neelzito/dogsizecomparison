@@ -1,25 +1,23 @@
-Der Xoloitzcuintle (gesprochen etwa „Scholo-its-kwint-le“), kurz „Xolo“, ist der Nackthund Mexikos, mit einer Geschichte von über 3.000 Jahren. Die Azteken verbanden ihn mit Xolotl, dem Gott des Blitzes und des Todes, und glaubten, er führe die Seelen durch die Unterwelt. Xolos wurden auch als Begleiter und Bettwärmer gehalten, denn ihre nackte Haut fühlt sich warm an. Heute ist der Xolo Mexikos Nationalhund, und einer spielte als Dante im Pixar-Film *Coco* (2017) mit. Die FCI nennt ihn auch Mexikanischen Nackthund.
+In Mexiko seit über 3.000 Jahren als heiliger Begleiter, lebendiger Bettwärmer und wachsamer Hofhund verehrt – und weltweit bekannt durch „Dante“ im Pixar-Film *Coco* –, ist der große Xoloitzcuintle („Xolo“) ein uralter Urtyp mit würdevoller, wachsamer Seele. Im Vergleich zum verspielten [Großpudel](/de/vergleich/grosspudel-vs-xoloitzcuintle/) oder dem mitteilsamen [Wolfsspitz](/de/vergleich/wolfsspitz-vs-xoloitzcuintle/) wirkt er ruhiger, schlanker, deutlich reservierter gegenüber Fremden und sehr wählerisch bei neuen Bekanntschaften.
 
-### Drei Größen, zwei Fellvarianten
+### Wesen & Verhalten im Alltag
 
-Der AKC kennt drei Größen, gemessen an der Schulter:
+Ausgewachsen zeigt sich der Xoloitzcuintle erstaunlich gelassen, sauber, würdevoll und eng an seine eigene Familie gebunden – oft mit klarer Lieblingsperson. Im Haus ruht er entspannt wie ein Windhund; draußen ist er wachsam, geschmeidig und sportlich bei flotten Touren oder im [Agility](/de/hundesport/#agility). In einem Wurf fallen genetisch bedingt sowohl **haarlose** als auch **kurzhaarige** Welpen ([Fellfarben- & Fellgenetik](/de/fellfarben-genetik/)).
 
-- **Toy:** 25,5–35,5 cm
-- **Miniature:** über 35,5 bis 45,5 cm
-- **Standard:** über 45,5 bis 58,5 cm
+### Typische Herausforderungen
 
-Diese Seite zeigt den Standard-Xolo, der etwa 13,5–25 kg wiegt und einem Erwachsenen etwa bis zum Knie reicht. Xolos gibt es als **Nackthund** und als **behaarte** Varietät mit kurzem, glattem Fell. Beide können im selben Wurf fallen. Der [Hundebox-Rechner](/calculators/crate-size/#breed=xoloitzcuintli-standard) empfiehlt für einen durchschnittlichen Standard-Xolo eine Box von etwa 107 cm Länge (42 Zoll).
+- **Intensive Hautpflege beim Nackthund:** Haarlos bedeutet nicht pflegeleicht – die nackte Haut braucht Sonnenschutz im Sommer, warme Mäntel im Winter, regelmäßige sanfte Reinigung samt Pflegecreme und neigt in der Jugend oft zu Akne.
+- **Misstrauischer Wachinstinkt:** Fremden gegenüber von Natur aus distanziert und territorial; ruhige, positive Sozialisierung verhindert, dass Reserviertheit in Abwehr umschlägt.
+- **Urtyp-Eigensinn & lebhafte Jugend:** Als Erwachsene souverän-ruhig, als Junghunde jedoch erfinderisch und grenzentestend – faire, konsequente Führung ist unverzichtbar.
+- **Sprungkraft & Jagdinteresse:** Drahtig, reaktionsschnell und neugierig auf Kleintiere – sichere Zäune und frühes Rückruftraining gehören dazu.
 
-### Xolo, Peruanischer Nackthund und Chinesischer Schopfhund
+### Passt gut vs. passt eher nicht
 
-Der Xolo ist eine von mehreren Nackthunderassen. Der Peruanische Nackthund ist ein ähnlich schlanker Nackthund aus Südamerika. Der Chinesische Schopfhund ist viel kleiner und hat seidiges Haar an Kopf, Pfoten und Rute. Xolos sind schlank, elegant und sportlich, ein wenig wie ein nackter Windhund.
+- **Passt hervorragend zu:** Ruhigen, hundeerfahrenen Haltern, die das besondere Wesen von Urtyp-Rassen schätzen, Haut- und Wetterschutz ernst nehmen und einen treuen, leisen Wächter suchen.
+- **Passt eher nicht zu:** Ersthaltern mit Erwartung an einen „haarlosen Labrador“, turbulenten Haushalten mit ständigem Besucherwechsel oder Pflege-Muffeln.
 
-### Pflege der nackten Haut
+### Gesundheit & Vorsorge
 
-Nackte Xolos brauchen bei starker Sonne Sonnenschutz, bei Kälte Mantel oder Pullover und regelmäßige Bäder und Pflege, damit die Haut gesund bleibt. Junge Xolos bekommen oft Akne, die meist mit dem Alter verschwindet. Behaarte Xolos müssen nur gelegentlich gebürstet werden. Nackten Xolos fehlen oft Zähne, was mit dem Nackt-Gen zusammenhängt.
+Dank jahrtausendelanger natürlicher Selektion extrem robust und langlebig (13–18 Jahre). Beachte, dass das Nackthund-Gen eng mit **Zahnverlust bzw. fehlenden Prämolaren** verknüpft ist; prüfe zudem **Hüften (HD)**, **Patella**, **Augen** und **Herz** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Wesen und Gesundheit
-
-Xolos sind ruhig, treu und aufmerksam, binden sich oft eng an ihre Familie und sind Fremden gegenüber misstrauisch, was sie zu guten Wachhunden macht. Sie sind intelligent und recht leicht zu erziehen, brauchen aber täglich Bewegung und Gesellschaft. Die Rasse ist im Allgemeinen gesund und langlebig, oft 13–18 Jahre. Bekannte Probleme sind Hauterkrankungen und Zahnprobleme bei nackten Hunden.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 234 (Perro sin pelo mexicano / Xoloitzcuintle); Xoloitzcuintli Club of America.*
+*Quellen: FCI-Standard Nr. 234 (Xoloitzcuintle); AKC-Rassestandard; Xoloitzcuintli Club of America.*

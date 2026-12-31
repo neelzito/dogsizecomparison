@@ -1,23 +1,23 @@
-Der Deutsch Drahthaar entstand Ende des 19. Jahrhunderts in Deutschland. Jäger wollten einen harten, vielseitigen Jagdhund, der in jedem Gelände und bei jedem Wetter arbeiten, Federwild vorstehen und apportieren, verletztes Wild nachsuchen und mit kaltem Wasser und dichtem Dornengestrüpp zurechtkommen konnte. Züchter kreuzten Vorstehhunde mit rauhaarigen Rassen wie Pudelpointer und Griffon. Das Ergebnis ist der rauhaarige Vetter des Deutsch Kurzhaar und heute einer der beliebtesten Jagdhunde in Deutschland.
+Im späten 19. Jahrhundert in Deutschland als ultimativer Allwetter-Vollgebrauchshund für Jäger entwickelt – fähig zum Vorstehen von Federwild, zur Arbeit in eiskaltem Wasser und dichtem Dornengestrüpp sowie zur Nachsuche auf angeschweißtes Großwild –, ist der Deutsch Drahthaar **einer der zähesten, passioniertesten und triebstärksten Jagdhunde Europas**.
 
-### Was die Größe eines Deutsch Drahthaar im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden; Hündinnen sind kleiner, aber nicht unter 56 cm. Drahthaar wiegen etwa 22,5–32 kg. Einem Erwachsenen reicht ein Drahthaar etwa bis zur Mitte des Oberschenkels. Er ist muskulös und sportlich und braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=german-wirehaired-pointer).
+In seiner eigenen aktiven Familie zeigt sich der Deutsch Drahthaar tief loyal, verschmust, witzig und absolut fokussiert auf echte Zusammenarbeit – ob im Jagdeinsatz, beim [Mantrailing](/de/hundesport/#mantrailing), in der Dummyarbeit oder auf harten Trailruns. Verglichen mit dem glatthaarigen Deutsch Kurzhaar und dem befederten [Großen Münsterländer](/de/vergleich/deutsch-drahthaar-vs-grosser-muensterlaender/) ist der Deutsch Drahthaar oft noch eine Spur **reservierter gegenüber Fremden, ausgeprägter im Schutz- und Wildschärfe-Instinkt und unempfindlicher im rauesten Gelände**.
 
-### Drahthaar und Kurzhaar
+### Typische Herausforderungen
 
-Die beiden sind sich in Größe und Körperbau ähnlich. Der Deutsch Kurzhaar hat kurzes, glattes Fell, der Drahthaar ein harsches, drahtiges, wasserabweisendes Fell mit typischem Bart und Augenbrauen. Drahthaar sind Fremden gegenüber oft etwas zurückhaltender und beschützender als Kurzhaar.
+- **Extremer Jagd- und Raubwildtrieb:** Für die Jagd auf Haar- wie Federwild gezüchtet – freilaufende Katzen, Kaninchen und Kleintiere sind ernsthaft gefährdet, und sicherer Freilauf erfordert konsequente, anspruchsvolle Ausbildung.
+- **Unermüdliche Arbeitsausdauer:** Braucht täglich **2+ Stunden** harte körperliche und Nasen-Auslastung; unterforderte Hunde werden unruhig, laut und zerstörerisch.
+- **Territorialität & Durchsetzungsstärke:** Bewacht Haus und Auto wachsam und reagiert auf aufdringliche fremde Hunde oft selbstbewusst ohne ruhige frühe Sozialisierung.
+- **Drahtfell & tropfender Bart:** Das kaum haarende, wetterfeste Fell schützt vor Dornen und Kälte – wöchentlich bürsten, nach Waldspaziergängen Kletten entfernen, gelegentlich trimmen und nach jedem Trinken einen nassen Bart einplanen.
 
-### Bewegung: jede Menge
+### Passt gut vs. passt eher nicht
 
-Drahthaar sind Jagdgebrauchshunde mit enormer Ausdauer. Sie brauchen jeden Tag mindestens ein bis zwei Stunden intensive Bewegung, etwa Laufen, Schwimmen, Apportieren, Jagen oder Hundesport, dazu Kopfarbeit. Sie passen zu aktiven Haltern, am besten mit Zugang zur freien Natur, und in Deutschland werden sie überwiegend jagdlich geführt. Ohne genug Beschäftigung können sie laut oder zerstörerisch werden. Ihr Jagdtrieb ist stark, Kleintiere und Wildtiere brauchen also womöglich Schutz.
+- **Passt hervorragend zu:** Jägern, Ultra-Läufern, Wanderern und ambitionierten Such-/Arbeitshundeführern im ländlichen Raum auf der Suche nach einem unverwüstlichen, langlebigen (14–16 Jahre) Arbeitspartner.
+- **Passt eher nicht zu:** Bequemen Ersthaltern, Stadtwohnungen, Katzen-/Kleintierhaushalten oder Wunsch nach einem gemütlichen Familien-Retriever.
 
-### Fellpflege
+### Gesundheit & Vorsorge
 
-Das drahtige Fell haart wenig und trocknet schnell. Es braucht wöchentliches Bürsten, und gelegentliches Trimmen hilft, es harsch zu halten. Der Bart sollte nach dem Fressen gesäubert werden. Das Fell schützt gut vor Kälte und Dornen, hält aber Kletten fest; kontrolliere es also nach Spaziergängen.
+Deutsch Drahthaar sind ausgesprochen robust und langlebig (oft 14–16 Jahre). Achte auf Eltern-DNA-Tests für **vWD2 (von-Willebrand-Krankheit Typ 2)** sowie **Hüften (HD)**, **Ellbogen (ED)**, **Schulter-OCD**, **Augen** und **Schilddrüse** – und kenne die Akutzeichen einer **Magendrehung (GDV)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Drahthaar sind im Allgemeinen robust und werden für ihre Größe alt, oft 14–16 Jahre. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Augenerkrankungen und die Von-Willebrand-Krankheit, eine Blutgerinnungsstörung, für die es einen DNA-Test gibt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 98 (Deutsch Drahthaar); Rassestandard des Kennel Club.*
+*Quellen: FCI-Standard Nr. 98 (Deutsch Drahthaar); AKC & The Kennel Club Rassestandards.*

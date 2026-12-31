@@ -1,23 +1,23 @@
-Der Boerboel ist ein großer südafrikanischer Mastiff, den niederländische, deutsche und französische Siedler ab dem 17. Jahrhundert entwickelten. Auf abgelegenen Farmen brauchten sie einen kraftvollen Hund, der das Gehöft vor Leoparden, Hyänen, Pavianen und Eindringlingen schützte. Sie kreuzten ihre eigenen Hunde vom Mastiff-Typ mit einheimischen und importierten Rassen. Der Name bedeutet auf Afrikaans „Bauernhund“. Boerboels blieben überwiegend Arbeitshunde auf Farmen, bis in den 1980er-Jahren Rasseclubs gegründet wurden. Der AKC erkannte die Rasse 2015 an.
+„Bauernhund“ auf Afrikaans – ab dem 17. Jahrhundert auf abgelegenen Farmen Südafrikas aus europäischen Molossern gezüchtet, um Höfe gegen Leoparden, Paviane und Eindringlinge zu verteidigen – ist der Boerboel kein gemütlicher Riesen-Familienhund für nebenbei. Massiger als [Rottweiler](/de/vergleich/rottweiler-vs-boerboel/) oder [Cane Corso](/de/vergleich/cane-corso-vs-boerboel/) und im ernsten Wachtrieb dem [Tosa Inu](/de/vergleich/boerboel-vs-tosa-inu/) ebenbürtig, vereint er ruhige Familienbindung mit gewaltiger Schutzkraft.
 
-### Was die Größe eines Boerboels im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 61–68,5 cm Schulterhöhe für Rüden und 56–63,5 cm für Hündinnen. Boerboels wiegen typischerweise etwa 68–90,5 kg. Damit gehört er zu den schwersten Rassen auf dieser Website, obwohl er nicht besonders groß ist: Er reicht einem Erwachsenen etwa bis zur Mitte des Oberschenkels. Er ist extrem muskulös und massiv. Er braucht ein großes Auto, eine Rampe und eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=boerboel).
+Ein gut gezogener und sauber sozialisierter Boerboel ist im eigenen Haushalt gelassen, extrem anhänglich und oft erstaunlich sanft zu vertrauten Kindern. Statt nervös zu kläffen, beobachtet er sein Revier still und souverän. Fremden begegnet er abwartend-reserviert – wittert er Gefahr, handelt er eigenständig und kompromisslos.
 
-### Boerboel und Tosa Inu
+### Typische Herausforderungen
 
-Der japanische [Tosa Inu](/compare/boerboel-vs-tosa/) ist im Schnitt größer, meist aber leichter. Beide sind kraftvolle Schutzhunderassen, die sehr erfahrene Halter brauchen.
+- **Gewaltige Körperkraft:** 68 bis 90 kg Muskelmasse lassen sich bei Leinenaggression kaum physisch halten – konsequente, ruhige Erziehung ab Welpenalter ist überlebenswichtig.
+- **Ausgeprägter Wach- & Schutztrieb:** Besuche erfordern klares Management; gegenüber fremden Hunden – besonders gleichgeschlechtlichen – zeigt er sich oft unverträglich.
+- **Rasselisten & Auflagen im DACH-Raum:** In mehreren Schweizer Kantonen (u. a. Genf, Freiburg, Wallis) sowie in Teilen Europas gelistet oder verboten – vorab zwingend lokale Vorschriften, Vermieter und [Hundekosten](/de/rechner/hundekosten/#breed=boerboel) prüfen.
+- **Empfindliches Riesen-Wachstum:** Bis 18–24 Monate streng schlank halten und Gelenke schonen.
 
-### Gesetze und Einschränkungen
+### Passt gut vs. passt eher nicht
 
-In manchen Ländern, Regionen und Städten ist der Boerboel verboten oder nur mit Auflagen erlaubt. Auch manche Versicherungen und Vermieter haben Regeln für ihn. Prüfe die aktuellen Gesetze an deinem Wohnort und an Orten, an die du reisen oder ziehen willst, bevor du einen Boerboel aufnimmst.
+- **Passt hervorragend zu:** Sehr erfahrenen Molosser-Haltern mit hoch und stabil eingezäuntem Grundstück, ruhiger Souveränität und klarer Führungsstruktur.
+- **Passt eher nicht zu:** Ersthaltern, Stadtwohnungen, offenen Hundewiesen oder Familien, die einen allseits aufgeschlossenen Begleithund suchen.
 
-### Wesen und Erziehung
+### Gesundheit & Vorsorge
 
-Ein gut gezüchteter Boerboel ist ruhig, selbstbewusst und seiner Familie ergeben, mit Kindern, die er kennt, oft sanft. Er ist aber ein ernsthafter Wachhund: territorial, beschützend und Fremden gegenüber misstrauisch, und andere Hunde duldet er womöglich nicht. Wegen seiner Kraft sind Erziehung und Sozialisierung vom Welpenalter an unverzichtbar. Ein unerzogener 80-kg-Hund ist gefährlich zu führen. Für Ersthundehalter ist er nicht geeignet. Er braucht täglich Bewegung und ein sicher eingezäuntes Grundstück.
+Typische Lebenserwartung: 9–11 Jahre. Achte zwingend auf geprüfte Eltern für **HD/ED**, **Augenlidfehlstellungen (Entropium/Ektropium)**, **Herzerkrankungen**, **Magendrehung** und bei Hündinnen **Vaginalhyperplasie** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Pflege und Gesundheit
-
-Das kurze Fell braucht wenig Pflege. Welpen wachsen sehr schnell, füttere also ein Welpenfutter für sehr große Rassen, halte sie schlank und vermeide harte Belastung, bis sich die Wachstumsfugen geschlossen haben. Bekannte Gesundheitsprobleme sind Hüft- und Ellbogendysplasie, Lidprobleme, Magendrehung und Herzerkrankungen. Boerboels werden oft 9–11 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; South African Boerboel Breeders' Society.*
+*Quellen: AKC-Rassestandard; South African Boerboel Breeders' Society (SABBS).*

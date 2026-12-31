@@ -1,23 +1,23 @@
-The Miniature American Shepherd was developed in California in the late 1960s by breeding small Australian Shepherds together. The aim was a smaller dog with the same looks, intelligence and herding instinct. For years these dogs were called "Miniature Australian Shepherds" or "Mini Aussies". In 2015 the AKC recognised them as a separate breed under the name Miniature American Shepherd. Popular with horse people, it's a lively, loyal and clever companion.
+Developed in California from smaller [Australian Shepherds](/compare/australian-shepherd-vs-miniature-american-shepherd/) and recognised by the AKC/FCI as its own breed, the Miniature American Shepherd ("Mini Aussie") shrinks the silhouette down to a handy 9–18 kg—yet **keeps nearly 100% of the Aussie's electric herding brain, loyalty and guarding edge**.
 
-### What a Mini American Shepherd's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 14–18 in (35.5–45.5 cm) at the shoulder for males and 13–17 in (33–43 cm) for females. Weights range from about 9 to 18 kg (20–40 lb). A typical Mini American reaches just below an adult's knee. It's compact and agile, a good size for most homes and cars. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=miniature-american-shepherd). It's too heavy for an airline cabin.
+Mini Americans are brilliantly clever, agile, deeply devoted velcro dogs that love learning complex tricks and shine in [Agility](/sports/#agility), [Obedience](/sports/#obedience), rally and hiking. Like full-sized Aussies, they form tight bonds with their household while remaining **naturally reserved or watchful with strangers**, making attentive watchdogs that thrive on daily partnership rather than passive sofa lounging.
 
-### Mini American Shepherd vs Australian Shepherd
+### Common challenges to watch for
 
-Next to an [Australian Shepherd](/compare/australian-shepherd-vs-miniature-american-shepherd/), a Mini American is about 14 cm shorter and roughly half the weight. Otherwise they look very similar, with the same merle colours, bobtails and striking eyes. The Hungarian [Puli](/compare/miniature-american-shepherd-vs-puli/) is about the same size but looks completely different, with its corded coat.
+- **Full-sized herding drive in a compact body:** Smaller legs do **not** mean low energy—without daily structured walks, brain games and a real calm-settle routine, boredom fuels heel-nipping, barking and obsessive chasing of joggers or kids.
+- **Vocal watchfulness & stranger caution:** Quick to alert-bark at passers-by and sometimes nervy or reactive with unfamiliar people/dogs unless socialised calmly and thoughtfully from puppyhood.
+- **Velcro attachment:** Strongly owner-focused and unhappy isolated for long 8+ hour workdays.
+- **Heavy shedding:** Medium double coat needs weekly brushing and sheds thick undercoat seasonally.
 
-### Energy and herding
+### Best fit vs. poor fit
 
-Mini Americans are smaller, but they're still true herding dogs. They need plenty of daily exercise and mental work, such as herding, agility, obedience or trick training. Bored Mini Americans may herd children, cats or bicycles, and nip at heels. They're devoted to their family, often reserved with strangers, and very trainable.
+- **Thrives with:** Active singles, couples and dog-sport fans who want a portable, super-trainable, devoted herding partner and actively train impulse control and off-switch calm.
+- **Tough match for:** Casual apartment owners expecting a calm fluffy lapdog, chaotic noisy toddler homes or sedentary schedules.
 
-### Coat and colours
+### Critical DNA & Merle watch-outs
 
-The medium-length double coat sheds a lot, especially seasonally, and needs weekly brushing. Like Aussies, Mini Americans come in blue merle, red merle, black and red, often with white and copper markings. Two merle dogs should never be bred together, because "double merle" puppies are at high risk of deafness and blindness.
+Always verify parent DNA clearances for **MDR1** drug sensitivity, **CEA**, **HSF4 (hereditary cataracts)**, **PRA-prcd**, **DM**, **NAD** and **hips (HD)** ([Genetic Health Guide](/genetics-health/)). Never breed two merle dogs together due to **Double-Merle** deafness/blindness risk ([Coat Colour & Merle Calculator](/coat-genetics/)).
 
-### Health
-
-Many Mini Americans carry the MDR1 gene variant, which makes them sensitive to some common medicines. A DNA test is worth doing, and your vet should know the result. Eye diseases, hip dysplasia and epilepsy are also known. Mini Americans often live 12–13 years or more.
-
-*Sources: AKC breed standard and breed history; Miniature American Shepherd Club of the USA.*
+*Sources: FCI standard 367; AKC breed standard; MASCUSA.*

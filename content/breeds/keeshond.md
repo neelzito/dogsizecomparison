@@ -1,23 +1,23 @@
-The Keeshond is a Dutch spitz, a companion and watchdog on the barges and farms of the Netherlands in the 17th and 18th centuries. It takes its name from Cornelis (Kees) de Gyselaer, a leader of the Patriot party in the Dutch political struggles of the 1780s, whose dog became the party's symbol. When the Patriots lost, the breed fell out of favour, but it survived on barges and farms. Breeders in England revived it in the 20th century. It's known for its fox-like face, plush grey coat and the pale "spectacles" around its eyes.
+Serving for centuries as the cheerful, sharp-eared barge and farm watchdog of the Netherlands and Germany—where FCI classifies it as the **Wolfspitz**, the largest cousin of the German Spitz and tiny [Pomeranian](/breeds/pomeranian/)—the silver-grey, spectacled Keeshond is famously called **"the smiling Dutchman"**: warm, devoted, low-prey-drive and endlessly eager to keep watch over its family.
 
-### What a Keeshond's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 18 in (45.5 cm) at the shoulder for males and 17 in (43 cm) for females. Keeshonden weigh about 16–20.5 kg (35–45 lb). A Keeshond reaches roughly an adult's knee, and its thick coat makes it look much bigger than it is. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=keeshond). It's too heavy for an airline cabin.
+Unlike aloof Asian spitz breeds, Keeshonden are **overwhelmingly friendly, affectionate, upbeat velcro dogs** that love children, welcome invited guests warmly and usually get along nicely with other dogs and household cats. They carry minimal wandering or hunting instinct (staying close to their home and people naturally!), excel in [Agility](/sports/#agility), rally and therapy work, and make alert watchdogs that announce visitors loudly without aggression.
 
-### Keeshond or Wolfspitz?
+### Common challenges to watch for
 
-The FCI treats the Keeshond as the largest variety of the German Spitz, called the Wolfspitz, which includes several sizes from the tiny Pomeranian upwards. The AKC and The Kennel Club treat the Keeshond as a separate breed. Either way, it is a close cousin of the [German Spitz](/breeds/german-spitz-mittel/) and the [Pomeranian](/breeds/pomeranian/).
+- **Determined alert barking:** Centuries of guarding Dutch canal barges wired Keeshonden to announce every passing footstep, doorbell or bicycle—calm "quiet" cues from puppyhood are essential in apartments or semi-detached homes.
+- **Strong velcro attachment:** Deeply family-focused and prone to barking or distress if isolated outdoors or left alone for full 8+ hour workdays.
+- **Heavy double coat & heat sensitivity:** Plush silver-grey ruff needs **thorough line-brushing down to the skin 1–2× a week** (daily during massive twice-yearly coat blows!) and **must never be shaved** (the coat insulates against heat as well as cold).
+- **Sensitive feelings & easy weight gain:** Responds brilliantly to cheerful food rewards, sulks under harsh scolding, and puts on kilos quickly beneath all that fluff.
 
-### Temperament
+### Best fit vs. poor fit
 
-Keeshonden are friendly, affectionate and lively, very attached to their families and usually good with children and other pets. They're alert watchdogs that bark at visitors, but they aren't aggressive. They need daily walks and play, and they enjoy learning, especially with rewards. They don't like being left alone for long.
+- **Thrives with:** Families, attentive first-time owners, moderate walkers and therapy-dog fans wanting a smiling, loyal, low-prey-drive companion with dependable watchdog awareness.
+- **Tough match for:** Thin-walled flats demanding total silence, neat freaks hating seasonal fur clouds, hot climates without cooling or full-time commuters away all day.
 
-### Coat care
+### Critical PHPT & health watch-outs
 
-The Keeshond's thick double coat has a dense undercoat and a long, harsh outer coat. It sheds moderately all year and heavily once or twice a year. It needs a thorough brush, down to the skin, at least once or twice a week, and daily during moults. Don't shave it, as the coat insulates against heat as well as cold.
+Always verify breeders test parents via DNA for **PHPT (Primary Hyperparathyroidism)**—a serious inherited calcium disorder easily prevented through DNA screening!—plus **hips (HD)**, **patellar luxation**, **eye exams**, **thyroid** and **epilepsy** history ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Keeshonden are generally healthy. Known problems include hip dysplasia, loose kneecaps, hypothyroidism, and primary hyperparathyroidism, a calcium disorder for which a DNA test exists. They often live 12–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 97 (German Spitz, Wolfspitz/Keeshond); Keeshond Club of America.*
+*Sources: FCI standard 97 (German Spitz / Wolfspitz); AKC & The Kennel Club breed standards; Keeshond Club of America.*

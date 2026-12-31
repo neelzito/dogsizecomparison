@@ -1,19 +1,23 @@
-Der Polnische Niederungshütehund (*Polski Owczarek Nizinny*, kurz „PON“) ist ein Hütehund aus den Ebenen Polens, der seit Jahrhunderten Schafe hütet und bewacht. Er gilt als Vorfahr des Bearded Collies. Im Zweiten Weltkrieg verschwand die Rasse fast, und Dr. Danuta Hryniewicz baute sie aus wenigen überlebenden Hunden neu auf, vor allem aus einem Rüden namens Smok. Sein langes, zotteliges Fell bedeckt die Augen.
+Jahrhundertelang als zäher Hüte- und Wachhund der polnischen Tiefebene im Einsatz – und nach dem Zweiten Weltkrieg von Dr. Danuta Hryniewicz rund um den Stammrüden Smok vor dem Aussterben gerettet –, verbirgt der Polnische Niederungshütehund (*Polski Owczarek Nizinny*, kurz PON) hinter seinem zotteligen Pony einen hellwachen, eigenwilligen Arbeitskopf. Im Vergleich zum lockigen [Spanischen Wasserhund](/de/vergleich/polnischer-niederungshuetehund-vs-spanischer-wasserhund/) bringt er ähnliche kompakte Kernigkeit, aber spürbar mehr Fellpflege mit.
 
-### Was die Größe eines PON im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe für Rüden und 43–48 cm für Hündinnen. PONs wiegen etwa 13,5–22,5 kg. Einem Erwachsenen reicht ein PON etwa bis zum Knie. Er ist kompakt, muskulös und etwas länger als hoch. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=polish-lowland-sheepdog). Für die Flugzeugkabine ist er zu schwer.
+Lebhaft, treu und mit verblüffend langem Gedächtnis ausgestattet, bindet sich der PON eng an seine Familie und kennt jeden Tagesablauf auswendig. Geistige Aufgaben wie [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience) oder Hütearbeit liebt er sehr; als aufmerksamer Wächter bleibt er **Fremden gegenüber zunächst reserviert**, bis er sie einschätzen kann.
 
-### PON, Spanischer Wasserhund und Bearded Collie
+### Typische Herausforderungen
 
-Der [Spanische Wasserhund](/compare/polish-lowland-sheepdog-vs-spanish-water-dog/) ist etwa gleich groß, mit lockigem Fell. Der Bearded Collie, sein wahrscheinlicher Nachfahre, ist größer.
+- **Eigenständiger Dickkopf:** Auf selbstständige Herdenarbeit selektiert – wer inkonsequent führt, überlässt dem klugen PON blitzschnell das Hausregiment.
+- **Aufwendiges Zottelfell:** Das dichte Doppelkleid verfilzt bis auf die Haut, wenn es nicht 2–3-mal pro Woche gründlich bis zum Ansatz gebürstet wird – plane Zeit oder Hundefriseur ein ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=polish-lowland-sheepdog)).
+- **Hüte- und Wachtrieb:** Kontrolliert ohne klare Grenzen gern rennende Kinder, bewacht Fenster und meldet Passanten lautstark.
+- **Geistiger Anspruch:** Tägliche flotte Spaziergänge plus Kopfarbeit sind Pflicht; gelangweilte PONs entwickeln erstaunliche Kreativität beim Klauen und Umdekorieren.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-PONs sind klug, selbstbewusst und treu, ihrer Familie ergeben und Fremden gegenüber misstrauisch. Sie haben ein gutes Gedächtnis und können eigenwillig sein, brauchen also konsequente Erziehung. Sie brauchen täglich Bewegung und Kopfarbeit.
+- **Passt hervorragend zu:** Humorvollen, konsequenten Haltern, die Spaß an regelmäßiger Fellpflege, aktiver Bewegung und einem eigenständigen Hütehund-Charakter haben.
+- **Passt eher nicht zu:** Ersthaltern, die einen pflegeleichten „Wuschel-Teddy“ erwarten, sehr lärmempfindlichen Mietshäusern oder inkonsequenter Erziehung.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange, zottelige Doppelfell muss mehrmals pro Woche gründlich gebürstet werden, damit es nicht verfilzt. Bekannte Gesundheitsprobleme sind Hüftdysplasie, Augenerkrankungen und Schilddrüsenunterfunktion. PONs werden oft 12–14 Jahre alt.
+Robuste Rasse mit typischer Lebenserwartung von **12–14 Jahren**. Achte auf Zuchtnachweise für **Hüftdysplasie (HD)**, **Augenuntersuchungen (PRA)**, **Schilddrüsenunterfunktion** sowie DNA-Tests auf **NCL (Neuronale Ceroid-Lipofuszinose)** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 251 (Polski Owczarek Nizinny); American Polish Lowland Sheepdog Club.*
+*Quellen: FCI-Standard Nr. 251 (Polski Owczarek Nizinny); AKC-Rassestandard; American Polish Lowland Sheepdog Club.*

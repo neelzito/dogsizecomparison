@@ -1,19 +1,23 @@
-Der Australian Terrier ist einer der kleinsten Arbeitsterrier und eine der ersten in Australien entwickelten Rassen. Im 19. Jahrhundert kreuzten Siedler britische Terrier, darunter Cairn, Skye, Yorkshire und Dandie Dinmont, um einen zähen kleinen Hund zu bekommen, der Ratten und Schlangen tötete, das Gehöft bewachte und mit harten Bedingungen zurechtkam. Er ist ein selbstbewusster, temperamentvoller Begleiter mit Halskrause und stolzer, aufrechter Haltung.
+Im 19. Jahrhundert von australischen Siedlern aus robusten britischen Arbeitsterriern (darunter Cairn, Skye, Dandie Dinmont und Yorkshire Terrier) gezüchtet, um Schlangen und Ratten zu jagen und abgelegene Farmen zu bewachen, vereint der Australian Terrier echte Arbeitszähigkeit in kompakten 7–9 kg. Im Alltag meist menschenbezogener und kooperativer als Verwandte wie [West Highland White Terrier](/de/vergleich/australian-terrier-vs-west-highland-white-terrier/) oder [Teddy Roosevelt Terrier](/de/vergleich/australian-terrier-vs-teddy-roosevelt-terrier/), bleibt er unter seiner struppigen Halskrause dennoch ein furchtloser Arbeitsterrier.
 
-### Was die Größe eines Australian Terriers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 25,5–28 cm Schulterhöhe, und Australian Terrier wiegen etwa 7–9 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Schienbeins. Er ist robust und etwas länger als hoch. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=australian-terrier). Die meisten erwachsenen Hunde liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Wachsam, selbstbewusst und eng an seine Menschen gebunden, begleitet der Australian Terrier begeistert Wanderungen, [Agility](/de/hundesport/#agility) und den ganz normalen Familienalltag – und entspannt anschließend gern auf dem Sofa. Er achtet aufmerksam auf seinen Halter, reagiert feinfühlig auf Stimmungen und meldet zuverlässig Besuch, ohne willkommenen Gästen gegenüber grundlos unfreundlich zu sein.
 
-### Australian Terrier, Westie und Silky Terrier
+### Typische Herausforderungen
 
-Der [West Highland White Terrier](/compare/australian-terrier-vs-west-highland-white-terrier/) ist etwa gleich groß. Den Australian Terrier gibt es in Blau mit Loh oder in Sand- und Rottönen, und er hat einen weicheren Haarschopf. Der Australian Silky Terrier, sein naher Verwandter, ist kleiner und leichter, mit langem, seidigem Fell.
+- **Ausgeprägter Jagd- & Buddeltrieb:** Für Ratten- und Schlangenjagd gezüchtet – Kleintiere (Nager, Vögel, fremde Katzen) sind gefährdet, und ungesicherte Gärten werden rasch umgegraben.
+- **Wachsames Melden:** Kommentiert Paketzusteller, Eichhörnchen und Geräusche im Treppenhaus; frühes Abbruchsignal ist in Wohnungen Pflicht.
+- **Terrier-Eigenkopf:** Klug und motivierbar über Futter, verweigert aber sture Wiederholungen oder grobe Strenge sofort.
+- **Selbstbewusstsein unter Hunden:** Menschentreu, weicht aber bei Provokationen durch fremde Hunde kaum zurück.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Australian Terrier sind aufmerksam, mutig und anhänglich, ihrer Familie ergeben und gute Wachhunde. Wie die meisten Terrier graben und jagen sie gern, daher ist ein sicher eingezäunter Garten Pflicht, und mit Kleintieren verstehen sie sich oft nicht. Sie brauchen tägliche Spaziergänge und Spiel. Für einen Terrier sind sie klug und recht leicht zu erziehen, können aber stur sein.
+- **Passt hervorragend zu:** Aktiven Singles, Paaren oder Familien mit älteren Kindern – auch in Wohnungen oder Häusern mit ausbruchsicherem Zaun –, die einen kernigen, anhänglichen, wenig haarenden Begleiter mit Charakter suchen.
+- **Passt eher nicht zu:** Haushalten mit freilaufenden Kleintieren, Menschen auf der Suche nach einem stummen Schoßhund oder Haltern, die unkomplizierten Freilauf im Wildgebiet erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das harte, wetterfeste Fell haart wenig und braucht wöchentliches Bürsten und gelegentliches Trimmen. Bekannte Gesundheitsprobleme sind Diabetes, Patellaluxation, Allergien und die Legg-Calvé-Perthes-Krankheit (eine Hüfterkrankung). Australian Terrier werden oft 11–15 Jahre alt.
+Grundsätzlich ein robuster, langlebiger Terrier (11–15 Jahre), allerdings mit erhöhter Veranlagung für **Diabetes mellitus**. Achte bei seriösen Züchtern zudem auf **Patellaluxation**, **Morbus Legg-Calvé-Perthes**, **Allergien** und **Schilddrüse** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 8 (Australian Terrier); Australian Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 8 (Australian Terrier); AKC-Rassestandard; Australian Terrier Club of America.*

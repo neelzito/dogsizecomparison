@@ -1,19 +1,23 @@
-Der Scottish Terrier, kurz „Scottie“, stammt aus den schottischen Highlands, wo er zwischen Felsen und in Bauen Füchse, Dachse und Raubzeug jagte. Kurze Beine, ein kraftvoller Körperbau und ein kühnes Wesen passten zu dieser Aufgabe. Sein Spitzname „Diehard“ („nicht unterzukriegen“) zeigt seine Entschlossenheit. Im 20. Jahrhundert wurden Scotties modern: Fala, der Scottie von Präsident Franklin D. Roosevelt, war in den ganzen USA berühmt, und ein Scottie ist seit Langem eine der Spielfiguren bei Monopoly.
+In den schottischen Highlands als „The Diehard“ berühmt geworden, weil er Füchse und Dachse kompromisslos aus felsigen Bauen sprengte, ist der Scottish Terrier („Scottie“) schwer gebaut, bärtig, stolz und außergewöhnlich eigenständig – nicht umsonst gilt er als **der katzenhafteste aller Terrier**.
 
-### Was die Größe eines Scotties im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 25,5 cm Schulterhöhe und 8,5–10 kg für Rüden sowie 8–9,5 kg für Hündinnen. Einem Erwachsenen reicht ein Scottie etwa bis zur Mitte des Schienbeins, für seine Größe ist er aber schwer: niedrig, kräftig und massiv. Er passt in Wohnungen und kleine Häuser und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=scottish-terrier). Die meisten erwachsenen Scotties liegen bei vielen Airlines über der Kabinengrenze von 8 kg für Hund und Tasche.
+Scotties sind ihrer Familie tief ergeben, bleiben aber **Fremden gegenüber würdevoll reserviert** und bieten stille Treue statt stürmischen Anspringens. Sie sind aufmerksame Wachhunde mit trockenem, eigenwilligem Humor und kommen mit vernünftigen Alleinzeiten deutlich besser zurecht als anhängliche Kleinhunde. Im Vergleich zu seinem fröhlichen weißen Vetter, dem [West Highland White Terrier](/de/vergleich/west-highland-white-terrier-vs-scottish-terrier/), ist der Scottie schwerer, gedrungener, ernster und weniger extrovertiert – im kompakten Körperbau dem [Sealyham Terrier](/de/vergleich/scottish-terrier-vs-sealyham-terrier/) ähnlich.
 
-### Scottie, Westie und andere schottische Terrier
+### Typische Herausforderungen
 
-Der Scottie ist etwa [so groß wie ein West Highland White Terrier](/compare/west-highland-white-terrier-vs-scottish-terrier/), aber schwerer, mit langem Kopf, großem Bart und meist schwarzem Fell (Weizenfarben und gestromt kommen auch vor). Der [Dandie Dinmont](/compare/dandie-dinmont-terrier-vs-scottish-terrier/) und der [Sealyham](/compare/scottish-terrier-vs-sealyham-terrier/) sind ähnlich groß, in Form und Fell aber ganz anders.
+- **Eigensinn & stiller Stolz:** Ignoriert grobes Schimpfen oder öde Wiederholungen eiskalt – reagiert viel besser auf geduldige, respektvolle Überzeugung mit guten Belohnungen.
+- **Unverträglichkeit mit Artgenossen & starker Jagdtrieb:** Viele erwachsene Scotties sind gegenüber fremden Hunden (besonders gleichgeschlechtlichen) durchsetzungsstark und verfolgen Nager, Kaninchen und fremde Katzen unerbittlich.
+- **Leidenschaftliches Graben & Wachsamkeit:** Gartenzäune unbedingt tief genug gegen Untergraben sichern.
+- **Drahtfell & Bartpflege:** Das kaum haarende raue Fell braucht regelmäßiges Bürsten, Trimmen oder Scheren alle 8 Wochen sowie Bartreinigung nach dem Fressen.
 
-### Wesen
+### Passt gut vs. passt eher nicht
 
-Scotties sind eigenständig, würdevoll und selbstbewusst und werden manchmal „der katzenhafteste Terrier“ genannt. Ihrer Familie sind sie treu, Fremden gegenüber oft zurückhaltend, und sie sind aufmerksame Wachhunde. Sie können stur und sensibel sein, daher funktioniert geduldige, belohnungsbasierte Erziehung am besten. Viele vertragen andere Hunde schlecht, und ihr Jagdtrieb ist stark. Sie brauchen tägliche Spaziergänge und graben gern.
+- **Passt hervorragend zu:** Ruhigen Erwachsenenhaushalten, Wohnungen oder Häusern mit sicherem Garten und geduldigen Haltern, die unabhängigen, würdevollen Charakter schätzen.
+- **Passt eher nicht zu:** Lebhaften Hundewiesen-Fans, stürmischen Kleinkindern, Haushalten mit Kleintieren oder Menschen, die einen kumpelhaften Jedermann-Hund suchen.
 
-### Fell und Gesundheit
+### Wichtige Gesundheitsvorsorge
 
-Das drahtige, wetterfeste Doppelfell haart wenig. Es braucht regelmäßiges Bürsten und alle paar Monate Trimmen oder Scheren. Bart und Augenbrauen müssen in Form geschnitten werden. Scotties haben ein viel höheres Risiko für Blasenkrebs als die meisten Rassen, außerdem kommen Scottie Cramp (eine Bewegungsstörung), die Von-Willebrand-Krankheit (eine Blutgerinnungsstörung) und die kraniomandibuläre Osteopathie (eine Knochenerkrankung des Kiefers) vor. Sie werden typischerweise etwa 12 Jahre alt.
+Scotties tragen das **höchste Rasserisiko für Blasenkrebs (Urothelkarzinom / TCC)** – Studien zeigen, dass der Verzicht auf Rasenherbizide/-pestizide und grünes Blattgemüse im Futter das Risiko senken können –, außerdem Züchter auf **vWD (von-Willebrand-Krankheit)** per DNA, **Scottie Cramp** (erbliche Bewegungsstörung) und **CMO** prüfen ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Gesundheitsinformationen des Scottish Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 73; AKC & The Kennel Club Rassestandards; Scottish Terrier Club of America.*

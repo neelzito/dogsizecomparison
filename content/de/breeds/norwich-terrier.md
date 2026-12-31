@@ -1,23 +1,23 @@
-Der Norwich Terrier ist einer der kleinsten Arbeitsterrier. Er entstand Ende des 19. Jahrhunderts in East Anglia in England und war bei Studenten der Universität Cambridge als Rattenfänger beliebt, was ihm den frühen Namen „Cantab Terrier“ einbrachte. Norwich und Norfolk Terrier wurden als eine Rasse ausgestellt, bis der Kennel Club sie 1964 trennte; der AKC folgte 1979. Am einfachsten unterscheidest du sie so: Der Norwich hat Stehohren, der Norfolk Kippohren.
+Im späten 19. Jahrhundert in East Anglia als Rattenfänger und „Cantab-Terrier“ der Studenten von Cambridge gezüchtet – und 1964 von seinem kippohrigen Zwilling, dem [Norfolk Terrier](/de/vergleich/norfolk-terrier-vs-norwich-terrier/), getrennt –, steckt im stehohrigen Norwich Terrier das furchtlose Herz eines großen Arbeitsterriers in kompakten 5,5 kg. Anders als viele rauflustige Erdhunde ist er **auffallend fröhlich und deutlich sozialverträglicher** mit Artgenossen.
 
-### Was die Größe eines Norwichs im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt eine Schulterhöhe von höchstens 25,5 cm und ein Gewicht von etwa 5,5 kg. Einem Erwachsenen reicht ein Norwich etwa bis zur Mitte des Schienbeins. Er ist kompakt, robust und kurzbeinig. Er passt in jedes Zuhause und braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=norwich-terrier).
+Aufgeweckt, witzig und eng an seine Menschen gebunden, begleitet der Norwich Terrier jeden Alltag mit ansteckender Lebensfreude. Etwas kompakter als der [Cairn Terrier](/de/vergleich/cairn-terrier-vs-norwich-terrier/), glänzt er bei zügigen Touren, Nasenarbeit und [Agility](/de/hundesport/#agility) und entspannt danach gern eng angekuschelt. Durch sein geringes Gewicht passt er meist problemlos in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=norwich-terrier).
 
-### Fliegen mit einem Norwich
+### Typische Herausforderungen
 
-Ein Norwich passt meist in die Kabine und bleibt selbst mit Tasche unter der 8-kg-Grenze vieler Airlines. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=norwich-terrier).
+- **Ausgeprägter Jagdtrieb auf Kleintiere:** Auf Nager selektiert – bei Eichhörnchen, Vögeln oder Kaninchen versagt der Rückruf schnell, und Heimtiere wie Hamster sind nicht sicher.
+- **Buddeln & Ausbruchstalent:** Der kräftige kleine Terrier untergräbt lockere Zäune in Minuten; ein dicht gesicherter Garten ist Pflicht.
+- **Wachsamkeit & Terrier-Dickkopf:** Meldet Besuch zuverlässig und ignoriert öden Drill – er braucht kurze, spielerische und konsequente Trainingseinheiten.
+- **Trimmpflege statt Scheren:** Das raue, kaum haarende Drahthaar muss zweimal jährlich getrimmt werden; Scheren macht das Fell weich und schmutzanfällig.
 
-### Norwich, Norfolk und Cairn
+### Passt gut vs. passt eher nicht
 
-Der [Norfolk Terrier](/compare/norfolk-terrier-vs-norwich-terrier/) ist etwa gleich groß, mit Kippohren. Der [Cairn Terrier](/compare/cairn-terrier-vs-norwich-terrier/) ist etwa gleich groß und etwas schwerer, mit zotteligerem Fell.
+- **Passt hervorragend zu:** Aktiven Singles, Paaren oder Familien mit älteren Kindern, die einen handlichen, unerschrockenen und sehr charmanten kleinen Begleiter suchen.
+- **Passt eher nicht zu:** Haushalten mit frei laufenden Kleintieren, Fans ruhiger Schoßhunde oder Haltern ohne Lust auf echte Terrier-Führung.
 
-### Wesen und Bewegung
+### Wichtige Atemwegs- & Gesundheitsvorsorge
 
-Norwich Terrier sind fröhlich, furchtlos und anhänglich und mit anderen Hunden meist geselliger als viele Terrier. Sie sind neugierig und energiegeladen und brauchen tägliche Spaziergänge und Spiel. Wie alle Terrier graben und jagen sie gern, und ihr Jagdtrieb ist stark; ein sicher eingezäunter Garten ist also Pflicht, und in der Nähe von Kleintieren kann der Rückruf unzuverlässig sein.
+Das **Norwich Terrier Upper Airway Syndrome (NTUAS)** – verengte obere Atemwege mit Atemgeräuschen und Hitzeempfindlichkeit – ist das wichtigste Zuchtthema: Bestehe unbedingt auf **endoskopisch untersuchten Eltern**, sowie Befunden zu **Patellaluxation**, **Hüften** und **Epilepsie**-Freiheit ([Erbkrankheiten-Guide](/de/erbkrankheiten/)). Lebenserwartung: 12–15 Jahre.
 
-### Fell und Gesundheit
-
-Das harte, drahtige Doppelfell haart wenig. Traditionell wird es zweimal im Jahr getrimmt, damit es seine Struktur behält. Bekannte Gesundheitsprobleme sind das obere Atemwegssyndrom (verengte Atemwege), Epilepsie, Patellaprobleme und Hüftdysplasie. Norwich Terrier werden oft 12–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Norwich Terrier Club of America.*
+*Quellen: FCI-Standard Nr. 72; The Kennel Club & AKC Rassestandards; Norwich Terrier Club of America.*

@@ -1,33 +1,23 @@
-The Goldendoodle is a cross between a Golden Retriever and a Poodle. Breeders in the US and Australia began producing them in the 1990s, following the success of the Labradoodle, and the cross quickly became one of the most popular family dogs. People love its friendly, gentle Golden Retriever temperament combined with a curly or wavy coat that often sheds less. Like other doodles, it is a crossbreed without an official breed standard, so size and coat vary.
+Crossing the exuberant [Golden Retriever](/compare/golden-retriever-vs-goldendoodle-standard/) with the razor-sharp [Standard Poodle](/compare/standard-poodle-vs-goldendoodle-standard/), the Standard Goldendoodle became one of the world's favourite family dogs for good reason: it typically blends **boundless friendliness with clever trainability**—yet buyers often underestimate its massive energy, unpredictable coat genetics and high salon costs.
 
-### How big does a Goldendoodle get?
+### Personality & everyday behaviour
 
-The size depends mostly on the Poodle parent:
+Most Standard Goldendoodles are joyful, goofy, people-obsessed extroverts that **adore children, greet every stranger as a best friend and get along smoothly with other dogs**. Because they combine two athletic water-retrieving breeds, they are **bouncy, energetic sporting dogs**—not sleepy indoor teddy bears—and stay enthusiastically puppyish until 2–3 years old. Next to the [Standard Labradoodle](/compare/goldendoodle-standard-vs-labradoodle-standard/), Goldendoodles often run a touch taller, softer-coated and slightly more sensitive emotionally.
 
-- **Standard Goldendoodle** (Standard Poodle parent): males about 55–61 cm at the shoulder and 23–34 kg (50–75 lb)
-- **Medium:** about 43–53 cm
-- **Miniature:** about 33–43 cm
+### Common challenges to watch for
 
-Breeders also use terms like "petite" or "toy" for very small ones, but these aren't standardised. This page shows the Standard Goldendoodle, which reaches roughly mid-thigh on an adult. It is close to a [Golden Retriever](/compare/golden-retriever-vs-goldendoodle-standard/) in size and a little taller than a [Labradoodle](/compare/goldendoodle-standard-vs-labradoodle-standard/) on average. The [puppy weight calculator](/calculators/puppy-weight/#breed=goldendoodle-standard) gives a rough estimate, but ask the breeder about both parents' size too.
+- **Unpredictable coats & heavy salon bills:** No dog is truly hypoallergenic—**F1** crosses (50/50) frequently shed, while curlier **F1B / multigen** coats mat tightly down to the skin unless **line-brushed several times a week plus professionally clipped every 6–8 weeks** at large-dog rates ([Dog Cost Calculator](/calculators/dog-cost/#breed=goldendoodle-standard)).
+- **High bouncy energy & jumping:** Needs 90 minutes of daily exercise, retrieving and brain games; under-exercised 30 kg doodles jump excitedly on guests, counter-surf and chew.
+- **Velcro sensitivity:** Deeply human-attached and prone to separation distress if isolated all workday.
+- **Huge breeder-quality variance:** Because doodles have no single kennel-club registry, unethical "hybrid vigour" marketing hides untested parents—vet your breeder twice as carefully!
 
-### What a Goldendoodle's size means at home
+### Best fit vs. poor fit
 
-A Standard Goldendoodle is a large, bouncy dog. It needs a big boot, a 42″ (107 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=goldendoodle-standard)) and plenty of daily exercise. Goldendoodles are friendly with almost everyone and don't make good guard dogs. They are too heavy for an airline cabin.
+- **Thrives with:** Active families, first-time owners committed to daily exercise, impulse-control training and a regular grooming schedule/budget.
+- **Tough match for:** People expecting zero grooming or guaranteed allergy-free coats, calm low-energy routines or full-time commuters away 8+ hours.
 
-### F1, F1B and multigen
+### Health watch-outs
 
-You'll see these labels in breeder adverts:
+Crosses can inherit diseases from **both** parent breeds rather than magically avoiding them. Insist on documented parent clearances for **hips (HD)**, **elbows (ED)**, **cardiac echo (SAS)**, **PRA-prcd / GR-PRA**, **ichythiosis**, **vWD1**, **Addison's / cancer history** and know **GDV (bloat)** emergency signs ([Genetic Health Guide](/genetics-health/)).
 
-- **F1:** a first-generation cross, 50% Golden Retriever and 50% Poodle. Coats vary most, and many shed.
-- **F1B:** an F1 crossed back to a Poodle (about 75% Poodle). Coats are more often curly and low-shedding.
-- **Multigen:** doodle bred to doodle over several generations, usually more consistent in size and coat.
-
-### Coat care
-
-Curly and wavy Goldendoodle coats shed little but mat easily, especially behind the ears, under the legs and around the collar. Plan on brushing down to the skin several times a week and a professional groom every 6–8 weeks. No dog is truly hypoallergenic, so people with allergies should meet the puppy's parents first.
-
-### Health
-
-A Goldendoodle can inherit problems from both parent breeds, including hip and elbow dysplasia and eye diseases. Golden Retrievers also have a high cancer risk. Look for breeders who health-test both parents, not just "doodle" breeders who promise hybrid vigour.
-
-*Sources: Goldendoodle Association of North America; AKC breed standards for the Golden Retriever and the Poodle.*
+*Sources: GANA guidelines; AKC Golden Retriever & Poodle health benchmarks.*

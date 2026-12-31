@@ -1,19 +1,23 @@
-The Lakeland Terrier comes from the Lake District in north-west England, where farmers used it to hunt foxes that preyed on lambs in the rocky fells. It had to be tough enough to work in cold, wet weather, narrow enough to follow a fox into rocky dens, and leggy enough to keep up with the hounds. It's closely related to the Welsh and Fell terriers. A Lakeland won Best in Show at Crufts in 1963 and 1967, and at Westminster in 1968 and 1976.
+Bred in the rocky fells of England's Lake District to bolt foxes that preyed on lambs—narrow enough to slip into stone crevices yet leggy enough to run with the hounds—the Lakeland Terrier packs giant-sized courage into a compact 7–8 kg frame. Matching the [Rat Terrier](/compare/lakeland-terrier-vs-rat-terrier/) in agility while wearing a harsh, low-shedding wiry coat, it is a bold, mischievous earthdog through and through.
 
-### What a Lakeland's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 14.5 in (37 cm) at the shoulder for males, with females a little smaller, and about 17 lb (7.7 kg) for males. A Lakeland reaches just below an adult's knee. It's square, narrow and agile. It usually needs a 30″ (76 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=lakeland-terrier). Lighter Lakelands in a light carrier may fit the 8 kg (17.6 lb) cabin limit. Check with the [airline cabin check](/calculators/airline-cabin/#breed=lakeland-terrier).
+Cheerful, self-assured and endlessly entertaining, the Lakeland Terrier brings lively comedy to everyday family life without ever feeling fragile or needy. It loves energetic hikes, [Agility](/sports/#agility), earthdog games and puzzle work, and lighter individuals can sometimes fly in-cabin—check exact weight limits via the [airline cabin check](/calculators/airline-cabin/#breed=lakeland-terrier).
 
-### Lakeland vs Welsh and Rat Terrier
+### Common challenges to watch for
 
-The Lakeland looks like a small Welsh Terrier or Airedale, but it comes in more colours, including black and tan, blue, red, liver and wheaten. The [Rat Terrier](/compare/lakeland-terrier-vs-rat-terrier/) is about the same size, with a smooth coat.
+- **Hard-wired digging & prey drive:** Built to excavate dens and pursue foxes; unfenced yards, flowerbeds and free-roaming small pets are constantly at risk.
+- **Cocky, stubborn independence:** Clever enough to grasp rules in minutes—and bold enough to ignore them whenever something more exciting crosses its path.
+- **Selective with other dogs:** Fearless attitude means it rarely backs down from a confrontation, especially with unfamiliar dogs of the same sex; early socialisation matters.
+- **Hand-stripping coat care:** Virtually non-shedding, yet maintaining its crisp, weatherproof wire coat requires regular brushing and hand-stripping several times a year (clipping softens coat texture and fades colours).
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Lakelands are bold, cheerful and confident, with lots of energy and a sense of humour. They need daily exercise and mental stimulation, and they love to dig and chase, so a secure garden is a must. They can be stubborn and may not tolerate other dogs.
+- **Thrives with:** Active, good-humoured owners who enjoy spirited terrier antics, secure garden spaces and daily mental and physical play with a tough 12–15 yr companion.
+- **Tough match for:** Pristine-garden perfectionists, multi-pet homes with rodents or rabbits, or owners wanting a soft, effortlessly obedient lapdog.
 
-### Coat and health
+### Health watch-outs
 
-The wiry coat sheds very little and is traditionally hand-stripped a few times a year. Lakelands are generally healthy. Known problems include eye conditions such as lens luxation, and Legg-Calvé-Perthes disease. They often live 12–15 years.
+Lakelands are generally hardy and long-lived. Verify breeder screening for **eye conditions** (including **primary lens luxation** DNA where tested) and **Legg-Calvé-Perthes disease** (hip joint degeneration in small breeds) ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Crufts and Westminster records.*
+*Sources: AKC breed standard; The Kennel Club breed standard; Crufts and Westminster records.*

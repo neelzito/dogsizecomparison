@@ -1,23 +1,23 @@
-The American Staffordshire Terrier ("AmStaff") shares its roots with the American Pit Bull Terrier: bulldog and terrier crosses brought to the US from Britain in the 19th century. In 1936 the AKC recognised these dogs as the Staffordshire Terrier, a show and companion line. In 1972 the name was changed to American Staffordshire Terrier to distinguish it from the smaller English Staffordshire Bull Terrier. A famous early example is Pete the Pup from the *Our Gang* films. Today a well-bred AmStaff is a confident, affectionate and people-loving dog.
+Sharing 19th-century British bulldog-and-terrier roots with the [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-american-staffordshire-terrier/)—yet bred since 1936 as an AKC/FCI companion and show breed—the American Staffordshire Terrier ("AmStaff") is stockier and heavier than an APBT and substantially larger than the English Staffordshire Bull Terrier ([Pit Bull-Type Dogs Compared](/articles/pit-bull-type-dogs/)).
 
-### What an AmStaff's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 18–19 in (45.5–48.5 cm) at the shoulder for males and 17–18 in (43–45.5 cm) for females. AmStaffs weigh about 25–32 kg (55–70 lb) for males and 18–25 kg (40–55 lb) for females. Very muscular for its height, it reaches roughly an adult's knee but is heavy enough to put it in the large size class on this site. It usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=american-staffordshire-terrier).
+A well-bred, well-socialised AmStaff is confident, deeply affectionate, goofy and **intensely loyal to its family**, often showing gentle patience with household children and keen eagerness to work for positive rewards. Indoors they love being curled up right beside their people; outdoors they bring serious athletic power, thriving in obedience, weight-pull, nosework and structured hikes.
 
-### AmStaff vs Pit Bull and Staffie
+### Common challenges to watch for
 
-The AmStaff is a little shorter than the [American Pit Bull Terrier](/compare/american-pit-bull-terrier-vs-american-staffordshire-terrier/) but stockier and heavier. The Staffordshire Bull Terrier from England is clearly smaller and lighter.
+- **Breed-specific legislation (BSL), housing & travel hurdles:** Restricted, taxed, muzzle-mandated or outright banned in multiple countries, German federal states, airlines and rental leases—**always verify local laws and landlord policies first**.
+- **Dog selectivity & high prey drive:** Frequently assertive or intolerant toward unfamiliar dogs (especially same-sex) and strongly driven to chase small animals; calm, responsible leash management is essential.
+- **Physical power & strong jaws:** At 22–32 kg of solid muscle, loose-leash training, impulse control and indestructible toys are non-negotiable from puppyhood.
+- **Daily exercise & people need:** Needs purposeful daily exercise and mental focus; long isolated hours quickly spark frustration or destructive chewing.
 
-### Laws and restrictions
+### Best fit vs. poor fit
 
-In some countries, regions and cities, AmStaffs are covered by breed-specific laws, which may require a licence, insurance, a muzzle in public or neutering, or ban them outright. Rules differ widely and change over time. Check the current laws where you live, and where you plan to travel or move, before you get one. Some airlines and landlords also have rules for "strong" breeds.
+- **Thrives with:** Confident, responsible, active owners in dog-friendly jurisdictions who enjoy structured training and want an affectionate, athletic, low-grooming guardian companion.
+- **Tough match for:** Casual off-leash dog-park lifestyles, renters facing breed bans, passive handlers or busy commuters away all day.
 
-### Temperament and training
+### Critical DNA & health watch-outs
 
-AmStaffs are usually very affectionate and loyal with their family, often good with children, and keen to please. Some are less tolerant of other dogs, so early socialisation and careful introductions matter. They're strong, energetic and athletic, and need daily exercise and consistent, reward-based training.
+Always verify breeders test parents for **NCL-A (Neuronal Ceroid Lipofuscinosis / Cerebellar Ataxia)** via DNA—a devastating inherited neurological disease in AmStaffs—plus **hips (HD)**, **elbows (ED)**, **cardiac checks**, **thyroid** and **skin allergies** ([Genetic Health Guide](/genetics-health/)).
 
-### Care and health
-
-The short, stiff coat needs very little grooming. Known health problems include hip and elbow dysplasia, skin allergies, hypothyroidism, and cerebellar ataxia, an inherited nerve disease for which a DNA test exists. AmStaffs often live 12–16 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 286 (American Staffordshire Terrier).*
+*Sources: FCI standard 286; AKC breed standard and breed history.*

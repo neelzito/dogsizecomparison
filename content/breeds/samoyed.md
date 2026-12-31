@@ -1,23 +1,23 @@
-The Samoyed is named after the Samoyedic peoples of north-western Siberia, especially the Nenets, who used these dogs to herd reindeer, pull sleds and keep them warm at night in their tents. At the end of the 19th century, explorers brought Samoyeds to Europe, and some went on polar expeditions with Fridtjof Nansen and Roald Amundsen. The breed is famous for its sparkling white coat and the upturned corners of its mouth, the "Sammy smile", which helps stop drool from freezing on its face.
+Bred by the nomadic Samoyedic peoples of Siberia to herd reindeer, pull sleds and sleep right inside family tents to keep children warm at night, the Samoyed wears its famous upturned "Sammy smile" for a reason: it is one of the warmest, friendliest, most social northern breeds alive—wrapped in a high-maintenance cloud of white fur with a very loud voice.
 
-### What a Samoyed's size means at home
+### Personality & everyday behaviour
 
-A male Samoyed stands about 53–60 cm at the shoulder, roughly an adult's knee, and weighs about 20–30 kg (45–65 lb). Females are about 48–53 cm and 16–23 kg. Its huge coat makes it look much bigger than it is. It needs a medium-sized car and usually a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=samoyed). Samoyeds are too heavy for an airline cabin.
+Samoyeds are cheerful, gentle, pack-oriented extroverts that **adore people, children and usually get along well with other dogs**—making them hopeless guard dogs (they'll happily greet intruders) but joyful family companions. Compared with the slightly more aloof, escape-prone [Siberian Husky](/compare/samoyed-vs-siberian-husky/), Samoyeds are typically a touch more people-focused and responsive in training, while still retaining plenty of northern independence and humour.
 
-### Samoyed vs Siberian Husky
+### Common challenges to watch for
 
-The two are [very similar in size](/compare/samoyed-vs-siberian-husky/), and both are Siberian working dogs. The Samoyed is always white, cream or biscuit, with a fuller, fluffier coat and a smiling face. The Husky has a shorter coat, comes in many colours and is built more for speed. Both are friendly, vocal and energetic.
+- **Very vocal ("Sammy talk" & barking):** Famous for loud, sharp barks, yodels and excited "talking" whenever bored, happy or wanting attention—a real issue in apartments.
+- **Massive grooming & shedding commitment:** That snow-white double coat sheds heavily year-round and blows epic drifts twice a year, requiring **brushing several times a week** to prevent painful matting (never shave!).
+- **Strong separation sensitivity:** Bred to sleep huddled with its human pack; hates being left alone for long hours.
+- **High energy, pulling & heat intolerance:** Needs 60–90+ minutes of cool-weather exercise ([Canicross](/sports/#canicross), hiking, pulling) and struggles badly in hot, humid summers.
 
-### The coat
+### Best fit vs. poor fit
 
-A Samoyed's double coat is its glory and its main chore. It sheds heavily all year and massively once or twice a year, so expect white hair everywhere. It needs brushing several times a week, and daily during moulting, right down to the skin. The coat is surprisingly good at shedding dirt, but bathing and drying a Samoyed is a big job. Don't shave it: the coat protects against heat and sunburn as well as cold.
+- **Thrives with:** Active, cool-climate families who enjoy brushing, laugh at a chatty dog and want an affectionate, social northern companion.
+- **Tough match for:** Noise-sensitive flats, hot climates, tidy homes that dread white fur, or full-time commuters away all day.
 
-### Temperament and exercise
+### Health watch-outs
 
-Samoyeds are sociable, gentle and friendly, and usually love everyone, including strangers, so they make poor guard dogs. They're clever but independent, and they can be stubborn. They need daily exercise and enjoy pulling sports, hiking and games. A bored or lonely Samoyed may bark, howl, dig or chew.
+Ask breeders for parent hip X-rays (**HD**), eye clearances (**PRA** / retinal dysplasia), **Samoyed Hereditary Glomerulopathy** (kidney), heart checks and diabetes awareness ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Known health problems include hip dysplasia, eye diseases such as progressive retinal atrophy (PRA), diabetes, and Samoyed hereditary glomerulopathy, a kidney disease. Samoyeds often live 12–14 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 212 (Samoyed); The Kennel Club breed standard.*
+*Sources: FCI standard 212; AKC & The Kennel Club breed standards.*

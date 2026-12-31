@@ -1,23 +1,23 @@
-The Puli is a Hungarian herding dog with a history of more than a thousand years. Its ancestors probably arrived with the Magyars, who settled in the Carpathian Basin in the 9th century. Hungarian shepherds used the small, agile Puli to herd sheep, while the large Komondor guarded the flock. The Puli is famous for its corded coat, which forms natural dreadlocks that protected it from weather and wolves. It's quick, clever and full of energy, with a bouncy, springy movement.
+Arriving in the Carpathian Basin with the Magyars over a thousand years ago to drive sheep while the giant Komondor guarded the flock, the Puli is an acrobatic, tireless Hungarian herder beneath its iconic corded mop. Weighing just 11.5–16 kg, it matches the [Miniature American Shepherd](/compare/miniature-american-shepherd-vs-puli/) in compact size and rivals the [Norwegian Buhund](/compare/norwegian-buhund-vs-puli/) in stamina, yet brings an unmistakably quirky, spring-loaded working style.
 
-### What a Puli's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 17 in (43 cm) at the shoulder for males and 16 in (40.5 cm) for females, and about 11.5–16 kg (25–35 lb). A Puli reaches just below an adult's knee, and its coat makes it look bigger and rounder. It suits most homes and usually needs a 36″ (91 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=puli). It's too heavy for an airline cabin.
+Quick-witted, deeply devoted and endlessly bouncy, the Puli tracks its family's every move with intense loyalty while remaining **naturally suspicious of strangers**. Built to pivot on a coin and even leap onto sheep's backs, it thrives in [Agility](/sports/#agility), [Obedience](/sports/#obedience) and herding trials. Playful well into old age, it wants to be an active partner in daily life rather than an ornament.
 
-### Puli vs Komondor and Mini American Shepherd
+### Common challenges to watch for
 
-The Komondor is the Puli's giant, white-corded cousin: much taller and about four times as heavy. The [Miniature American Shepherd](/compare/miniature-american-shepherd-vs-puli/) is about the same size but looks completely different, with a normal double coat. The [Norwegian Buhund](/compare/norwegian-buhund-vs-puli/) is a little taller and heavier.
+- **Full-time cord maintenance (or clipping):** Cords begin forming around 9 months and must be hand-separated regularly—never brushed—to avoid felt slabs; bathing and drying a full coat can take 24+ hours (many pet owners opt for a tidy short clip, and grooming costs add up—see our [Dog Cost Calculator](/calculators/dog-cost/#breed=puli)).
+- **Sharp, vocal watchdog:** Alerts enthusiastically to doorbells, joggers and garden birds; early quiet-cue training is vital in close neighbourhoods.
+- **Bossy herding instincts:** Clever and slightly headstrong—may nip heels of running children or try to organise household traffic without clear, fun leadership.
+- **High daily workload:** Needs serious mental puzzles plus vigorous exercise every day, or that springy energy turns into frantic barking and mischief.
 
-### The cords
+### Best fit vs. poor fit
 
-Puli puppies have soft, fluffy coats. From about 9 months, the coat begins to form cords, which must be separated by hand regularly to stop them matting into large clumps. A fully corded coat can reach the ground and takes a long time to bathe and dry. The coat should never be brushed once it has corded. Many pet owners keep the coat short, which is much easier. Pulik are usually black, but also come in white, grey and fawn.
+- **Thrives with:** Active, sport-minded owners who enjoy either committed cord care (or regular clipping) and want an intensely loyal, witty herding partner.
+- **Tough match for:** Buyers wanting a low-maintenance coat, quiet apartment dwellers, or passive owners who dislike vocal, opinionated dogs.
 
-### Temperament and exercise
+### Health watch-outs
 
-Pulik are lively, intelligent and very loyal, devoted to their family and often wary of strangers, which makes them good watchdogs. They're true herders: energetic, quick and sometimes bossy. They need daily exercise and mental stimulation and do well at agility, obedience and herding. They can be stubborn, so training should be consistent and fun.
+Generally sturdy with a **10–15 year** lifespan. Confirm parent testing for **hip dysplasia (HD)**, **eye exams (PRA)**, **DM (Degenerative Myelopathy)** and **patellar luxation** ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Pulik are generally healthy. Known problems include hip dysplasia, eye diseases such as progressive retinal atrophy (PRA), and degenerative myelopathy. They often live 10–15 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 55 (Puli); Puli Club of America.*
+*Sources: FCI standard 55 (Puli); AKC breed standard; Puli Club of America.*

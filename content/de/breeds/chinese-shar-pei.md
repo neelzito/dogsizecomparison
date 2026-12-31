@@ -1,23 +1,23 @@
-Der Shar-Pei ist eine alte Rasse aus Südchina, die jahrhundertelang als Hofwächter, Jagdhund und leider auch als Kampfhund diente. Sein Name bedeutet „Sandhaut“, nach seinem kurzen, harschen Fell. Unter kommunistischer Herrschaft wurde die Hundehaltung Mitte des 20. Jahrhunderts unterdrückt, und der Shar-Pei starb fast aus. 1978 führte Guinness ihn als seltenste Rasse der Welt. Ein Aufruf eines Züchters aus Hongkong an amerikanische Hundefreunde in den 1970er-Jahren rettete ihn, und die Rasse wurde in den USA sehr beliebt. Seine tiefen Falten, die nilpferdartige Schnauze und die blauschwarze Zunge machen ihn unverwechselbar.
+Über Jahrhunderte im Süden Chinas als zäher Hofwächter und Jagdhund gezüchtet – und in den 1970er-Jahren buchstäblich in letzter Minute vor dem Aussterben bewahrt –, ist der „sandhäutige“ Shar-Pei mit seiner blau-schwarzen Zunge zu Hause ruhig, sauber und seiner Familie tief verbunden, aber deutlich ernster und wachsamer, als es niedliche Faltenwelpen-Fotos vermuten lassen.
 
-### Was die Größe eines Shar-Peis im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 45,5–51 cm Schulterhöhe und 20,5–27 kg. Einem Erwachsenen reicht ein Shar-Pei etwa bis zum Knie. Er ist kompakt, quadratisch und massiv, mit breitem Kopf. Er passt in die meisten Wohnungen und braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=chinese-shar-pei). Als kurznasige Rasse nehmen ihn manche Airlines nicht im Frachtraum mit, und für die Kabine ist er viel zu schwer.
+Im eigenen Haushalt sind erwachsene Shar-Peis ruhige, würdevolle, erstaunlich reinliche (fast mühelos stubenreine) Begleiter mit moderatem Bewegungsbedarf. Fremden gegenüber bleiben sie jedoch **von Natur aus reserviert, wachsam und schutzbereit** – ganz ähnlich in ihrer katzenhaften, unabhängigen Ausstrahlung wie ihre alte chinesische Schwesterrasse, der [Chow-Chow](/de/vergleich/shar-pei-vs-chow-chow/).
 
-### Shar-Pei und Chow-Chow
+### Typische Herausforderungen
 
-Der [Chow-Chow](/compare/chinese-shar-pei-vs-chow-chow/), eine weitere alte chinesische Rasse, ist etwa gleich groß und etwas schwerer, mit dichter Mähne statt Falten. Beide haben eine blauschwarze Zunge und ein würdevolles, eigenständiges Wesen.
+- **Wachinstinkt & Artgenossen-Selektivität:** Viele erwachsene Shar-Peis begegnen fremden Besuchern skeptisch und reagieren auf fremde Hunde durchsetzungsstark – frühe, ruhige und strukturierte Sozialisierung ist Pflicht.
+- **Eigenständiger Charakter:** Versteht Hausregeln blitzschnell, hat aber wenig Lust auf ödes Drill-Training – braucht ruhige, souveräne, faire Führung ohne Härte.
+- **Falten-, Ohren- & Hautpflege:** Enge Gehörgänge und tiefe Hautfalten begünstigen Feuchtigkeit und Hefepilze – Falten trocken halten, sanft reinigen und **unbedingt Züchter mit gemäßigter Faltenbildung wählen**.
+- **Wärme- & Flugbeschränkungen:** Der mäßig verkürzte Fang erschwert hohe Sommerhitze und führt bei manchen Airlines zu Frachtraum-Einschränkungen.
 
-### Falten und Haut
+### Passt gut vs. passt eher nicht
 
-Welpen sind von Falten übersät. Erwachsene behalten sie vor allem an Kopf, Hals und Schultern. Die Falten müssen regelmäßig kontrolliert und behutsam gereinigt werden, um Hautentzündungen vorzubeugen. Manche Shar-Peis haben das sehr kurze „Horse Coat“, andere das etwas längere „Brush Coat“. Beide haaren saisonal.
+- **Passt hervorragend zu:** Ruhigen, souveränen Erwachsenenhaushalten oder erfahrenen Haltern, die einen sauberen, leisen, moderat aktiven und treuen Wächter suchen.
+- **Passt eher nicht zu:** Ersthaltern mit Wunsch nach einem unkomplizierten Jedermann-Hund, Hundewiesen-Fans, ruppigen Kleinkindern oder Käufern ohne rigorose Züchter-Gesundheitsprüfung.
 
-### Wesen
+### Wichtige rassespezifische Gesundheitsvorsorge
 
-Shar-Peis sind treu, ruhig und ihrer Familie ergeben, Fremden gegenüber aber zurückhaltend oder misstrauisch. Sie können eigenständig und stur sein, und manche vertragen sich nicht mit anderen Hunden. Frühe Sozialisierung und konsequente, ruhige Erziehung sind wichtig. Sie brauchen nur mäßig Bewegung und sind meist reinlich und leicht stubenrein zu bekommen.
+Frage Züchter zwingend nach Tests auf das **Familiäre Shar-Pei-Fieber (FSF / SPAID)** (wiederkehrende Fieberschübe mit geschwollenen Sprunggelenken, die zu tödlicher Nieren-**Amyloidose** führen können), **Augenlid-Entropium** (gemäßigte Faltenlinien verhindern wiederholte Lid-OPs), **POAG**-Glaukom-DNA, **Hüften/Ellbogen** und **Schilddrüse** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Gesundheit
-
-Die Rasse hat mehrere wichtige Gesundheitsprobleme. Das familiäre Shar-Pei-Fieber verursacht wiederkehrendes Fieber und geschwollene Sprunggelenke und kann zu einer Nierenerkrankung (Amyloidose) führen. Lidprobleme (Entropium) sind häufig, und viele Welpen müssen operiert werden. Auch Haut- und Ohrenentzündungen, Schilddrüsenunterfunktion und Hüftdysplasie kommen vor. Wähle einen Züchter, der auf weniger extreme Faltenbildung und gesunde Augen achtet. Shar-Peis werden oft 8–12 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 309 (Shar Pei); Chinese Shar-Pei Club of America.*
+*Quellen: FCI-Standard Nr. 309; AKC Rassestandard; Chinese Shar-Pei Club of America.*

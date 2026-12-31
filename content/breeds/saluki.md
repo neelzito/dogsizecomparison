@@ -1,23 +1,23 @@
-The Saluki is one of the oldest dog breeds, a sighthound from the Middle East that has hunted gazelles, hares and foxes across the deserts for thousands of years, often together with falcons. Bedouin tribes prized Salukis so highly that they were treated as members of the family and given as gifts rather than sold. Saluki-like dogs appear in ancient Egyptian and Mesopotamian art. The breed came to Britain in the late 19th century, and it remains an elegant, gentle and independent dog.
+Revered for millennia across the Middle East by Bedouin tribes as "the noble one"—hunting gazelles across desert sands alongside falcons and sleeping inside family tents rather than kennels—the Saluki is one of the world's oldest, cleanest and **most endurant high-speed sighthounds** ([Dog Speed Comparison](/speed/)).
 
-### What a Saluki's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 23–28 in (58.5–71 cm) at the shoulder for males, with females considerably smaller. Salukis weigh about 18–29.5 kg (40–65 lb). A Saluki reaches roughly an adult's mid-thigh. It's tall, slim and very light for its height, so its weight puts it in the medium size class on this site. Because of its height and long legs, the [crate size calculator](/calculators/crate-size/#breed=saluki) suggests a 48″ (122 cm) crate for an average male.
+Indoors, Salukis are remarkably **quiet, spotless, odourless, cat-like companions** that bond deeply—often quietly and intensely—with their own people while staying **coolly aloof with strangers**. They love soft cushioned sofas and sunny windowsills, rarely bark and stay gentle with calm, respectful children. Coming in both **feathered** and **smooth** coats (requiring only light weekly brushing), they share desert-hound grace with the smooth [Sloughi](/compare/saluki-vs-sloughi/) and prick-eared [Ibizan Hound](/compare/ibizan-hound-vs-saluki/), while boasting extraordinary long-distance stamina.
 
-### Feathered or smooth
+### Common challenges to watch for
 
-Salukis come in two coat varieties. The **feathered** Saluki has long, silky hair on the ears, legs and tail. The **smooth** Saluki has a short coat all over. Both shed little and need only weekly brushing, with extra care for feathering. Salukis come in many colours, including cream, fawn, red, black and tan, and tricolour.
+- **Unstoppable hunting & roaming instinct:** Built to spot and chase prey a mile away at full gallop—**never trust off-leash recall near roads, livestock or open fields**; tall 1.8 m+ fencing and safe enclosed sprint areas are non-negotiable.
+- **Extreme emotional sensitivity & independence:** Harsh tones or heavy-handed obedience break trust immediately; training requires gentle persuasion, patience and zero ego.
+- **Cold & wet weather aversion:** Razor-thin skin and minimal body fat chill fast—winter coats and plush beds (to prevent elbow calluses) are essential.
+- **Fussy eating & separation sensitivity:** Many Salukis are notoriously picky eaters and dislike long isolated days away from their person.
 
-### Saluki vs Sloughi and Ibizan
+### Best fit vs. poor fit
 
-The [Sloughi](/compare/saluki-vs-sloughi/), a North African sighthound, is a little taller on average, similar in weight, and always smooth-coated. The [Ibizan Hound](/compare/ibizan-hound-vs-saluki/) is about the same height and weight, with large upright ears.
+- **Thrives with:** Quiet, patient, sighthound-savvy households with tall secure fencing or lure-coursing access who treasure dignified, clean, long-lived (10–17 yr) desert beauty.
+- **Tough match for:** Off-leash trail hikers, homes with outdoor cats/small pets, rough loud families or competitive obedience fans.
 
-### Living with a Saluki
+### Health watch-outs
 
-Salukis are gentle, dignified and affectionate with their family, often reserved with strangers. They're independent and sensitive, so gentle, patient training works best. They're among the fastest dogs over long distances and have a very strong urge to chase, so they need regular chances to run flat-out in a large, secure area, and should never be let off the lead near roads. At home, they're quiet and love soft furniture. They feel the cold and need a coat in winter.
+Often reaching 12–16+ years, Salukis should come from parents screened for **cardiac health (DCM / valve disease)**, **NCL** DNA where relevant, **eye exams** and **thyroid**, and always require a **sighthound-experienced vet** for low-fat anaesthesia protocols ([Genetic Health Guide](/genetics-health/)).
 
-### Health
-
-Salukis are generally healthy. Known problems include heart conditions (cardiomyopathy), cancer, hypothyroidism, and sensitivity to some anaesthetics, as in other sighthounds. They often live 10–17 years.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 269 (Saluki); Saluki Club of America.*
+*Sources: FCI standard 269; AKC & The Kennel Club breed standards; Saluki Club of America.*

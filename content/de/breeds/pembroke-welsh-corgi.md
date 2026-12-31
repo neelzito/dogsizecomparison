@@ -1,19 +1,23 @@
-Der Welsh Corgi Pembroke ist ein kleiner Treibhund aus Pembrokeshire im Südwesten von Wales. Bauern setzten Corgis ein, um Rinder durch Zwicken in die Fersen zu treiben. Dank seiner geringen Höhe konnte der Hund Tritten ausweichen, die über seinen Kopf hinwegfegten. Im 20. Jahrhundert wurde der Pembroke als Lieblingsrasse von Königin Elizabeth II. berühmt, die im Lauf ihres Lebens mehr als 30 Corgis besaß. Heute ist er ein lebhafter, kluger und kühner Begleiter, ein großer Hund in einem kleinen Körper.
+Lass dich von den kurzen Beinen und dem fröhlichen Fuchsgesicht nicht täuschen: Der Pembroke Welsh Corgi ist ein echter Rinder-Treibhund, dessen niedrige Statur ihm half, unter ausschlagenden Hufen wegzutauchen. Mit ihm zieht Großhund-Temperament, schneller Verstand und eine klare eigene Meinung im handlichen Format ein.
 
-### Was die Größe eines Corgis im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Pembroke misst nur etwa 25–30 cm an der Schulter und reicht einem Erwachsenen etwa bis zur Mitte des Schienbeins, ist aber lang und massiv: Rüden wiegen bis etwa 14 kg. Er ist klein genug für eine Wohnung oder einen Kleinwagen und braucht wegen seines langen Körpers meist eine Box von etwa 76 cm Länge (30 Zoll). Siehe [Hundebox-Rechner](/calculators/crate-size/#breed=pembroke-welsh-corgi). Selbst kleine erwachsene Corgis liegen deutlich über der 8-kg-Kabinengrenze, die viele Airlines für Hund und Tasche setzen.
+Pembrokes sind mutige, anhängliche, witzige Arbeitshunde, die mitten im Familienleben stehen wollen. Sie lernen schnell und glänzen in Agility, Rally Obedience und Hütearbeit, bringen aber auch einen charmanten Kontroll- und Dickkopf mit. Im Vergleich zum etwas größeren, ruhigeren [Cardigan Welsh Corgi](/de/vergleich/welsh-corgi-pembroke-vs-welsh-corgi-cardigan/) ist der Pembroke meist noch etwas aufgeschlossener und schneller am Bellen.
 
-### Pembroke und Cardigan
+### Typische Herausforderungen
 
-Wales hat zwei Corgi-Rassen. Der [Welsh Corgi Cardigan](/compare/pembroke-welsh-corgi-vs-cardigan-welsh-corgi/) ist älter, etwas größer und schwerer, mit runderen Ohren und langer, fuchsähnlicher Rute, und kommt in mehr Farben vor, darunter Blue Merle. Der Pembroke ist kompakter, hat spitzere Ohren und kommt traditionell mit kurzer oder kupierter Rute daher. Kupieren ist in Deutschland und vielen anderen Ländern verboten, deshalb sieht man Pembrokes oft mit voller, natürlicher Rute.
+- **Bellfreudig & wachsam:** Meldet Klingel, Autos und Treppenhausgeräusche prompt – frühes Ruhe- und „Leise“-Training hilft in Wohnungen enorm.
+- **Fersenkneifen & Hütetrieb:** Wurde gezielt zum Treiben von Rindern in die Hacken gezüchtet – rennende Kinder oder wehende Hosenbeine wecken leicht den Hüteinstinkt.
+- **Starkes Haaren:** Das dichte Doppelfell haart ganzjährig und wirft im Fellwechsel dicke Büschel ab.
+- **Gewicht & langer Rücken:** Sehr verfressen – jedes Kilo zu viel belastet die lange Wirbelsäule.
 
-### Kurze Beine, langer Rücken
+### Passt gut vs. passt eher nicht
 
-Die kurzen Beine des Corgis gehen auf eine Form von Zwergwuchs (Chondrodysplasie) zurück, dasselbe Merkmal wie bei Dackel und Basset Hound. Wie bei diesen Rassen kann der lange Rücken zu Bandscheibenproblemen neigen. Du kannst helfen, indem du deinen Corgi schlank hältst, Rampen nutzt, statt ihn von hohen Möbeln springen zu lassen, und ihn als Junghund die Treppe trägst. Corgis lieben Futter, und Übergewicht belastet Wirbelsäule und Gelenke.
+- **Passt gut zu:** Aktiven Menschen, die einen schlauen, lustigen, lernfreudigen Hund im kompakten Format suchen und tägliche Spaziergänge sowie Staubsaugen locker einplanen.
+- **Schwierig für:** Menschen, die einen leisen, wenig haarenden Schoßhund suchen oder wenig Zeit für tägliche Kopfarbeit haben.
 
-### Leben mit einem Corgi
+### Rücken & Gentests
 
-Corgis sind echte Treibhunde: energiegeladen, schnell im Lernen und mit einer Neigung, in Fersen zu zwicken, auch in Kinderfersen. Sie brauchen tägliche Spaziergänge, Spiele und Training, um zufrieden zu sein. Sie haaren stark, besonders im Frühjahr und Herbst, rechne also mit regelmäßigem Bürsten. Ältere Corgis können eine degenerative Myelopathie entwickeln, eine Rückenmarkserkrankung; ein DNA-Test hilft Züchtern, betroffene Welpen zu vermeiden.
+Schlanke Linie ([WSAVA-BCS 4–5](/de/rechner/vitalwerte-kalorien/)) und Rampen statt Sofa-Sprünge schützen vor Bandscheibenproblemen (**IVDD**). Beim Züchter nach **Degenerativer Myelopathie (DM / `SOD1`)**, **vWD1**, Hüftröntgen und Augenbefunden fragen ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; Welsh Corgi League.*
+*Quellen: FCI-Standard 39; VDH, The Kennel Club & AKC.*

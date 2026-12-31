@@ -1,19 +1,23 @@
-Der Große Schweizer Sennenhund ist der größte und wahrscheinlich älteste der vier Schweizer Sennenhunde. Jahrhundertelang setzten Schweizer Bauern ihn als Zughund für Milch- und Käsekarren, zum Viehtreiben und zum Bewachen des Hofs ein; manchmal nannte man ihn „das Pferd des armen Mannes“. Um 1900 war er fast verschwunden. 1908 erkannte der Geologe Albert Heim auf einer Ausstellung einen großen kurzhaarigen Hund als eigenen Typ und half, die Rasse wiederzubeleben. Heute ist der „Große Schweizer“ ein ruhiger, treuer und kraftvoller Familienhund.
+Als größte und älteste der vier Schweizer Sennenhundrassen – früher „das Pferd des kleinen Mannes“ genannt, weil er schwere Milch- und Käsekarren über Alpenhöfe zog – bietet der Große Schweizer Sennenhund („Grosser Schweizer“) dieselbe markante Dreifarbigkeit wie der [Berner Sennenhund](/de/vergleich/berner-sennenhund-vs-grosser-schweizer-sennenhund/), jedoch in einem **höheren, schwereren, pflegeleichten Kurzhaarfell mit kräftigerer Wachhundstimme**.
 
-### Was die Größe eines Großen Schweizers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 65–72,5 cm Schulterhöhe für Rüden und 60–68,5 cm für Hündinnen. Große Schweizer wiegen etwa 52–63,5 kg (Rüden) und 38,5–50 kg (Hündinnen). Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schwer genug für die Klasse der sehr großen Rassen auf dieser Website. Er braucht ein großes Auto, und wegen Größe und Masse empfiehlt der [Hundebox-Rechner](/calculators/crate-size/#breed=greater-swiss-mountain-dog) für einen durchschnittlichen Rüden eine Box von etwa 137 cm Länge (54 Zoll).
+Große Schweizer sind selbstsichere, gelassene und tief familienverbundene Arbeitsriesen, die ihren Haushalt lieben, sanft mit bekannten Kindern umgehen und eine sinnvolle Aufgabe – wie Zughundesport (Wagenziehen), Wandern mit Packtaschen oder Rally Obedience – über alles schätzen. Im Vergleich zum weicheren Berner und stilleren [Bullmastiff](/de/vergleich/bullmastiff-vs-grosser-schweizer-sennenhund/) ist der Große Schweizer territorial etwas wachsamer, reift langsam (2–3 Jahre welpenhaft) und sabbert spürbar weniger als klassische Molosser.
 
-### Großer Schweizer, Berner und Bullmastiff
+### Typische Herausforderungen
 
-Der [Berner Sennenhund](/compare/bernese-mountain-dog-vs-greater-swiss-mountain-dog/) hat dieselbe dreifarbige Zeichnung, aber langes Fell, und ist etwas kleiner und deutlich leichter. Neben einem [Bullmastiff](/compare/bullmastiff-vs-greater-swiss-mountain-dog/) ist der Große Schweizer etwas größer und ähnlich schwer. Die beiden anderen Sennenhunde, Appenzeller und Entlebucher, sind viel kleiner.
+- **Eigensinnige Junghund-Kraft bei 45–65 kg:** Ein ziehender Zughund ist erwachsen kaum zu halten – saubere Leinenführigkeit und ruhige Begrüßungen müssen im Welpenalter sitzen; zudem dauert die Stubenreinheit oft etwas länger als bei kleineren Rassen.
+- **Dröhnendes Wachbellen & Familienbindung:** Meldet jeden Lieferwagen und Grundstücksbesucher lautstark und verträgt isolierte Außenhaltung überhaupt nicht.
+- **Hitzeempfindlichkeit & starkes saisonales Haaren:** Das dichte schwarze Doppelfell heizt in der Sonne rasch auf (im Sommer früh/spät gehen) und wechselt zweimal jährlich kräftig Unterwolle.
+- **Riesenrasse-Kosten & Lebenszeit:** Braucht großes Fahrzeug, Rampe, Gelenkschonung im Wachstum und entsprechende Tierarzt-Rücklagen ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=greater-swiss-mountain-dog)) bei meist **8–11 Jahren** Lebenserwartung.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Große Schweizer sind selbstbewusst, sanft und ihrer Familie ergeben, aufmerksame Wachhunde mit lautem Bellen. Sie sind kräftig und können stur sein, und Welpen sind ungestüm, deshalb sind frühe Erziehung und Sozialisierung wichtig. Sie brauchen täglich Bewegung und haben Freude an Zugsport wie dem Wagenziehen. Sie werden spät erwachsen und bleiben zwei bis drei Jahre welpenhaft.
+- **Passt hervorragend zu:** Aktiven ländlichen oder vorstädtischen Familien mit ebenerdigem Platz und humorvoller, konsequenter Führung auf der Suche nach einem kurzhaarigen, wenig sabbernden Schweizer Riesen.
+- **Passt eher nicht zu:** Etagenwohnungen ohne Aufzug, heißen Regionen ohne Kühlung, haarfreien Wohnzimmern oder zögerlichen Haltern.
 
-### Pflege und Gesundheit
+### Wichtige Magendrehungs-, Milz- & Gesundheitsvorsorge
 
-Das kurze, dichte Doppelfell ist pflegeleicht, haart aber stark, besonders zweimal im Jahr. Hitze macht Großen Schweizern zu schaffen. Bekannte Gesundheitsprobleme sind Magendrehung, Milzdrehung, Hüft- und Ellbogendysplasie, Epilepsie und „Lick Fits“ (Anfälle von hektischem Lecken und Schlucken, oft verbunden mit Magenbeschwerden). Wie andere sehr große Rassen leben Große Schweizer nicht sehr lange, meist 8–11 Jahre.
+Große Schweizer tragen ein deutlich erhöhtes Risiko für **Magendrehung (GDV)** und **Milzdrehung** (akute OP-Notfälle – vorsorgliche Gastropexie besprechen!), dazu **„Leckanfälle“** (hektisches Teppichlecken durch Magenreflux), **idiopathische Epilepsie**, **Hüften (HD)**, **Ellbogen/Schulter-OCD**, **P2Y12-Blutungsstörung** (DNA) und **Augenbefunde** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 58 (Großer Schweizer Sennenhund); Greater Swiss Mountain Dog Club of America.*
+*Quellen: FCI-Standard Nr. 58; AKC Rassestandard; Greater Swiss Mountain Dog Club of America.*

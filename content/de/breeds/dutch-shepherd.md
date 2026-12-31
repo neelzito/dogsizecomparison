@@ -1,27 +1,23 @@
-Der Holländische Schäferhund (*Hollandse Herder*) entstand im 19. Jahrhundert in den Niederlanden als Allround-Hofhund. Er hütete Schafe, hielt Kühe aus den Feldern fern, bewachte den Hof und zog Karren. Mit dem Wandel der Landwirtschaft wurde die Rasse selten, und heute arbeitet sie vor allem als Polizei-, Militär- und Rettungshund, besonders in den Niederlanden. Er ist eng mit dem Belgischen und dem Deutschen Schäferhund verwandt und für sein gestromtes Fell bekannt.
+Im 19. Jahrhundert auf niederländischen Bauernhöfen als vielseitiger Hüte-, Zug- und Hofhund gezüchtet – und heute weltweit Seite an Seite mit dem [Malinois](/de/vergleich/malinois-vs-hollaendischer-schaeferhund/) im Polizei-, Militär- und Rettungshundedienst im Einsatz ([Belgische & Holländische Schäferhunde im Überblick](/de/ratgeber/belgische-und-hollaendische-schaeferhunde/)) –, ist der gestromte Holländische Schäferhund (*Hollandse Herder*) **ein hochathletischer Hochleistungs-Arbeitshund**, der strikt in engagierte Kennerhände gehört.
 
-### Was die Größe eines Holländischen Schäferhunds im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der Rassestandard nennt etwa 55–62 cm Schulterhöhe, und Holländische Schäferhunde wiegen etwa 19–34 kg. Einem Erwachsenen reicht er etwa bis zur Mitte des Oberschenkels. Er ist schlank, sportlich und wendig. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=dutch-shepherd).
+In Kurzhaar (am häufigsten), Langhaar und seltenem Rauhaar gezüchtet, ist der Holländische Schäferhund furchtlos, blitzgescheit und absolut loyal – ein Ausnahmeathlet für [Obedience](/de/hundesport/#obedience), [Agility](/de/hundesport/#agility), Fährten, IGP/KNPV-Sport und Rettungshundearbeit. Viele FCI-Linien wirken eine Spur eigenständiger und minimal nervenstärker als extreme Malinois, während KNPV-Diensthundelinien dem Malinois in kompromissloser Triebstärke in nichts nachstehen.
 
-### Holländischer Schäferhund, Malinois, Berger de Picardie und Appenzeller
+### Typische Herausforderungen
 
-Der [Malinois](/compare/belgian-malinois-vs-dutch-shepherd/) ist in Körperbau und Arbeit sehr ähnlich, meist aber etwas größer und schwerer, mit falbfarbenem Fell und schwarzer Maske. Der [Berger de Picardie](/compare/berger-picard-vs-dutch-shepherd/) ist etwas größer und ähnlich schwer, mit rauem Fell. Der [Appenzeller Sennenhund](/compare/appenzeller-sennenhund-vs-dutch-shepherd/) ist kleiner und stämmiger.
+- **Unermüdlicher Arbeitsdrang & Beutefreude:** Braucht täglich **2+ Stunden** echte Ausbildung, Nasenarbeit und sportliche Auslastung – unterforderte „Herder“ werden schnell überdreht, schnappig, laut und zerstörerisch.
+- **Wachsamkeit & starker Bewegungs-/Jagdtrieb:** Fremden gegenüber territorial, extrem reizoffen bei Joggern, Radfahrern und Wild und gegenüber fremden Hunden ohne frühe Struktur teils durchsetzungsstark.
+- **Enorme Sprungkraft:** Überspringt gelangweilt oder auf Beutespur mühelos 1,80-m-Zäune.
+- **Linienwahl entscheidet alles:** Unterscheide vor dem Welpenkauf strikt zwischen FCI-Sport-/Familienlinien und harten KNPV-Diensthundelinien.
 
-### Drei Haararten
+### Passt gut vs. passt eher nicht
 
-Holländische Schäferhunde gibt es in drei Haararten, alle gestromt (gold- oder silbergestromt):
+- **Passt hervorragend zu:** Erfahrenen Gebrauchshunde- oder Hundesportlern, Dienst-/Rettungshundeführern und sehr sportlichen Haltern mit echter Leidenschaft für tägliches Training.
+- **Passt eher nicht zu:** Ersthaltern, gemütlichen Familienhund-Suchenden, Stadtpendlern oder der Hoffnung, reine Laufkilometer könnten Kopfarbeit ersetzen.
 
-- **Kurzhaar:** am häufigsten und pflegeleicht.
-- **Langhaar:** glatt und harsch, mit Befederung.
-- **Rauhaar:** drahtig und zerzaust, am seltensten.
+### Gesundheit & Vorsorge
 
-### Wesen und Bewegung
+Insgesamt zäh und gesund (oft 11–14 Jahre). Prüfe Eltern-Befunde für **Hüften (HD)**, **Ellbogen (ED)**, **Rücken/Spondylose**, **DM** und **SDCA1/2**-DNA wo relevant – sowie bei **Rauhaar**-Linien zwingend Augenuntersuchung auf **Goniodysgenesie** (Glaukom-Risiko) ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-Holländische Schäferhunde sind intelligent, aufmerksam, treu und sehr arbeitsfreudig. Sie brauchen jeden Tag Stunden an Bewegung und Kopfarbeit, etwa Hüten, Unterordnung, Fährte, Schutzdienst oder Agility. Sie arbeiten gern mit ihrem Menschen, werden ohne genug Beschäftigung aber unruhig oder zerstörerisch. Fremden gegenüber sind sie wachsam und brauchen frühe Sozialisierung. Sie passen zu erfahrenen, aktiven Haltern.
-
-### Gesundheit
-
-Holländische Schäferhunde sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie und bei Rauhaarigen die Goniodysgenesie, eine mit grünem Star verbundene Augenerkrankung. Sie werden oft 11–14 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 223 (Hollandse Herdershond); Nederlandse Herdershonden Club (NHC).*
+*Quellen: FCI-Standard Nr. 223 (Hollandse Herdershond); AKC FSS & Nederlandse Herdershonden Club (NHC).*

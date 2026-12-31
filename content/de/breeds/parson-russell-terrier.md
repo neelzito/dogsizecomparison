@@ -1,23 +1,23 @@
-Der Parson Russell Terrier ist die moderne Rasse, die den ursprünglichen Foxterriern von Reverend John „Jack“ Russell am nächsten kommt, einem jagdbegeisterten Pfarrer in Devon im 19. Jahrhundert. Er züchtete überwiegend weiße Terrier mit Beinen, die lang genug waren, um mit Pferden und Meute mitzuhalten, und einer Brust, die schmal genug war, um einem Fuchs in den Bau zu folgen. Mit der Zeit teilten sich die Russell-Terrier in mehrere Rassen auf. Der Parson ist der größere, quadratisch gebaute Typ, der Jack Russell Terrier der kürzerbeinige.
+Der Parson Russell Terrier steht den ursprünglichen 19.-Jahrhundert-Foxterriern von Pfarrer John „Jack“ Russell aus Devon am nächsten: hochbeinig genug, um mit Pferden und Meute Schritt zu halten, und schmalbrüstig genug, um Füchse aus dem Bau zu sprengen. Dich erwartet **pure Hochleistungs-Athletik in 6–7,5 kg** – quadratischer, schneller und noch kerniger als der kurzbeinigere [Jack Russell Terrier](/de/vergleich/jack-russell-terrier-vs-parson-russell-terrier/).
 
-### Was die Größe eines Parsons im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt etwa 35,5 cm Schulterhöhe für Rüden und 33 cm für Hündinnen. Parsons wiegen etwa 6–7,5 kg. Einem Erwachsenen reicht ein Parson bis knapp unter das Knie. Er ist quadratisch, sportlich und schmalbrüstig. Er passt in die meisten Haushalte, braucht aber viel Bewegung. Er braucht meist eine Box von etwa 61 cm Länge (24 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=parson-russell-terrier).
+Furchtlos, blitzgescheit und voller Spielwitz ist der Parson ein echter Arbeitsterrier mit starker Bindung an aktive Bezugspersonen. Triebiger als ein [Border Terrier](/de/vergleich/border-terrier-vs-parson-russell-terrier/) oder [Zwergschnauzer](/de/vergleich/zwergschnauzer-vs-parson-russell-terrier/), blüht er im [Agility](/de/hundesport/#agility), Flyball, beim Joggen oder in der Sucharbeit auf. Richtig ausgelastet zeigt er sich im Haus verschmust und urkomisch – unterfordert übernimmt er sofort die Regie.
 
-### Darf ein Parson in die Flugzeugkabine?
+### Typische Herausforderungen
 
-Manchmal. Ein leichter Parson in einer leichten Tasche bleibt womöglich unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen, größere nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=parson-russell-terrier).
+- **Unerschöpfliche Energie & Kreativ-Zerstörung:** Kurze Gassirunden reichen nie – gelangweilte Parsons graben Gärten um, zerlegen Einrichtung und kläffen ausdauernd.
+- **Blitzschneller Jagdtrieb:** Kaninchen, Katzen und Kleintiere lösen sofortige Hetzjagd aus; ein sicherer Zaun und konsequentes Schleppleinentraining sind Pflicht.
+- **Kernig bei Hundebegegnungen:** Neigt gegenüber aufdringlichen Artgenossen zu klaren Ansagen und braucht frühe Sozialisierung plus ruhige Führung.
+- **Kletter- & Ausbruchskünstler:** Überwindet niedrige Zäune spielend und schlüpft durch kleinste Lücken – nur leichte Vertreter passen knapp in die [Flugzeugkabine](/de/rechner/flugzeugkabine/#breed=parson-russell-terrier).
 
-### Parson, Jack Russell und Border Terrier
+### Passt gut vs. passt eher nicht
 
-Der [Jack Russell Terrier](/compare/jack-russell-terrier-vs-parson-russell-terrier/) ist kürzer in den Beinen und etwas länger als hoch, mit etwa 25–30 cm. Der [Border Terrier](/compare/border-terrier-vs-parson-russell-terrier/) ist ähnlich groß, hat aber einen Otterkopf und grizzle oder rotes Fell. Ein [Zwergschnauzer](/compare/miniature-schnauzer-vs-parson-russell-terrier/) ist etwa gleich groß.
+- **Passt hervorragend zu:** Sportlichen, humorvollen, konsequenten Haltern oder Hundesportlern, die einen unermüdlichen, cleveren Mini-Athleten suchen.
+- **Passt eher nicht zu:** Gemütlichen Haushalten, Familien mit Kleintieren oder Einsteigern, die einen pflegeleichten Schoßhund erwarten.
 
-### Wesen und Bewegung
+### Gesundheit & Vorsorge
 
-Parsons sind energiegeladen, klug, kühn und voller Spaß, echte Arbeitsterrier. Sie brauchen jeden Tag viel Bewegung und geistige Beschäftigung: lange Spaziergänge, Spiele, Agility, Baujagd-Prüfungen oder Flyball. Sie graben, jagen und erkunden gern, ein sicher eingezäunter Garten ist also Pflicht, und in der Nähe von Kleintieren kann der Rückruf unzuverlässig sein. Ein gelangweilter Parson kann laut und zerstörerisch werden. Mit genug Beschäftigung ist er ein anhänglicher und unterhaltsamer Begleiter.
+Robust und langlebig (13–15 Jahre), doch achte zwingend auf DNA-Tests der Eltern für **Primäre Linsenluxation (PLL)** sowie **Spinozerebelläre und Late-Onset Ataxie (SCA/LOA)**, dazu **BAER-Hörtest** (erbliche Taubheit bei weißem Fell) und **Patellaluxation** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Fell und Gesundheit
-
-Parsons gibt es glatthaarig und rauhaarig (Broken Coat). Beide haaren und brauchen wöchentliches Bürsten, rauhaarige profitieren von gelegentlichem Trimmen. Bekannte Gesundheitsprobleme sind Linsenluxation (eine verlagerte Augenlinse), Taubheit, Ataxie und Patellaluxation; für einige davon gibt es DNA-Tests. Parsons werden oft 13–15 Jahre alt.
-
-*Quellen: AKC-Rassestandard und Rassegeschichte; Rassestandard des Kennel Club; FCI-Standard Nr. 339 (Parson Russell Terrier).*
+*Quellen: FCI-Standard Nr. 339; The Kennel Club & AKC Rassestandards.*

@@ -1,19 +1,23 @@
-The Scottish Terrier, or "Scottie", comes from the Scottish Highlands, where it hunted foxes, badgers and vermin among rocks and in burrows. Short legs, a powerful build and a bold nature suited the job. The breed's nickname, "the Diehard", reflects its determination. Scotties became fashionable in the 20th century: President Franklin D. Roosevelt's Scottie, Fala, was famous across the US, and a Scottie has long been one of the playing pieces in Monopoly.
+Nicknamed "the Diehard" in the Scottish Highlands where it bolted foxes and badgers from rocky burrows, the Scottish Terrier ("Scottie") is heavy-boned, bearded, fiercely independent and famously dignified—often described as **the most cat-like of all terriers**.
 
-### What a Scottie's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for about 10 in (25.5 cm) at the shoulder, and 19–22 lb (8.5–10 kg) for males and 18–21 lb (8–9.5 kg) for females. A Scottie reaches around mid-shin on an adult, but it's heavy for its height: low, strong and solid. It suits flats and small homes and usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=scottish-terrier). Most adult Scotties are over the 8 kg (17.6 lb) cabin limit for dog and carrier on many airlines.
+Scotties are deeply loyal to their own family yet **reserved and self-contained with strangers**, offering quiet devotion rather than frantic lap-jumping. They are alert watchdogs with a dry, quirky sense of humour and handle reasonable alone-time far better than needy toy breeds. Compared with their upbeat white cousin, the [West Highland White Terrier](/compare/west-highland-white-terrier-vs-scottish-terrier/), Scotties are heavier, lower-slung, more serious and significantly less extroverted—similar in stocky build to the [Sealyham Terrier](/compare/scottish-terrier-vs-sealyham-terrier/).
 
-### Scottie vs Westie and other Scottish terriers
+### Common challenges to watch for
 
-The Scottie is about [the same height as a West Highland White Terrier](/compare/west-highland-white-terrier-vs-scottish-terrier/) but heavier, with a long head, a big beard and usually a black coat (wheaten and brindle also occur). The [Dandie Dinmont](/compare/dandie-dinmont-terrier-vs-scottish-terrier/) and the [Sealyham](/compare/scottish-terrier-vs-sealyham-terrier/) are similar in size but very different in shape and coat.
+- **Stubbornness & quiet pride:** Will flatly ignore harsh scolding or boring drill repetition—responds far better to patient, respectful, treat-motivated persuasion.
+- **Dog selectivity & high prey drive:** Many adult Scotties are assertive or intolerant toward unfamiliar dogs (especially same-sex) and chase rodents, rabbits and strange cats relentlessly.
+- **Deep digging & alert barking:** Built for earthwork and guarding their patch—check garden fence perimeters carefully.
+- **Wiry coat & beard care:** Low-shedding double coat needs regular brushing, hand-stripping or clipping every 8 weeks, and routine beard rinsing after meals.
 
-### Temperament
+### Best fit vs. poor fit
 
-Scotties are independent, dignified and confident, sometimes called "the most cat-like of terriers". They're loyal to their family but often reserved with strangers, and they make alert watchdogs. They can be stubborn and sensitive, so patient, reward-based training works best. Many don't tolerate other dogs well, and their prey drive is strong. They need daily walks and enjoy digging.
+- **Thrives with:** Calm adult households, apartments or homes with secure yards, and patient owners who admire independent, dignified, low-neediness character.
+- **Tough match for:** Busy off-leash dog-park regulars, rough young toddlers, homes with small prey pets or owners wanting a bubbly extrovert.
 
-### Coat and health
+### Critical health watch-outs
 
-The wiry, weather-resistant double coat sheds little. It needs regular brushing, and either hand-stripping or clipping every couple of months. The distinctive beard and eyebrows need trimming. Scotties have a much higher risk of bladder cancer than most breeds, and they also suffer from Scottie cramp (a movement disorder), von Willebrand's disease (a bleeding disorder) and craniomandibular osteopathy (a jaw bone disease). They typically live around 12 years.
+Scotties carry the **highest breed risk of bladder cancer (TCC / transitional cell carcinoma)**—research shows avoiding lawn herbicides/pesticides and adding leafy greens can help lower risk—plus check breeders for **vWD (von Willebrand's disease)** DNA, **Scottie Cramp** (inherited gait spasm) and **CMO** (craniomandibular osteopathy) ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; Scottish Terrier Club of America health information.*
+*Sources: FCI standard 73; AKC & The Kennel Club breed standards; Scottish Terrier Club of America.*

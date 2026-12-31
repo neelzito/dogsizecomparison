@@ -1,23 +1,23 @@
-The Pug is an ancient Chinese breed, kept as a companion by emperors for centuries. Dutch traders brought Pugs to Europe in the 16th century, and the breed became linked with the Dutch royal House of Orange: according to legend, a Pug saved William the Silent by barking a warning of approaching assassins. Pugs later became favourites of European royalty, including Queen Victoria. The Latin motto *multum in parvo*, "a lot in a little", sums up the breed: a small, solid, charming dog with a big personality.
+Bred for over two thousand years in China as royal palace companions and later beloved by European courts, the Pug has a single job description: make its people laugh and stay within arm's reach at all times. You get one of the friendliest, lowest-barking, most comic little dogs alive—paired with significant flat-faced health responsibilities.
 
-### What a Pug's size means at home
+### Personality & everyday behaviour
 
-A Pug stands about 25–33 cm at the shoulder, around mid-shin on an adult, but it is compact and heavy for its size, at about 6.5–8 kg (14–18 lb). It suits flats and city life and doesn't need much exercise. It usually needs a 24″ (61 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=pug). Pugs love food, and extra weight makes their breathing worse, so keep yours slim.
+Pugs are charming, sociable, gentle clowns that generally **love children, strangers and other dogs**. They are notably **quiet** compared with terriers or spitzes, have almost no prey or guarding drive, and are happy with relaxed daily walks rather than intense athletics. They follow you from room to room and excel as upbeat apartment companions.
 
-### Can a Pug fly?
+### Common challenges to watch for
 
-In the cabin, sometimes. A lighter Pug in a light carrier may fit under the 8 kg (17.6 lb) limit many airlines set for dog and carrier. Use the [airline cabin check](/calculators/airline-cabin/#breed=pug). In the hold, often not: because of their flat faces, many airlines don't accept Pugs and other snub-nosed breeds in the hold at all.
+- **Severe heat & exercise sensitivity:** Extreme brachycephaly means Pugs overheat rapidly in warm or humid weather—keep summer walks brief and cool, and never jog with a Pug.
+- **Heavy shedding:** Despite the short smooth coat, fawn Pugs in particular shed astonishing amounts of fine hair year-round.
+- **Relentless appetite & obesity:** Pugs live to eat, and every extra kilo directly worsens breathing and joint strain.
+- **Velcro attachment & snoring:** Hate being left isolated for long stretches; loud snorting and snoring are common, though noisy laboured breathing at rest warrants veterinary evaluation.
 
-### Pug vs French Bulldog and Boston Terrier
+### Best fit vs. poor fit
 
-These three flat-faced companions are often compared. The [French Bulldog](/compare/french-bulldog-vs-pug/) is about the same height but heavier and more muscular, with bat ears. The [Boston Terrier](/compare/pug-vs-boston-terrier/) is taller and leggier, with a tuxedo-like coat and a slightly longer muzzle.
+- **Thrives with:** Relaxed families, apartment dwellers and first-time owners who want a sweet, quiet, affectionate indoor companion and are committed to ethical health-tested breeding and vet budgeting.
+- **Tough match for:** Runners/hikers, hot-climate outdoor routines, tidy homes that hate shedding, or frequent air travellers (most airlines restrict flat-faced breeds).
 
-### Breathing, eyes and heat
+### Breathing, eye & spine watch-outs
 
-The Pug's very flat face shortens its airways. Many Pugs snore, struggle to breathe during exercise, and overheat quickly in warm weather. Walk them in the cool part of the day and never leave them in a warm car. Their large, prominent eyes are easily injured, so see a vet promptly if an eye looks red, cloudy or painful. Clean the deep facial wrinkle regularly to prevent infection. If you're buying a puppy, look for breeders who select for open nostrils and a less extreme face, and ask about breathing assessments for the parents.
+Pugs carry high risk of **BOAS** (Brachycephalic Obstructive Airway Syndrome), prominent-eye corneal ulcers, skin-fold infections, Pug Dog Encephalitis (PDE) and spinal/patella issues ([Genetic Health Guide](/genetics-health/)). Choose breeders who test breathing (RFG/BOAS) and select for more open nostrils and moderate muzzles, walk strictly on a harness, and keep your Pug lean ([BCS & Calorie Calculator](/calculators/vitals-calories/)). Compare with the [French Bulldog](/compare/french-bulldog-vs-pug/) and [Cavalier King Charles Spaniel](/compare/cavalier-king-charles-spaniel-vs-pug/).
 
-### Temperament
-
-Pugs are affectionate, funny and sociable, and they are usually good with children and other pets. They want to be with their people and don't like being alone. They're not built for long runs, but they enjoy short walks and play. Pugs often live 13–15 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; FCI standard No. 253 (Pug).*
+*Sources: FCI standard 253; The Kennel Club (RFG/BOAS) & AKC breed standards.*

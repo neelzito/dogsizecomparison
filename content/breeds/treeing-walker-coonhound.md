@@ -1,19 +1,23 @@
-The Treeing Walker Coonhound descends from the Walker foxhounds developed in Kentucky by John W. Walker and George Washington Maupin in the 19th century, crossed with a fast hound called Tennessee Lead. Hunters used it to track raccoons and "tree" them, baying at the base of the tree. It's fast, athletic and tricoloured, and it's sometimes called "the people's choice" among coon hunters. The AKC recognised it in 2012.
+Bred in 19th-century Kentucky from fast Walker foxhounds to run down raccoons at full gallop and hold them treed until hunters arrived, the Treeing Walker Coonhound is the Formula 1 sprinter of the American scent-hound world. Compared with its heavier cousin the [Bluetick Coonhound](/compare/bluetick-coonhound-vs-treeing-walker-coonhound/) or the solid-red [Redbone Coonhound](/compare/redbone-coonhound-vs-treeing-walker-coonhound/), it is leaner, hotter-driven and built for sheer speed—much closer in athletic frame to a Mediterranean hunter like the [Podenco Andaluz](/compare/podenco-andaluz-large-vs-treeing-walker-coonhound/).
 
-### What a Treeing Walker's size means at home
+### Personality & everyday behaviour
 
-The AKC standard calls for 22–27 in (56–68.5 cm) at the shoulder for males and 20–25 in (51–63.5 cm) for females. Treeing Walkers typically weigh about 22.5–32 kg (50–70 lb). A Treeing Walker reaches roughly an adult's mid-thigh. It's lean and fast. It needs a big boot and usually a 48″ (122 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=treeing-walker-coonhound).
+Once properly drained of energy, a Treeing Walker Coonhound is sweet-natured, sociable and wonderfully affectionate—usually welcoming both children and other dogs with an easy-going pack temperament. Indoors it happily claims the sofa; outdoors, the nose immediately takes over the steering wheel. It shines in [Mantrailing](/sports/#mantrailing), nosework and long-distance canicross ([dog speed guide](/speed/)).
 
-### Treeing Walker vs Bluetick and Redbone
+### Common challenges to watch for
 
-The [Bluetick Coonhound](/compare/bluetick-coonhound-vs-treeing-walker-coonhound/) is about the same height but heavier and slower. The [Redbone](/compare/redbone-coonhound-vs-treeing-walker-coonhound/) is about the same size, solid red.
+- **Window-rattling bay & chop:** Bred so hunters could hear it miles away in dark woods—boredom, sirens or a backyard squirrel trigger a booming, unmistakable voice that wrecks apartment peace.
+- **Zero off-lead reliability:** When a fresh scent hits, its ears effectively shut off; secure 1.8 m fencing and long-line walks are essential for life.
+- **Serious daily mileage:** Needs 90+ minutes of brisk running, hiking or scent work every day; an under-exercised 25–30 kg hound will counter-surf, chew and pace.
+- **Relentless treeing & prey instinct:** Neighbourhood cats, squirrels and wildlife are fair game—recall training requires extraordinary management.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Treeing Walkers are friendly, easy-going and affectionate, usually good with children and other dogs. They need a lot of exercise, and their nose leads them, so recall is unreliable. They have a loud, ringing bay.
+- **Thrives with:** Outdoorsy runners, hikers, scent-work enthusiasts or rural families with fenced land who appreciate a cheerful, social, athletic hound.
+- **Tough match for:** Flats with noise-sensitive neighbours, off-lead park dreamers, low-energy households or homes with free-roaming cats.
 
-### Care and health
+### Health watch-outs
 
-The short coat needs only weekly brushing, and the ears need regular cleaning. Treeing Walkers are generally healthy. Known problems include hip dysplasia. They often live 12–13 years.
+A hardy, functional breed living 12–13 years. Check parent **hips (HD)**, **eye clearances**, **ear health** (long drop ears trap moisture) and monitor for **bloat (GDV)** ([Genetic Health Guide](/genetics-health/)).
 
 *Sources: AKC breed standard and breed history; United Kennel Club breed standard.*

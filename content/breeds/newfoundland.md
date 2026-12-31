@@ -1,19 +1,23 @@
-The Newfoundland comes from the island of Newfoundland, off the east coast of Canada. Fishermen used these huge, strong dogs to haul nets, carry loads and pull carts, and above all to rescue people from the cold Atlantic. Webbed feet, a water-resistant double coat and a powerful swimming stroke make the "Newfie" a natural water-rescue dog, and it is still trained for water rescue in several countries today. The breed is famous for its gentle, patient nature. The poet Lord Byron wrote a famous epitaph for his Newfoundland, Boatswain.
+Forged on the icy coast of Newfoundland to haul heavy fishing nets and rescue drowning sailors from the North Atlantic, the Newfoundland ("Newfie") is famous worldwide as the ultimate **gentle giant**—combining webbed-footed swimming power with extraordinary patience and sweetness around children.
 
-### What a Newfoundland's size means at home
+### Personality & everyday behaviour
 
-A male Newfoundland stands about 71 cm at the shoulder, roughly an adult's mid-thigh, and weighs about 59–68 kg (130–150 lb). Females are about 66 cm and 45–55 kg (100–120 lb). With its massive head, broad body and thick coat, a Newfie looks enormous and fills a room. It needs a large vehicle, a 54″ (137 cm) crate (see the [crate size calculator](/calculators/crate-size/#breed=newfoundland)) and plenty of indoor space. Expect drool: on shirts, walls and ceilings.
+Newfoundlands are famously calm, trusting, good-natured dogs that **adore children, welcome friendly strangers and usually get along peacefully with other dogs and household pets**. Rather than sharp guarding, they offer steady watchfulness and reassuring presence, thriving on moderate daily walks, water-rescue or drafting games and simply lounging near their family's feet. Compared with the slightly taller [Saint Bernard](/compare/newfoundland-vs-saint-bernard/) and maned [Leonberger](/compare/leonberger-vs-newfoundland/), Newfies are the undisputed water specialists of the giant-breed trio.
 
-### Newfoundland vs Saint Bernard and Leonberger
+### Common challenges to watch for
 
-These three gentle giants are often compared. The [Saint Bernard](/compare/newfoundland-vs-saint-bernard/) is a little taller and can be heavier. The [Leonberger](/compare/leonberger-vs-newfoundland/) is taller, with a similar weight and a lion-like mane. All three need lots of space, grooming and a strong owner.
+- **Industrial-grade drool & mud:** Slobber reaches walls, trouser legs and ceilings—always keep a "drool towel" handy, and accept that wet webbed paws bring half the lake inside.
+- **Serious heat sensitivity:** Dense water-resistant double coat makes warm summer weather genuinely dangerous; exercise at dawn/dusk and provide cool floors, shade and swimming access.
+- **Heavy brushing, shedding & giant-breed costs:** Thorough brushing 3× a week prevents painful mats behind the ears and feathering, while food, vet drugs and grooming run at giant-breed rates ([Dog Cost Calculator](/calculators/dog-cost/#breed=newfoundland)).
+- **Slow skeletal maturity & short lifespan:** Takes ~2 years to finish growing (protect puppy joints from stairs and hard running!) and typically lives 9–10 years.
 
-### Water, heat and exercise
+### Best fit vs. poor fit
 
-Newfies love water and are happiest near a lake or the sea. They need moderate daily exercise rather than long runs. Their thick black, brown or black-and-white coat makes them very sensitive to heat, so in summer they need shade, water and rest. The coat sheds heavily, especially twice a year, and needs brushing several times a week.
+- **Thrives with:** Cool-climate households with ground-floor space, families with children, lake/coast lovers and relaxed owners unfazed by fur, drool and giant vet bills.
+- **Tough match for:** Hot humid climates, upstairs walk-up flats, tidy minimalists who hate slobber, or marathon jogging partners.
 
-### Growth and health
+### Critical health watch-outs
 
-Newfoundland puppies grow enormously fast, so feed a large- or giant-breed puppy food, keep them lean and avoid hard exercise or lots of stairs while the joints develop. They usually reach full size at around 2 years. Known health problems include hip and elbow dysplasia, a heart condition called subaortic stenosis (SAS), and cystinuria, a kidney and bladder stone disorder for which a DNA test exists. Like most giant breeds, Newfoundlands have a short life, typically 9–10 years.
+Prioritise breeders screening parents via **cardiac echo for SAS** (Subaortic Stenosis—a major breed heart risk), **Cystinuria** DNA testing, **hips (HD)**, **elbows (ED)** and eye/eyelid checks, and stay alert for **GDV (bloat)** emergencies ([Genetic Health Guide](/genetics-health/)).
 
-*Sources: AKC breed standard and breed history; FCI standard No. 50 (Newfoundland); Newfoundland Club of America.*
+*Sources: FCI standard 50; AKC & The Kennel Club breed standards; Newfoundland Club of America.*

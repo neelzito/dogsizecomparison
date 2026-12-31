@@ -1,19 +1,23 @@
-Der American Cocker Spaniel (in den USA einfach Cocker Spaniel genannt) stammt von English Cocker Spaniels ab, die im 19. Jahrhundert nach Amerika kamen. Amerikanische Züchter entwickelten nach und nach einen kleineren Hund mit runderem Kopf, kürzerer Schnauze und viel üppigerem Fell. Der AKC erkannte English und American Cocker 1946 als getrennte Rassen an. Der American Cocker war Mitte des 20. Jahrhunderts viele Jahre lang die beliebteste Rasse der USA, unterstützt von Disneys *Susi und Strolch* (1955), denn Susi ist ein American Cocker.
+In den USA aus dem English Cocker zu einem etwas kleineren, feineren und extrem langhaarigen Begleit- und Stöberhund weitergezüchtet, ist der American Cocker Spaniel sanft, ausdrucksstark und zutiefst menschenbezogen. Im Vergleich zum höheren, sportlicheren [English Cocker Spaniel](/de/vergleich/english-cocker-spaniel-vs-american-cocker-spaniel/) bringt die amerikanische Variante meist etwas ruhigere Energie mit – dafür aber deutlich mehr Aufwand bei der Fellpflege.
 
-### Was die Größe eines American Cockers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard nennt als Idealgröße 38 cm für Rüden und 35,5 cm für Hündinnen, mit geringer Toleranz. Die meisten messen etwa 34,5–39,5 cm an der Schulter und reichen einem Erwachsenen damit bis knapp unter das Knie. Rüden wiegen etwa 11,5–13,5 kg, Hündinnen 9–11,5 kg. Er passt in Wohnung und Haus und braucht meist eine Box von etwa 76 cm Länge (30 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=american-cocker-spaniel). Für die Flugzeugkabine ist er zu schwer.
+American Cocker sind liebevolle, feinfühlige und fröhliche Familienhunde, die **Kinder mögen, Gäste herzlich empfangen und sich meist bestens mit Artgenossen verstehen**. Sie lieben tägliche Spaziergänge, Apportierspiele und kleine Tricks, kuscheln sich danach aber ebenso gern aufs Sofa. Weil sie emotional sehr weich sind, blühen sie bei freundlicher, belohnungsbasierter Erziehung auf und ziehen sich bei grobem Ton sofort zurück.
 
-### American und English Cocker
+### Typische Herausforderungen
 
-Die beiden sind getrennte Rassen. Der [English Cocker Spaniel](/compare/english-cocker-spaniel-vs-american-cocker-spaniel/) ist größer und etwas schwerer, mit längerer Schnauze, flacherem Kopf und weniger Fell. Er wird noch heute viel als Jagdhund geführt. Der American Cocker ist heute vor allem Begleit- und Ausstellungshund. In Großbritannien und Europa ist mit „Cocker Spaniel“ meist die englische Rasse gemeint.
+- **Hoher Pflege- und Salonaufwand:** Das lange, seidige Fell sammelt Kletten, Matsch und Schneebollen und verfilzt ohne **mehrmaliges Bürsten pro Woche plus Scheren/Trimmen alle 6–8 Wochen** sehr schnell ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=american-cocker-spaniel)).
+- **Empfindliche Schlappohren:** Die schweren, dicht behaarten Ohren schränken die Belüftung stark ein – konsequente Kontrolle und Trockenhalten beugen chronischen Ohrentzündungen vor.
+- **Ausgeprägte Anhänglichkeit:** Sehr familiengebunden; neigen bei zu langem Alleinsein zu Jammern oder Bellen.
+- **Freudenpipi & Sensibilität:** Manche weiche Junghunde verlieren bei stürmischer Begrüßung ein paar Tröpfchen, bis das Selbstbewusstsein gefestigt ist.
 
-### Fellpflege
+### Passt gut vs. passt eher nicht
 
-Das lange, seidige Fell ist das auffälligste Merkmal des American Cockers und zugleich die meiste Arbeit. Es muss mehrmals pro Woche gebürstet und alle 6–8 Wochen professionell gepflegt werden. Viele Halter entscheiden sich für einen kürzeren Schnitt. Die langen, tief angesetzten Ohren halten Feuchtigkeit, daher solltest du sie wöchentlich kontrollieren und reinigen, um den in der Rasse häufigen Ohrenentzündungen vorzubeugen.
+- **Passt hervorragend zu:** Sanften Familien, Ersthaltern und Wohnungs- oder Vorstadthaushalten, die einen verschmusten, gut trainierbaren Gute-Laune-Hund suchen und regelmäßige Fellpflege einplanen.
+- **Passt eher nicht zu:** Menschen ohne Lust auf Pflegeaufwand oder Salonkosten, voll berufstätigen Haushalten ohne Betreuung oder sehr ruppigen, lauten Umfeldern.
 
-### Wesen und Gesundheit
+### Gesundheit & Vorsorge
 
-American Cocker sind sanft, fröhlich und anhänglich und meist gut mit Kindern. Sie mögen Spaziergänge und Spiel, brauchen aber weniger Bewegung als jagdlich geführte Spaniels. Bekannte Gesundheitsprobleme sind Ohrenentzündungen, Augenkrankheiten (grüner und grauer Star, progressive Retinaatrophie), Hautprobleme und Autoimmunerkrankungen. American Cocker werden oft 10–14 Jahre alt.
+Achte auf Züchter mit Eltern-Tests auf **PRA-prcd**, erblichen Katarakt/Glaukom, Hüften, Patella, **PFK** (Phosphofruktokinase-Mangel) sowie Rückenprobleme (**IVDD**) ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; American Spaniel Club; FCI-Standard Nr. 167 (American Cocker Spaniel).*
+*Quellen: FCI-Standard Nr. 167; AKC & The Kennel Club Rassestandards.*

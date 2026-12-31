@@ -1,23 +1,23 @@
-The English Springer Spaniel is a British gundog bred to find game birds and "spring" them into the air for the hunter, then retrieve them after the shot. In the 19th century, spaniels from the same litter were sorted by size: the smaller ones became Cockers and the larger ones Springers. The Springer was recognised as a separate breed in 1902. Today it is a much-loved family dog, a top working gundog, and a common sniffer dog with police, customs and the military, thanks to its tireless nose.
+Bred in England to "spring" (flush) game from dense thickets and retrieve across rough terrain all day, the English Springer Spaniel is taller, faster and even higher-energy than its [English Cocker Spaniel](/compare/english-springer-spaniel-vs-english-cocker-spaniel/) cousin—a joyous, mud-loving, deeply devoted sporting dog built for outdoorsy households.
 
-### What a Springer's size means at home
+### Personality & everyday behaviour
 
-An English Springer stands about 51 cm at the shoulder (males) and 48 cm (females), roughly an adult's knee. The AKC standard gives one ideal height per sex. Males weigh around 22–23 kg (50 lb), females about 18 kg (40 lb). It is a medium-sized, athletic dog that needs space and lots of exercise. It usually needs a 42″ (107 cm) crate. Check with the [crate size calculator](/calculators/crate-size/#breed=english-springer-spaniel). Springers are too heavy for an airline cabin.
+Springers are affectionate, exuberant, people-focused dogs that **thrive with active families, children and other dogs**. They are exceptionally trainable and eager to work alongside their handler—starring in field trials, scent detection, [Agility](/sports/#agility) and search-and-rescue. As with Cockers, **bench/show lines** are slightly heavier-boned and calmer indoors, while **field/working lines** carry near-endless daily drive.
 
-### Working Springers vs show Springers
+### Common challenges to watch for
 
-As with Cockers, Springers have split into two types. **Show Springers** are heavier, with more coat, longer ears and a more stately look. **Working Springers** are lighter, faster and usually smaller, with less feathering and huge energy and drive. A working-bred Springer can be a handful in a quiet home, so choose the type that suits your life.
+- **Serious daily exercise & mental needs:** Needs 90+ minutes of real activity daily—running, swimming, retrieving or nosework—or turns bouncy, mouthy and restless indoors.
+- **Intense flushing & water drive:** Will dive straight into every muddy pond and plunge into thick undergrowth on scent unless whistle recall is practised early.
+- **Velcro sensitivity:** Strongly attached to their family and prone to separation stress or whining if isolated.
+- **Feathered ears & burrs:** Weekly brushing and routine ear checks prevent mats and infections.
 
-### Springer vs Cocker and Toller
+### Best fit vs. poor fit
 
-The Springer is bigger and leggier than the [English Cocker Spaniel](/compare/english-springer-spaniel-vs-english-cocker-spaniel/), but the two have a similar happy, busy nature. The [Nova Scotia Duck Tolling Retriever](/compare/english-springer-spaniel-vs-nova-scotia-duck-tolling-retriever/) is a little smaller and lighter, a different type of gundog with a red coat.
+- **Thrives with:** Outdoorsy, active families, hikers, runners, scentwork/dummy enthusiasts and owners who laugh at muddy paws.
+- **Tough match for:** Calm apartment life, sedentary routines, neat-freak homes or full-time commuters away all day.
 
-### Exercise and training
+### Health watch-outs
 
-Springers need at least an hour or two of exercise a day, plus mental work: retrieving, scent games, training or dog sports. They love water and mud. A bored Springer can become noisy or destructive. They're eager to please and usually easy to train with rewards.
+Check breeders for parent hip X-rays (**HD**), eye exams (**PRA-cord1** / retinal dysplasia), **PFK** (Phosphofructokinase deficiency) and **Fucosidosis** DNA tests ([Genetic Health Guide](/genetics-health/)).
 
-### Coat and health
-
-The medium-length, feathered coat needs brushing a few times a week, and the ears need regular checks to prevent infections. Health issues include hip and elbow dysplasia, eye diseases such as progressive retinal atrophy (PRA), and phosphofructokinase (PFK) deficiency, a blood disorder for which a DNA test exists. Springers often live 12–14 years.
-
-*Sources: AKC breed standard and breed history; The Kennel Club breed standard; English Springer Spaniel Field Trial Association.*
+*Sources: FCI standard 125; The Kennel Club & AKC breed standards.*

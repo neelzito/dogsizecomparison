@@ -1,19 +1,23 @@
-Der Rottweiler ist nach Rottweil benannt, einer Marktstadt in Südwestdeutschland. Dort setzten Metzger und Viehhändler jahrhundertelang kräftige Hunde ein, um Rinder zum Markt zu treiben und auf dem Heimweg ihr Geld zu bewachen. Die Hunde wurden als „Rottweiler Metzgerhunde“ bekannt. Oft heißt es, die Rasse gehe auf die Treibhunde römischer Legionen zurück, die die Alpen überquerten, doch das lässt sich schwer belegen. Als die Eisenbahn den Viehtrieb beendete, verschwand die Rasse fast. Anfang des 20. Jahrhunderts wurde sie als Polizei- und Wachhund gerettet.
+Von römischen Treibhunden abstammend und in Süddeutschland als „Rottweiler Metzgerhund“ zum Treiben von Vieh und Bewachen von Hof und Geldbeutel gezüchtet, ist der Rottweiler ein ruhiger, kraftvoller und tief loyaler Schutzhund. In souveränen, erfahrenen Händen ist er ein nervenstarker, überraschend verschmuster Partner – ohne gute Sozialisierung und klare Führung ist ein 50-kg-Wachhund jedoch schnell überfordernd.
 
-### Was die Größe eines Rottweilers im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Ein Rottweiler-Rüde misst etwa 61–69 cm an der Schulter, reicht einem Erwachsenen also etwa bis zur Mitte des Oberschenkels, und wiegt 43–61 kg. Damit ist er schwer genug für die Klasse der sehr großen Rassen auf dieser Website, obwohl er nicht besonders groß ist. Hündinnen sind kleiner und viel leichter, mit etwa 36–46 kg. Ein Rottweiler braucht einen großen Kofferraum, eine Box von etwa 122 cm Länge (48 Zoll; siehe [Hundebox-Rechner](/calculators/crate-size/#breed=rottweiler)) und einen kräftigen Menschen an der Leine: Bei vollem Gewicht bringt er einen Erwachsenen leicht aus dem Gleichgewicht.
+Anders als nervöse Kläffer ist ein gut gezogener Rottweiler **auffallend ruhig und in sich ruhend**: Er beobachtet gelassen statt pausenlos zu bellen und lehnt sich bei seinen Bezugspersonen gern liebevoll mit vollem Gewicht ans Bein. Er lernt sehr schnell und arbeitet begeistert mit Menschen, die er respektiert. Fremden gegenüber bleibt er **reserviert bis wachsam**, und gegenüber **fremden Hunden ist er im Erwachsenenalter oft wählerisch**.
 
-### Rottweiler und Dobermann
+### Typische Herausforderungen
 
-Diese beiden deutschen Wachhunderassen werden oft verglichen. Der [Dobermann ist etwas größer](/compare/rottweiler-vs-doberman-pinscher/), aber viel schlanker und leichter. Ein Rottweiler ist breitbrüstig, schwerknochig und muskulös, auf Kraft statt auf Tempo gebaut.
+- **Massive Körperkraft:** 45–60 kg Muskelmasse verlangen absolut verlässliche Leinenführigkeit und Impulskontrolle ab dem Welpenalter.
+- **Schutztrieb & Sozialisierung:** Braucht von Woche 8 an ruhige, positive Umwelterfahrungen, damit natürliche Wachsamkeit gelassen und steuerbar bleibt.
+- **Rasselisten & Auflagen:** In mehreren deutschen Bundesländern sowie bei vielen Vermietern und Versicherungen gelten für Rottweiler besondere Wesenstests oder Auflagen – unbedingt vorab prüfen!
+- **Laufende Kosten:** Futter, Medikamente und Versicherung liegen deutlich höher als bei mittelgroßen Rassen ([Hundekosten-Rechner](/de/rechner/hundekosten/#breed=rottweiler)).
 
-### Wesen und Erziehung
+### Passt gut vs. passt eher nicht
 
-Ein gut gezüchteter Rottweiler ist ruhig, selbstbewusst und treu, mit seiner Familie oft anhänglich und verspielt und Fremden gegenüber von Natur aus wachsam. Wegen seiner Größe und Kraft sind Erziehung und Sozialisierung wichtiger als bei den meisten Rassen. Fang früh an, nutze konsequente, belohnungsbasierte Methoden und mach ihn jung mit vielen Menschen, Hunden und Orten vertraut. In manchen Ländern und Regionen gelten für Rottweiler besondere Regeln wie Erlaubnis, Haftpflichtversicherung oder Maulkorbpflicht; auch in einigen deutschen Bundesländern ist er als Listenhund eingestuft. Prüfe die Vorschriften vor Ort, bevor du einen aufnimmst.
+- **Passt gut zu:** Ruhigen, erfahrenen, souveränen Menschen mit Freude an klarem Training, Fährtenarbeit oder Gebrauchshundesport, die einen leisen, extrem loyalen Begleiter suchen.
+- **Schwierig für:** Ersthundehalter auf der Suche nach einem unkomplizierten Hundewiesen-Hund, Mietwohnungen mit Rassebeschränkungen oder Menschen, die Härte mit klarer Führung verwechseln.
 
-### Wachstum und Gesundheit
+### Gesundheit & Vorsorge
 
-Rottweiler wachsen schnell, werden aber spät erwachsen. Ihre Endgröße erreichen sie mit etwa 12–18 Monaten, ganz ausgefüllt sind sie oft erst mit 2–3 Jahren. Füttere ein Welpenfutter für große Rassen, halte Welpen schlank und vermeide harte Belastung junger Gelenke. Hüft- und Ellbogendysplasie, Herzprobleme und Knochenkrebs sind in der Rasse bekannt, und die Lebenserwartung ist recht kurz, etwa 9–10 Jahre. Frag Züchter nach HD-, ED- und Herzbefunden beider Elterntiere.
+Beim Züchter unverzichtbar: offizielle **HD- und ED-Röntgenbefunde**, Herzuntersuchung (Aortenstenose), Augenbefund und **JLPP**-Gentest beider Eltern ([Gentests & Erbkrankheiten](/de/erbkrankheiten/)). Welpen langsam und schlank großziehen und Sprünge bis zum Schluss der Wachstumsfugen (18–24 Monate) vermeiden.
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 147 (Rottweiler); ADRK (Allgemeiner Deutscher Rottweiler-Klub).*
+*Quellen: FCI-Standard 147 (ADRK Deutschland); VDH & AKC.*

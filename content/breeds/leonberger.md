@@ -1,23 +1,23 @@
-The Leonberger comes from the town of Leonberg near Stuttgart in Germany. In the 1840s, Heinrich Essig, the town's mayor, set out to breed a dog that looked like the lion in the town's coat of arms. He is said to have crossed Saint Bernards, Newfoundlands and Pyrenean Mountain Dogs. The big, lion-like dogs became fashionable with European royalty, including Empress Elisabeth of Austria. Both World Wars nearly wiped out the breed, and it was rebuilt from just a handful of dogs. Today the Leonberger is a gentle, family-loving giant.
+Created in 1840s Leonberg near Stuttgart from Saint Bernards, Newfoundlands and Pyrenean Mountain Dogs to resemble the town's heraldic lion, the Leonberger is famous across Europe as **one of the sweetest, most balanced, family-oriented giant breeds alive**—blending majestic size with genuine warmth and poise.
 
-### What a Leonberger's size means at home
+### Personality & everyday behaviour
 
-A male Leonberger stands about 71–80 cm at the shoulder, roughly an adult's hip, and weighs about 50–77 kg (110–170 lb). Females stand about 65–75 cm and weigh 41–64 kg (90–140 lb). With its thick mane, it looks even bigger. It needs a large vehicle, a 54″ (137 cm) crate (check with the [crate size calculator](/calculators/crate-size/#breed=leonberger)) and lots of space. Leonbergers often like to lean against their people, and at that weight it is noticeable.
+Leonbergers are calm, patient, emotionally sensitive companions that **adore children, welcome guests politely and get along smoothly with other dogs**. Unlike sharp livestock guardians, they offer reassuring presence and a deep voice without edgy reactivity, loving brisk daily walks, swimming and water-rescue work before leaning their entire 60 kg frame affectionately against your legs. Next to the [Newfoundland](/compare/leonberger-vs-newfoundland/) and [Landseer](/compare/landseer-european-vs-leonberger/), the Leonberger is slightly taller and leggier with less extreme slobber and a glorious lion mane.
 
-### Leonberger vs Newfoundland and Landseer
+### Common challenges to watch for
 
-The Leonberger is [taller than the Newfoundland](/compare/leonberger-vs-newfoundland/), with a similar weight, a lion-coloured coat and a black mask. The [Landseer](/compare/landseer-european-vs-leonberger/), a black-and-white relative of the Newfoundland, is about the same size.
+- **Very short average lifespan:** Averages only **~7–8 years**, largely due to bone cancer (osteosarcoma) and hemangiosarcoma—research breeder longevity records carefully.
+- **Massive double coat & heat sensitivity:** Dense water-resistant coat requires thorough brushing several times a week (daily during spring/autumn coat blows!) and struggles severely in summer heat.
+- **Close family need & giant-breed costs:** Deeply people-attached (miserable banished to a backyard kennel), slow to finish growing (~2 years; protect puppy joints!) and costly to feed, insure and transport ([Dog Cost Calculator](/calculators/dog-cost/#breed=leonberger)).
+- **Muddy paws & leaning:** Water-loving giants bring wet leaves and dirt home daily.
 
-### Temperament and exercise
+### Best fit vs. poor fit
 
-Leonbergers are calm, patient and friendly, famously good with children and usually easy-going with other dogs. They need daily walks and enjoy swimming, but they aren't built for long runs. They want to be part of family life and don't do well left alone in a garden or kennel.
+- **Thrives with:** Cool-climate ground-floor homes with space and a large estate/van, families with children and loving owners willing to brush regularly and handle giant-breed costs.
+- **Tough match for:** Hot climates, upstairs flats, clean-freak interiors or busy households leaving a dog isolated outdoors.
 
-### Coat and care
+### Critical DNA & health watch-outs
 
-The Leonberger's long, water-resistant double coat sheds heavily, especially twice a year. It needs brushing several times a week, and daily during moults. Like other heavy-coated giants, Leonbergers struggle in the heat and need shade, water and rest on warm days. Expect some drool and muddy paws.
+Insist on breeders providing parent DNA clearances for **LPN1 & LPN2 (Leonberger Polyneuropathy)**, **LPPN3** and **LEMP (Leukoencephalomyelopathy)**—serious nerve diseases dramatically reduced by testing—plus **hips (HD)**, **elbows (ED)**, **eyes**, **heart** and vigilance for **GDV (bloat)** ([Genetic Health Guide](/genetics-health/)).
 
-### Health and life span
-
-The Leonberger has a short life, about 7 years on average. Cancer, especially bone cancer and hemangiosarcoma, is the most common cause of death. Other known problems include hip and elbow dysplasia, bloat, and two inherited nerve diseases, Leonberger polyneuropathy and leukoencephalomyelopathy, for which DNA tests exist. Ask breeders for the parents' DNA and hip and elbow results.
-
-*Sources: AKC breed standard and breed history; FCI standard No. 145 (Leonberger); Leonberger Club of America health information.*
+*Sources: FCI standard 145; AKC breed standard; Leonberger Club of America.*

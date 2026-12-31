@@ -1,19 +1,23 @@
-Der Tervueren ist nach dem Dorf Tervuren bei Brüssel benannt, wo ein früher Züchter, M. F. Corbeel, Ende des 19. Jahrhunderts einige der Gründerhunde hielt. Er ist eine von vier Varietäten des Belgischen Schäferhunds, neben Malinois, Groenendael und Laekenois, die sich vor allem im Fell unterscheiden. Der Tervueren hat ein langes, sattes Fell in Falb bis Mahagoni mit schwarzer Überzeichnung und schwarzer Maske. Wie die anderen Belgischen Schäferhunde ist er ein intelligenter, sensibler und sehr fähiger Arbeitshund.
+Als eine der vier Fellvarietäten des Belgischen Schäferhundes – unverkennbar durch sein langes, falbfarbenes bis mahagonibraunes Fell mit schwarzer Wolkung und schwarzer Maske neben dem schwarzen langhaarigen [Groenendael](/de/vergleich/groenendael-vs-tervueren/) und dem kurzhaarigen Malinois ([Belgische & Holländische Schäferhunde im Überblick](/de/ratgeber/belgische-und-hollaendische-schaeferhunde/)) – ist der Tervueren ein atemberaubender, messerscharfer Hochleistungssportler, der täglich eine echte Aufgabe braucht.
 
-### Eine Rasse oder vier?
+### Wesen & Verhalten im Alltag
 
-Die FCI führt den Belgischen Schäferhund als eine Rasse mit vier Fellvarietäten. Der AKC und einige andere Verbände führen den Tervueren als eigene Rasse. So oder so ist der Tervueren die langhaarige falbfarbene Varietät, der [Groenendael](/compare/belgian-sheepdog-groenendael-vs-belgian-tervuren/) die langhaarige schwarze und der Malinois die kurzhaarige. Alle sind etwa gleich groß.
+Tervueren sind außergewöhnlich klug, stark auf ihren Menschen fokussiert und ihrer Familie tief ergeben – oft folgen sie einer Hauptbezugsperson wie ein Schatten –, bleiben **Fremden gegenüber jedoch aufmerksam, reserviert und wachsam**. Viele Showlinien-Tervueren sind emotional eine Spur weicher und minimal ruhiger als extreme Arbeitslinien-Malinois, dominieren aber dennoch [Agility](/de/hundesport/#agility), [Obedience](/de/hundesport/#obedience), Fährtenarbeit, Rettungshundesport und Hüten mit spielerischer Eleganz.
 
-### Was die Größe eines Tervueren im Alltag bedeutet
+### Typische Herausforderungen
 
-Der AKC-Standard verlangt 61–66 cm Schulterhöhe für Rüden und 56–61 cm für Hündinnen. Tervueren wiegen etwa 25–34 kg (Rüden) und 20,5–27 kg (Hündinnen). Einem Erwachsenen reicht ein Tervueren etwa bis zur Mitte des Oberschenkels. Er ist elegant, quadratisch und sportlich, und sein Fell lässt ihn größer wirken. Er braucht einen großen Kofferraum und meist eine Box von etwa 122 cm Länge (48 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=belgian-tervuren).
+- **Hoher täglicher Kopf- und Bewegungsbedarf:** Normale Gassirunden reichen dem Tervueren niemals; ohne strukturiertes Training, Hundesport oder Nasenarbeit kippt angestaute Energie in hektisches Kreisen, Bellen oder Zerstörungslust.
+- **Hohe Reizempfindlichkeit & Reaktivität:** Spiegelt Halterstress sofort wider – harsche Härte zerstört das Vertrauen, während lückenhafte Sozialisierung natürliche Vorsicht rasch in unsichere Reaktivität gegenüber Fremden oder Hunden umschlagen lässt.
+- **Bewegungsreiz & Jagd-/Hütetrieb:** Jogger, Fahrräder, Autos und Wild erfordern glasklare Impulskontrolle.
+- **Üppiges Doppelfell:** Kragen und Hosen müssen 2–3× wöchentlich gründlich gebürstet werden und wechseln saisonal enorm viel Unterwolle.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Tervueren sind intelligent, aufmerksam und ihrer Familie ergeben und binden sich oft eng an eine Person. Fremden gegenüber sind sie wachsam. Sie sind etwas weniger intensiv als viele Malinois, brauchen aber trotzdem täglich viel Bewegung und Kopfarbeit. Sie glänzen beim Hüten, in der Unterordnung, im Agility und bei der Fährtenarbeit. Sie sind sensibel und sprechen am besten auf sanfte, konsequente, belohnungsbasierte Erziehung an. Ohne genug Beschäftigung können sie ängstlich oder zerstörerisch werden.
+- **Passt hervorragend zu:** Ambitionierten Hundesportlern, sportlichen erfahrenen Haltern und Läufern, die einen eleganten, blitzschnellen, zutiefst kooperativen Arbeitspartner suchen.
+- **Passt eher nicht zu:** Bequemen Ersthaltern, ruhigen Familienhaushalten, Vollzeitpendlern mit 8+ Stunden Abwesenheit oder lauten, groben Trainingsmethoden.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das lange Doppelfell haart stark, besonders saisonal, und sollte mehrmals pro Woche gebürstet werden. Tervueren sind im Allgemeinen gesund. Bekannte Probleme sind Hüft- und Ellbogendysplasie, Epilepsie, Augenkrankheiten und Schilddrüsenunterfunktion. Sie werden oft 12–14 Jahre alt.
+Tervueren sind meist agil und langlebig (12–14 Jahre). Bevorzuge Züchter mit Eltern-Befunden für **Hüften (HD)**, **Ellbogen (ED)**, jährliche **Augenuntersuchungen**, **Schilddrüse** sowie offener Linienhistorie zu **idiopathischer Epilepsie** und **Magenkarzinom** (erhöhtes Risiko bei langhaarigen Belgischen Schäferhunden) ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 15 (Chien de Berger Belge); American Belgian Tervuren Club.*
+*Quellen: FCI-Standard Nr. 15 (Chien de Berger Belge); AKC Rassestandard; American Belgian Tervuren Club.*

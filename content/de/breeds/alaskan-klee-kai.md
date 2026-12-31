@@ -1,25 +1,23 @@
-Der Alaskan Klee Kai wurde in den 1970er-Jahren in Alaska von Linda Spurlin gezüchtet, die sich einen kleinen Begleithund wünschte, der wie ein Siberian Husky aussieht. Grundlage waren Alaskan und Siberian Huskys, dazu kamen Schipperke und American Eskimo Dog, um die Größe zu verringern. Der Name stammt aus Inuit-Wörtern, die oft mit „kleiner Hund“ übersetzt werden. Jahrelang arbeiteten nur wenige Züchter mit ihm. Der UKC erkannte ihn 1997 an, und seitdem ist er als „Mini-Husky“ beliebt bei Menschen, die den Look lieben, aber keinen großen Schlittenhund in ihren Alltag bringen können.
+In den 1970er-Jahren von Linda Spurlin in Alaska aus Alaskan und Siberian Huskies sowie Schipperke und American Eskimo Dog herausgezüchtet – und seit 1997 vom UKC anerkannt –, vereint der **Alaskan Klee Kai** nordische Optik in den Größen Toy, Miniature und Standard (2,7–11,5 kg). Wer einen bloß verkleinerten, fremdenfreundlichen [Siberian Husky](/de/vergleich/alaskan-klee-kai-vs-siberian-husky/) erwartet, täuscht sich: Im Alltag reagiert dieser kompakte Spitz deutlich wachsamer und sensibler – eher vergleichbar mit [Kai Ken](/de/vergleich/alaskan-klee-kai-vs-kai-ken/) oder [Dänisch-Schwedischem Farmhund](/de/vergleich/alaskan-klee-kai-vs-daenisch-schwedischer-farmhund/).
 
-### Drei Größen
+### Wesen & Verhalten im Alltag
 
-Den Klee Kai gibt es in drei Größen, gemessen an der Schulter:
+Klug, wendig und eng an seine Bezugspersonen gebunden, blüht der Klee Kai bei zügigen Wanderungen, Kopfarbeit und Hundesport wie [Agility](/de/hundesport/#agility) auf. In der eigenen Familie zeigt er sich verspielt und anhänglich; Fremden gegenüber bleibt er typischerweise **reserviert, vorsichtig und abwartend**. Toy- und kleinere Miniature-Vertreter passen oft ins [Flugzeugkabinen-Limit](/de/rechner/flugzeugkabine/#breed=alaskan-klee-kai), Standards meist nicht.
 
-- **Toy:** bis 33 cm
-- **Miniature:** über 33 bis 38 cm
-- **Standard:** über 38 bis 44,5 cm
+### Typische Herausforderungen
 
-Das Gewicht reicht von etwa 2,7 bis 11,5 kg. Ein typischer Klee Kai reicht einem Erwachsenen bis knapp unter das Knie. Der [Hundebox-Rechner](/calculators/crate-size/#breed=alaskan-klee-kai) empfiehlt für einen durchschnittlichen Hund eine Box von etwa 76 cm Länge (30 Zoll); ein Toy braucht womöglich eine kleinere.
+- **Scheu & hohe Sensibilität:** Die rassetypische Zurückhaltung kippt ohne behutsame, positive Sozialisierung schnell in Ängstlichkeit gegenüber Fremden oder Umweltreizen.
+- **Gesprächige Geräuschkulisse:** Verbindet Husky-typisches Heulen und „Erzählen“ mit hellem Spitz-Meldebellen – problematisch in hellhörigen Mietwohnungen.
+- **Ausgeprägter Jagdtrieb auf Kleintiere:** Hasen, Eichhörnchen und fremde Katzen lösen sofortigen Hetzreflex aus; sicherer Freilauf gelingt selten zuverlässig.
+- **Massiver Fellwechsel:** Wirft ein- bis zweimal jährlich gewaltige Mengen dichter Unterwolle ab und braucht dann konsequentes Ausbürsten.
 
-### Darf ein Klee Kai in die Flugzeugkabine?
+### Passt gut vs. passt eher nicht
 
-Toy und kleine Miniature Klee Kai oft schon, sie bleiben unter der 8-kg-Grenze, die viele Airlines für Hund und Tasche setzen. Standard-Klee-Kai meist nicht. Prüfe das mit dem [Kabinen-Check](/calculators/airline-cabin/#breed=alaskan-klee-kai).
+- **Passt hervorragend zu:** Aktiven, einfühlsamen Haltern, die nordischen Eigensinn schätzen, Spaß an regelmäßigem Training haben und einen treuen, sportlichen Begleiter suchen.
+- **Passt eher nicht zu:** Trubeligen Haushalten, die einen sofort zutraulichen Jederhund wünschen, ungesicherten Freilauf-Fans oder sehr lärmsensiblen Häusern.
 
-### Klee Kai und Siberian Husky
+### Gesundheit & Vorsorge
 
-Ein Klee Kai sieht aus wie ein [Siberian Husky im Kleinformat](/compare/alaskan-klee-kai-vs-siberian-husky/): Er erreicht etwa zwei Drittel der Größe eines Huskys und wiegt weniger als ein Drittel. Er ist aber eine eigene Rasse mit anderem Wesen: Fremden gegenüber zurückhaltender, wachsamer und eher zum Bellen geneigt. Der japanische [Kai Ken](/compare/alaskan-klee-kai-vs-kai-ken/) ist trotz des ähnlichen Namens nicht verwandt und größer.
+Mit 13–16 Jahren langlebig, doch seriöse Züchter testen verpflichtend auf **Faktor-VII-Mangel** (DNA-testbare Gerinnungsstörung), **Patellaluxation**, **Herzerkrankungen**, **Schilddrüse**, **Lebershunt** und **Augenleiden** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-### Wesen und Pflege
-
-Klee Kai sind intelligent, energiegeladen und sehr an ihre Familie gebunden, Fremden gegenüber aber oft scheu oder misstrauisch, deshalb ist frühe Sozialisierung wichtig. Sie brauchen täglich Bewegung und geistige Beschäftigung und können wie Huskys „reden“ und heulen. Ihr Doppelfell haart stark, besonders ein- bis zweimal im Jahr. Bekannte Gesundheitsprobleme sind Patellaluxation, Herzerkrankungen, Faktor-VII-Mangel (eine Blutgerinnungsstörung) sowie Leber- und Augenprobleme. Klee Kai werden oft 13–16 Jahre alt.
-
-*Quellen: Rassestandard des United Kennel Club; Alaskan Klee Kai Association of America; Rasseinformationen des AKC.*
+*Quellen: UKC-Rassestandard; Alaskan Klee Kai Association of America (AKKAOA).*

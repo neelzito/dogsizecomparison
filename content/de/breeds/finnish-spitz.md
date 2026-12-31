@@ -1,19 +1,23 @@
-Der Finnenspitz ist der Nationalhund Finnlands, eine alte Jagdrasse, mit der Federwild wie Auerhahn und Birkhuhn gesucht wird. Entdeckt er einen Vogel im Baum, bellt er ununterbrochen in einem rhythmischen, jodelnden Ton, um den Vogel abzulenken, während sich der Jäger nähert. In Finnland treten Finnenspitze in Bellwettbewerben an, und der Sieger wird zum „König der Beller“ gekürt. Mit seinem fuchsroten Fell, den spitzen Ohren und der Ringelrute sieht er einem Fuchs sehr ähnlich.
+Finnlands Nationalhund wurde über Jahrhunderte darauf selektiert, Auer- und Birkhühner im nordischen Wald aufzuspüren – und sie anschließend mit bis zu 160 rhythmischen Belllauten pro Minute auf dem Baum zu bannen, bis der Jäger herankommt. Genau diese Aufgabe erklärt den fuchsroten Finnenspitz (*Suomenpystykorva*): eigenständiger und jagdlich schärfer als ein [American Eskimo Dog](/de/vergleich/american-eskimo-dog-vs-finnenspitz/), ist er ein aufgeweckter, blitzgescheiter Jagdspitz mit markanter Stimme.
 
-### Was die Größe eines Finnenspitzes im Alltag bedeutet
+### Wesen & Verhalten im Alltag
 
-Der AKC-Standard verlangt 44,5–51 cm Schulterhöhe für Rüden und 39,5–45,5 cm für Hündinnen. Rüden wiegen etwa 11,5–15 kg, Hündinnen etwa 9–12,5 kg. Einem Erwachsenen reicht ein Finnenspitz etwa bis zum Knie. Er ist quadratisch, schlank und wendig. Er braucht meist eine Box von etwa 91 cm Länge (36 Zoll). Prüfe das mit dem [Hundebox-Rechner](/calculators/crate-size/#breed=finnish-spitz). Für die Flugzeugkabine ist er zu schwer.
+Lebhaft, sauber und fast katzenhaft reinlich, bindet sich der Finnenspitz eng an seine Familie und zeigt sich mit rücksichtsvollen Kindern meist verspielt und geduldig. Fremden gegenüber bleibt er höflich distanziert, bis er selbst Vertrauen fasst. Im Wald erwacht sein Erbe sofort – Nase, Augen und Ohren scannen permanent die Umgebung, und auch drinnen entgeht ihm kein Geräusch vor dem Fenster.
 
-### Finnenspitz, American Eskimo und Shiba
+### Typische Herausforderungen
 
-Der [American Eskimo Dog](/compare/american-eskimo-dog-vs-finnish-spitz/) ist etwas kleiner, etwa gleich schwer und immer weiß. Der Shiba Inu sieht ähnlich aus, ist aber kleiner.
+- **„König der Beller“:** In Finnland gibt es eigene Bell-Meisterschaften für die Rasse; sein helles, jodelndes Bellen bringt Nachbarschaften rasch an ihre Grenzen.
+- **Starker Jagdtrieb & unsicherer Rückruf:** Vögel, Eichhörnchen und Katzen wecken sofort den Jagdinstinkt – Freilauf klappt meist nur im sicher eingezäunten Gelände.
+- **Sensibler Freigeist:** Harte Maßregelung zerstört das Vertrauen, stupider Drill langweilt ihn sofort; kurze, spielerische Einheiten wirken deutlich besser.
+- **Bewegungsdrang & intensiver Fellwechsel:** Braucht täglich flotte Auslastung samt Kopfarbeit und wirft zweimal im Jahr große Mengen Unterwolle ab.
 
-### Wesen und Bewegung
+### Passt gut vs. passt eher nicht
 
-Finnenspitze sind lebhaft, freundlich und eigenständig, gut mit Kindern und meist mit anderen Hunden. Sie sind sehr bellfreudig, was in Wohnungen oder bei nahen Nachbarn nicht immer passt. Sie brauchen täglich viel Bewegung. Sie sind klug, langweilen sich aber schnell, deshalb sollte das Training abwechslungsreich und lustig sein.
+- **Passt hervorragend zu:** Aktiven, geduldigen Haltern im Haus mit sicher eingezäuntem Garten, die den eigenständigen Charme nordischer Jagdhunde und ein kommunikatives Naturell schätzen.
+- **Passt eher nicht zu:** Hellhörigen Stadtwohnungen, lärmempfindlicher Nachbarschaft oder Menschen, die blinden Gehorsam und entspannten Waldfreilauf erwarten.
 
-### Fell und Gesundheit
+### Gesundheit & Vorsorge
 
-Das Doppelfell haart ein- bis zweimal im Jahr stark und braucht wöchentliches Bürsten. Finnenspitze sind im Allgemeinen gesund. Bekannte Probleme sind Hüftdysplasie, Epilepsie und Diabetes. Sie werden oft 13–15 Jahre alt.
+Grundsätzlich eine robuste, langlebige Rasse (13–15 Jahre). Frage Züchter gezielt nach Befunden zu **Hüftdysplasie (HD)**, **Patellaluxation**, **Epilepsie**, **Augenuntersuchungen** und **Diabetes** ([Erbkrankheiten-Guide](/de/erbkrankheiten/)).
 
-*Quellen: AKC-Rassestandard und Rassegeschichte; FCI-Standard Nr. 49 (Suomenpystykorva); Finnish Spitz Club of America.*
+*Quellen: FCI-Standard Nr. 49 (Suomenpystykorva); AKC-Rassestandard; Finnish Spitz Club of America.*
