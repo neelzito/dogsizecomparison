@@ -15,6 +15,7 @@ const GUIDE_PAGES = [
   { article: ["belgian-shepherd-types", "belgische-und-hollaendische-schaeferhunde"], ids: ids("shepherd") },
   { article: ["husky-vs-malamute", "husky-oder-malamute"], ids: ids("sled") },
   { article: ["australian-shepherd-vs-border-collie", "australian-shepherd-oder-border-collie"], ids: ids("collie") },
+  { article: ["beagle-vs-harrier-vs-foxhound", "beagle-harrier-oder-foxhound"], ids: ids("hound") },
   {
     ids: ids("beard"),
     en: { url: "/compare/giant-schnauzer-vs-bouvier-des-flandres/", title: "Giant Schnauzer vs Bouvier des Flandres", text: "Two big bearded dogs, plus the Black Russian Terrier: coat, colour, head and build, drawn to scale." },

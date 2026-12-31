@@ -77,6 +77,11 @@ const LOOKALIKES = {
     ["miniature-american-shepherd", "Like a clearly smaller Australian Shepherd", "Wie ein deutlich kleinerer Australian Shepherd"],
     ["border-collie", "Erect or half-erect ears, lighter build, long low tail", "Steh- oder Halbstehohren, leichter gebaut, lange tiefe Rute"],
   ],
+  hound: [
+    ["beagle", "Smallest, long low-set ears, domed skull, big eyes", "Am kleinsten, lange tief angesetzte Ohren, gewölbter Schädel, große Augen"],
+    ["harrier", "Middle size, short high-set ears, more pointed muzzle", "Mittelgroß, kurze hoch angesetzte Ohren, spitzerer Fang"],
+    ["english-foxhound", "Biggest, long square muzzle, powerful build", "Am größten, langer quadratischer Fang, kräftig gebaut"],
+  ],
   beard: [
     ["giant-schnauzer", "Square build, close-lying wiry coat, sharp beard and eyebrows", "Quadratischer Körperbau, anliegendes Drahthaar, markanter Bart und Brauen"],
     ["bouvier-des-flandres", "Shaggy, tousled coat, short compact body, often grey or brindle", "Zottiges, zerzaustes Fell, kurzer kompakter Körper, oft grau oder gestromt"],
@@ -102,6 +107,10 @@ const GUIDES = {
     en: ["/articles/australian-shepherd-vs-border-collie/", "Australian Shepherd vs Border Collie"],
     de: ["/de/ratgeber/australian-shepherd-oder-border-collie/", "Australian Shepherd oder Border Collie"],
   },
+  hound: {
+    en: ["/articles/beagle-vs-harrier-vs-foxhound/", "Beagle vs Harrier vs Foxhound"],
+    de: ["/de/ratgeber/beagle-harrier-oder-foxhound/", "Beagle, Harrier oder Foxhound"],
+  },
   beard: {
     en: ["/compare/giant-schnauzer-vs-bouvier-des-flandres/", "Giant Schnauzer vs Bouvier des Flandres"],
     de: ["/de/vergleich/riesenschnauzer-vs-bouvier-des-flandres/", "Riesenschnauzer vs. Bouvier des Flandres"],
@@ -112,6 +121,9 @@ const GUIDES = {
 const COLLIE_COLOURS = [
   { en: "Blue merle", de: "Blue Merle", dogs: [["australian-shepherd"], ["border-collie", "border-collie-merle"]] },
   { en: "Red and white", de: "Rot-weiß", dogs: [["australian-shepherd", "australian-shepherd-red"], ["border-collie", "border-collie-red"]] },
+];
+const HOUND_COLOURS = [
+  { en: "Tricolour", de: "Dreifarbig (Tricolor)", dogs: [["beagle"], ["harrier", "harrier-tricolour"], ["english-foxhound"]] },
 ];
 
 // Extra "tell them apart" section on a compare page, keyed by "a|b".
@@ -282,12 +294,14 @@ module.exports = function articleBlocks({ lang, nameOf, urlOf }) {
     );
   }
 
-  lookalikes.collie_colours = COLLIE_COLOURS.map((c) => `<div class="tell-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${c.dogs.map(([id, v]) => {
+  const colourRows = (rows) => rows.map((c) => `<div class="tell-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${c.dogs.map(([id, v]) => {
     const b = ALL_BY_ID[id];
     const src = v ? [`/img/dogs/variants/${v}-side.webp`, `/img/dogs/variants/${v}-front.webp`] : [`/img/dogs/web/${id}.webp`, `/img/dogs/front/web/${id}.webp`];
     const alt = (i) => esc(`${labelFor(b)}, ${c[lang]}, ${de ? ["von der Seite", "von vorn"][i] : ["side view", "front view"][i]}`);
     return `<figure class="card tell-card"><div class="tell-heads">${src.map((s, i) => `<img src="${s}" alt="${alt(i)}" loading="lazy" decoding="async">`).join("")}</div><figcaption><a href="${hrefFor(b)}">${esc(labelFor(b))}</a><span>${esc(c[lang])}</span></figcaption></figure>`;
   }).join("")}</div>`).join("");
+  lookalikes.collie_colours = colourRows(COLLIE_COLOURS);
+  lookalikes.hound_colours = colourRows(HOUND_COLOURS);
 
   // 1. Wolf vs dog blocks
   const wolfScene = makeScene(
