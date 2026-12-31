@@ -94,22 +94,33 @@ function sourceText(c, de) {
   return (de ? "Quellen: " : "Sources: ") + list.join(", ") + ".";
 }
 
+// Breeds drawn in their own colours (BREEDS in tools/gen_coats.py): breed id -> folder in img/coats/web.
+const OWN = {
+  "toy-poodle": "poodle", "miniature-poodle": "poodle", "medium-poodle": "poodle", "standard-poodle": "poodle",
+  "dachshund-standard": "dachshund", "dachshund-miniature": "dachshund",
+  "french-bulldog": "french-bulldog",
+};
+for (const [id, dir] of Object.entries(OWN)) for (const x of PARSED[id]) {
+  if (!fs.existsSync(path.join(__dirname, "../../img/coats/web", dir, `${x.id}.webp`))) throw new Error(`No ${dir} drawing for the colour ${x.id}: run tools/gen_coats.py ${dir}/${x.id}`);
+}
+
 // name: how the page's own language writes the breed.
 function coatSection(b, lang, name) {
   const de = lang === "de";
   const c = COATS[b.id];
   const cols = PARSED[b.id];
+  const own = OWN[b.id];
   const merle = cols.some((x) => /merle|harlequin/.test(x.id));
-  const cards = cols.map((x) => `<a class="colour-mini" href="${HUB[lang]}#${x.id}"><img src="/img/coats/web/${x.id}.webp" alt="" width="60" height="44" loading="lazy" decoding="async"><span>${esc(x[lang])}${x.only ? `<small>${de ? "nur " : ""}${x.only.toUpperCase()}${de ? "" : " only"}</small>` : ""}</span></a>`).join("");
+  const cards = cols.map((x) => `<a class="colour-mini" href="${HUB[lang]}#${x.id}"><img src="/img/coats/web/${own ? own + "/" : ""}${x.id}.webp" alt="" width="${own ? 240 : 60}" height="${own ? 176 : 44}" loading="lazy" decoding="async"><span>${esc(x[lang])}${x.only ? `<small>${de ? "nur " : ""}${x.only.toUpperCase()}${de ? "" : " only"}</small>` : ""}</span></a>`).join("");
   const text = [...(c.flags || []).map((f) => FLAGS[f][de ? 1 : 0]), ...(c.note ? [c.note[de ? 1 : 0]] : [])].join(" ");
-  const drawn = de ? "Die Zeichnungen zeigen jede Farbe am selben Musterhund, nicht an dieser Rasse." : "The drawings show each colour on the same model dog, not on this breed.";
+  const drawn = own ? "" : de ? "Die Zeichnungen zeigen jede Farbe am selben Musterhund, nicht an dieser Rasse." : "The drawings show each colour on the same model dog, not on this breed.";
   const split = cols.some((x) => x.only) ? (de ? " „Nur AKC“ oder „nur FCI“ heißt: Nur dieser Verband führt die Farbe im Standard." : " “AKC only” or “FCI only” means just that kennel club lists the colour in its standard.") : "";
   const warn = merle ? `<p>${de ? `<strong>Merle:</strong> Zwei Merle-Hunde dürfen nie miteinander verpaart werden, weil die Welpen taub oder blind sein können. <a href="/de/fellfarben-genetik/">So wird Merle vererbt →</a>` : `<strong>Merle:</strong> two merles should never be bred together, because the puppies can be born deaf or blind. <a href="/coat-genetics/">How merle is inherited →</a>`}</p>` : "";
   return `<h2 id="${de ? "fellfarben" : "colours"}">${de ? `Fellfarben: ${esc(name)}` : `${esc(name)} coat colours`}</h2>
   ${text ? `<p>${esc(text)}</p>` : ""}
-  <div class="colour-mini-list">${cards}</div>
+  <div class="colour-mini-list${own ? " own" : ""}">${cards}</div>
   ${warn}
-  <p class="muted small">${drawn}${split} ${sourceText(c, de)}</p>
+  <p class="muted small">${[drawn, split.trim(), sourceText(c, de)].filter(Boolean).join(" ")}</p>
   <p class="inline-links"><a href="${HUB[lang]}">${de ? "Alle Fellfarben im Überblick" : "All dog coat colours explained"} →</a></p>`;
 }
 

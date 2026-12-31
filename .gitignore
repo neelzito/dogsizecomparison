@@ -13,4 +13,4 @@ __pycache__/
 /poster/
 
 # Raw coat colour drawings (tools/gen_coats.py); the site uses img/coats/web
-/img/coats/*.png
+/img/coats/**/*.png
