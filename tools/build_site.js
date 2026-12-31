@@ -904,7 +904,7 @@ function finderPage() {
   const sel = (name, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${name}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
   const body = `${cr.html}
 <header class="page-head"><h1>Dog breed finder</h1><p class="lede">Filter ${N} breeds by size, energy, shedding and lifestyle, then shortlist your favourites to compare side by side.</p></header>
-<div class="card quiz-banner"><div><strong>Not sure which traits to filter?</strong><br><span class="muted small">Answer 8 quick lifestyle questions to see your top breed matches drawn to scale.</span></div><a class="btn" href="/breed-quiz/">Take the Breed Match Quiz →</a></div>
+<div class="card quiz-banner"><div><strong>Not sure which traits to filter?</strong><br><span class="muted small">Answer 14 quick behaviour &amp; lifestyle questions to get your personal Breed Compatibility Report + downloadable PDF.</span></div><a class="btn" href="/breed-quiz/">Take the Breed Match Quiz →</a></div>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Breed filters">
   <label class="ff"><span class="ff-k">Search</span><input type="search" name="q" placeholder="Breed or other name…" autocomplete="off"></label>
@@ -926,7 +926,7 @@ function finderPage() {
   <button type="button" class="btn-link" id="finder-reset">Reset filters</button>
 </form>
 <section class="finder-res" aria-live="polite">
-  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> breeds</p><div class="finder-actions"><button type="button" class="btn-link" id="finder-clear-pick" hidden>Clear shortlist</button><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Compare in the tool →</a></div></div>
+  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> breeds</p><div class="finder-actions"><button type="button" class="btn-link" id="finder-clear-pick" hidden>Clear shortlist</button><a class="btn-ghost" id="finder-report" href="/breed-quiz/" hidden>Comparison PDF Report →</a><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Compare in the tool →</a></div></div>
   <div class="bgrid" id="finder-grid">${sorted.map(card).join("")}</div>
   <p id="finder-empty" class="card" hidden>No breed matches all of these filters. Try removing one, or <a href="/suggest-a-breed/">suggest a breed</a> we're missing.</p>
 </section>
@@ -949,12 +949,12 @@ function quizPage() {
   const url = "/breed-quiz/";
   const cr = crumbs([["/", "Home"], ["/breed-finder/", "Breed finder"], [url, "Breed match quiz"]]);
   const faq = faqBlock([
-    ["How does the breed match quiz work?", `It scores all ${N} breeds on this site across your living space, household, daily energy, dog experience, preferred size, airplane cabin needs, shedding tolerance, and grooming time — then draws your top 3 matches to scale next to a person.`],
-    ["Is the quiz completely free?", "Yes — no email, no sign-up, and no paywall. You can copy your results link or open your top 3 matches directly in the comparison tool."],
-    ["How should I use the results?", "Use your top matches as a shortlist, then open each breed profile to check exact heights, weights, lifespan, and temperament notes before talking to breeders or rescues."],
+    ["How does the breed match quiz work?", `It scores all ${N} breeds on this site across 14 behaviour-first and lifestyle factors — home, kids, daily activity, experience, alone time, barking, prey drive, guarding, other dogs, trainability, size, cabin travel, shedding, and grooming — then builds a full Breed Compatibility Dossier with a 6-axis radar chart, Top 5 deep dives, No-Go warnings, and a tailored breeder checklist.`],
+    ["Can I download my results as a PDF report?", "Yes — completely free, with no email or paywall. Click 'Download PDF Report' on your results page to save a clean, multi-page A4 vector PDF complete with your lifestyle radar chart, to-scale breed lineup, Top 5 behaviour matrix, No-Go breeds, and printable breeder checklist."],
+    ["How should I use the results?", "Use your Top 5 matches and dealbreaker toggles to refine your shortlist, check the health-screening and No-Go sections carefully, and bring the printed checklist when meeting breeders or shelters."],
   ], "Breed match quiz: common questions");
   const body = `${cr.html}
-<header class="page-head"><h1>Which dog breed fits you best?</h1><p class="lede">Answer 8 quick questions about your home, daily pace, and preferences to match with the right breeds out of ${N} — with your top 3 drawn to scale.</p></header>
+<header class="page-head"><h1>Which dog breed fits you best?</h1><p class="lede">Answer 14 honest behaviour &amp; lifestyle questions to match across ${N} breeds — and get a free personal Compatibility Report with a 6-axis radar chart, No-Go list, breeder checklist, and downloadable PDF.</p></header>
 <div id="quiz-app"></div>
 <aside class="disclaimer" role="note">Matches reflect general breed tendencies summarised from kennel-club descriptions. Individual dogs vary widely by upbringing and genetics; always meet the dog and consult breeders, rescues, or your vet. <a href="/about/#disclaimer">Disclaimer</a>.</aside>
 ${faq.html}
@@ -965,9 +965,9 @@ ${faq.html}
 <script src="/js/quiz.js" defer></script>`;
   emit(url, page({
     url, current: "/breed-finder/",
-    title: "Dog Breed Quiz: Find the Right Dog Breed for Your Lifestyle",
-    description: `Free 8-question dog breed quiz across ${N} breeds: match by home, kids, energy, shedding & size — see your top 3 breeds drawn to scale.`,
-    body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog breed match quiz", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
+    title: "Dog Breed Quiz & Free PDF Compatibility Report (272 Breeds)",
+    description: `Free 14-question behaviour-first dog breed quiz across ${N} breeds: get a full Compatibility Report with radar chart, to-scale Top 3, No-Go list, breeder checklist & PDF export.`,
+    body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog breed match quiz & PDF report", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
   }), 0.85);
 }
 
@@ -1243,7 +1243,7 @@ function stamp(url, html) {
 const isNoindex = (html) => /<meta name="robots" content="noindex"/.test(html);
 const noindexUrls = new Set();
 
-// Write compact trait & speed lookup for the comparison tool before versioning assets.
+// Write compact trait, behaviour, speed & health/welfare/sports metadata for js/app.js and js/quiz.js.
 {
   const traits = Object.fromEntries(BREEDS.map((b) => [b.id, TRAIT_KEYS.map((k) => b.traits[k])]));
   const behav = Object.fromEntries(BREEDS.map((b) => [b.id, BEHAV_KEYS.map((k) => b.behav[k])]));
@@ -1252,7 +1252,56 @@ const noindexUrls = new Set();
     const sp = SPEED.forBreed(b);
     if (sp) speed[b.id] = [sp.top10Mph, sp.topMph, sp.rank, sp.of, sp.n];
   }
-  fs.writeFileSync(path.join(ROOT, "js/breed-extras.js"), `// Generated by tools/build_site.js — breed traits, behaviour & Fast CAT speeds for js/app.js and js/quiz.js.\nwindow.BREED_TRAITS=${JSON.stringify(traits)};\nwindow.BREED_BEHAV=${JSON.stringify(behav)};\nwindow.BREED_SPEED=${JSON.stringify(speed)};\n`);
+  const GEN_CONDS = require("./site/genetics-health").CONDITIONS || [];
+  const SPORT_LIST = require("./site/sports").SPORTS || [];
+  const BRACHY = new Set(["french-bulldog", "pug", "bulldog-english", "boston-terrier", "shih-tzu", "pekingese", "boxer", "cavalier-king-charles-spaniel", "brussels-griffon", "japanese-chin", "english-toy-spaniel", "dogue-de-bordeaux", "bullmastiff", "affenpinscher", "puggle"]);
+  const IVDD = new Set(["dachshund-standard", "dachshund-miniature", "pembroke-welsh-corgi", "cardigan-welsh-corgi", "basset-hound", "french-bulldog", "pekingese", "shih-tzu", "dandie-dinmont-terrier", "skye-terrier", "swedish-vallhund"]);
+  const BSL = new Set(["american-pit-bull-terrier", "american-staffordshire-terrier", "staffordshire-bull-terrier", "bull-terrier", "dogo-argentino", "tosa", "cane-corso", "caucasian-shepherd-dog", "central-asian-shepherd-dog", "kangal-shepherd-dog", "anatolian-shepherd-dog", "boerboel", "rottweiler", "neapolitan-mastiff", "bullmastiff", "dogue-de-bordeaux", "american-bulldog", "american-bully"]);
+  const MERLE = new Set(["australian-shepherd", "border-collie", "shetland-sheepdog", "rough-collie", "smooth-collie", "miniature-american-shepherd", "cardigan-welsh-corgi", "dachshund-standard", "dachshund-miniature", "great-dane", "catahoula-leopard-dog", "beauceron", "chihuahua", "aussiedoodle-standard", "mudi", "pyrenean-shepherd"]);
+  const SIGHTHOUND = new Set(["greyhound", "whippet", "italian-greyhound", "afghan-hound", "borzoi", "saluki", "sloughi", "azawakh", "irish-wolfhound", "scottish-deerhound", "pharaoh-hound", "ibizan-hound", "silken-windhound", "silken-windsprite"]);
+  const BAER = new Set(["dalmatian", "australian-cattle-dog", "dogo-argentino", "bull-terrier", "miniature-bull-terrier", "english-setter", "jack-russell-terrier", "parson-russell-terrier", "boston-terrier", "old-english-sheepdog"]);
+  const MVD = new Set(["cavalier-king-charles-spaniel", "cavapoo", "cavachon", "english-toy-spaniel", "chihuahua", "dachshund-miniature", "whippet"]);
+
+  const meta = {};
+  for (const b of BREEDS) {
+    const tSet = new Set();
+    for (const c of GEN_CONDS) {
+      if (c.breeds.includes(b.id)) tSet.add(c.code);
+    }
+    if (BRACHY.has(b.id)) tSet.add("BOAS");
+    if (BAER.has(b.id)) tSet.add("BAER");
+    if (MVD.has(b.id)) tSet.add("MVD Heart");
+    const wAvg = (b.m.w[0] + b.m.w[1] + b.f.w[0] + b.f.w[1]) / 4;
+    const lifeAvg = (b.life[0] + b.life[1]) / 2;
+    if (wAvg >= 22) tSet.add("HD / ED");
+    if (wAvg >= 32) tSet.add("GDV Bloat");
+    if (wAvg < 8) { tSet.add("Patella"); tSet.add("Dental"); }
+    if (tSet.size < 2) tSet.add("Eye Exam");
+
+    const flags = [];
+    if (BRACHY.has(b.id)) flags.push("brachy");
+    if (IVDD.has(b.id)) flags.push("ivdd");
+    if (lifeAvg < 9.6) flags.push("shortlife");
+    if (BSL.has(b.id)) flags.push("bsl");
+    if (MERLE.has(b.id)) flags.push("merle");
+    if (SIGHTHOUND.has(b.id)) flags.push("sighthound");
+
+    const sp = [];
+    for (const s of SPORT_LIST) {
+      if (s.breeds.includes(b.id)) sp.push(s.id);
+    }
+    if (sp.length < 2) {
+      if (b.behav.train === 3 && b.traits.energy >= 2 && !sp.includes("obedience")) sp.push("obedience");
+      if (b.traits.energy === 3 && wAvg >= 10 && wAvg <= 40 && !sp.includes("canicross")) sp.push("canicross");
+      if (b.traits.kids === 3 && b.behav.guard === 1 && !sp.includes("therapy")) sp.push("therapy");
+      if (SIGHTHOUND.has(b.id) && !sp.includes("fastcat")) sp.push("fastcat");
+      if (b.group === "Herding" && !sp.includes("herding")) sp.push("herding");
+      if (!sp.includes("mantrailing")) sp.push("mantrailing");
+      if (b.traits.energy >= 2 && wAvg <= 30 && !sp.includes("agility")) sp.push("agility");
+    }
+    meta[b.id] = { t: [...tSet].slice(0, 5), f: flags, s: sp.slice(0, 3) };
+  }
+  fs.writeFileSync(path.join(ROOT, "js/breed-extras.js"), `// Generated by tools/build_site.js — breed traits, behaviour, speed & report metadata for js/app.js and js/quiz.js.\nwindow.BREED_TRAITS=${JSON.stringify(traits)};\nwindow.BREED_BEHAV=${JSON.stringify(behav)};\nwindow.BREED_SPEED=${JSON.stringify(speed)};\nwindow.BREED_META=${JSON.stringify(meta)};\n`);
 }
 
 require("./site/de/tool").writeI18n(); // before pages, so their ?v= hash is current

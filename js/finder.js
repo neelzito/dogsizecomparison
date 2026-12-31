@@ -8,6 +8,7 @@
   var countEl = document.getElementById("finder-count");
   var emptyEl = document.getElementById("finder-empty");
   var cmpEl = document.getElementById("finder-compare");
+  var repEl = document.getElementById("finder-report");
   var clearPickBtn = document.getElementById("finder-clear-pick");
   var SELECTS = ["maxw", "shed", "groom", "kids", "novice", "apt", "bark", "prey", "dogs", "alone", "group"];
   var chipGroups = form.querySelectorAll(".chips");
@@ -110,6 +111,14 @@
     var ids = picked.length ? picked.slice(0, 10) : shown.slice(0, 10).map(function (c) { return c.dataset.id; });
     cmpEl.hidden = ids.length === 0;
     cmpEl.href = (DE ? "/de/#b=" : "/#b=") + ids.map(function (id) { return id + ":m"; }).join(",");
+    if (repEl) {
+      var repIds = picked.length ? picked.slice(0, 5) : shown.slice(0, 5).map(function (c) { return c.dataset.id; });
+      repEl.hidden = repIds.length === 0;
+      repEl.href = (DE ? "/de/rassen-quiz/#shortlist=" : "/breed-quiz/#shortlist=") + repIds.join(",");
+      repEl.textContent = picked.length
+        ? (DE ? "PDF-Report (" + repIds.length + " gewählte) →" : "PDF Report (" + repIds.length + " shortlisted) →")
+        : (DE ? "PDF-Report (Top " + repIds.length + ") →" : "PDF Report (Top " + repIds.length + ") →");
+    }
     if (picked.length) {
       cmpEl.textContent = DE
         ? (picked.length === 1 ? "Ausgewählte Rasse ansehen →" : "Diese " + picked.length + " Ausgewählten vergleichen →")

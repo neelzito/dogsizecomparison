@@ -270,3 +270,4 @@ ${fq.html}
     else emit(url, page(opts), 0.8);
   }
 };
+module.exports.CONDITIONS = CONDITIONS;

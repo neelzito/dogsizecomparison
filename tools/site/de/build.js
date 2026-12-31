@@ -873,7 +873,7 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
     const sel = (nm, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${nm}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
     const body = `${cr.html}
 <header class="page-head"><h1>Rassefinder für Hunde</h1><p class="lede">Filtere ${N} Rassen nach Größe, Energie, Haaren und Lebensstil und merk dir deine Favoriten für den direkten Größenvergleich vor.</p></header>
-<div class="card quiz-banner"><div><strong>Unsicher, welche Filter passen?</strong><br><span class="muted small">Beantworte 8 kurze Alltagsfragen und sieh deine Top-Rassen maßstabsgetreu im Vergleich.</span></div><a class="btn" href="/de/rassen-quiz/">Zum Rassen-Quiz →</a></div>
+<div class="card quiz-banner"><div><strong>Unsicher, welche Filter passen?</strong><br><span class="muted small">Beantworte 14 ehrliche Alltags- &amp; Verhaltensfragen und erhalte deinen persönlichen Rassen-Report inklusive PDF-Download.</span></div><a class="btn" href="/de/rassen-quiz/">Zum Rassen-Quiz →</a></div>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Rassefilter">
   <label class="ff"><span class="ff-k">Suche</span><input type="search" name="q" placeholder="Rasse oder anderer Name …" autocomplete="off"></label>
@@ -895,7 +895,7 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
   <button type="button" class="btn-link" id="finder-reset">Filter zurücksetzen</button>
 </form>
 <section class="finder-res" aria-live="polite">
-  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> Rassen</p><div class="finder-actions"><button type="button" class="btn-link" id="finder-clear-pick" hidden>Auswahl leeren</button><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Im Tool vergleichen →</a></div></div>
+  <div class="finder-bar"><p id="finder-count"><strong>${N}</strong> Rassen</p><div class="finder-actions"><button type="button" class="btn-link" id="finder-clear-pick" hidden>Auswahl leeren</button><a class="btn-ghost" id="finder-report" href="/de/rassen-quiz/" hidden>Vergleichs-PDF erstellen →</a><a class="btn" id="finder-compare" href="${toolLink(sorted.slice(0, 10).map((b) => [b.id, "m"]))}">Im Tool vergleichen →</a></div></div>
   <div class="bgrid" id="finder-grid">${sorted.map(card).join("")}</div>
   <p id="finder-empty" class="card" hidden>Keine Rasse erfüllt alle diese Filter. Entferne einen Filter oder <a href="/de/rasse-vorschlagen/">schlag eine fehlende Rasse vor</a>.</p>
 </section>
@@ -916,12 +916,12 @@ ${faq.html}
     const url = "/de/rassen-quiz/";
     const cr = crumbs([home, ["/de/rassefinder/", "Rassefinder"], [url, "Rassen-Quiz"]]);
     const faq = faqBlock([
-      ["Wie funktioniert das Rassen-Quiz?", `Es bewertet alle ${N} Hunderassen auf dieser Website anhand von Wohnsituation, Haushalt, Bewegungslevel, Hundeerfahrung, Wunschgröße, Flugkabine, Haaren und Pflegeaufwand – und zeigt deine Top 3 maßstabsgetreu neben einem Menschen.`],
-      ["Ist der Test kostenlos?", "Ja, komplett kostenlos, ohne E-Mail-Zwang und ohne Bezahlschranke. Du kannst deinen Ergebnis-Link direkt kopieren oder deine Top 3 im Vergleichstool öffnen."],
-      ["Wie nutze ich das Ergebnis am besten?", "Nutze deine besten Treffer als engere Auswahl und lies dir die Detailprofile zu Größe, Gewicht, Lebenserwartung und Wesen durch, bevor du Kontakt zu Züchtern oder dem Tierschutz aufnimmst."],
+      ["Wie funktioniert das Rassen-Quiz?", `Es bewertet alle ${N} Hunderassen anhand von 14 ehrlichen Alltags- und Verhaltensfragen – Wohnsituation, Kinder, Aktivität, Erfahrung, Alleinbleiben, Bellen, Jagdtrieb, Schutztrieb, Artgenossen, Trainierbarkeit, Größe, Flugkabine, Haaren und Pflege – und erstellt einen kompletten Rassen-Report mit 6-Achsen-Radar, Top-5-Analyse, No-Go-Liste und Züchter-Checkliste.`],
+      ["Kann ich die Auswertung kostenlos als PDF herunterladen?", "Ja – komplett kostenlos, ohne E-Mail-Zwang und ohne Bezahlschranke. Über „PDF-Report herunterladen“ speicherst du ein druckreifes A4-Dossier mit Vektorgrafiken, Größenvergleich, Verhaltensmatrix, No-Go-Rassen und abhakbarer Checkliste."],
+      ["Wie nutze ich den Report am besten?", "Nutze deine Top 5 und die Live-K.-o.-Filter zur Eingrenzung, prüfe die Gesundheits- und No-Go-Hinweise genau und nimm die ausgedruckte Checkliste mit zum Züchter- oder Tierheimtermin."],
     ], "Rassen-Quiz: häufige Fragen");
     const body = `${cr.html}
-<header class="page-head"><h1>Welche Hunderasse passt zu dir?</h1><p class="lede">Beantworte 8 kurze Fragen zu Zuhause, Alltag und Wünschen – finde deine passenden Rassen aus ${N} Hunderassen, mit deinen Top 3 im Maßstab.</p></header>
+<header class="page-head"><h1>Welche Hunderasse passt zu dir?</h1><p class="lede">Beantworte 14 ehrliche Verhaltens- &amp; Alltagsfragen über ${N} Rassen – und erhalte kostenlos deinen persönlichen Kompatibilitäts-Report mit Radar-Grafik, No-Go-Liste, Züchter-Checkliste &amp; PDF-Export.</p></header>
 <div id="quiz-app"></div>
 <aside class="disclaimer" role="note">Die Treffer basieren auf typischen Rassemerkmalen laut Zuchtverbänden. Einzelne Hunde variieren je nach Erziehung und Genetik stark; lerne den Hund vorab kennen und sprich mit Züchtern, Tierschutz oder Tierarzt. <a href="/de/ueber-die-daten/#haftungsausschluss">Haftungsausschluss</a>.</aside>
 ${faq.html}
@@ -933,9 +933,9 @@ ${faq.html}
 <script src="/js/quiz.js" defer></script>`;
     emit(url, page({
       url, current: "/de/rassefinder/",
-      title: "Hunderassen-Quiz: Welche Hunderasse passt zu mir?",
-      description: `Kostenloser Hunderassen-Test über ${N} Rassen: 8 Fragen zu Wohnung, Kindern, Aktivität & Pflege – inklusive Top-3-Größenvergleich im Maßstab.`,
-      body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunderassen-Quiz", inLanguage: "de", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
+      title: "Hunderassen-Quiz & Kostenloser PDF-Report (272 Rassen)",
+      description: `Kostenloser 14-Fragen-Hunderassentest über ${N} Rassen: Persönlicher Kompatibilitäts-Report mit Radar-Chart, Top-3-Größenvergleich, No-Go-Liste, Züchter-Checkliste & PDF-Download.`,
+      body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunderassen-Quiz & PDF-Report", inLanguage: "de", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
     }), 0.85, "/breed-quiz/");
   }
 
