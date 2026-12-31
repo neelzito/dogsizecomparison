@@ -11,7 +11,9 @@ Uses Replicate through gen_dog.py, about $0.03 per image. The ids are those in t
 import os, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 
+import numpy as np
 from PIL import Image
+from scipy import ndimage
 
 from process_images import ROOT, cutout, cutout_gentle
 
@@ -106,7 +108,7 @@ BREEDS = {
             "white": SOLID % "pure white, without a dark mask" + ", light grey shading so the outline stays visible, black nose, dark eyes",
         }},
 }
-# The rest of the AKC top 20 (2025). The key is the breed id, and "ref" is img/dogs/<id>.png.
+# The rest of the AKC top 30 (2025); the Miniature American Shepherd shares the Australian Shepherd's drawings. The key is the breed id, and "ref" is img/dogs/<id>.png.
 SMOOTH, FEATHERED = "short smooth hair", "long feathered coat"
 TAN = "markings exactly where the tan markings are now"
 AUSSIE = ("a plain tricolour Australian Shepherd that is NOT merle: the whole back, sides, rump, ears and top of the head are one "
@@ -202,10 +204,106 @@ for _id, _name, _hair, _coats in [
         "tricolour": "parti-colour: mostly white coat with large solid black patches over the back and the head, tan spots above the eyes and tan cheeks, white blaze, ruff, chest, belly and legs",
         "blue-merle": "blue merle with tan: silvery grey marbled with irregular torn-edged black patches over the body and head, tan spots above the eyes, on the cheeks and lower legs, no orange body, black nose"}),
     ("bernese-mountain-dog", "Bernese Mountain Dog", FEATHERED, {"tricolour": None}),
+    ("shih-tzu", "Shih Tzu", "long silky coat and topknot", {
+        "gold": SOLID % "warm light golden tan" + ", black nose",
+        "black-white": "black and white: every golden area becomes solid black, black ears and eye patches with a white blaze, no gold or brown anywhere. " + PLACE,
+        "red-white": None,
+        "brown-white": "brown and white: every golden area becomes dark chocolate liver brown, brown ears and eye patches with a white blaze, brown nose. " + PLACE,
+        "blue-white": "blue and white: every golden area becomes a medium slate grey, clearly a neutral grey and not navy, grey ears and eye patches with a white blaze, no gold anywhere. " + PLACE,
+        "brindle-white": "brindle and white: every golden area becomes dark brindle, brown hair streaked with soft irregular black strands, dark ears and eye patches with a white blaze. " + PLACE,
+        "grey": SOLID % "light silver-grey" + ", darker grey ears, black nose",
+        "black": SOLID % "black" + ", soft grey highlights so the long strands stay visible, black nose",
+        "brown": SOLID % "chocolate liver brown" + ", brown nose"}),
+    ("great-dane", "Great Dane", SMOOTH, {
+        "fawn": None,
+        "brindle": "brindle: golden fawn ground colour with clear narrow black stripes following the ribs, neck and legs, natural and irregular. Keep the black mask and dark ears",
+        "harlequin": "harlequin: pure white with irregular torn-edged solid black patches of different sizes spread over the whole body and head, mostly white neck, no grey and no fawn, no mask, light grey shading so the outline stays visible",
+        "black": SOLID % "glossy black" + ", black nose",
+        "blue": SOLID % "steel grey, a clear mid slate grey, not navy" + ", no mask, grey nose",
+        "blue-merle": "merle: light to mid grey ground colour with irregular torn-edged solid black patches spread over the whole body, head and legs, a small white patch on the chest, no fawn or tan anywhere, no mask, black nose",
+        "black-white": "mantle, like a Boston Terrier: a solid black blanket over the back, sides and thighs, black skull and ears with a white blaze and white muzzle, the short hair on the front half of the neck is white and runs smoothly into the white chest with no line across the neck, white belly, forelegs, hind feet and tail tip, no fawn anywhere"}),
+    ("boston-terrier", "Boston Terrier", SMOOTH, {
+        "brindle-white": "brindle and white: every black area becomes dark brindle, blackish brown with fine clearly visible fawn-brown stripes. " + PLACE,
+        "black-white": None,
+        "brown-white": "seal and white: every black area becomes a very dark seal brown, almost black with a clear warm reddish-brown cast. " + PLACE}),
+    ("chihuahua", "smooth-coat Chihuahua", SMOOTH, {
+        "fawn": None,
+        "cream": SOLID % "pale cream" + ", black nose, dark eyes",
+        "black": SOLID % "black" + ", black nose",
+        "brown": SOLID % "chocolate brown" + ", brown nose",
+        "red": SOLID % "deep copper red-brown, natural dog hair, not crimson" + ", black nose",
+        "black-tan": "black and tan: solid black with clearly defined tan spots above the eyes, tan muzzle sides, cheeks, chest patch, lower legs and underside of the tail, no white",
+        "brown-tan": "chocolate and tan: solid chocolate brown with clearly defined light tan spots above the eyes, tan muzzle sides, cheeks, chest patch, lower legs and underside of the tail, brown nose, no white",
+        "blue-tan": "blue and tan: solid medium slate grey, a neutral grey clearly lighter than black and not navy, with clearly defined tan spots above the eyes, tan muzzle sides, cheeks, chest patch, lower legs and underside of the tail, grey nose, no white",
+        "red-white": "red and white: large clean-edged copper red patches over the back and on the head and ears, white blaze and muzzle, white neck, chest, belly, legs and tail tip",
+        "tricolour": "tricolour: large clean-edged black patches over the back and on the head and ears, small tan spots above the eyes and tan cheeks, white blaze and muzzle, white neck, chest, belly, legs and tail tip"}),
+    ("havanese", "Havanese", "long wavy coat", {
+        "white": SOLID % "pure white" + ", light grey shading so the outline and waves stay visible, black nose, dark eyes",
+        "cream": SOLID % "pale cream" + ", black nose",
+        "fawn": SOLID % "light fawn, a soft beige-tan" + ", black nose",
+        "gold": SOLID % "rich warm golden, clearly stronger than beige" + ", black nose",
+        "red": SOLID % "deep copper red-brown, natural dog hair, not crimson" + ", black nose",
+        "brown": SOLID % "chocolate brown" + ", brown nose",
+        "black": SOLID % "black" + ", soft grey highlights so the waves stay visible, black nose",
+        "black-tan": "black and tan: solid black with tan spots above the eyes, tan muzzle sides, cheeks, chest patch, lower legs and under the tail, no white",
+        "sable": "sable: golden tan coat with black-tipped hairs forming a soft dark overlay over the back, sides, ears and tail, clear golden legs and face, no white, black nose",
+        "brindle": "brindle: brown coat with soft irregular blackish streaks through the waves of the whole body, darker ears, natural and subtle, not like a tiger, no white, black nose",
+        "black-silver": "black and silver: solid black with silver-grey eyebrows, muzzle, cheeks, chest patch, lower legs and under the tail, no tan or brown"}),
+    ("border-collie", "Border Collie", FEATHERED, {
+        "black-white": "black and white: every tan area becomes black where it touches black and white on the face and lower legs, so no tan or brown is left anywhere, black tail with a white tip. " + PLACE,
+        "brown-white": "chocolate and white: every black area becomes chocolate red-brown and every tan area becomes white or chocolate, no black or tan anywhere, brown nose. " + PLACE,
+        "tricolour": None,
+        "blue-merle": "blue merle and white: every black area becomes silvery grey marbled with irregular torn-edged black patches, tan areas stay tan. " + PLACE,
+        "red-merle": "red merle and white: every black area becomes pale beige marbled with irregular torn-edged liver red-brown patches, no black or grey anywhere, tan areas stay tan, brown nose. " + PLACE,
+        "sable": "sable and white: every black and tan area becomes one even golden red-brown like a Rough Collie, with only a light scatter of fine dark hair tips on the back and tail, no black patch or saddle. " + PLACE,
+        "blue-white": "blue and white, only two colours: the black back, sides, tail, ears and head become an even medium slate grey, a neutral grey clearly lighter than black and not navy; all tan on the face becomes grey, all tan on the legs becomes white, so all four lower legs and paws are pure white and no tan, orange or brown is left anywhere, grey nose",
+        "isabella": "lilac and white: every black area becomes an even pale greyish beige-brown like a Weimaraner, every tan area becomes the same colour or white, no black, pinkish brown nose. " + PLACE,
+        "gold": "gold and white: every black and tan area becomes an even light creamy gold, the pale coat of a light Golden Retriever, soft wheat-beige, neither orange nor bright yellow, no black in the coat. " + PLACE}),
+    ("english-springer-spaniel", "English Springer Spaniel", FEATHERED, {
+        "brown-white": None,
+        "black-white": "black and white: every brown area and every brown fleck becomes solid black, no brown anywhere, black nose. " + PLACE,
+        "tricolour": "tricolour: every brown area and fleck becomes solid black, with rich tan spots above the eyes, tan cheeks and tan under the tail, black nose. " + PLACE}),
+    ("shetland-sheepdog", "Shetland Sheepdog", FEATHERED, {
+        "sable-white": None,
+        "tricolour": "tricolour: every golden area becomes solid deep black over the back, sides, neck, ears and top of the head, with rich tan spots above the eyes, tan cheeks and tan on the legs between black and white. " + PLACE,
+        "blue-merle": "blue merle: every golden area becomes silvery blue-grey marbled with irregular torn-edged black patches, tan spots above the eyes, tan cheeks and tan on the legs. " + PLACE,
+        "black-white": "black and white: every golden area becomes solid deep black, no tan or brown anywhere. " + PLACE,
+        "black-tan": "black and tan: solid deep black over the whole body, neck, ears and top of the head, rich tan spots above the eyes, tan muzzle sides, cheeks, chest, legs and under the tail, no white anywhere"}),
+    ("siberian-husky", "Siberian Husky", "dense medium-length double coat", {
+        "grey-white": None,
+        "black-white": "black and white: every grey area becomes solid black over the back, sides, neck, outer tail, ears and cap on the head, white face mask, chest, belly and legs",
+        "red-white": "red and white: every grey area becomes warm copper red over the back, sides, neck, outer tail, ears and cap on the head, white face mask, chest, belly and legs, brown nose, no grey",
+        "sable-white": "sable and white: every grey area becomes reddish tan with black-tipped hairs over the back, sides, neck, outer tail, ears and cap on the head, white face mask, chest, belly and legs, black nose, no grey",
+        "brown-white": "brown and white: every grey area becomes dark chocolate brown over the back, sides, neck, outer tail, ears and cap on the head, white face mask, chest, belly and legs, brown nose, no grey",
+        "wolf-grey": "agouti and white like a wolf: grizzled dark grey-brown with banded black and tan hairs over the back, sides, neck, tail and most of the head, small off-white areas on the muzzle, belly and lower legs, black nose",
+        "black": SOLID % "black" + ", black nose",
+        "white": SOLID % "pure white" + ", light grey shading so the outline stays visible, black nose"}),
 ]:
     BREEDS[_id] = {"name": _name, "ref": f"img/dogs/{_id}.png", "hair": _hair, "coats": _coats}
 
-BREED_GENTLE = {"white", "black-white", "brown-white", "tricolour", "brindle-white", "red-white"}
+BREED_GENTLE = {"white", "harlequin", "black-white", "brown-white", "tricolour", "brindle-white", "red-white"}
+
+
+# Curled tails with background showing through: box (x0, y0, x1, y1) in the raw drawing, where any enclosed
+# near-white area is cut out as well.
+TAIL_GAPS = {"havanese": (0, 0, 420, 480), "havanese/white": (285, 255, 365, 355)}
+
+
+def clean(im, src, i):
+    """Cut out TAIL_GAPS and drop stray marks away from the dog."""
+    a = np.array(im)
+    box = TAIL_GAPS.get(i) or TAIL_GAPS.get(i.split("/")[0])
+    if box:
+        x0, y0, x1, y1 = box
+        light = np.asarray(src.convert("RGB"))[y0:y1, x0:x1].min(axis=2) >= 250
+        lab, n = ndimage.label(light)
+        big = np.isin(lab, [k for k in range(1, n + 1) if (lab == k).sum() >= 60])
+        a[y0:y1, x0:x1, 3][ndimage.binary_dilation(big, iterations=1)] = 0
+    lab, n = ndimage.label(a[..., 3] > 24)
+    dog = lab == 1 + int(np.argmax(ndimage.sum(lab > 0, lab, range(1, n + 1))))
+    near = set(np.unique(lab[ndimage.binary_dilation(dog, iterations=8)]))
+    a[~np.isin(lab, list(near)) & (lab > 0), 3] = 0
+    return Image.fromarray(a, "RGBA")
 
 
 def job(i):
@@ -233,7 +331,7 @@ def run(i):
         if r.returncode:
             return i + ": " + r.stderr.strip()[-200:]
     src = Image.open(raw)
-    im = cutout_gentle(src, []) if gentle else cutout(src)
+    im = clean(cutout_gentle(src, []) if gentle else cutout(src), src, i)
     im = im.crop(im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox())
     im.thumbnail((480, 480), Image.LANCZOS)
     im.save(web, "WEBP", quality=86, method=6)

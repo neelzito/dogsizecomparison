@@ -99,6 +99,7 @@ function sourceText(c, de) {
 const SHARED = {
   "toy-poodle": "poodle", "miniature-poodle": "poodle", "medium-poodle": "poodle", "standard-poodle": "poodle",
   "dachshund-standard": "dachshund", "dachshund-miniature": "dachshund",
+  "miniature-american-shepherd": "australian-shepherd",
 };
 const WEB = path.join(__dirname, "../../img/coats/web");
 const OWN = {};
