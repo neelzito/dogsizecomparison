@@ -83,6 +83,8 @@ const PARSED = {};
 for (const b of BREEDS) {
   if (!COATS[b.id]) throw new Error(`content/coats.json has no entry for ${b.id}`);
   PARSED[b.id] = COATS[b.id].colours.map(parse);
+  // A colour listed twice (black and liver spots) has a second drawing, <id>-2.webp, if the breed has its own.
+  PARSED[b.id].forEach((x, i, all) => { x.file = all.findIndex((y) => y.id === x.id) < i ? `${x.id}-2` : x.id; });
 }
 
 const lowerFirst = (s) => s.charAt(0).toLowerCase() + s.slice(1);
@@ -108,7 +110,7 @@ for (const b of BREEDS) {
   if (!fs.existsSync(path.join(WEB, dir))) continue;
   OWN[b.id] = dir;
   for (const x of PARSED[b.id]) {
-    if (!fs.existsSync(path.join(WEB, dir, `${x.id}.webp`))) throw new Error(`No ${dir} drawing for the colour ${x.id}: run tools/gen_coats.py ${dir}/${x.id}`);
+    if (!fs.existsSync(path.join(WEB, dir, `${x.file}.webp`))) throw new Error(`No ${dir} drawing for the colour ${x.file}: run tools/gen_coats.py ${dir}/${x.file}`);
   }
 }
 
@@ -119,7 +121,7 @@ function coatSection(b, lang, name) {
   const cols = PARSED[b.id];
   const own = OWN[b.id];
   const merle = cols.some((x) => /merle|harlequin/.test(x.id));
-  const cards = cols.map((x) => `<a class="colour-mini" href="${HUB[lang]}#${x.id}"><img src="/img/coats/web/${own ? own + "/" : ""}${x.id}.webp" alt="" width="${own ? 240 : 60}" height="${own ? 176 : 44}" loading="lazy" decoding="async"><span>${esc(x[lang])}${x.only ? `<small>${de ? "nur " : ""}${x.only.toUpperCase()}${de ? "" : " only"}</small>` : ""}</span></a>`).join("");
+  const cards = cols.map((x) => `<a class="colour-mini" href="${HUB[lang]}#${x.id}"><img src="/img/coats/web/${own ? `${own}/${x.file}` : x.id}.webp" alt="" width="${own ? 240 : 60}" height="${own ? 176 : 44}" loading="lazy" decoding="async"><span>${esc(x[lang])}${x.only ? `<small>${de ? "nur " : ""}${x.only.toUpperCase()}${de ? "" : " only"}</small>` : ""}</span></a>`).join("");
   const text = [...(c.flags || []).map((f) => FLAGS[f][de ? 1 : 0]), ...(c.note ? [c.note[de ? 1 : 0]] : [])].join(" ");
   const drawn = own ? "" : de ? "Die Zeichnungen zeigen jede Farbe am selben Musterhund, nicht an dieser Rasse." : "The drawings show each colour on the same model dog, not on this breed.";
   const split = cols.some((x) => x.only) ? (de ? " „Nur AKC“ oder „nur FCI“ heißt: Nur dieser Verband führt die Farbe im Standard." : " “AKC only” or “FCI only” means just that kennel club lists the colour in its standard.") : "";
