@@ -15,6 +15,7 @@
 - [Dog Vitals (TPR), WSAVA BCS 1–9 & Calorie Calculator](https://dogsizecomparison.com/calculators/vitals-calories/): Normal resting vitals by dog size, interactive WSAVA 1–9 body condition guide and daily RER/MER calorie & water estimator.
 - [Dog Race (Sprint Speed Comparison)](https://dogsizecomparison.com/speed/): Race breeds over 100 yards using AKC Fast CAT data.
 - [Guess the Dog Breed! Visual & Silhouette Quiz](https://dogsizecomparison.com/guess-the-breed/): Visual, silhouette and front-view breed recognition game across all 272 drawings.
+- [Dog Coat Colours](https://dogsizecomparison.com/coat-colours/): 33 coat colours and patterns drawn on the same dog, with the breeds that come in each. Every breed page lists its standard colours.
 - [Dog Coat Colour Genetics Calculator](https://dogsizecomparison.com/coat-genetics/): Mendelian puppy coat colour calculator across 6 loci (E, K, A, B, D, Merle) with Double-Merle alerts.
 - [Embeddable Size Comparison Widget](https://dogsizecomparison.com/embed/): Responsive iframe builder for blogs, shelters and breeders.
 
@@ -98,4 +99,4 @@
 - [Japanese dog breeds, drawn to scale](https://dogsizecomparison.com/posters/japanese-dog-breeds-to-scale/): Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.
 
 ## Complete Index
-- [XML Sitemap (1190 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)
+- [XML Sitemap (1192 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)

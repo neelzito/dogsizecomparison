@@ -194,6 +194,7 @@ module.exports = function buildDe(ctx) {
     };
   }
 
+  const COATS = require("../coats");
   function breedPage(b) {
     const url = breedUrl(b);
     const ref = refFor(b);
@@ -220,6 +221,7 @@ module.exports = function buildDe(ctx) {
         : `Ein ausgewachsener Rüde erreicht eine Schulterhöhe (Widerristhöhe) von ${H(b.m.h)} und wiegt ${W(b.m.w)}. Hündinnen messen ${H(b.f.h)} und wiegen ${W(b.f.w)}.`],
       [`Ist ${name.der(b)} ein kleiner, mittelgroßer oder großer Hund?`, `Mit einem Durchschnittsgewicht von etwa ${W1(b.wAvg)} zählt ${name.der(b)} auf dieser Website zu den ${SIZE_DE[b.size].dat} (${SIZE_DE[b.size].limit} im Durchschnitt). ${rk ? `${cap(pron(b))} ist ${rk} der ${N} aufgeführten Rassen.` : `${cap(pron(b))} ist größer als ${pct(share(b, "hAvg"))} der ${N} aufgeführten Rassen.`}`],
       [`Wie alt wird ${name.ein(b)}?`, lifeText(b)],
+      COATS.coatFaq(b, "de", `Welche Fellfarben hat ${name.der(b)}?`),
       [`Darf ${name.ein(b)} in der Flugzeugkabine mitfliegen?`, c === "yes" ? `Meistens ja. ${cabinText(b)} Prüfe vor der Buchung die Regeln und Taschenmaße deiner Airline.`
         : c === "some" ? `Manchmal. ${cabinText(b)} Die Regeln unterscheiden sich je nach Airline, prüfe sie also vor der Buchung.`
         : `Meistens nicht. ${cap(name.ein(b))} wiegt ${W(spanW(b))}, deutlich mehr als die ${CABIN.limitKg} kg, die viele Airlines für Hund und Tasche zusammen erlauben, und passt in keine Tasche unter dem Sitz. Die meisten Airlines befördern Hunde dieser Größe im Frachtraum.`],
@@ -259,7 +261,7 @@ module.exports = function buildDe(ctx) {
   <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">${esc(n(b))} mit anderen Rassen vergleichen →</a>${og ? `<a class="btn-ghost" href="${og}" download>Grafik (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
-<nav class="page-toc" aria-label="Auf dieser Seite">${handWritten ? `<a href="#steckbrief">Charakter &amp; Alltag</a>` : ""}<a href="#groesse">Größe &amp; Mensch</a>${sp ? `<a href="#tempo">Tempo</a>` : ""}${b.sameSexes ? "" : `<a href="#ruede-huendin">Rüde vs. Hündin</a>`}<a href="#wachstum">Wachstumstabelle</a><a href="#aehnlich">Ähnliche Rassen</a><a href="#faq">FAQ</a></nav>
+<nav class="page-toc" aria-label="Auf dieser Seite">${handWritten ? `<a href="#steckbrief">Charakter &amp; Alltag</a>` : ""}<a href="#groesse">Größe &amp; Mensch</a>${sp ? `<a href="#tempo">Tempo</a>` : ""}${b.sameSexes ? "" : `<a href="#ruede-huendin">Rüde vs. Hündin</a>`}<a href="#fellfarben">Fellfarben</a><a href="#wachstum">Wachstumstabelle</a><a href="#aehnlich">Ähnliche Rassen</a><a href="#faq">FAQ</a></nav>
 <div class="cols">
 <article class="prose">
   ${conservationBanner(b.id, true)}
@@ -272,6 +274,7 @@ module.exports = function buildDe(ctx) {
   <p>${esc(humanText(b))}</p>
   <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${b.size === "Large" || b.size === "Giant" ? `\n  <p class="inline-links">Siehe auch: <a href="/de/ratgeber/langlebigste-grosse-hunderassen/">Langlebigste große Hunderassen</a></p>` : c !== "no" ? `\n  <p class="inline-links">Flugreisen: <a href="/de/ratgeber/mit-hund-in-der-flugzeugkabine/">Mit Hund in der Flugzeugkabine</a></p>` : ""}${sp ? `\n  ${sp.section}` : ""}
   ${b.sameSexes ? "" : `<h2 id="ruede-huendin">${esc(n(b))}: Rüde und Hündin im Vergleich</h2><p>${esc(sexText(b))}</p>${sexTable}`}
+  ${COATS.coatSection(b, "de", n(b))}
   <h2 id="wachstum">${esc(n(b))}-Welpe: Gewichtstabelle nach Alter</h2>
   <p>So viel wiegt ${name.ein(b)} typischerweise im Wachstum. ${b.size === "Large" || b.size === "Giant" ? `Wie die meisten ${SIZE_DE[b.size].dat} legt ${pron(b)} noch bis etwa ${b.size === "Giant" ? "zwei Jahre" : "18 Monate"} zu.` : `Wie die meisten ${SIZE_DE[b.size].dat} hat ${pron(b)} mit etwa ${b.size === "Medium" ? "einem Jahr" : "9 bis 12 Monaten"} fast das Endgewicht erreicht.`}</p>
   ${growthTable(b)}

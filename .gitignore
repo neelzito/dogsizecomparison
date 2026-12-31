@@ -11,3 +11,6 @@ __pycache__/
 
 # Poster renders (large; regenerate with tools/build_poster.py)
 /poster/
+
+# Raw coat colour drawings (tools/gen_coats.py); the site uses img/coats/web
+/img/coats/*.png

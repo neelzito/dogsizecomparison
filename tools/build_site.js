@@ -23,7 +23,7 @@ const SPEED = require("./site/speed");
 const { lookalikeLink, compareExtra } = require("./site/article-blocks");
 const { conservationBanner } = require("./site/conservation");
 
-const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "lookalikes", "guess-the-breed", "toxic-foods-plants", "embed", "widget", "body-language", "lineage", "coat-genetics", "genetics-health", "sports", "conservation", "glossary", "start-here", "de"];
+const OUT_DIRS = ["breeds", "compare", "sizes", "groups", "origins", "articles", "calculators", "about", "legal-notice", "suggest-a-breed", "breed-finder", "breed-quiz", "photo-credits", "posters", "wolves", "speed", "lookalikes", "guess-the-breed", "toxic-foods-plants", "embed", "widget", "body-language", "lineage", "coat-genetics", "coat-colours", "genetics-health", "sports", "conservation", "glossary", "start-here", "de"];
 const REPO = "neelzito/dogsizecomparison";
 const pages = []; // { url, html, priority }
 const emit = (url, html, priority = 0.6) => pages.push({ url, html, priority });
@@ -230,6 +230,7 @@ function breedSpeed(b, ref) {
   };
 }
 
+const COATS = require("./site/coats");
 function breedPage(b) {
   const url = b.url;
   const ref = refFor(b);
@@ -256,6 +257,7 @@ function breedPage(b) {
       : `A male ${b.name} stands ${FT(b.m.h)} tall at the shoulder (${cmR(b.m.h)}) and a female ${FT(b.f.h)} (${cmR(b.f.h)}). Next to a 5′9″ adult, an average male reaches ${bodyLandmark(avg(b.m.h))}.`],
     [`Is ${aName(b)} a small, medium or large dog?`, `With an average weight of about ${W1(b.wAvg)}, the ${b.name} counts as ${L.article(b.size)} ${b.size.toLowerCase()} dog breed on this site (${b.size.toLowerCase()} = ${SIZE_INFO[b.size].limit} on average). ${heightRank(b) ? `It is ${heightRank(b)} of the ${N} breeds listed.` : `It is taller than ${pct(share(b, "hAvg"))} of the ${N} breeds listed.`}`],
     [`How long does ${aName(b)} live?`, `${lifeText(b)}`],
+    COATS.coatFaq(b, "en", `What colours does ${aName(b)} come in?`),
     [`Can ${aName(b)} fly in the airplane cabin?`, c === "yes" ? `Usually yes. ${cabinText(b)} Check your airline's rules and carrier size limits before booking.`
       : c === "some" ? `Sometimes. ${cabinText(b)} Rules vary by airline, so check before booking.`
       : `Usually not. A ${b.name} weighs ${W(spanW(b))}, well over the ${CABIN.limitKg} kg (17.6 lb) cabin limit many airlines set for dog and carrier, and is too big for an under-seat carrier. Most airlines fly dogs this size in the hold (cargo).`],
@@ -297,7 +299,7 @@ function breedPage(b) {
   <div class="cta-row"><a class="btn" href="${toolLink([[b.id, "both"], [ref.id, "m"]])}">Compare the ${esc(b.name)} with other breeds →</a>${og ? `<a class="btn-ghost" href="${og}" download>Download chart (PNG)</a>` : ""}</div>
 </section>
 <section class="facts">${facts.map(([k, v]) => `<div class="fact"><span class="fact-k">${k}</span><span class="fact-v">${v}</span></div>`).join("")}</section>
-<nav class="page-toc" aria-label="On this page">${handWritten ? `<a href="#about">Temperament &amp; living with one</a>` : ""}<a href="#size">Size &amp; vs human</a>${sp ? `<a href="#speed">Speed</a>` : ""}${b.sameSexes ? "" : `<a href="#male-vs-female">Male vs Female</a>`}<a href="#growth-chart">Growth chart</a><a href="#similar">Similar breeds</a><a href="#faq">FAQ</a></nav>
+<nav class="page-toc" aria-label="On this page">${handWritten ? `<a href="#about">Temperament &amp; living with one</a>` : ""}<a href="#size">Size &amp; vs human</a>${sp ? `<a href="#speed">Speed</a>` : ""}${b.sameSexes ? "" : `<a href="#male-vs-female">Male vs Female</a>`}<a href="#colours">Coat colours</a><a href="#growth-chart">Growth chart</a><a href="#similar">Similar breeds</a><a href="#faq">FAQ</a></nav>
 <div class="cols">
 <article class="prose">
   ${conservationBanner(b.id, false)}
@@ -310,6 +312,7 @@ function breedPage(b) {
   <p>${esc(humanText(b))}</p>
   <p>${esc([lifeText(b), cabinText(b)].filter(Boolean).join(" "))}</p>${b.size === "Large" || b.size === "Giant" ? `\n  <p class="inline-links">See also: <a href="/articles/longest-living-large-dog-breeds/">longest-living large dog breeds</a></p>` : c !== "no" ? `\n  <p class="inline-links">Air travel: <a href="/articles/flying-with-a-dog-in-the-cabin/">flying with a dog in the cabin</a></p>` : ""}${sp ? `\n  ${sp.section}` : ""}
   ${b.sameSexes ? "" : `<h2 id="male-vs-female">Male vs female ${esc(b.name)}</h2><p>${esc(sexText(b))}</p>${sexTable}`}
+  ${COATS.coatSection(b, "en", b.name)}
   <h2 id="growth-chart">${esc(b.name)} growth chart: weight by age</h2>
   <p>How heavy ${aName(b)} puppy typically is as it grows. ${b.size === "Large" || b.size === "Giant" ? `Like most ${b.size.toLowerCase()} breeds, it keeps filling out until about ${b.size === "Giant" ? "two years" : "18 months"}.` : `Like most ${b.size.toLowerCase()} breeds, it is close to adult weight by about ${b.size === "Medium" ? "a year" : "9 to 12 months"}.`}</p>
   ${growthTable(b)}
@@ -1212,6 +1215,7 @@ require("./site/body-language")({ emit, emitDe: emitDePair });
 require("./site/lineage")({ emit, emitDe: emitDePair });
 // Coat Colour Genetics Studio (/coat-genetics/ & /de/fellfarben-genetik/)
 require("./site/coat-genetics")({ emit, emitDe: emitDePair });
+COATS.buildCoatsPage({ emit, emitDe: emitDePair });
 // Genetic Health & DNA Panels (/genetics-health/ & /de/erbkrankheiten/)
 require("./site/genetics-health")({ emit, emitDe: emitDePair });
 // Dog Sports & Activities Matrix (/sports/ & /de/hundesport/)
@@ -1380,6 +1384,7 @@ console.log(`sitemap: ${urls.length} URLs (${noindexUrls.size} noindex pages lef
     `- [Dog Vitals (TPR), WSAVA BCS 1–9 & Calorie Calculator](${L.SITE}/calculators/vitals-calories/): Normal resting vitals by dog size, interactive WSAVA 1–9 body condition guide and daily RER/MER calorie & water estimator.`,
     `- [Dog Race (Sprint Speed Comparison)](${L.SITE}/speed/): Race breeds over 100 yards using AKC Fast CAT data.`,
     `- [Guess the Dog Breed! Visual & Silhouette Quiz](${L.SITE}/guess-the-breed/): Visual, silhouette and front-view breed recognition game across all ${N} drawings.`,
+    `- [Dog Coat Colours](${L.SITE}/coat-colours/): 33 coat colours and patterns drawn on the same dog, with the breeds that come in each. Every breed page lists its standard colours.`,
     `- [Dog Coat Colour Genetics Calculator](${L.SITE}/coat-genetics/): Mendelian puppy coat colour calculator across 6 loci (E, K, A, B, D, Merle) with Double-Merle alerts.`,
     `- [Embeddable Size Comparison Widget](${L.SITE}/embed/): Responsive iframe builder for blogs, shelters and breeders.`,
     ``,

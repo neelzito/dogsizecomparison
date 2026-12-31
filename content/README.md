@@ -96,3 +96,7 @@ Breed cards use 160 × 120 crops in `img/photos/thumb/`. `tools/fetch_photos.py`
 The apps repository imports these records using the same breed IDs, German names,
 measurements and source notes as the web tools. Keep existing IDs stable. Update
 the source data here and refresh the library from the apps checkout.
+
+## Coat colours
+
+`content/coats.json` lists the coat colours of every breed; the build fails if a breed has no entry. The format is explained at the top of `tools/site/coats.js`, which writes the section on each breed page and the guide at `/coat-colours/` (`/de/fellfarben/`). The lists were checked by hand against the AKC's colour lists (`content/coats-akc.json`, fetched by `tools/fetch_coats.py`) and the colour section of the FCI standards. The drawings come from `tools/gen_coats.py` (Replicate, about $0.03 each).

@@ -1,0 +1,3433 @@
+{
+ "affenpinscher": {
+  "slug": "affenpinscher",
+  "s": [
+   "Belge",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Black & Silver"
+  ],
+  "a": []
+ },
+ "afghan-hound": {
+  "slug": "afghan-hound",
+  "s": [
+   "White",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Cream",
+   "Blue",
+   "Black & Silver",
+   "Blue & Cream"
+  ],
+  "a": []
+ },
+ "airedale-terrier": {
+  "slug": "airedale-terrier",
+  "s": [
+   "Black & Tan",
+   "Grizzle & Tan"
+  ],
+  "a": []
+ },
+ "akita-american": {
+  "slug": "akita",
+  "s": [
+   "Red, Black Overlay",
+   "Brown, Black Overlay",
+   "Silver, Black Overlay",
+   "Fawn, Black Overlay",
+   "White",
+   "Black",
+   "Red",
+   "Fawn",
+   "Brown Brindle"
+  ],
+  "a": [
+   "Black, Red Undercoat",
+   "Black, Fawn Undercoat",
+   "Black, Brown Undercoat",
+   "Black, Silver Undercoat",
+   "White, Red Shading",
+   "Brown",
+   "Silver",
+   "Red Brindle",
+   "Black Brindle",
+   "Fawn Brindle",
+   "Silver Brindle"
+  ]
+ },
+ "akita-inu-japanese": {
+  "slug": "japanese-akitainu",
+  "s": [
+   "White",
+   "Red",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "alaskan-klee-kai": {
+  "slug": "alaskan-klee-kai",
+  "s": [
+   "Gray & White",
+   "Black & White",
+   "Red & White"
+  ],
+  "a": []
+ },
+ "alaskan-malamute": {
+  "slug": "alaskan-malamute",
+  "s": [
+   "Silver & White",
+   "Seal & White",
+   "Gray & White",
+   "Agouti & White",
+   "Black & White",
+   "White",
+   "Red & White",
+   "Sable & White",
+   "Blue & White"
+  ],
+  "a": []
+ },
+ "american-bulldog": {
+  "slug": "american-bulldog",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "american-cocker-spaniel": {
+  "slug": "cocker-spaniel",
+  "s": [
+   "Black & White",
+   "Black",
+   "Brown",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Buff",
+   "Brown & Tan",
+   "Red & White",
+   "Buff & White",
+   "Brown & White",
+   "Black White & Tan",
+   "Brown White & Tan",
+   "Brown Roan",
+   "Brown Roan & Tan"
+  ],
+  "a": [
+   "Golden",
+   "Blue Roan",
+   "Blue Roan & Tan",
+   "Sable",
+   "Sable & White",
+   "Cream",
+   "Red Roan"
+  ]
+ },
+ "american-english-coonhound": {
+  "slug": "american-english-coonhound",
+  "s": [
+   "Black",
+   "Brown",
+   "Black & Tan",
+   "Red",
+   "Red & White",
+   "Blue",
+   "Tri-Colored"
+  ],
+  "a": [
+   "White & Tan"
+  ]
+ },
+ "american-eskimo-dog": {
+  "slug": "american-eskimo-dog",
+  "s": [
+   "White",
+   "White & Biscuit"
+  ],
+  "a": []
+ },
+ "american-foxhound": {
+  "slug": "american-foxhound",
+  "s": [
+   "Black White & Tan",
+   "White Black & Tan"
+  ],
+  "a": [
+   "White & Cream",
+   "Black Brown & White",
+   "White",
+   "Tan",
+   "Red",
+   "Brown White & Tan",
+   "White & Red",
+   "Blue"
+  ]
+ },
+ "american-hairless-terrier": {
+  "slug": "american-hairless-terrier",
+  "s": [
+   "Seal",
+   "Lemon",
+   "Black",
+   "Chocolate",
+   "Red",
+   "White & Black",
+   "White & Red",
+   "Blue",
+   "Blue Fawn",
+   "Red Sable",
+   "Apricot",
+   "Black Sable Red",
+   "Lilac Dilute",
+   "White & Apricot",
+   "White & Blue",
+   "White & Blue Fawn",
+   "White & Chocolate",
+   "White & Lemon"
+  ],
+  "a": [
+   "Blue Brindle & White",
+   "Blue Fawn & White",
+   "Chocolate Brindle",
+   "Chocolate & Tan",
+   "Red & Tan",
+   "Red Brindle & White",
+   "Lemon & White",
+   "Black & Tan",
+   "Red & White",
+   "Red Brindle",
+   "Black Brindle",
+   "Blue Brindle",
+   "Blue & Tan",
+   "Black Brindle & White",
+   "Black Tan & White",
+   "White, Black Sable Red",
+   "Blue Tan & White"
+  ]
+ },
+ "american-staffordshire-terrier": {
+  "slug": "american-staffordshire-terrier",
+  "s": [
+   "Liver",
+   "White",
+   "Black",
+   "Brown",
+   "Red",
+   "Fawn",
+   "Blue",
+   "Fawn Sable",
+   "Blue Fawn",
+   "Red Brindle",
+   "Blue Fawn Brindle",
+   "Black Brindle",
+   "Fawn Brindle",
+   "Blue Brindle",
+   "Liver Brindle",
+   "Seal Brown",
+   "Red Sable",
+   "Brown Brindle"
+  ],
+  "a": []
+ },
+ "american-water-spaniel": {
+  "slug": "american-water-spaniel",
+  "s": [
+   "Liver",
+   "Brown",
+   "Chocolate"
+  ],
+  "a": []
+ },
+ "anatolian-shepherd-dog": {
+  "slug": "anatolian-shepherd-dog",
+  "s": [
+   "Red Fawn",
+   "Biscuit & White",
+   "Gray Fawn",
+   "Liver",
+   "White",
+   "Fawn",
+   "Blue Fawn",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "appenzeller-sennenhund": {
+  "slug": "appenzeller-sennenhund",
+  "s": [
+   "Black Brown & White"
+  ],
+  "a": []
+ },
+ "australian-cattle-dog": {
+  "slug": "australian-cattle-dog",
+  "s": [
+   "Blue Mottled",
+   "Blue Speckled",
+   "Red Speckled",
+   "Red Mottled",
+   "Blue"
+  ],
+  "a": []
+ },
+ "australian-kelpie": {
+  "slug": "australian-kelpie",
+  "s": [
+   "Black",
+   "Chocolate",
+   "Black & Tan",
+   "Red",
+   "Fawn",
+   "Blue",
+   "Red & Tan"
+  ],
+  "a": []
+ },
+ "australian-shepherd": {
+  "slug": "australian-shepherd",
+  "s": [
+   "Blue Merle",
+   "Red Merle",
+   "Black",
+   "Red"
+  ],
+  "a": []
+ },
+ "australian-terrier": {
+  "slug": "australian-terrier",
+  "s": [
+   "Red",
+   "Blue & Tan",
+   "Sandy"
+  ],
+  "a": []
+ },
+ "azawakh": {
+  "slug": "azawakh",
+  "s": [
+   "White",
+   "Black",
+   "Brown",
+   "Red",
+   "Cream",
+   "Gray",
+   "Fawn",
+   "Blue",
+   "Sandy",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "barbet": {
+  "slug": "barbet",
+  "s": [
+   "White",
+   "Black",
+   "Brown",
+   "Gray",
+   "Fawn"
+  ],
+  "a": []
+ },
+ "basenji": {
+  "slug": "basenji",
+  "s": [
+   "Black & White",
+   "Red & White",
+   "Black Tan & White",
+   "Brindle & White"
+  ],
+  "a": [
+   "Sable & White",
+   "Black Brindle & White",
+   "Blue Cream & White",
+   "Cream & White",
+   "Mahogany Tan & White"
+  ]
+ },
+ "basset-fauve-de-bretagne": {
+  "slug": "basset-fauve-de-bretagne",
+  "s": [
+   "Fawn",
+   "Wheaten",
+   "Red Wheaten"
+  ],
+  "a": []
+ },
+ "basset-hound": {
+  "slug": "basset-hound",
+  "s": [
+   "Black & White",
+   "Lemon & White",
+   "Red & White",
+   "Black White & Tan",
+   "Black Tan & White",
+   "Black Brown & White",
+   "Black White & Brown",
+   "Brown Black & White",
+   "Mahogany & White"
+  ],
+  "a": [
+   "Brown & White",
+   "Blue & White",
+   "White & Lemon",
+   "Black & Brown",
+   "Black Red & White",
+   "Tan & White",
+   "White Black & Brown",
+   "White Black & Red"
+  ]
+ },
+ "bavarian-mountain-scent-hound": {
+  "slug": "bavarian-mountain-scent-hound",
+  "s": [
+   "Reddish Brown",
+   "Tan",
+   "Red",
+   "Fawn",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "beagle": {
+  "slug": "beagle",
+  "s": [
+   "Black Red & White",
+   "Tan & White",
+   "Black Tan & Bluetick",
+   "Lemon & White",
+   "Black & Tan",
+   "Red & White",
+   "Brown & White",
+   "Black White & Tan",
+   "Brown White & Tan",
+   "Black Tan & White",
+   "Blue Tan & White"
+  ],
+  "a": [
+   "Red Black & White",
+   "Red & Black",
+   "Black Tan & Redtick",
+   "Black Fawn & White",
+   "Black & White",
+   "Lemon",
+   "White",
+   "Black",
+   "Brown",
+   "Tan",
+   "Red",
+   "Blue",
+   "White Black & Tan",
+   "Blue & White"
+  ]
+ },
+ "bearded-collie": {
+  "slug": "bearded-collie",
+  "s": [
+   "Black",
+   "Brown",
+   "Fawn",
+   "Blue"
+  ],
+  "a": []
+ },
+ "beauceron": {
+  "slug": "beauceron",
+  "s": [
+   "Black & Rust",
+   "Harlequin",
+   "Gray Black & Tan",
+   "Black & Tan"
+  ],
+  "a": []
+ },
+ "bedlington-terrier": {
+  "slug": "bedlington-terrier",
+  "s": [
+   "Liver",
+   "Liver & Tan",
+   "Blue",
+   "Blue & Tan",
+   "Sandy",
+   "Sandy & Tan"
+  ],
+  "a": []
+ },
+ "belgian-laekenois": {
+  "slug": "belgian-laekenois",
+  "s": [
+   "Red",
+   "Mahogany",
+   "Fawn",
+   "Fawn Sable",
+   "Red Sable"
+  ],
+  "a": [
+   "Black & Tan",
+   "Cream",
+   "Cream Sable"
+  ]
+ },
+ "belgian-malinois": {
+  "slug": "belgian-malinois",
+  "s": [
+   "Mahogany",
+   "Fawn"
+  ],
+  "a": []
+ },
+ "belgian-sheepdog-groenendael": {
+  "slug": "belgian-sheepdog",
+  "s": [
+   "Black & White",
+   "Black"
+  ],
+  "a": [
+   "Brown",
+   "Silver",
+   "Sable",
+   "Gray",
+   "Fawn",
+   "Gray & Black",
+   "Silver & Black",
+   "Wolfgray & Black",
+   "Black & Cream",
+   "Fawn & Black"
+  ]
+ },
+ "belgian-tervuren": {
+  "slug": "belgian-tervuren",
+  "s": [
+   "Fawn & Black",
+   "Mahogany & Black"
+  ],
+  "a": [
+   "Black",
+   "Brindle",
+   "Gray & Black",
+   "Silver & Black",
+   "Cream & Black",
+   "Fawn & Liver",
+   "Mahogany & Liver"
+  ]
+ },
+ "bergamasco-sheepdog": {
+  "slug": "bergamasco-sheepdog",
+  "s": [
+   "Black",
+   "Gray"
+  ],
+  "a": []
+ },
+ "berger-picard": {
+  "slug": "berger-picard",
+  "s": [
+   "Fawn",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "bernese-mountain-dog": {
+  "slug": "bernese-mountain-dog",
+  "s": [
+   "Black Rust & White",
+   "Black Tan & White"
+  ],
+  "a": [
+   "Black & Rust",
+   "Rust & White",
+   "Black & White"
+  ]
+ },
+ "bichon-frise": {
+  "slug": "bichon-frise",
+  "s": [
+   "White",
+   "White & Apricot",
+   "White & Buff",
+   "White & Cream"
+  ],
+  "a": []
+ },
+ "biewer-terrier": {
+  "slug": "biewer-terrier",
+  "s": [
+   "Black Tan & White",
+   "Blue Tan & White"
+  ],
+  "a": [
+   "Chocolate Tan & White"
+  ]
+ },
+ "black-and-tan-coonhound": {
+  "slug": "black-and-tan-coonhound",
+  "s": [
+   "Black & Tan"
+  ],
+  "a": []
+ },
+ "black-russian-terrier": {
+  "slug": "black-russian-terrier",
+  "s": [
+   "Black",
+   "Black & Tan",
+   "Sable",
+   "Blue",
+   "Salt & Pepper"
+  ],
+  "a": []
+ },
+ "bloodhound": {
+  "slug": "bloodhound",
+  "s": [
+   "Black & Tan",
+   "Red",
+   "Liver & Tan"
+  ],
+  "a": []
+ },
+ "bluetick-coonhound": {
+  "slug": "bluetick-coonhound",
+  "s": [
+   "Blue Ticked",
+   "Blue Ticked and Tan"
+  ],
+  "a": []
+ },
+ "boerboel": {
+  "slug": "boerboel",
+  "s": [
+   "Brown",
+   "Red",
+   "Cream",
+   "Fawn",
+   "Brindle",
+   "Reddish Brown"
+  ],
+  "a": []
+ },
+ "bolognese": {
+  "slug": "bolognese",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "border-collie": {
+  "slug": "border-collie",
+  "s": [
+   "Gold",
+   "Lilac",
+   "Blue Merle",
+   "Sable Merle",
+   "Red Merle",
+   "White & Blue Merle",
+   "Saddleback Sable",
+   "White & Red Merle",
+   "White Ticked",
+   "Black",
+   "Red",
+   "Sable",
+   "White & Black",
+   "White & Red",
+   "Blue",
+   "Brindle",
+   "White & Blue"
+  ],
+  "a": [
+   "Seal",
+   "White & Gold",
+   "White & Seal"
+  ]
+ },
+ "border-terrier": {
+  "slug": "border-terrier",
+  "s": [
+   "Red",
+   "Grizzle & Tan",
+   "Blue & Tan",
+   "Wheaten"
+  ],
+  "a": [
+   "Black & Tan",
+   "Grizzle",
+   "Red Grizzle",
+   "Black Grizzle",
+   "Blue Grizzle",
+   "Red Wheaten",
+   "Red Grizzle & Tan",
+   "Black & Red"
+  ]
+ },
+ "borzoi": {
+  "slug": "borzoi",
+  "s": [
+   "White",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Sable",
+   "Cream",
+   "Red Brindle",
+   "Brindle",
+   "Silver Brindle",
+   "Black & Brindle",
+   "Gold",
+   "Silver Sable",
+   "Gold Brindle",
+   "Gold Sable",
+   "Black & Cream",
+   "Brindled Sable",
+   "Sabled Gold",
+   "Sabled Red"
+  ],
+  "a": [
+   "Brown",
+   "Silver",
+   "Fawn",
+   "Blue",
+   "Blue Brindle",
+   "Red Sable",
+   "Apricot",
+   "Cream Sable",
+   "Blue & Cream",
+   "Mahogany Brindle",
+   "Sabled Cream",
+   "Mahogany Red"
+  ]
+ },
+ "boston-terrier": {
+  "slug": "boston-terrier",
+  "s": [
+   "Seal & White",
+   "Seal Brindle & White",
+   "Black & White",
+   "Black Brindle & White",
+   "Brindle & White"
+  ],
+  "a": []
+ },
+ "bouvier-des-flandres": {
+  "slug": "bouvier-des-flandres",
+  "s": [
+   "Pepper & Salt",
+   "Black",
+   "Gray",
+   "Fawn",
+   "Brindle",
+   "Gray Brindle"
+  ],
+  "a": [
+   "Black & Gray",
+   "Black & Brown",
+   "Black & Fawn",
+   "Silver & Gray",
+   "Black & White",
+   "White",
+   "Brown",
+   "Blue",
+   "Blue & Gray",
+   "Black & Brindle"
+  ]
+ },
+ "boxer": {
+  "slug": "boxer",
+  "s": [
+   "Fawn",
+   "Brindle"
+  ],
+  "a": [
+   "White"
+  ]
+ },
+ "boykin-spaniel": {
+  "slug": "boykin-spaniel",
+  "s": [
+   "Liver"
+  ],
+  "a": []
+ },
+ "bracco-italiano": {
+  "slug": "bracco-italiano",
+  "s": [
+   "White",
+   "White & Orange",
+   "White & Brown"
+  ],
+  "a": []
+ },
+ "briard": {
+  "slug": "briard",
+  "s": [
+   "Black",
+   "Gray",
+   "Tawny"
+  ],
+  "a": [
+   "Black & Tawny",
+   "Tawny & Gray",
+   "White",
+   "Black & Gray"
+  ]
+ },
+ "brittany": {
+  "slug": "brittany",
+  "s": [
+   "Liver & White",
+   "Orange & White",
+   "Liver Roan",
+   "White & Liver",
+   "Liver White & Orange",
+   "Orange Roan",
+   "White & Orange"
+  ],
+  "a": [
+   "Black & White",
+   "Black White & Orange",
+   "Blue Roan",
+   "White Black & Orange"
+  ]
+ },
+ "brussels-griffon": {
+  "slug": "brussels-griffon",
+  "s": [
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Belge"
+  ],
+  "a": [
+   "Brown",
+   "Tan",
+   "Blue",
+   "Wheaten"
+  ]
+ },
+ "bull-terrier": {
+  "slug": "bull-terrier",
+  "s": [
+   "White",
+   "Red",
+   "Red & White",
+   "White & Red",
+   "Black Brindle",
+   "Black Brindle & White",
+   "Black Tan & White",
+   "Brindle",
+   "Brindle & White",
+   "White & Black Brindle",
+   "White & Brindle",
+   "White Black & Tan"
+  ],
+  "a": [
+   "Fawn",
+   "White & Fawn",
+   "Fawn & White",
+   "Fawn Smut",
+   "Fawn Smut & White",
+   "Red Smut",
+   "Red Smut & White",
+   "White & Fawn Smut",
+   "White & Red Smut"
+  ]
+ },
+ "bulldog-english": {
+  "slug": "bulldog",
+  "s": [
+   "Red Brindle & White",
+   "Fawn Brindle & White",
+   "Fawn & Brindle",
+   "Fallow",
+   "White",
+   "Red",
+   "Red & White",
+   "Fawn",
+   "Red Brindle",
+   "Fawn & White"
+  ],
+  "a": [
+   "Brindle & White"
+  ]
+ },
+ "bullmastiff": {
+  "slug": "bullmastiff",
+  "s": [
+   "Red",
+   "Fawn",
+   "Red Brindle",
+   "Fawn Brindle",
+   "Red Fawn",
+   "Red Fawn Brindle"
+  ],
+  "a": []
+ },
+ "cairn-terrier": {
+  "slug": "cairn-terrier",
+  "s": [
+   "Black",
+   "Red",
+   "Silver",
+   "Cream",
+   "Gray",
+   "Red Brindle",
+   "Black Brindle",
+   "Wheaten",
+   "Brindle",
+   "Gray Brindle",
+   "Cream Brindle"
+  ],
+  "a": [
+   "Red Wheaten",
+   "Silver Brindle",
+   "Wheaten Brindle",
+   "Silver Wheaten"
+  ]
+ },
+ "canaan-dog": {
+  "slug": "canaan-dog",
+  "s": [
+   "Liver",
+   "White",
+   "Black",
+   "Tan",
+   "Golden",
+   "Red",
+   "Cream"
+  ],
+  "a": []
+ },
+ "cane-corso": {
+  "slug": "cane-corso",
+  "s": [
+   "Chestnut Brindle",
+   "Black",
+   "Red",
+   "Gray",
+   "Fawn",
+   "Black Brindle",
+   "Gray Brindle"
+  ],
+  "a": []
+ },
+ "cardigan-welsh-corgi": {
+  "slug": "cardigan-welsh-corgi",
+  "s": [
+   "Black & White",
+   "Red & White",
+   "Sable & White",
+   "Brindle & White",
+   "Blue Merle & White"
+  ],
+  "a": [
+   "Liver & White",
+   "Gray & White",
+   "Sable Merle & White",
+   "White Merle",
+   "Brindle Merle & White",
+   "Red Merle & White"
+  ]
+ },
+ "catahoula-leopard-dog": {
+  "slug": "catahoula-leopard-dog",
+  "s": [
+   "Blue Merle",
+   "White Merle",
+   "Red Merle",
+   "Yellow Merle",
+   "Black",
+   "Yellow",
+   "Chocolate",
+   "Red",
+   "Blue",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "caucasian-shepherd-dog": {
+  "slug": "caucasian-shepherd-dog",
+  "s": [
+   "Agouti & White",
+   "White",
+   "Red",
+   "Sable",
+   "Cream",
+   "Rust",
+   "Gray",
+   "Fawn",
+   "Grizzle",
+   "Black & Gray"
+  ],
+  "a": []
+ },
+ "cavalier-king-charles-spaniel": {
+  "slug": "cavalier-king-charles-spaniel",
+  "s": [
+   "Blenheim",
+   "Ruby",
+   "Black & White",
+   "Black & Tan"
+  ],
+  "a": []
+ },
+ "central-asian-shepherd-dog": {
+  "slug": "central-asian-shepherd-dog",
+  "s": [
+   "White",
+   "Black",
+   "Tan",
+   "Sable",
+   "Gray",
+   "Fawn",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "cesky-terrier": {
+  "slug": "cesky-terrier",
+  "s": [
+   "Gray"
+  ],
+  "a": []
+ },
+ "chesapeake-bay-retriever": {
+  "slug": "chesapeake-bay-retriever",
+  "s": [
+   "Brown",
+   "Dark Brown",
+   "Dark Deadgrass",
+   "Deadgrass",
+   "Light Brown",
+   "Light Deadgrass",
+   "Sedge",
+   "Tan"
+  ],
+  "a": []
+ },
+ "chihuahua": {
+  "slug": "chihuahua",
+  "s": [
+   "Chocolate & Tan",
+   "Black",
+   "Chocolate",
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Fawn",
+   "Blue & Tan",
+   "Fawn & White"
+  ],
+  "a": [
+   "Silver & White",
+   "Chocolate & White",
+   "Gold & White",
+   "Gold",
+   "Cream & White",
+   "Black Sabled Fawn",
+   "Black Sabled Silver",
+   "Blue Brindled Fawn",
+   "Chocolate Blue",
+   "Chocolate Brindled Fawn",
+   "Chocolate Sabled Fawn",
+   "Fawn Brindled Black",
+   "Black & White",
+   "White",
+   "Silver",
+   "Red & White",
+   "Blue",
+   "Blue & White"
+  ]
+ },
+ "chinese-crested": {
+  "slug": "chinese-crested",
+  "s": [
+   "Pink & Chocolate",
+   "Pink & Slate",
+   "White",
+   "Black",
+   "Chocolate",
+   "Black White & Tan",
+   "Cream",
+   "Blue",
+   "Apricot",
+   "Palomino",
+   "Slate"
+  ],
+  "a": [
+   "Pink",
+   "Black & White",
+   "Brown",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Sable",
+   "White & Black",
+   "White & Chocolate"
+  ]
+ },
+ "chinese-shar-pei": {
+  "slug": "chinese-shar-pei",
+  "s": [
+   "Black",
+   "Brown",
+   "Red",
+   "Cream",
+   "Fawn",
+   "Blue",
+   "Fawn Sable",
+   "Red Sable",
+   "Lilac Dilute",
+   "Apricot Dilute",
+   "Blue Dilute",
+   "Cream Dilute",
+   "Chocolate Dilute",
+   "Five Point Red Dilute",
+   "Red Fawn",
+   "Isabella Dilute",
+   "Black Sable",
+   "Cream Sable"
+  ],
+  "a": [
+   "White",
+   "Blue Sable",
+   "Brown Sable"
+  ]
+ },
+ "chinook": {
+  "slug": "chinook",
+  "s": [
+   "Gray Red",
+   "Silver Fawn",
+   "Red Gold",
+   "Fawn",
+   "Tawny",
+   "Palomino"
+  ],
+  "a": [
+   "Gray & Tan",
+   "White",
+   "Black",
+   "Black & Tan",
+   "Buff"
+  ]
+ },
+ "chow-chow": {
+  "slug": "chow-chow",
+  "s": [
+   "Black",
+   "Red",
+   "Cream",
+   "Blue",
+   "Cinnamon"
+  ],
+  "a": []
+ },
+ "cirneco-dell-etna": {
+  "slug": "cirneco-delletna",
+  "s": [
+   "Tan"
+  ],
+  "a": []
+ },
+ "clumber-spaniel": {
+  "slug": "clumber-spaniel",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "coton-de-tulear": {
+  "slug": "coton-de-tulear",
+  "s": [
+   "White"
+  ],
+  "a": [
+   "Black"
+  ]
+ },
+ "curly-coated-retriever": {
+  "slug": "curly-coated-retriever",
+  "s": [
+   "Liver",
+   "Black"
+  ],
+  "a": []
+ },
+ "dachshund-miniature": {
+  "slug": "dachshund",
+  "s": [
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Blue & Tan",
+   "Wheaten",
+   "Chocolate & Tan",
+   "Blue & Cream",
+   "Black & Cream",
+   "Wild Boar",
+   "Fawn (Isabella) & Tan",
+   "Fawn (Isabella) & Cream",
+   "Chocolate & Cream"
+  ],
+  "a": [
+   "Black",
+   "Chocolate",
+   "Fawn"
+  ]
+ },
+ "dachshund-standard": {
+  "slug": "dachshund",
+  "s": [
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Blue & Tan",
+   "Wheaten",
+   "Chocolate & Tan",
+   "Blue & Cream",
+   "Black & Cream",
+   "Wild Boar",
+   "Fawn (Isabella) & Tan",
+   "Fawn (Isabella) & Cream",
+   "Chocolate & Cream"
+  ],
+  "a": [
+   "Black",
+   "Chocolate",
+   "Fawn"
+  ]
+ },
+ "dalmatian": {
+  "slug": "dalmatian",
+  "s": [
+   "White & Black",
+   "White & Liver Brown"
+  ],
+  "a": [
+   "White & Orange",
+   "White Black & Tan",
+   "White & Lemon",
+   "White, Liver & Tan"
+  ]
+ },
+ "dandie-dinmont-terrier": {
+  "slug": "dandie-dinmont-terrier",
+  "s": [
+   "Mustard",
+   "Pepper"
+  ],
+  "a": []
+ },
+ "danish-swedish-farmdog": {
+  "slug": "danish-swedish-farmdog",
+  "s": [
+   "Agouti & White",
+   "White & Black",
+   "White & Brown",
+   "White & Red",
+   "White & Fawn",
+   "White & Tan"
+  ],
+  "a": []
+ },
+ "doberman-pinscher": {
+  "slug": "doberman-pinscher",
+  "s": [
+   "Black & Rust",
+   "Blue & Rust",
+   "Fawn (Isabella) & Rust",
+   "Red & Rust"
+  ],
+  "a": [
+   "White"
+  ]
+ },
+ "dogo-argentino": {
+  "slug": "dogo-argentino",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "dogue-de-bordeaux": {
+  "slug": "dogue-de-bordeaux",
+  "s": [
+   "Isabella",
+   "Red",
+   "Mahogany",
+   "Fawn"
+  ],
+  "a": []
+ },
+ "dutch-shepherd": {
+  "slug": "dutch-shepherd",
+  "s": [
+   "Silver Brindle",
+   "Gold Brindle"
+  ],
+  "a": [
+   "Yellow"
+  ]
+ },
+ "english-cocker-spaniel": {
+  "slug": "english-cocker-spaniel",
+  "s": [
+   "Black & White",
+   "Liver",
+   "Liver & White",
+   "Orange & White",
+   "Black",
+   "Liver Roan",
+   "Golden",
+   "Black & Tan",
+   "Red",
+   "Orange Roan",
+   "Blue Roan",
+   "Black White & Tan",
+   "Blue Roan & Tan",
+   "Liver Roan & Tan",
+   "Liver & Tan",
+   "Liver White & Tan",
+   "Red Roan",
+   "Lemon Roan"
+  ],
+  "a": [
+   "Sable",
+   "Sable & White",
+   "Sable & Tan"
+  ]
+ },
+ "english-foxhound": {
+  "slug": "english-foxhound",
+  "s": [
+   "Lemon & White",
+   "Black White & Tan"
+  ],
+  "a": [
+   "White"
+  ]
+ },
+ "english-setter": {
+  "slug": "english-setter",
+  "s": [
+   "Blue Belton",
+   "Blue Belton & Tan (Tri-Color)",
+   "Lemon Belton",
+   "Liver Belton",
+   "Orange Belton"
+  ],
+  "a": [
+   "White"
+  ]
+ },
+ "english-springer-spaniel": {
+  "slug": "english-springer-spaniel",
+  "s": [
+   "Black & White",
+   "Liver & White",
+   "White & Liver",
+   "Black White & Tan",
+   "Liver White & Tan",
+   "White & Black"
+  ],
+  "a": [
+   "Lemon & White",
+   "Orange & White",
+   "Red & White"
+  ]
+ },
+ "english-toy-spaniel": {
+  "slug": "english-toy-spaniel",
+  "s": [
+   "Black & Tan",
+   "Red",
+   "Red & White",
+   "Black White & Tan"
+  ],
+  "a": []
+ },
+ "entlebucher-mountain-dog": {
+  "slug": "entlebucher-mountain-dog",
+  "s": [
+   "Black",
+   "Black White & Tan",
+   "Black White & Yellow"
+  ],
+  "a": []
+ },
+ "estrela-mountain-dog": {
+  "slug": "estrela-mountain-dog",
+  "s": [
+   "Wolfgray",
+   "Yellow",
+   "Fawn",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "eurasier": {
+  "slug": "eurasier",
+  "s": [
+   "Wolfgray",
+   "Wolf Sable",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Cream"
+  ],
+  "a": [
+   "Liver",
+   "White"
+  ]
+ },
+ "field-spaniel": {
+  "slug": "field-spaniel",
+  "s": [
+   "Liver",
+   "Black",
+   "Liver Roan",
+   "Blue Roan",
+   "Golden Liver",
+   "Golden Liver Roan"
+  ],
+  "a": [
+   "Black & White",
+   "Liver & White",
+   "Black & Tan",
+   "Liver & Tan"
+  ]
+ },
+ "finnish-lapphund": {
+  "slug": "finnish-lapphund",
+  "s": [
+   "Lilac",
+   "Black",
+   "Brown",
+   "Cream",
+   "Blue"
+  ],
+  "a": []
+ },
+ "finnish-spitz": {
+  "slug": "finnish-spitz",
+  "s": [
+   "Red Gold"
+  ],
+  "a": [
+   "Gold",
+   "Red"
+  ]
+ },
+ "flat-coated-retriever": {
+  "slug": "flat-coated-retriever",
+  "s": [
+   "Liver",
+   "Black"
+  ],
+  "a": [
+   "Yellow"
+  ]
+ },
+ "french-bulldog": {
+  "slug": "french-bulldog",
+  "s": [
+   "White",
+   "Cream",
+   "Fawn",
+   "White & Fawn",
+   "Fawn Brindle",
+   "Brindle",
+   "Brindle & White",
+   "White & Brindle",
+   "Fawn & White",
+   "Fawn Brindle & White"
+  ],
+  "a": [
+   "Blue*",
+   "Black*",
+   "Black & Fawn*",
+   "Blue Fawn*",
+   "Chocolate*"
+  ]
+ },
+ "german-pinscher": {
+  "slug": "german-pinscher",
+  "s": [
+   "Fawn (Isabella)",
+   "Black",
+   "Red",
+   "Blue"
+  ],
+  "a": []
+ },
+ "german-shepherd-dog": {
+  "slug": "german-shepherd-dog",
+  "s": [
+   "Bi-Color",
+   "Liver",
+   "White",
+   "Black",
+   "Black & Tan",
+   "Sable",
+   "Gray",
+   "Blue",
+   "Black & Red",
+   "Black & Silver",
+   "Black & Cream"
+  ],
+  "a": []
+ },
+ "german-shorthaired-pointer": {
+  "slug": "german-shorthaired-pointer",
+  "s": [
+   "Black & White",
+   "Liver",
+   "Liver & White",
+   "Black",
+   "Liver Roan",
+   "White & Liver",
+   "Black Roan"
+  ],
+  "a": []
+ },
+ "german-spitz-mittel": {
+  "slug": "german-spitz",
+  "s": [
+   "Orange",
+   "White",
+   "Black",
+   "Brown",
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Gray",
+   "Wolfgray"
+  ],
+  "a": []
+ },
+ "german-wirehaired-pointer": {
+  "slug": "german-wirehaired-pointer",
+  "s": [
+   "Liver",
+   "Liver & White"
+  ],
+  "a": [
+   "Black & White"
+  ]
+ },
+ "giant-schnauzer": {
+  "slug": "giant-schnauzer",
+  "s": [
+   "Pepper & Salt",
+   "Black"
+  ],
+  "a": [
+   "Black & Tan",
+   "Fawn"
+  ]
+ },
+ "glen-of-imaal-terrier": {
+  "slug": "glen-of-imaal-terrier",
+  "s": [
+   "Blue Brindle",
+   "Wheaten"
+  ],
+  "a": []
+ },
+ "golden-retriever": {
+  "slug": "golden-retriever",
+  "s": [
+   "Dark Golden",
+   "Golden",
+   "Light Golden"
+  ],
+  "a": []
+ },
+ "gordon-setter": {
+  "slug": "gordon-setter",
+  "s": [
+   "Black & Tan"
+  ],
+  "a": [
+   "Tan",
+   "Red"
+  ]
+ },
+ "grand-basset-griffon-vendeen": {
+  "slug": "grand-basset-griffon-vendeen",
+  "s": [
+   "Black & Tan",
+   "White & Orange",
+   "White & Black",
+   "Fawn",
+   "White Black & Tan",
+   "White & Lemon",
+   "White & Sable",
+   "White & Gray",
+   "White & Grizzle"
+  ],
+  "a": []
+ },
+ "great-dane": {
+  "slug": "great-dane",
+  "s": [
+   "Harlequin",
+   "Mantle",
+   "Black & White",
+   "White",
+   "Black",
+   "Silver",
+   "Fawn",
+   "Blue",
+   "Brindle",
+   "Merle"
+  ],
+  "a": [
+   "Mantle Merle",
+   "Merlequin",
+   "Chocolate",
+   "Blue Brindle",
+   "Blue & White",
+   "Chocolate Brindle",
+   "Chocolate & White"
+  ]
+ },
+ "great-pyrenees": {
+  "slug": "great-pyrenees",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "greater-swiss-mountain-dog": {
+  "slug": "greater-swiss-mountain-dog",
+  "s": [
+   "Black, White & Red"
+  ],
+  "a": [
+   "Blue White & Tan",
+   "Red & White"
+  ]
+ },
+ "greyhound": {
+  "slug": "greyhound",
+  "s": [
+   "White",
+   "Black",
+   "Red",
+   "White & Black",
+   "White & Red",
+   "Blue",
+   "Blue Fawn",
+   "Red Brindle",
+   "Black Brindle",
+   "Blue Brindle",
+   "White & Black Brindle",
+   "White & Blue",
+   "White & Blue Fawn",
+   "White & Blue Brindle",
+   "White & Red Brindle"
+  ],
+  "a": [
+   "Black & White",
+   "Liver",
+   "Liver & White",
+   "White & Liver",
+   "Red & White",
+   "Fawn",
+   "White & Fawn",
+   "Liver Brindle",
+   "Black Brindle & White",
+   "Fawn & White",
+   "Blue & White",
+   "Blue Brindle & White",
+   "Blue Fawn & White",
+   "Red Brindle & White",
+   "White & Liver Brindle"
+  ]
+ },
+ "harrier": {
+  "slug": "harrier",
+  "s": [
+   "Lemon & White",
+   "Red & White",
+   "Black White & Tan"
+  ],
+  "a": []
+ },
+ "havanese": {
+  "slug": "havanese",
+  "s": [
+   "White",
+   "Black",
+   "Chocolate",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Cream",
+   "Fawn",
+   "Red Brindle",
+   "Black Brindle",
+   "Red Sable",
+   "Silver Brindle",
+   "Black & Silver",
+   "Gold",
+   "Gold Brindle",
+   "Gold Sable"
+  ],
+  "a": [
+   "Black & Silver Brindle",
+   "Blue",
+   "Fawn Sable",
+   "Fawn Brindle",
+   "Blue Brindle",
+   "Chocolate Brindle",
+   "Silver Sable",
+   "Black & Tan Brindle",
+   "Chocolate Sable"
+  ]
+ },
+ "hovawart": {
+  "slug": "hovawart",
+  "s": [
+   "Black",
+   "Blonde"
+  ],
+  "a": []
+ },
+ "ibizan-hound": {
+  "slug": "ibizan-hound",
+  "s": [
+   "White",
+   "Red",
+   "Red & White",
+   "White & Red"
+  ],
+  "a": []
+ },
+ "icelandic-sheepdog": {
+  "slug": "icelandic-sheepdog",
+  "s": [
+   "Chocolate & White",
+   "Gold & White",
+   "Gray & White",
+   "Cream & White",
+   "Tan & White",
+   "Black & White",
+   "Red & White",
+   "Sable & White",
+   "Fawn & White",
+   "White Tan & Black"
+  ],
+  "a": [
+   "Chocolate & Tan",
+   "Black",
+   "Tan",
+   "Golden",
+   "Chocolate",
+   "Red",
+   "Sable",
+   "Cream",
+   "Gray",
+   "Fawn"
+  ]
+ },
+ "irish-red-and-white-setter": {
+  "slug": "irish-red-and-white-setter",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "irish-setter": {
+  "slug": "irish-setter",
+  "s": [
+   "Red",
+   "Chestnut",
+   "Mahogany"
+  ],
+  "a": []
+ },
+ "irish-terrier": {
+  "slug": "irish-terrier",
+  "s": [
+   "Red",
+   "Wheaten",
+   "Red Wheaten"
+  ],
+  "a": []
+ },
+ "irish-water-spaniel": {
+  "slug": "irish-water-spaniel",
+  "s": [
+   "Liver"
+  ],
+  "a": []
+ },
+ "irish-wolfhound": {
+  "slug": "irish-wolfhound",
+  "s": [
+   "White",
+   "Black",
+   "Red",
+   "Silver",
+   "Cream",
+   "Gray",
+   "Blue",
+   "Wheaten",
+   "Red Wheaten",
+   "Brindle",
+   "Gray & Brindle",
+   "Red & Brindle",
+   "Wheaten & Brindle"
+  ],
+  "a": []
+ },
+ "italian-greyhound": {
+  "slug": "italian-greyhound",
+  "s": [
+   "Black",
+   "Red",
+   "Sable",
+   "Cream",
+   "White & Black",
+   "White & Red",
+   "Fawn",
+   "White & Fawn",
+   "Blue",
+   "Blue Fawn",
+   "White & Blue",
+   "White & Blue Fawn",
+   "Seal",
+   "White & Sable",
+   "Red Fawn",
+   "White & Red Fawn",
+   "White & Seal"
+  ],
+  "a": [
+   "White",
+   "Chocolate",
+   "Black & Tan",
+   "Blue & Tan",
+   "Brindle"
+  ]
+ },
+ "japanese-chin": {
+  "slug": "japanese-chin",
+  "s": [
+   "Black & White",
+   "Lemon & White",
+   "Red & White",
+   "Sable & White",
+   "White & Black",
+   "Black Tan & White"
+  ],
+  "a": []
+ },
+ "japanese-spitz": {
+  "slug": "japanese-spitz",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "kai-ken": {
+  "slug": "kai-ken",
+  "s": [
+   "Red Brindle",
+   "Black Brindle",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "keeshond": {
+  "slug": "keeshond",
+  "s": [
+   "Gray & Black",
+   "Gray Cream & Black",
+   "Gray Silver & Black",
+   "Silver & Black",
+   "Wolfgray & Black",
+   "Black & Silver"
+  ],
+  "a": [
+   "Tawny",
+   "Wolfgray",
+   "White",
+   "Silver"
+  ]
+ },
+ "kerry-blue-terrier": {
+  "slug": "kerry-blue-terrier",
+  "s": [
+   "Black",
+   "Silver",
+   "Blue",
+   "Blue & Black",
+   "Blue & Silver",
+   "Blue & Gray",
+   "Silver Blue",
+   "Slate Blue"
+  ],
+  "a": [
+   "Gray"
+  ]
+ },
+ "komondor": {
+  "slug": "komondor",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "kromfohrlander": {
+  "slug": "kromfohrlander",
+  "s": [
+   "White & Brown",
+   "White & Tan"
+  ],
+  "a": []
+ },
+ "kuvasz": {
+  "slug": "kuvasz",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "labrador-retriever": {
+  "slug": "labrador-retriever",
+  "s": [
+   "Black",
+   "Yellow",
+   "Chocolate"
+  ],
+  "a": []
+ },
+ "lagotto-romagnolo": {
+  "slug": "lagotto-romagnolo",
+  "s": [
+   "Orange",
+   "White",
+   "Brown",
+   "Orange Roan",
+   "Sable",
+   "Brown Roan",
+   "Off-White"
+  ],
+  "a": []
+ },
+ "lakeland-terrier": {
+  "slug": "lakeland-terrier",
+  "s": [
+   "Liver",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Grizzle & Tan",
+   "Blue",
+   "Blue & Tan",
+   "Wheaten",
+   "Red Grizzle"
+  ],
+  "a": [
+   "Liver & Tan",
+   "Grizzle",
+   "Brindle"
+  ]
+ },
+ "lancashire-heeler": {
+  "slug": "lancashire-heeler",
+  "s": [
+   "Black & Tan",
+   "Liver & Tan"
+  ],
+  "a": []
+ },
+ "large-munsterlander": {
+  "slug": "large-munsterlander",
+  "s": [
+   "Black & White",
+   "Black"
+  ],
+  "a": []
+ },
+ "leonberger": {
+  "slug": "leonberger",
+  "s": [
+   "Yellow",
+   "Red",
+   "Sandy",
+   "Reddish Brown"
+  ],
+  "a": []
+ },
+ "lhasa-apso": {
+  "slug": "lhasa-apso",
+  "s": [
+   "White",
+   "Black",
+   "Golden",
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Red Gold",
+   "Grizzle"
+  ],
+  "a": [
+   "Liver",
+   "Silver",
+   "Gray",
+   "Blue",
+   "Charcoal"
+  ]
+ },
+ "lowchen": {
+  "slug": "lowchen",
+  "s": [
+   "White",
+   "Black",
+   "Chocolate",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Cream",
+   "Fawn",
+   "Blue",
+   "Red Brindle",
+   "Black Brindle",
+   "Blue Brindle",
+   "Red Sable",
+   "Silver Brindle",
+   "Black & Silver",
+   "Gold",
+   "Gold Brindle",
+   "Gold Sable"
+  ],
+  "a": [
+   "Fawn Sable",
+   "Fawn Brindle",
+   "Chocolate Brindle",
+   "Silver Sable",
+   "Black & Tan Brindle",
+   "Chocolate Sable"
+  ]
+ },
+ "maltese": {
+  "slug": "maltese",
+  "s": [
+   "White"
+  ],
+  "a": [
+   "White & Tan",
+   "White & Lemon"
+  ]
+ },
+ "manchester-terrier": {
+  "slug": "manchester-terrier-standard",
+  "s": [
+   "Black & Tan"
+  ],
+  "a": [
+   "Black"
+  ]
+ },
+ "mastiff-english": {
+  "slug": "mastiff",
+  "s": [
+   "Fawn",
+   "Brindle",
+   "Apricot"
+  ],
+  "a": []
+ },
+ "miniature-american-shepherd": {
+  "slug": "miniature-american-shepherd",
+  "s": [
+   "Blue Merle",
+   "Red Merle",
+   "Black",
+   "Red"
+  ],
+  "a": []
+ },
+ "miniature-bull-terrier": {
+  "slug": "miniature-bull-terrier",
+  "s": [
+   "White",
+   "Black & Tan",
+   "Red",
+   "Red & White",
+   "White & Red",
+   "Fawn",
+   "White & Fawn",
+   "Black Brindle & White",
+   "Black Tan & White",
+   "Brindle",
+   "Brindle & White",
+   "White & Brindle",
+   "White Black & Tan",
+   "Fawn & White",
+   "Black & Brindle",
+   "White Black & Brindle"
+  ],
+  "a": []
+ },
+ "miniature-pinscher": {
+  "slug": "miniature-pinscher",
+  "s": [
+   "Black & Rust",
+   "Stag Red",
+   "Chocolate & Rust",
+   "Black & Tan",
+   "Red",
+   "Chocolate & Tan"
+  ],
+  "a": [
+   "Blue & Rust",
+   "Fawn (Isabella) Stag Red",
+   "Chocolate Stag Red",
+   "Blue Stag Red",
+   "Blue & Tan",
+   "Fawn (Isabella) & Tan",
+   "Fawn & Rust"
+  ]
+ },
+ "miniature-poodle": {
+  "slug": "poodle-miniature",
+  "s": [
+   "Silver Beige",
+   "Cafe Au Lait",
+   "White",
+   "Black",
+   "Brown",
+   "Red",
+   "Silver",
+   "Cream",
+   "Gray",
+   "Blue",
+   "Apricot"
+  ],
+  "a": [
+   "Brown & Apricot",
+   "Black & Apricot",
+   "Red & Apricot",
+   "Black & White",
+   "Black & Tan",
+   "Red & White",
+   "Brown & White",
+   "Black & Silver",
+   "Blue & White",
+   "White & Apricot",
+   "White & Silver",
+   "Black & Gray",
+   "Black & Brown",
+   "Gray & White",
+   "Cream & White",
+   "Black & Cream"
+  ]
+ },
+ "miniature-schnauzer": {
+  "slug": "miniature-schnauzer",
+  "s": [
+   "Black",
+   "Black & Silver",
+   "Salt & Pepper"
+  ],
+  "a": [
+   "White*",
+   "Liver*",
+   "Liver & Tan*",
+   "Wheaten*",
+   "Liver Pepper*"
+  ]
+ },
+ "mudi": {
+  "slug": "mudi",
+  "s": [
+   "Graybrown",
+   "White",
+   "Black",
+   "Brown",
+   "Yellow",
+   "Gray"
+  ],
+  "a": []
+ },
+ "neapolitan-mastiff": {
+  "slug": "neapolitan-mastiff",
+  "s": [
+   "Tawny",
+   "Black",
+   "Mahogany",
+   "Blue"
+  ],
+  "a": []
+ },
+ "nederlandse-kooikerhondje": {
+  "slug": "nederlandse-kooikerhondje",
+  "s": [
+   "White & Red"
+  ],
+  "a": []
+ },
+ "newfoundland": {
+  "slug": "newfoundland",
+  "s": [
+   "Black",
+   "Brown",
+   "White & Black",
+   "Gray"
+  ],
+  "a": [
+   "Beige",
+   "Black & Tan",
+   "White & Brown"
+  ]
+ },
+ "norfolk-terrier": {
+  "slug": "norfolk-terrier",
+  "s": [
+   "Black & Tan",
+   "Red",
+   "Grizzle",
+   "Red Wheaten"
+  ],
+  "a": [
+   "Brown",
+   "Wheaten"
+  ]
+ },
+ "norwegian-buhund": {
+  "slug": "norwegian-buhund",
+  "s": [
+   "Black",
+   "Wheaten"
+  ],
+  "a": []
+ },
+ "norwegian-elkhound": {
+  "slug": "norwegian-elkhound",
+  "s": [
+   "Black & Silver",
+   "Black & Gray",
+   "Gray & Black",
+   "Silver & Black",
+   "Gray Black & Silver",
+   "Silver Gray & Black",
+   "Black White & Silver"
+  ],
+  "a": []
+ },
+ "norwegian-lundehund": {
+  "slug": "norwegian-lundehund",
+  "s": [
+   "White",
+   "Tan",
+   "Fallow",
+   "Reddish Brown"
+  ],
+  "a": [
+   "Sable & White"
+  ]
+ },
+ "norwich-terrier": {
+  "slug": "norwich-terrier",
+  "s": [
+   "Black & Tan",
+   "Red",
+   "Wheaten",
+   "Grizzle"
+  ],
+  "a": []
+ },
+ "nova-scotia-duck-tolling-retriever": {
+  "slug": "nova-scotia-duck-tolling-retriever",
+  "s": [
+   "Red",
+   "Red Gold"
+  ],
+  "a": [
+   "Buff"
+  ]
+ },
+ "old-english-sheepdog": {
+  "slug": "old-english-sheepdog",
+  "s": [
+   "Blue Merle & White",
+   "Grizzle & White",
+   "Blue Gray & White",
+   "Blue & White",
+   "Gray & White"
+  ],
+  "a": [
+   "Blue Merle",
+   "Black & White",
+   "White",
+   "Brown & White",
+   "Gray",
+   "Blue",
+   "Grizzle",
+   "Fawn & White",
+   "Blue Gray"
+  ]
+ },
+ "otterhound": {
+  "slug": "otterhound",
+  "s": [
+   "Black",
+   "Tan",
+   "Black & Tan",
+   "Liver & Tan",
+   "Gray",
+   "Wheaten",
+   "Blue & Cream"
+  ],
+  "a": [
+   "Lemon",
+   "White",
+   "Blue",
+   "White Black & Tan"
+  ]
+ },
+ "papillon": {
+  "slug": "papillon",
+  "s": [
+   "White & Black",
+   "White & Red",
+   "White Black & Tan",
+   "White & Lemon",
+   "White & Sable"
+  ],
+  "a": [
+   "White",
+   "White & Liver",
+   "Red",
+   "Brown & White",
+   "Sable",
+   "Fawn & White",
+   "Red White & Sable",
+   "White & Silver",
+   "Black Brown & White",
+   "Black Red & White"
+  ]
+ },
+ "parson-russell-terrier": {
+  "slug": "parson-russell-terrier",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "pekingese": {
+  "slug": "pekingese",
+  "s": [
+   "Biscuit",
+   "White",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Gray",
+   "Fawn",
+   "Gray Sable",
+   "Fawn Sable",
+   "Red Sable"
+  ],
+  "a": [
+   "Light Red",
+   "Red Brindle",
+   "Fawn Brindle"
+  ]
+ },
+ "pembroke-welsh-corgi": {
+  "slug": "pembroke-welsh-corgi",
+  "s": [
+   "Black & Tan",
+   "Red",
+   "Sable",
+   "Fawn"
+  ],
+  "a": []
+ },
+ "petit-basset-griffon-vendeen": {
+  "slug": "petit-basset-griffon-vendeen",
+  "s": [
+   "White & Orange",
+   "White & Black",
+   "White Black & Tan",
+   "White & Lemon",
+   "White & Sable",
+   "White & Gray",
+   "White & Grizzle"
+  ],
+  "a": [
+   "Black & Tan",
+   "Fawn"
+  ]
+ },
+ "pharaoh-hound": {
+  "slug": "pharaoh-hound",
+  "s": [
+   "Tan",
+   "Chestnut",
+   "Red Golden",
+   "Rich Tan"
+  ],
+  "a": []
+ },
+ "plott-hound": {
+  "slug": "plott-hound",
+  "s": [
+   "Chocolate Brindle",
+   "Yellow Brindle",
+   "Tan Brindle",
+   "Orange Brindle",
+   "Maltese",
+   "Buckskin",
+   "Black",
+   "Red Brindle",
+   "Black Brindle",
+   "Blue Brindle",
+   "Liver Brindle",
+   "Brown Brindle",
+   "Gray Brindle"
+  ],
+  "a": []
+ },
+ "pointer-english": {
+  "slug": "pointer",
+  "s": [
+   "Black & White",
+   "Lemon",
+   "Lemon & White",
+   "Liver",
+   "Liver & White",
+   "Orange",
+   "Orange & White",
+   "Black"
+  ],
+  "a": [
+   "White"
+  ]
+ },
+ "polish-lowland-sheepdog": {
+  "slug": "polish-lowland-sheepdog",
+  "s": [
+   "Beige",
+   "Black & White",
+   "White",
+   "Black",
+   "Brown",
+   "Gray",
+   "Chocolate & White",
+   "Gray & White",
+   "Tri-Colored"
+  ],
+  "a": [
+   "Beige & Brown",
+   "Beige & White",
+   "Black & Beige",
+   "Black Gray & Beige",
+   "Black Gray & White",
+   "Gray Tan & Beige",
+   "White Gray & Tan",
+   "White & Liver",
+   "White & Brown",
+   "Black & Silver",
+   "White & Apricot",
+   "White & Silver",
+   "Black & Gray",
+   "White & Gold",
+   "Red Black & White",
+   "Black White & Silver"
+  ]
+ },
+ "pomeranian": {
+  "slug": "pomeranian",
+  "s": [
+   "Blue Merle",
+   "Orange Sable",
+   "Beaver",
+   "Orange",
+   "White",
+   "Black",
+   "Chocolate",
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Blue",
+   "Red Sable",
+   "Blue & Tan",
+   "Chocolate & Tan",
+   "Cream Sable",
+   "Blue Sable",
+   "Wolf Sable",
+   "Tri-Colored"
+  ],
+  "a": [
+   "Chocolate Merle",
+   "Beaver Sable",
+   "Blue Brindle",
+   "Brindle",
+   "Black & Brindle",
+   "Chocolate Sable"
+  ]
+ },
+ "portuguese-podengo-pequeno": {
+  "slug": "portuguese-podengo-pequeno",
+  "s": [
+   "White & Gold",
+   "Gold",
+   "White & Gray",
+   "White & Yellow",
+   "Orange",
+   "Black",
+   "Yellow",
+   "Red",
+   "Chestnut",
+   "White & Orange",
+   "White & Black",
+   "Gray",
+   "White & Red",
+   "Fawn",
+   "White & Chestnut",
+   "White & Fawn"
+  ],
+  "a": []
+ },
+ "portuguese-water-dog": {
+  "slug": "portuguese-water-dog",
+  "s": [
+   "White",
+   "Black",
+   "Brown"
+  ],
+  "a": []
+ },
+ "pug": {
+  "slug": "pug",
+  "s": [
+   "Black",
+   "Fawn"
+  ],
+  "a": []
+ },
+ "puli": {
+  "slug": "puli",
+  "s": [
+   "White",
+   "Black",
+   "Silver"
+  ],
+  "a": [
+   "Brown",
+   "Cream",
+   "Rust",
+   "Brindle"
+  ]
+ },
+ "pumi": {
+  "slug": "pumi",
+  "s": [
+   "Born Gray",
+   "Born Brown",
+   "White",
+   "Black",
+   "Gray",
+   "Silver Gray",
+   "Fawn"
+  ],
+  "a": []
+ },
+ "pyrenean-mastiff": {
+  "slug": "pyrenean-mastiff",
+  "s": [
+   "Agouti & White",
+   "White & Golden",
+   "White",
+   "White & Black",
+   "White & Brown",
+   "White & Sable",
+   "White & Gold",
+   "Tri-Colored"
+  ],
+  "a": []
+ },
+ "pyrenean-shepherd": {
+  "slug": "pyrenean-shepherd",
+  "s": [
+   "Blue Merle",
+   "Slate Gray",
+   "Fawn Merle",
+   "Brindle Merle",
+   "Black & White",
+   "Black",
+   "Gray",
+   "Fawn",
+   "Brindle"
+  ],
+  "a": [
+   "White"
+  ]
+ },
+ "rat-terrier": {
+  "slug": "rat-terrier",
+  "s": [
+   "Blue White & Tan",
+   "Red White & Sable",
+   "White, Chocolate & Tan",
+   "White & Silver",
+   "Black & White",
+   "White",
+   "Black White & Tan",
+   "White & Black",
+   "White & Red",
+   "White & Fawn",
+   "Black Tan & White",
+   "White Black & Tan",
+   "White & Tan",
+   "White & Apricot",
+   "White & Blue",
+   "White & Blue Fawn",
+   "White & Chocolate",
+   "White & Lemon"
+  ],
+  "a": []
+ },
+ "redbone-coonhound": {
+  "slug": "redbone-coonhound",
+  "s": [
+   "Red"
+  ],
+  "a": []
+ },
+ "rhodesian-ridgeback": {
+  "slug": "rhodesian-ridgeback",
+  "s": [
+   "Light Wheaten",
+   "Lt Whtn Blk Nose",
+   "Lt Whtn Brn Nose",
+   "Rd Whtn Blk Nose",
+   "Rd Whtn Brn Nose",
+   "Wheaten Blk Nose",
+   "Wheaten Brn Nose",
+   "Wheaten",
+   "Red Wheaten"
+  ],
+  "a": []
+ },
+ "rottweiler": {
+  "slug": "rottweiler",
+  "s": [
+   "Black & Rust",
+   "Black & Mahogany",
+   "Black & Tan"
+  ],
+  "a": []
+ },
+ "rough-collie": {
+  "slug": "collie",
+  "s": [
+   "White",
+   "Black White & Tan",
+   "Sable",
+   "Sable & White",
+   "Blue Merle",
+   "Blue Merle & White",
+   "Blue Merle White & Tan",
+   "Sable Merle",
+   "Sable Merle & White",
+   "White Merle"
+  ],
+  "a": []
+ },
+ "russell-terrier": {
+  "slug": "russell-terrier",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "russian-toy": {
+  "slug": "russian-toy",
+  "s": [
+   "Red & Brown",
+   "Black & Tan",
+   "Red",
+   "Brown & Tan",
+   "Red Sable",
+   "Blue & Tan"
+  ],
+  "a": [
+   "Lilac",
+   "Cream",
+   "Fawn"
+  ]
+ },
+ "russian-tsvetnaya-bolonka": {
+  "slug": "russian-tsvetnaya-bolonka",
+  "s": [
+   "Red, Black Overlay",
+   "Brown, Black Overlay",
+   "Black",
+   "Brown",
+   "Golden",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Sable",
+   "Cream",
+   "Gray",
+   "Fawn",
+   "Red Sable",
+   "Wolfgray"
+  ],
+  "a": [
+   "Blue",
+   "Black Brindle",
+   "Grizzle"
+  ]
+ },
+ "saint-bernard": {
+  "slug": "saint-bernard",
+  "s": [
+   "Rust & White",
+   "Orange & White",
+   "White & Orange",
+   "Red & White",
+   "Brown & White",
+   "White & Brown",
+   "White & Red",
+   "Brindle & White",
+   "Mahogany & White"
+  ],
+  "a": []
+ },
+ "saluki": {
+  "slug": "saluki",
+  "s": [
+   "Chocolate & Tan",
+   "Black & Gray",
+   "Black & Tan Brindle",
+   "White",
+   "Black",
+   "Golden",
+   "Chocolate",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Cream",
+   "Gray",
+   "Fawn",
+   "Red Brindle",
+   "Black Tan & White",
+   "Cream Brindle",
+   "Black & Silver"
+  ],
+  "a": []
+ },
+ "samoyed": {
+  "slug": "samoyed",
+  "s": [
+   "White & Biscuit",
+   "Biscuit",
+   "White",
+   "Cream"
+  ],
+  "a": []
+ },
+ "schipperke": {
+  "slug": "schipperke",
+  "s": [
+   "Black"
+  ],
+  "a": [
+   "White",
+   "Chocolate",
+   "Black & Tan",
+   "Red",
+   "Cream",
+   "Gray",
+   "Fawn",
+   "Blue",
+   "Apricot"
+  ]
+ },
+ "scottish-deerhound": {
+  "slug": "scottish-deerhound",
+  "s": [
+   "Gray",
+   "Brindle",
+   "Gray Brindle",
+   "Blue Gray"
+  ],
+  "a": [
+   "Black",
+   "Blue",
+   "Black Brindle"
+  ]
+ },
+ "scottish-terrier": {
+  "slug": "scottish-terrier",
+  "s": [
+   "Black",
+   "Red Brindle",
+   "Black Brindle",
+   "Wheaten",
+   "Brindle",
+   "Silver Brindle"
+  ],
+  "a": []
+ },
+ "sealyham-terrier": {
+  "slug": "sealyham-terrier",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "shetland-sheepdog": {
+  "slug": "shetland-sheepdog",
+  "s": [
+   "Blue Merle & White",
+   "Blue Merle White & Tan",
+   "Sable Merle & White",
+   "Black & White",
+   "Black White & Tan",
+   "Sable & White"
+  ],
+  "a": [
+   "White & Sable",
+   "White Blue Merle & Tan",
+   "White Blue Merle",
+   "White & Sable Merle",
+   "White",
+   "Black & Tan",
+   "White & Black",
+   "White Black & Tan"
+  ]
+ },
+ "shiba-inu": {
+  "slug": "shiba-inu",
+  "s": [
+   "Sesame",
+   "Black & Tan",
+   "Red",
+   "Cream"
+  ],
+  "a": []
+ },
+ "shih-tzu": {
+  "slug": "shih-tzu",
+  "s": [
+   "Black & White",
+   "Liver",
+   "Liver & White",
+   "Black",
+   "Red",
+   "Silver",
+   "Red & White",
+   "Blue",
+   "Brindle",
+   "Brindle & White",
+   "Blue & White",
+   "Silver & White",
+   "Gold & White",
+   "Gold"
+  ],
+  "a": [
+   "Black Gold & Silver",
+   "Silver Gold & White",
+   "Black Gold & White",
+   "White",
+   "Black White & Silver"
+  ]
+ },
+ "siberian-husky": {
+  "slug": "siberian-husky",
+  "s": [
+   "Agouti & White",
+   "Black & White",
+   "White",
+   "Black",
+   "Red & White",
+   "Brown & White",
+   "Sable & White",
+   "Black Tan & White",
+   "Gray & White"
+  ],
+  "a": []
+ },
+ "silken-windhound": {
+  "slug": "silken-windhound",
+  "s": [
+   "Gold",
+   "Cream Sable",
+   "Gold Brindle",
+   "Gold Sable",
+   "White",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Silver",
+   "Cream",
+   "Blue",
+   "Blue Brindle",
+   "Red Sable",
+   "Grizzle",
+   "Brindle",
+   "Silver Brindle",
+   "Black & Silver",
+   "Black & Brindle"
+  ],
+  "a": [
+   "Blue & Tan",
+   "Blue Grizzle"
+  ]
+ },
+ "silky-terrier": {
+  "slug": "silky-terrier",
+  "s": [
+   "Black & Tan",
+   "Blue & Tan",
+   "Blue Silver & Tan",
+   "Gray & Tan",
+   "Silver & Tan",
+   "Silver Black & Tan"
+  ],
+  "a": []
+ },
+ "skye-terrier": {
+  "slug": "skye-terrier",
+  "s": [
+   "Black",
+   "Silver",
+   "Cream",
+   "Gray",
+   "Fawn",
+   "Blue",
+   "Platinum"
+  ],
+  "a": []
+ },
+ "sloughi": {
+  "slug": "sloughi",
+  "s": [
+   "Red",
+   "Mahogany",
+   "Cream",
+   "Sandy"
+  ],
+  "a": []
+ },
+ "small-munsterlander": {
+  "slug": "small-munsterlander",
+  "s": [
+   "Brown & White",
+   "Brown Roan"
+  ],
+  "a": []
+ },
+ "smooth-collie": {
+  "slug": "collie",
+  "s": [
+   "White",
+   "Black White & Tan",
+   "Sable",
+   "Sable & White",
+   "Blue Merle",
+   "Blue Merle & White",
+   "Blue Merle White & Tan",
+   "Sable Merle",
+   "Sable Merle & White",
+   "White Merle"
+  ],
+  "a": []
+ },
+ "smooth-fox-terrier": {
+  "slug": "smooth-fox-terrier",
+  "s": [
+   "White",
+   "White & Black",
+   "White Black & Tan",
+   "White & Tan",
+   "White Tan & Black"
+  ],
+  "a": []
+ },
+ "soft-coated-wheaten-terrier": {
+  "slug": "soft-coated-wheaten-terrier",
+  "s": [
+   "Wheaten"
+  ],
+  "a": []
+ },
+ "spanish-mastiff": {
+  "slug": "spanish-mastiff",
+  "s": [
+   "Black",
+   "Yellow",
+   "Red",
+   "Fawn",
+   "Wolfgray"
+  ],
+  "a": []
+ },
+ "spanish-water-dog": {
+  "slug": "spanish-water-dog",
+  "s": [
+   "White w/Black Nose",
+   "White w/Brown Nose",
+   "Beige w/Black Nose",
+   "Beige w/Brown Nose",
+   "Beige & White w/Black Nose",
+   "Beige & White w/Brown Nose",
+   "White & Beige w/Black Nose",
+   "White & Beige w/Brown Nose",
+   "Black & White",
+   "Black",
+   "Brown",
+   "Brown & White",
+   "White & Black",
+   "White & Brown"
+  ],
+  "a": []
+ },
+ "spinone-italiano": {
+  "slug": "spinone-italiano",
+  "s": [
+   "White",
+   "Orange Roan",
+   "White & Orange",
+   "Brown Roan"
+  ],
+  "a": []
+ },
+ "staffordshire-bull-terrier": {
+  "slug": "staffordshire-bull-terrier",
+  "s": [
+   "Black & White",
+   "White",
+   "Black",
+   "Red",
+   "Red & White",
+   "White & Red",
+   "Fawn",
+   "White & Fawn",
+   "Blue",
+   "Brindle",
+   "Brindle & White",
+   "White & Brindle",
+   "Fawn & White",
+   "Blue & White"
+  ],
+  "a": [
+   "Liver",
+   "Black & Tan"
+  ]
+ },
+ "standard-poodle": {
+  "slug": "poodle-standard",
+  "s": [
+   "Silver Beige",
+   "Cafe Au Lait",
+   "White",
+   "Black",
+   "Brown",
+   "Red",
+   "Silver",
+   "Cream",
+   "Gray",
+   "Blue",
+   "Apricot"
+  ],
+  "a": [
+   "White & Silver",
+   "Black & Gray",
+   "Black & Brown",
+   "Gray & White",
+   "Cream & White",
+   "Black & Cream",
+   "Brown & Apricot",
+   "Black & Apricot",
+   "Red & Apricot",
+   "Black & White",
+   "Black & Tan",
+   "Red & White",
+   "Brown & White",
+   "Black & Silver",
+   "Blue & White",
+   "White & Apricot"
+  ]
+ },
+ "standard-schnauzer": {
+  "slug": "standard-schnauzer",
+  "s": [
+   "Black",
+   "Pepper & Salt"
+  ],
+  "a": []
+ },
+ "sussex-spaniel": {
+  "slug": "sussex-spaniel",
+  "s": [
+   "Golden Liver"
+  ],
+  "a": []
+ },
+ "swedish-vallhund": {
+  "slug": "swedish-vallhund",
+  "s": [
+   "Red",
+   "Gray"
+  ],
+  "a": [
+   "White",
+   "Black",
+   "Yellow",
+   "Blue"
+  ]
+ },
+ "teddy-roosevelt-terrier": {
+  "slug": "teddy-roosevelt-terrier",
+  "s": [
+   "Black & White",
+   "Red & White",
+   "Sable & White",
+   "White & Black",
+   "White & Red",
+   "White & Fawn",
+   "Fawn & White",
+   "Blue & White",
+   "White & Apricot",
+   "White & Blue",
+   "White & Blue Fawn",
+   "White & Chocolate",
+   "White & Lemon",
+   "Blue Fawn & White",
+   "White & Silver",
+   "Silver & White",
+   "White & Sable",
+   "Chocolate & White"
+  ],
+  "a": [
+   "Lemon & White"
+  ]
+ },
+ "thai-ridgeback": {
+  "slug": "thai-ridgeback",
+  "s": [
+   "Black",
+   "Red",
+   "Blue",
+   "Fawn (Isabella)"
+  ],
+  "a": []
+ },
+ "tibetan-mastiff": {
+  "slug": "tibetan-mastiff",
+  "s": [
+   "Black",
+   "Brown",
+   "Black & Tan",
+   "Brown & Tan",
+   "Red Gold",
+   "Blue Gray",
+   "Red Gold Sable",
+   "Blue Gray & Tan"
+  ],
+  "a": [
+   "Cream",
+   "Cream Sable"
+  ]
+ },
+ "tibetan-spaniel": {
+  "slug": "tibetan-spaniel",
+  "s": [
+   "Gold",
+   "Silver Sable",
+   "White",
+   "Black",
+   "Black & Tan",
+   "Red",
+   "Sable",
+   "Cream"
+  ],
+  "a": []
+ },
+ "tibetan-terrier": {
+  "slug": "tibetan-terrier",
+  "s": [
+   "Black & White",
+   "White",
+   "Black",
+   "Sable",
+   "White & Black",
+   "Brindle",
+   "Black White & Gold",
+   "White & Gold",
+   "Gold & White",
+   "Golden Brindle",
+   "Gold"
+  ],
+  "a": [
+   "Brown",
+   "Red",
+   "Silver",
+   "Red & White",
+   "Brown & White",
+   "Sable & White",
+   "Gray",
+   "Fawn",
+   "Red Brindle",
+   "Brindle & White",
+   "Fawn & White",
+   "Black & Brindle",
+   "Silver & White",
+   "Silver & Black",
+   "Black & Gold",
+   "Black & Brown",
+   "Black & White Brindle",
+   "Black Brown & White",
+   "Gray & White"
+  ]
+ },
+ "tosa": {
+  "slug": "tosa",
+  "s": [
+   "Black",
+   "Red",
+   "Fawn",
+   "Brindle"
+  ],
+  "a": []
+ },
+ "toy-fox-terrier": {
+  "slug": "toy-fox-terrier",
+  "s": [
+   "White, Chocolate & Tan",
+   "White & Black",
+   "White Black & Tan",
+   "White & Tan"
+  ],
+  "a": [
+   "White & Chocolate"
+  ]
+ },
+ "toy-manchester-terrier": {
+  "slug": "manchester-terrier-toy",
+  "s": [
+   "Black & Tan"
+  ],
+  "a": [
+   "Black"
+  ]
+ },
+ "toy-poodle": {
+  "slug": "poodle-toy",
+  "s": [
+   "White",
+   "Black",
+   "Brown",
+   "Red",
+   "Silver",
+   "Cream",
+   "Gray",
+   "Blue",
+   "Apricot",
+   "Silver Beige",
+   "Cafe Au Lait"
+  ],
+  "a": [
+   "Black & White",
+   "Black & Tan",
+   "Red & White",
+   "Brown & White",
+   "Black & Silver",
+   "Blue & White",
+   "White & Apricot",
+   "White & Silver",
+   "Black & Gray",
+   "Black & Brown",
+   "Gray & White",
+   "Cream & White",
+   "Black & Cream",
+   "Brown & Apricot",
+   "Black & Apricot",
+   "Red & Apricot"
+  ]
+ },
+ "treeing-walker-coonhound": {
+  "slug": "treeing-walker-coonhound",
+  "s": [
+   "White",
+   "Black",
+   "Tri-Colored"
+  ],
+  "a": []
+ },
+ "vizsla": {
+  "slug": "vizsla",
+  "s": [
+   "Golden Rust"
+  ],
+  "a": [
+   "Golden",
+   "Red",
+   "Red Golden",
+   "Rust",
+   "Rust Golden",
+   "Sandy Yellow"
+  ]
+ },
+ "volpino-italiano": {
+  "slug": "volpino-italiano",
+  "s": [
+   "White",
+   "Red"
+  ],
+  "a": []
+ },
+ "weimaraner": {
+  "slug": "weimaraner",
+  "s": [
+   "Gray",
+   "Silver Gray"
+  ],
+  "a": [
+   "Blue*"
+  ]
+ },
+ "welsh-springer-spaniel": {
+  "slug": "welsh-springer-spaniel",
+  "s": [
+   "Red & White"
+  ],
+  "a": []
+ },
+ "welsh-terrier": {
+  "slug": "welsh-terrier",
+  "s": [
+   "Black & Tan",
+   "Grizzle & Tan"
+  ],
+  "a": [
+   "Black Grizzle & Tan"
+  ]
+ },
+ "west-highland-white-terrier": {
+  "slug": "west-highland-white-terrier",
+  "s": [
+   "White"
+  ],
+  "a": []
+ },
+ "whippet": {
+  "slug": "whippet",
+  "s": [
+   "White & Blue Brindle",
+   "White & Red Brindle",
+   "White & Fawn Brindle",
+   "White",
+   "Black",
+   "Red",
+   "Cream",
+   "White & Black",
+   "White & Red",
+   "Fawn",
+   "White & Fawn",
+   "Blue",
+   "Blue Fawn",
+   "Red Brindle",
+   "Fawn Brindle",
+   "Blue Brindle",
+   "White & Blue",
+   "White & Blue Fawn"
+  ],
+  "a": [
+   "Seal",
+   "White & Sable",
+   "Sable",
+   "Black Brindle"
+  ]
+ },
+ "wire-fox-terrier": {
+  "slug": "wire-fox-terrier",
+  "s": [
+   "White",
+   "White & Black",
+   "White Black & Tan",
+   "White & Tan",
+   "White Tan & Black"
+  ],
+  "a": []
+ },
+ "wirehaired-pointing-griffon": {
+  "slug": "wirehaired-pointing-griffon",
+  "s": [
+   "Brown & Gray",
+   "Chestnut & Gray"
+  ],
+  "a": [
+   "White",
+   "Brown",
+   "Chestnut",
+   "White & Orange",
+   "White & Brown"
+  ]
+ },
+ "wirehaired-vizsla": {
+  "slug": "wirehaired-vizsla",
+  "s": [
+   "Golden Rust"
+  ],
+  "a": [
+   "Golden",
+   "Red",
+   "Red Golden",
+   "Rust",
+   "Rust Golden",
+   "Sandy Yellow"
+  ]
+ },
+ "xoloitzcuintli-standard": {
+  "slug": "xoloitzcuintli",
+  "s": [
+   "Liver",
+   "Black",
+   "Dark Brown",
+   "Red",
+   "Sable",
+   "Gray",
+   "Fawn",
+   "Brindle",
+   "Bronze",
+   "Palomino",
+   "Slate"
+  ],
+  "a": [
+   "Black & White",
+   "White",
+   "Tan",
+   "Black White & Tan",
+   "White & Black",
+   "Merle"
+  ]
+ },
+ "yorkshire-terrier": {
+  "slug": "yorkshire-terrier",
+  "s": [
+   "Blue & Gold",
+   "Black & Tan",
+   "Blue & Tan",
+   "Black & Gold"
+  ],
+  "a": []
+ }
+}
