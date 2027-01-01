@@ -1,6 +1,6 @@
 /*
  * Interactive Dog Breed Genetic Family Tree & Cladogram Explorer
- * (/lineage/ & /de/stammbaum/), grouping all 272 dog breeds into 9 major
+ * (/lineage/ & /de/stammbaum/), grouping all 274 dog breeds into 9 major
  * evolutionary & functional clades inspired by Parker et al. (2017, Cell Reports),
  * branching from the Gray Wolf (Canis lupus).
  */
@@ -119,6 +119,8 @@ const PARENTS = {
   "silken-windsprite": ["whippet", "shetland-sheepdog"],
   "whippet": ["greyhound", "italian-greyhound"],
   "airedale-terrier": ["otterhound"],
+  "heideterrier": ["airedale-terrier", "jagdterrier"],
+  "jagdterrier": ["wire-fox-terrier", "welsh-terrier"],
   "golden-retriever": ["flat-coated-retriever", "irish-setter", "bloodhound"],
   "chesapeake-bay-retriever": ["newfoundland", "curly-coated-retriever"],
   "leonberger": ["newfoundland", "saint-bernard", "great-pyrenees"],
@@ -187,11 +189,11 @@ module.exports = function buildLineage({ emit, emitDe }) {
 
     const faq = de ? [
       ["Stammen wirklich alle Hunderassen vom Wolf ab?", "Ja. Alle heutigen Haushunde stammen von einer heute ausgestorbenen eiszeitlichen Wolfspopulation (Canis lupus) ab, die vor mindestens 15.000–30.000 Jahren domestiziert wurde. Moderne Wölfe sind die engsten lebenden Verwandten."],
-      ["Auf welcher Forschung basiert die Kladen-Einteilung?", "Die genetische Gruppierung orientiert sich an der großen Genomstudie von Parker et al. (2017, Cell Reports, 161 Rassen in 23 genetischen Kladen), zusammengefasst in 9 übersichtliche Hauptlinien für alle 272 Rassen."],
+      ["Auf welcher Forschung basiert die Kladen-Einteilung?", "Die genetische Gruppierung orientiert sich an der großen Genomstudie von Parker et al. (2017, Cell Reports, 161 Rassen in 23 genetischen Kladen), zusammengefasst in 9 übersichtliche Hauptlinien für alle 274 Rassen."],
       ["Warum stehen Pudel und Wasserhunde bei den Jagd- & Apportierhunden?", "Genetisch und historisch waren Pudel ursprünglich Wasser-Apportierhunde – keine Schoßhunde. Ihre nächsten Verwandten im Erbgut sind Barbet, Spaniels und Retriever."],
     ] : [
       ["Do all domestic dog breeds really descend from wolves?", "Yes. Every modern dog breed descends from an extinct Pleistocene gray wolf population (Canis lupus) domesticated at least 15,000–30,000 years ago; living gray wolves are their closest sister lineage."],
-      ["What research is this family tree based on?", "The clade structure is grounded in the landmark whole-genome study by Parker et al. (2017, Cell Reports, 161 breeds across 23 clades), organised into 9 clear major lineages covering all 272 breeds."],
+      ["What research is this family tree based on?", "The clade structure is grounded in the landmark whole-genome study by Parker et al. (2017, Cell Reports, 161 breeds across 23 clades), organised into 9 clear major lineages covering all 274 breeds."],
       ["Why are Poodles grouped with Retrievers and Gundogs?", "Historically and genetically, Poodles were bred as water retrievers—not toy companions—and cluster closely with water dogs, spaniels and retrievers."],
     ];
     const fq = faqBlock(faq, de ? "Stammbaum der Hunderassen: häufige Fragen" : "Dog breed family tree: common questions");

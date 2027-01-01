@@ -1,7 +1,7 @@
 /*
  * Interactive World Dog Breed Atlas (/origins/ & /de/herkunft/).
  * Uses the Robinson-projection SVG map (tools/site/atlas-world.json) to map
- * all 272 dog breeds by country of origin, with continent zoom, breed-group
+ * all 274 dog breeds by country of origin, with continent zoom, breed-group
  * choropleth filtering, click-to-inspect country dossiers, and links to all
  * dedicated country pages.
  */

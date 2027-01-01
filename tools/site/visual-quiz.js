@@ -1,6 +1,6 @@
 /*
  * "Guess the Dog Breed!" Visual, Silhouette & Front-View Recognition Game
- * (/guess-the-breed/ & /de/rasse-raten/), powered by all 272 side & front
+ * (/guess-the-breed/ & /de/rasse-raten/), powered by all 274 side & front
  * field-guide illustrations.
  */
 const L = require("./lib");
@@ -24,11 +24,11 @@ module.exports = function buildVisualQuiz({ emit, emitDe }) {
     }));
 
     const faq = de ? [
-      ["Wie unterscheidet sich das Rasse-Raten-Quiz vom Rassen-Quiz?", "Das Rasse-Raten-Quiz ist ein visuelles Erkennungsspiel mit allen 272 Hunde-Illustrationen (inklusive Schattenriss- und Frontansicht-Modus). Wenn du stattdessen suchst, welche Hunderasse zu deinem Alltag passt, nutze unser Rassen-Quiz („Welche Hunderasse passt zu mir?“)."],
+      ["Wie unterscheidet sich das Rasse-Raten-Quiz vom Rassen-Quiz?", "Das Rasse-Raten-Quiz ist ein visuelles Erkennungsspiel mit allen 274 Hunde-Illustrationen (inklusive Schattenriss- und Frontansicht-Modus). Wenn du stattdessen suchst, welche Hunderasse zu deinem Alltag passt, nutze unser Rassen-Quiz („Welche Hunderasse passt zu mir?“)."],
       ["Wie schwer ist der Schattenriss-Modus?", "Im Schattenriss-Modus werden Fellfarben und Abzeichen komplett ausgeblendet – du erkennst die Rasse allein an Körperbau, Ohrenform, Rute und Proportionen."],
       ["Wird mein Bestwert gespeichert?", "Ja, dein persönlicher Bestwert wird lokal in deinem Browser gespeichert – ohne Konto oder Tracking."],
     ] : [
-      ["How is this different from the Breed Match Quiz?", "Guess the Dog Breed is a visual recognition game using all 272 dog illustrations (including Silhouette and Front-View challenges). If you want to find which breed fits your lifestyle, try our Breed Match Quiz instead."],
+      ["How is this different from the Breed Match Quiz?", "Guess the Dog Breed is a visual recognition game using all 274 dog illustrations (including Silhouette and Front-View challenges). If you want to find which breed fits your lifestyle, try our Breed Match Quiz instead."],
       ["How does the Silhouette Challenge work?", "Silhouette mode hides coat colours and markings so you have to identify each dog purely from its outline, ear set, tail carriage and proportions."],
       ["What is the Front-View Challenge?", "Every breed on Dog Size Comparison has both a side and a front illustration. Front-View mode tests whether you can recognise breeds head-on by face shape, chest width and ear framing."],
     ];

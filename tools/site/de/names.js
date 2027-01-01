@@ -72,6 +72,8 @@ module.exports = {
   "australian-terrier": ["Australian Terrier", "m"],
   "russell-terrier": ["Russell Terrier", "m"],
   "kromfohrlander": ["Kromfohrländer", "m"],
+  "jagdterrier": ["Deutsch~ Jagdterrier", "m"],
+  "heideterrier": ["Heideterrier", "m"],
   "cesky-terrier": ["Tschechisch~ Terrier", "m"],
   "american-hairless-terrier": ["American Hairless Terrier", "m"],
   "teddy-roosevelt-terrier": ["Teddy Roosevelt Terrier", "m"],

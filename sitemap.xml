@@ -129,6 +129,7 @@
   <url><loc>https://dogsizecomparison.com/breeds/greyhound/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/harrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/havanese/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dogsizecomparison.com/breeds/heideterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/hovawart/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/ibizan-hound/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/icelandic-sheepdog/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
@@ -139,6 +140,7 @@
   <url><loc>https://dogsizecomparison.com/breeds/irish-wolfhound/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/italian-greyhound/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/jack-russell-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dogsizecomparison.com/breeds/jagdterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/japanese-chin/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/japanese-spitz/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/breeds/kai-ken/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
@@ -393,6 +395,12 @@
   <url><loc>https://dogsizecomparison.com/compare/belgian-malinois-vs-czechoslovakian-wolfdog/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/compare/bluetick-coonhound-vs-treeing-walker-coonhound/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/compare/border-terrier-vs-patterdale-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/compare/heideterrier-vs-jagdterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/compare/airedale-terrier-vs-heideterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/compare/jagdterrier-vs-patterdale-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/compare/jagdterrier-vs-welsh-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/compare/american-hairless-terrier-vs-welsh-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/compare/american-pit-bull-terrier-vs-kerry-blue-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/compare/borzoi-vs-scottish-deerhound/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/compare/boykin-spaniel-vs-english-cocker-spaniel/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/compare/bullmastiff-vs-dogue-de-bordeaux/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
@@ -724,6 +732,7 @@
   <url><loc>https://dogsizecomparison.com/de/rassen/greyhound/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/harrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/havaneser/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/rassen/heideterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/hovawart/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/podenco-ibicenco/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/islandhund/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
@@ -734,6 +743,7 @@
   <url><loc>https://dogsizecomparison.com/de/rassen/irischer-wolfshund/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/italienisches-windspiel/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/jack-russell-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/rassen/deutscher-jagdterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/japan-chin/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/japan-spitz/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://dogsizecomparison.com/de/rassen/kai-ken/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
@@ -988,6 +998,12 @@
   <url><loc>https://dogsizecomparison.com/de/vergleich/malinois-vs-tschechoslowakischer-wolfhund/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/de/vergleich/bluetick-coonhound-vs-treeing-walker-coonhound/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/de/vergleich/border-terrier-vs-patterdale-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/vergleich/heideterrier-vs-deutscher-jagdterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/vergleich/airedale-terrier-vs-heideterrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/vergleich/deutscher-jagdterrier-vs-patterdale-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/vergleich/deutscher-jagdterrier-vs-welsh-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/vergleich/american-hairless-terrier-vs-welsh-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://dogsizecomparison.com/de/vergleich/american-pit-bull-terrier-vs-kerry-blue-terrier/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/de/vergleich/barsoi-vs-deerhound/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/de/vergleich/boykin-spaniel-vs-english-cocker-spaniel/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://dogsizecomparison.com/de/vergleich/bullmastiff-vs-bordeauxdogge/</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>

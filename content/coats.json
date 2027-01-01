@@ -145,6 +145,8 @@
 "komondor": {"colours": ["white=Ivory white/Elfenbeinweiß"], "src": ["AKC", "FCI 53"]},
 "korean-jindo": {"colours": ["red=Red fawn/Rot-falb", "white", "black", "black-tan", "wolf-grey", "brindle"], "src": ["FCI 334"]},
 "kromfohrlander": {"colours": ["brown-white=White and brown/Weiß-Braun", "red-white=White and tan/Weiß-Hellbraun"], "src": ["AKC", "FCI 192"]},
+"jagdterrier": {"colours": ["black-tan", "brown-tan=Dark brown and tan/Dunkelbraun mit Loh", "wolf-grey=Greyish black and tan/Schwarzgrau meliert mit Loh"], "note": ["Small white marks on the chest and toes are tolerated.", "Kleine weiße Abzeichen an Brust und Zehen werden toleriert."], "src": ["FCI 103"]},
+"heideterrier": {"colours": ["black-tan", "brown-tan", "fawn=Tan/Lohfarben", "red", "brindle=Dark brindle/Dunkel gestromt"], "note": ["Black with brindle points is also allowed. The breed club rules out solid black, tricolour and blue or grey.", "Auch Schwarz mit gestromtem Brand ist erlaubt. Der Rasseverein schließt reines Schwarz, Tricolor und Blau oder Grau aus."], "src": ["JHTV"]},
 "kuvasz": {"colours": ["white"], "src": ["AKC", "FCI 54"]},
 "labradoodle-standard": {"colours": ["apricot", "cream", "gold", "black", "brown", "red"], "flags": ["mix"]},
 "labrador-retriever": {"colours": ["black", "gold=Yellow (cream to fox red)/Gelb (Creme bis Fuchsrot)", "brown=Chocolate/Schokobraun"], "note": ["\"Silver\", \"charcoal\" and \"champagne\" Labradors carry the dilute gene and don't meet the standard.", "„Silber“, „Charcoal“ und „Champagner“ gehen auf das Dilute-Gen zurück und entsprechen nicht dem Standard."], "src": ["AKC", "FCI 122"]},

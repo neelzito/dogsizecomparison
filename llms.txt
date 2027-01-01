@@ -1,11 +1,11 @@
 # Dog Size Comparison
 
-> Bilingual (English and German) to-scale visual reference comparing 272 dog breeds and 15 wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.
+> Bilingual (English and German) to-scale visual reference comparing 274 dog breeds and 15 wolves and wild canids (including the extinct Dire Wolf). Every illustration is scaled by height at the withers from official kennel-club standards (AKC, FCI, UKC, The Kennel Club, RSCE) and published field studies for wild canids.
 
 ## Interactive Tools & Calculators
 - [Dog Size Comparison Tool (EN)](https://dogsizecomparison.com/): Compare up to 10 breeds or wild canids side by side in side or front view, next to a configurable human (90–210 cm), with downloadable/copyable PNG charts.
 - [Hundegrößen-Vergleich Tool (DE)](https://dogsizecomparison.com/de/): German version of the interactive to-scale comparison tool.
-- [Breed Finder](https://dogsizecomparison.com/breed-finder/): Filter all 272 breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.
+- [Breed Finder](https://dogsizecomparison.com/breed-finder/): Filter all 274 breeds by size, energy, shedding, grooming, kids, apartment living and airline cabin eligibility.
 - [Breed Match Quiz](https://dogsizecomparison.com/breed-quiz/): Guided quiz matching lifestyle to dog breeds.
 - [Puppy Adult Weight Calculator](https://dogsizecomparison.com/calculators/puppy-weight/): Estimate adult weight range from current age, weight and optional parent weights, with growth log and threshold checks.
 - [Dog Ownership Cost Calculator](https://dogsizecomparison.com/calculators/dog-cost/): Estimate monthly, first-year and lifetime dog costs by breed, size, grooming tier and lifespan, or compare two breeds.
@@ -14,16 +14,16 @@
 - [Dog Years to Human Years](https://dogsizecomparison.com/calculators/dog-years/): Size-adjusted veterinary and DNA methylation age conversion.
 - [Dog Vitals (TPR), WSAVA BCS 1–9 & Calorie Calculator](https://dogsizecomparison.com/calculators/vitals-calories/): Normal resting vitals by dog size, interactive WSAVA 1–9 body condition guide and daily RER/MER calorie & water estimator.
 - [Dog Race (Sprint Speed Comparison)](https://dogsizecomparison.com/speed/): Race breeds over 100 yards using AKC Fast CAT data.
-- [Guess the Dog Breed! Visual & Silhouette Quiz](https://dogsizecomparison.com/guess-the-breed/): Visual, silhouette and front-view breed recognition game across all 272 drawings.
+- [Guess the Dog Breed! Visual & Silhouette Quiz](https://dogsizecomparison.com/guess-the-breed/): Visual, silhouette and front-view breed recognition game across all 274 drawings.
 - [Dog Coat Colours](https://dogsizecomparison.com/coat-colours/): 33 coat colours and patterns drawn on the same dog, with the breeds that come in each. Every breed page lists its standard colours.
 - [Dog Coat Colour Genetics Calculator](https://dogsizecomparison.com/coat-genetics/): Mendelian puppy coat colour calculator across 6 loci (E, K, A, B, D, Merle) with Double-Merle alerts.
 - [Embeddable Size Comparison Widget](https://dogsizecomparison.com/embed/): Responsive iframe builder for blogs, shelters and breeders.
 
 ## Interactive Atlases, Safety & Reference Labs
-- [World Dog Breed Atlas](https://dogsizecomparison.com/origins/) | [German](https://dogsizecomparison.com/de/herkunft/): Interactive Robinson world map of all 272 breeds by country of origin.
+- [World Dog Breed Atlas](https://dogsizecomparison.com/origins/) | [German](https://dogsizecomparison.com/de/herkunft/): Interactive Robinson world map of all 274 breeds by country of origin.
 - [Toxic Foods & Plants for Dogs Lookup](https://dogsizecomparison.com/toxic-foods-plants/) | [German](https://dogsizecomparison.com/de/giftige-lebensmittel-pflanzen/): Searchable database of 32 toxic foods and plants sorted by severity.
 - [Dog Body Language, Calming Signals & Bite-Safety Lab](https://dogsizecomparison.com/body-language/) | [German](https://dogsizecomparison.com/de/koerpersprache/): 5 face/ear postures, 14 calming signals, pain checklist and bite-safety quiz.
-- [Dog Breed Genetic Family Tree](https://dogsizecomparison.com/lineage/) | [German](https://dogsizecomparison.com/de/stammbaum/): All 272 breeds mapped from the gray wolf across 9 genetic lineages.
+- [Dog Breed Genetic Family Tree](https://dogsizecomparison.com/lineage/) | [German](https://dogsizecomparison.com/de/stammbaum/): All 274 breeds mapped from the gray wolf across 9 genetic lineages.
 - [Genetic Health & DNA Panels Guide](https://dogsizecomparison.com/genetics-health/) | [German](https://dogsizecomparison.com/de/erbkrankheiten/): MDR1, DM, PRA, EIC, vWD1, IVDD, DCM and HD/ED linked to affected breeds.
 - [10 Dog Sports & Activities Matrix](https://dogsizecomparison.com/sports/) | [German](https://dogsizecomparison.com/de/hundesport/): Agility, Mantrailing, Fast CAT, Canicross, Dock Diving, Flyball, Herding and Therapy.
 - [Rare & Vulnerable Native Dog Breeds](https://dogsizecomparison.com/conservation/) | [German](https://dogsizecomparison.com/de/bedrohte-rassen/): Watchlist from The Kennel Club & German GEH Red List.
@@ -31,7 +31,7 @@
 - [Start Here: First-Time Dog Owner 8-Step Roadmap](https://dogsizecomparison.com/start-here/) | [German](https://dogsizecomparison.com/de/einstieg/): Interactive beginner checklist.
 
 ## Core Reference Hubs
-- [All 272 Dog Breeds A–Z](https://dogsizecomparison.com/breeds/) | [German directory](https://dogsizecomparison.com/de/rassen/)
+- [All 274 Dog Breeds A–Z](https://dogsizecomparison.com/breeds/) | [German directory](https://dogsizecomparison.com/de/rassen/)
 - [Head-to-Head Breed Comparisons](https://dogsizecomparison.com/compare/) | [German comparisons](https://dogsizecomparison.com/de/vergleich/)
 - [Wolves & Wild Canids vs Dogs](https://dogsizecomparison.com/wolves/) | [German wolf hub](https://dogsizecomparison.com/de/woelfe/)
 - [Free Printable To-Scale Posters](https://dogsizecomparison.com/posters/) | [German posters](https://dogsizecomparison.com/de/poster/)
@@ -99,4 +99,4 @@
 - [Japanese dog breeds, drawn to scale](https://dogsizecomparison.com/posters/japanese-dog-breeds-to-scale/): Seven Japanese breeds drawn to scale from smallest to largest, with their traditional roles from imperial lapdog to mountain boar hunter.
 
 ## Complete Index
-- [XML Sitemap (1192 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)
+- [XML Sitemap (1208 indexed EN & DE URLs)](https://dogsizecomparison.com/sitemap.xml)

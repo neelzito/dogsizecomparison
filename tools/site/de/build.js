@@ -166,7 +166,7 @@ module.exports = function buildDe(ctx) {
   <p class="muted small">Allgemeine Tendenzen der Rasse; einzelne Hunde sind verschieden.</p>
   <p><a href="/de/rassefinder/?size=${b.size.toLowerCase()}&amp;energy=${t.energy}">Ähnliche Rassen im Rassefinder →</a></p></div>`;
   }
-  const SRC_NAME = { AKC: "des American Kennel Club (AKC)", FCI: "der FCI", UKC: "des United Kennel Club (UKC)", PTCA: "der PTCA", RSCE: "der Real Sociedad Canina de España (RSCE)", Xunta: "der Xunta de Galicia (offizieller galicischer Standard)", VDH: "des VDH (nationale Rasse)" };
+  const SRC_NAME = { AKC: "des American Kennel Club (AKC)", FCI: "der FCI", UKC: "des United Kennel Club (UKC)", PTCA: "der PTCA", RSCE: "der Real Sociedad Canina de España (RSCE)", Xunta: "der Xunta de Galicia (offizieller galicischer Standard)", VDH: "des VDH (nationale Rasse)", JHTV: "des Jagdlichen Heideterrier Vereins (JHTV)" };
 
   // Measured sprint speed (AKC Fast CAT) for a breed page: section, FAQ answer, fact tile, race link.
   function breedSpeed(b, ref) {
@@ -253,7 +253,7 @@ module.exports = function buildDe(ctx) {
     const body = `${cr.html}
 <header class="page-head">
   <h1>${esc(n(b))}: Charakter, Größe &amp; Alltag</h1>
-  <p class="lede">${esc(n(b))}: ${sizeAdj(b)} Hunderasse ${esc(ausOrigin(b.origin))}${b.group === "Designer / Mixed" ? "" : `, ${esc(GROUP_DE[b.group].one)}`}. ${enAlias ? `Englisch: ${esc(enAlias)}. ` : ""}${b.aliases.length ? `Auch bekannt als ${esc(listDe(b.aliases))}. ` : ""}Wesen, Alltag, Größe und Gewicht maßstabsgetreu im Überblick.</p>
+  <p class="lede">${esc(n(b))}: ${sizeAdj(b)} Hunderasse ${esc(ausOrigin(b.origin))}${b.group === "Designer / Mixed" ? "" : `, ${esc(GROUP_DE[b.group].one)}`}. ${enAlias ? `Englisch: ${esc(enAlias)}. ` : ""}${b.aliases.some((x) => x !== n(b)) ? `Auch bekannt als ${esc(listDe(b.aliases.filter((x) => x !== n(b))))}. ` : ""}Wesen, Alltag, Größe und Gewicht maßstabsgetreu im Überblick.</p>
 </header>
 <section class="card">
   ${scene(dogs, { ...SC, title: `${n(b)} maßstabsgetreu neben einem 175 cm großen Menschen und ${name.einem(ref)}` })}
@@ -937,7 +937,7 @@ ${faq.html}
 <script src="/js/quiz.js" defer></script>`;
     emit(url, page({
       url, current: "/de/rassefinder/",
-      title: "Hunderassen-Quiz & Kostenloser PDF-Report (272 Rassen)",
+      title: "Hunderassen-Quiz & Kostenloser PDF-Report (274 Rassen)",
       description: `17 Fragen, ${N} Rassen: dein bester Treffer, vier weitere und beliebte Rassen zum Überlegen. Ganzes Ergebnis sofort, ohne Bezahlung, ohne E-Mail.`,
       body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunderassen-Quiz & PDF-Report", inLanguage: "de", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
     }), 0.85, "/breed-quiz/");

@@ -27,13 +27,14 @@ SRC = os.path.join(ROOT, "img", "dogs")
 OUT = os.path.join(SRC, "web")
 MAX_W = 720
 STICKER = {"brittany": 11}   # drawn with a white sticker border this many source pixels wide; it is trimmed off
+GAPS = {"jagdterrier": [(766, 728), (756, 656)], "heideterrier": [(786, 750)]}   # (x, y) source pixels in gaps cutout() misses
 THUMB = (144, 100)   # list thumbnails are shown at up to 72 x 50 px
 THUMB_DIR = os.path.join(SRC, "thumb")
 BG_MAX_DARK = 14     # a pixel is background-ish if 255 - min(r,g,b) <= this
 EDGE_SOFT = 40       # darkness above BG_MAX_DARK at which an edge pixel becomes fully opaque
 
 
-def cutout(im):
+def cutout(im, gaps=()):
     rgb = np.asarray(im.convert("RGB")).astype(np.float32)
     dark = 255 - rgb.min(axis=2)
     cand = dark <= BG_MAX_DARK
@@ -55,6 +56,9 @@ def cutout(im):
         ring = ndimage.binary_dilation(m, iterations=3) & ~m
         if float(np.median(lum[ring])) < 200:
             bg |= m
+    if gaps:   # narrow slits between the legs that are too small or too shaded for the rule above
+        lab_g, _ = ndimage.label(dark <= 60)
+        bg |= np.isin(lab_g, [lab_g[y, x] for x, y in gaps if lab_g[y, x]])
     alpha = np.where(bg, 0.0, 1.0)
     # soft 2px band just inside the background edge
     band = ndimage.binary_dilation(bg, iterations=2) & ~bg
@@ -186,7 +190,7 @@ def main():
             data[i] = [round(im.width / im.height, 4), round(o.get("y", wy), 4), round(o.get("x", wx), 4)]
             continue
         src = Image.open(os.path.join(SRC, i + ".png"))
-        im = cutout_gentle(src, gentle[i]) if i in gentle else cutout(src)
+        im = cutout_gentle(src, gentle[i]) if i in gentle else cutout(src, GAPS.get(i, ()))
         if i in STICKER:
             im = trim_border(im, STICKER[i])
         bbox = im.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()

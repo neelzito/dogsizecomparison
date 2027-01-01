@@ -1,5 +1,5 @@
 /* Behaviour-First Dog Breed Match Quiz & Editorial PDF Dossier (/breed-quiz/, /de/rassen-quiz/).
- * Scores all 272 breeds across 17 behaviour & lifestyle questions (or renders a Finder shortlist via #shortlist=a,b,c),
+ * Scores all 274 breeds across 17 behaviour & lifestyle questions (or renders a Finder shortlist via #shortlist=a,b,c),
  * building a consultation-grade report with 6-axis SVG radar chart, to-scale lineup, Top 5 behaviour matrix,
  * health/welfare flags, personalised No-Go list, tailored breeder checklist, and A4 vector Print-to-PDF layout. */
 (() => {

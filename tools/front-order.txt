@@ -283,3 +283,5 @@ otterhound
 cesky-terrier
 american-hairless-terrier
 sussex-spaniel
+jagdterrier
+heideterrier

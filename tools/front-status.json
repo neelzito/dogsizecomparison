@@ -1664,6 +1664,24 @@
   "pick": 1,
   "state": "approved"
  },
+ "heideterrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "check failed: [Errno 2] No such file or directory: '/Users/nilsbuehler/Library/Mobile Documents/com~apple~CloudDocs/MILIVON/Projects/Dog comparison/img/dogs/web/heideterrier.webp'"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": [
+     "check failed: cannot identify image file '/Users/nilsbuehler/Library/Mobile Documents/com~apple~CloudDocs/MILIVON/Projects/Dog comparison/img/dogs/web/heideterrier.webp'"
+    ]
+   }
+  ],
+  "pick": 1,
+  "state": "approved"
+ },
  "hovawart": {
   "drawings": [
    {
@@ -1800,6 +1818,22 @@
    }
   ],
   "pick": 1,
+  "state": "approved"
+ },
+ "jagdterrier": {
+  "drawings": [
+   {
+    "n": 1,
+    "warnings": [
+     "one side sticks out (hind paw, turned)?"
+    ]
+   },
+   {
+    "n": 2,
+    "warnings": []
+   }
+  ],
+  "pick": 2,
   "state": "approved"
  },
  "japanese-chin": {

@@ -125,6 +125,12 @@ const PAIRS_CURATED = [
   ["belgian-malinois", "czechoslovakian-wolfdog"],
   ["bluetick-coonhound", "treeing-walker-coonhound"],
   ["border-terrier", "patterdale-terrier"],
+  ["heideterrier", "jagdterrier"],
+  ["airedale-terrier", "heideterrier"],
+  ["jagdterrier", "patterdale-terrier"],
+  ["jagdterrier", "welsh-terrier"],
+  ["american-hairless-terrier", "welsh-terrier"],
+  ["american-pit-bull-terrier", "kerry-blue-terrier"],
   ["borzoi", "scottish-deerhound"],
   ["boykin-spaniel", "english-cocker-spaniel"],
   ["bullmastiff", "dogue-de-bordeaux"],
@@ -309,7 +315,7 @@ const SEO_OVERRIDES = {
   },
   "/de/rassefinder/": {
     title: "Hunderassen-Finder: Passende Rasse nach Größe & Alltag filtern",
-    description: "Filtere 272 Hunderassen nach Schulterhöhe, Gewicht, Energie, Haaren, Wohnungstauglichkeit, Kindern und Flugzeugkabine – kostenlos & ohne Anmeldung.",
+    description: "Filtere 274 Hunderassen nach Schulterhöhe, Gewicht, Energie, Haaren, Wohnungstauglichkeit, Kindern und Flugzeugkabine – kostenlos & ohne Anmeldung.",
   },
 };
 

@@ -1,6 +1,6 @@
 /*
  * Interactive "Guess the Dog Breed!" Visual, Silhouette & Front-View Quiz
- * (/guess-the-breed/ & /de/rasse-raten/) powered by all 272 dog drawings.
+ * (/guess-the-breed/ & /de/rasse-raten/) powered by all 274 dog drawings.
  */
 (function () {
   "use strict";

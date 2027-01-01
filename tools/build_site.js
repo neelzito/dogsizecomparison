@@ -276,7 +276,7 @@ function breedPage(b) {
     ["Height rank", `${ordinal(byHeight.indexOf(b) + 1)} of ${N}`],
     ...(sp ? [sp.fact] : []),
   ];
-  const SRC_NAME = { AKC: "American Kennel Club (AKC)", FCI: "FCI", UKC: "United Kennel Club (UKC)", PTCA: "PTCA", RSCE: "Real Sociedad Canina de España (RSCE)", Xunta: "official Galician (Xunta de Galicia)", VDH: "German Kennel Club (VDH)" };
+  const SRC_NAME = { AKC: "American Kennel Club (AKC)", FCI: "FCI", UKC: "United Kennel Club (UKC)", PTCA: "PTCA", RSCE: "Real Sociedad Canina de España (RSCE)", Xunta: "official Galician (Xunta de Galicia)", VDH: "German Kennel Club (VDH)", JHTV: "Jagdlicher Heideterrier Verein (JHTV)" };
   const srcLine = !b.source ? "" : b.source.src === "Typical"
     ? `There is no official breed standard, so these are typical ranges.${b.source.note ? ` ${b.source.note}` : ""}`
     : `Sizes follow the ${SRC_NAME[b.source.src] || b.source.src} breed standard.${b.source.note ? ` ${b.source.note}` : ""}`;
@@ -969,7 +969,7 @@ ${faq.html}
 <script src="/js/quiz.js" defer></script>`;
   emit(url, page({
     url, current: "/breed-finder/",
-    title: "Dog Breed Quiz & Free PDF Compatibility Report (272 Breeds)",
+    title: "Dog Breed Quiz & Free PDF Compatibility Report (274 Breeds)",
     description: `17 questions, ${N} breeds: your best match, four more to meet and popular breeds to think twice about. Full result at once: no payment, no email.`,
     body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog breed match quiz & PDF report", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
   }), 0.85);
