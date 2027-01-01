@@ -823,7 +823,7 @@ a.info:hover, a.info:focus-visible { border-color: var(--accent); background: va
 .cmp-table tr.cmp-sec-row th { background: var(--surface-2); font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-3); padding-top: 8px; padding-bottom: 8px; }
 .quiz-must { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 12px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); font-size: 13px; color: var(--ink-2); cursor: pointer; }
 .quiz-must input { accent-color: var(--accent); width: 15px; height: 15px; margin: 0; }
-.quiz-must-bar { margin-top: 12px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.quiz-must-bar { margin: 12px 0 14px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .quiz-must-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .qmust-chip { border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-2); border-radius: 999px; padding: 4px 10px; font: 600 12.5px var(--font); cursor: pointer; }
 .qmust-chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -1140,7 +1140,7 @@ a.info:hover, a.info:focus-visible { border-color: var(--accent); background: va
   border-bottom: 2px solid rgba(229, 183, 90, .45);
 }
 .dr-kicker { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; color: var(--gold); margin-bottom: 5px; }
-.dr-title { margin: 0 0 6px; font-family: var(--font-display); font-weight: 600; font-size: 1.8rem; line-height: 1.12; color: #ffffff; letter-spacing: -.02em; }
+.dr-mast .dr-title { margin: 0 0 6px; font-family: var(--font-display); font-weight: 600; font-size: 1.8rem; line-height: 1.12; color: #ffffff; letter-spacing: -.02em; }
 .dr-sub { margin: 0; color: #c7d5e4; font-size: 14.5px; max-width: 60ch; }
 .dr-meta-box { background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); border-radius: 10px; padding: 10px 14px; font-size: 12.5px; color: #e6eef6; line-height: 1.55; min-width: 195px; }
 .dr-meta-box strong { color: var(--gold); }
@@ -1255,6 +1255,22 @@ a.info:hover, a.info:focus-visible { border-color: var(--accent); background: va
 .dr-nogo-list li { margin-bottom: 3px; }
 .dr-nogo-list li::marker { color: #b91c1c; }
 
+.quiz-free { margin: 12px 0 0; text-align: right; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.qr { margin-bottom: 14px; }
+.qr h2 { margin: 0 0 12px; font-family: var(--font-display); font-size: 1.45rem; }
+.qr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 12px; }
+.qr-card { padding: 14px 16px; border: 1px solid var(--line); border-top: 4px solid #2f6db5; border-radius: 12px; background: var(--bg); }
+.qr-best { border-top-color: #2d7a4d; }
+.qr-avoid { border-top-color: #b91c1c; }
+.qr-label { display: block; font-size: 12.5px; font-weight: 700; color: var(--ink-2); }
+.qr-card img { display: block; width: 100%; height: 120px; object-fit: contain; margin: 10px 0; }
+.qr-card h3 { margin: 0 0 2px; font-size: 1.1rem; }
+.qr-pct { font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.qr-card p { margin: 8px 0 0; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
+.qr > p { margin: 0; }
+.dr-ready-tip { display: block; margin-top: 2px; }
+.dr-ready input:checked + span .dr-ready-tip { display: none; }
+
 .dr-check-sec { border-top: 4px solid #2d7a4d; }
 .dr-check-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 14px; }
 @media (max-width: 760px) { .dr-check-grid { grid-template-columns: 1fr; } }
@@ -1280,7 +1296,7 @@ a.info:hover, a.info:focus-visible { border-color: var(--accent); background: va
 @media print {
   * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
   .topbar, .site-foot, .crumbs, .cta-row, .stage-actions, .atlas-toolbar, .skip, .nav-search, .discover, .embed-box, .no-print, .quiz-banner, .faq { display: none !important; }
-  body:has(.dr-dossier) .page-head, body:has(.dr-dossier) .disclaimer { display: none !important; }
+  body:has(.dr-dossier) .faq-block, body:has(.dr-dossier) .page-head, body:has(.dr-dossier) .disclaimer { display: none !important; }
   body { background: #ffffff !important; color: #161616 !important; font-size: 9.8pt; line-height: 1.4; }
   .wrap { max-width: none; padding: 0; }
   .card, .panel, .stage-card { box-shadow: none !important; border: 1px solid #d4cfc5 !important; background: #ffffff !important; }
@@ -1290,13 +1306,16 @@ a.info:hover, a.info:focus-visible { border-color: var(--accent); background: va
   .dr-page-break { break-before: page; page-break-before: always; }
   .dr-cover { padding: 14pt 16pt; border-top: 0 !important; }
   .dr-mast { margin: -14pt -16pt 12pt; padding: 14pt 16pt 12pt; background: #0b1930 !important; color: #f6f1e6 !important; }
-  .dr-title { font-size: 19pt; color: #ffffff !important; }
+  .dr-mast .dr-title { font-size: 19pt; color: #ffffff !important; }
   .dr-exec-grid { grid-template-columns: 1.15fr 0.95fr !important; gap: 12pt; margin-top: 10pt; }
   .dr-radar-svg { max-width: 240pt; }
   .dr-scale-box { margin-top: 10pt; padding-top: 8pt; }
   .dr-scale-box .scene svg { max-height: 165pt; width: 100%; }
-  .dr-matrix { font-size: 8.5pt; }
-  .dr-matrix th, .dr-matrix td { padding: 5pt 6pt; }
+  .dr-matrix { font-size: 8pt; table-layout: fixed; }
+  .dr-matrix th, .dr-matrix td { padding: 5pt 4pt; }
+  .dr-matrix thead th, .dr-matrix thead th:first-child { min-width: 0; }
+  .dr-matrix tbody th { white-space: normal; }
+  .dr-matrix th, .dr-matrix td { overflow-wrap: anywhere; hyphens: auto; }
   .dr-sec-banner { padding: 10pt 14pt; margin-bottom: 8pt; }
   .dr-deep-list { gap: 9pt; margin-top: 8pt; }
   .dr-breed-card { padding: 11pt 13pt; break-inside: avoid; page-break-inside: avoid; border-left: 3pt solid #2d7a4d !important; }

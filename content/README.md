@@ -71,6 +71,8 @@ Each breed page shows a real photo from Wikimedia Commons with the credit the li
 
 `content/traits.json` rates every breed 1–3 for `[energy, shedding, grooming, good with children, suits first-time owners, suits apartments]`. The ratings feed the "at a glance" card on breed pages and the filters on `/breed-finder/`. The build fails if a breed has no entry, so add one whenever you add a breed. In the finder, the checkboxes keep only the best rating: shedding or grooming 1, or children, first-time owners or apartments 3.
 
+The breed quiz (`js/quiz.js`) also scores stairs, summer heat and monthly budget. Stairs and budget are worked out from weight, back-problem flags and running costs. Heat risk comes from the `HEAT_HIGH` and `HEAT_RAISED` lists in `tools/build_site.js`: when you add a flat-faced, thick-coated or heat-sensitive breed, add it there.
+
 ## Privacy
 
 Visitor counts use Cloudflare Web Analytics (`content/site.json`; turned back on 2026-12-17). The English and German privacy notices disclose it and describe the theme and units saved in local storage. If you turn analytics off, remove the Cloudflare paragraph from both notices. Review both notices when changing browser storage or external services.

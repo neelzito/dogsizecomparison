@@ -907,7 +907,7 @@ function finderPage() {
   const sel = (name, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${name}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
   const body = `${cr.html}
 <header class="page-head"><h1>Dog breed finder</h1><p class="lede">Filter ${N} breeds by size, energy, shedding and lifestyle, then shortlist your favourites to compare side by side.</p></header>
-<div class="card quiz-banner"><div><strong>Not sure which traits to filter?</strong><br><span class="muted small">Answer 14 quick behaviour &amp; lifestyle questions to get your personal Breed Compatibility Report + downloadable PDF.</span></div><a class="btn" href="/breed-quiz/">Take the Breed Match Quiz →</a></div>
+<div class="card quiz-banner"><div><strong>Not sure which traits to filter?</strong><br><span class="muted small">Answer 17 quick behaviour &amp; lifestyle questions to get your personal Breed Compatibility Report + downloadable PDF.</span></div><a class="btn" href="/breed-quiz/">Take the Breed Match Quiz →</a></div>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Breed filters">
   <label class="ff"><span class="ff-k">Search</span><input type="search" name="q" placeholder="Breed or other name…" autocomplete="off"></label>
@@ -952,12 +952,13 @@ function quizPage() {
   const url = "/breed-quiz/";
   const cr = crumbs([["/", "Home"], ["/breed-finder/", "Breed finder"], [url, "Breed match quiz"]]);
   const faq = faqBlock([
-    ["How does the breed match quiz work?", `It scores all ${N} breeds on this site across 14 behaviour-first and lifestyle factors — home, kids, daily activity, experience, alone time, barking, prey drive, guarding, other dogs, trainability, size, cabin travel, shedding, and grooming — then builds a full Breed Compatibility Dossier with a 6-axis radar chart, Top 5 deep dives, No-Go warnings, and a tailored breeder checklist.`],
+    ["How does the breed match quiz work?", `It scores all ${N} breeds on this site across 17 behaviour-first and lifestyle factors — home, stairs, kids, daily activity, experience, alone time, summer heat, barking, prey drive, guarding, other dogs, trainability, size, cabin travel, monthly budget, shedding, and grooming — then builds a full Breed Compatibility Dossier with a 6-axis radar chart, Top 5 deep dives, No-Go warnings, and a tailored breeder checklist.`],
     ["Can I download my results as a PDF report?", "Yes — completely free, with no email or paywall. Click 'Download PDF Report' on your results page to save a clean, multi-page A4 vector PDF complete with your lifestyle radar chart, to-scale breed lineup, Top 5 behaviour matrix, No-Go breeds, and printable breeder checklist."],
+    ["How does the quiz judge heat and stairs?", 'Heat risk is raised for flat-faced, thick-coated and very heavy breeds. It builds on a <a href="https://doi.org/10.1038/s41598-020-66015-8" rel="noopener">2020 study of UK vet records</a>, which found the highest odds of heatstroke in breeds such as the Chow Chow and Bulldog, and on our own breed profiles. Stairs count against dogs that are hard to carry and breeds prone to back problems. Both are our own simplified ratings, not veterinary advice.'],
     ["How should I use the results?", "Use your Top 5 matches and dealbreaker toggles to refine your shortlist, check the health-screening and No-Go sections carefully, and bring the printed checklist when meeting breeders or shelters."],
   ], "Breed match quiz: common questions");
   const body = `${cr.html}
-<header class="page-head"><h1>Which dog breed fits you best?</h1><p class="lede">Answer 14 honest behaviour &amp; lifestyle questions to match across ${N} breeds — and get a free personal Compatibility Report with a 6-axis radar chart, No-Go list, breeder checklist, and downloadable PDF.</p></header>
+<header class="page-head"><h1>Which dog breed fits you best?</h1><p class="lede">Find your best match among ${N} breeds, four more worth meeting, and the popular breeds to think twice about. <strong>17 questions. You see the full result straight away: no payment, no email.</strong></p></header>
 <div id="quiz-app"></div>
 <aside class="disclaimer" role="note">Matches reflect general breed tendencies summarised from kennel-club descriptions. Individual dogs vary widely by upbringing and genetics; always meet the dog and consult breeders, rescues, or your vet. <a href="/about/#disclaimer">Disclaimer</a>.</aside>
 ${faq.html}
@@ -969,7 +970,7 @@ ${faq.html}
   emit(url, page({
     url, current: "/breed-finder/",
     title: "Dog Breed Quiz & Free PDF Compatibility Report (272 Breeds)",
-    description: `Free 14-question behaviour-first dog breed quiz across ${N} breeds: get a full Compatibility Report with radar chart, to-scale Top 3, No-Go list, breeder checklist & PDF export.`,
+    description: `17 questions, ${N} breeds: your best match, four more to meet and popular breeds to think twice about. Full result at once: no payment, no email.`,
     body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Dog breed match quiz & PDF report", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }],
   }), 0.85);
 }
@@ -1263,6 +1264,11 @@ const noindexUrls = new Set();
   const BSL = new Set(["american-pit-bull-terrier", "american-staffordshire-terrier", "staffordshire-bull-terrier", "bull-terrier", "dogo-argentino", "tosa", "cane-corso", "caucasian-shepherd-dog", "central-asian-shepherd-dog", "kangal-shepherd-dog", "anatolian-shepherd-dog", "boerboel", "rottweiler", "neapolitan-mastiff", "bullmastiff", "dogue-de-bordeaux", "american-bulldog", "american-bully"]);
   const MERLE = new Set(["australian-shepherd", "border-collie", "shetland-sheepdog", "rough-collie", "smooth-collie", "miniature-american-shepherd", "cardigan-welsh-corgi", "dachshund-standard", "dachshund-miniature", "great-dane", "catahoula-leopard-dog", "beauceron", "chihuahua", "aussiedoodle-standard", "mudi", "pyrenean-shepherd"]);
   const SIGHTHOUND = new Set(["greyhound", "whippet", "italian-greyhound", "afghan-hound", "borzoi", "saluki", "sloughi", "azawakh", "irish-wolfhound", "scottish-deerhound", "pharaoh-hound", "ibizan-hound", "silken-windhound", "silken-windsprite"]);
+  // Heat risk, 3 = high: flat faces (BRACHY) plus breeds whose own page warns about heat. 2 = raised: thick
+  // shedding coats, dogs over 50 kg and breeds with higher odds in the VetCompass study of UK dogs
+  // (Hall et al. 2020, doi 10.1038/s41598-020-66015-8). Everything else is 1.
+  const HEAT_HIGH = new Set(["chow-chow", "alaskan-malamute", "siberian-husky", "samoyed", "bernese-mountain-dog", "greater-swiss-mountain-dog", "newfoundland", "landseer-european", "leonberger", "saint-bernard", "tibetan-mastiff", "great-pyrenees", "pyrenean-mastiff", "caucasian-shepherd-dog", "neapolitan-mastiff", "mastiff-english", "american-bully", "keeshond", "norwegian-elkhound", "finnish-lapphund", "old-english-sheepdog", "chinese-shar-pei", "akita-american", "akita-inu-japanese"]);
+  const HEAT_RAISED = new Set(["golden-retriever", "greyhound", "english-springer-spaniel", "bouvier-des-flandres", "black-russian-terrier", "norwich-terrier", "shiba-inu"]);
   const BAER = new Set(["dalmatian", "australian-cattle-dog", "dogo-argentino", "bull-terrier", "miniature-bull-terrier", "english-setter", "jack-russell-terrier", "parson-russell-terrier", "boston-terrier", "old-english-sheepdog"]);
   const MVD = new Set(["cavalier-king-charles-spaniel", "cavapoo", "cavachon", "english-toy-spaniel", "chihuahua", "dachshund-miniature", "whippet"]);
 
@@ -1303,7 +1309,9 @@ const noindexUrls = new Set();
       if (!sp.includes("mantrailing")) sp.push("mantrailing");
       if (b.traits.energy >= 2 && wAvg <= 30 && !sp.includes("agility")) sp.push("agility");
     }
-    meta[b.id] = { t: [...tSet].slice(0, 5), f: flags, s: sp.slice(0, 3) };
+    const heat = BRACHY.has(b.id) || HEAT_HIGH.has(b.id) ? 3
+      : HEAT_RAISED.has(b.id) || wAvg > 50 || (b.traits.shed === 3 && b.traits.groom >= 2) ? 2 : 1;
+    meta[b.id] = { t: [...tSet].slice(0, 5), f: flags, s: sp.slice(0, 3), ...(heat > 1 ? { h: heat } : {}) };
   }
   fs.writeFileSync(path.join(ROOT, "js/breed-extras.js"), `// Generated by tools/build_site.js — breed traits, behaviour, speed & report metadata for js/app.js and js/quiz.js.\nwindow.BREED_TRAITS=${JSON.stringify(traits)};\nwindow.BREED_BEHAV=${JSON.stringify(behav)};\nwindow.BREED_SPEED=${JSON.stringify(speed)};\nwindow.BREED_META=${JSON.stringify(meta)};\n`);
 }

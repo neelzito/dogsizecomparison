@@ -876,7 +876,7 @@ ${L.posterCards(L.GROUP_KEYS.map((k) => k + "De"), "de")}
     const sel = (nm, label, opts) => `<label class="ff"><span class="ff-k">${label}</span><select name="${nm}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>`;
     const body = `${cr.html}
 <header class="page-head"><h1>Rassefinder für Hunde</h1><p class="lede">Filtere ${N} Rassen nach Größe, Energie, Haaren und Lebensstil und merk dir deine Favoriten für den direkten Größenvergleich vor.</p></header>
-<div class="card quiz-banner"><div><strong>Unsicher, welche Filter passen?</strong><br><span class="muted small">Beantworte 14 ehrliche Alltags- &amp; Verhaltensfragen und erhalte deinen persönlichen Rassen-Report inklusive PDF-Download.</span></div><a class="btn" href="/de/rassen-quiz/">Zum Rassen-Quiz →</a></div>
+<div class="card quiz-banner"><div><strong>Unsicher, welche Filter passen?</strong><br><span class="muted small">Beantworte 17 ehrliche Alltags- &amp; Verhaltensfragen und erhalte deinen persönlichen Rassen-Report inklusive PDF-Download.</span></div><a class="btn" href="/de/rassen-quiz/">Zum Rassen-Quiz →</a></div>
 <div class="finder">
 <form class="card finder-form" id="finder" onsubmit="return false" aria-label="Rassefilter">
   <label class="ff"><span class="ff-k">Suche</span><input type="search" name="q" placeholder="Rasse oder anderer Name …" autocomplete="off"></label>
@@ -919,12 +919,13 @@ ${faq.html}
     const url = "/de/rassen-quiz/";
     const cr = crumbs([home, ["/de/rassefinder/", "Rassefinder"], [url, "Rassen-Quiz"]]);
     const faq = faqBlock([
-      ["Wie funktioniert das Rassen-Quiz?", `Es bewertet alle ${N} Hunderassen anhand von 14 ehrlichen Alltags- und Verhaltensfragen – Wohnsituation, Kinder, Aktivität, Erfahrung, Alleinbleiben, Bellen, Jagdtrieb, Schutztrieb, Artgenossen, Trainierbarkeit, Größe, Flugkabine, Haaren und Pflege – und erstellt einen kompletten Rassen-Report mit 6-Achsen-Radar, Top-5-Analyse, No-Go-Liste und Züchter-Checkliste.`],
+      ["Wie funktioniert das Rassen-Quiz?", `Es bewertet alle ${N} Hunderassen anhand von 17 ehrlichen Alltags- und Verhaltensfragen – Wohnsituation, Treppen, Kinder, Aktivität, Erfahrung, Alleinbleiben, Sommerhitze, Bellen, Jagdtrieb, Schutztrieb, Artgenossen, Trainierbarkeit, Größe, Flugkabine, Monatsbudget, Haaren und Pflege – und erstellt einen kompletten Rassen-Report mit 6-Achsen-Radar, Top-5-Analyse, No-Go-Liste und Züchter-Checkliste.`],
       ["Kann ich die Auswertung kostenlos als PDF herunterladen?", "Ja – komplett kostenlos, ohne E-Mail-Zwang und ohne Bezahlschranke. Über „PDF-Report herunterladen“ speicherst du ein druckreifes A4-Dossier mit Vektorgrafiken, Größenvergleich, Verhaltensmatrix, No-Go-Rassen und abhakbarer Checkliste."],
+      ["Wie bewertet das Quiz Hitze und Treppen?", 'Das Hitze-Risiko ist bei flachen Schnauzen, dichtem Fell und sehr schweren Rassen erhöht. Grundlage sind eine <a href="https://doi.org/10.1038/s41598-020-66015-8" rel="noopener">Studie von 2020 mit britischen Tierarztdaten</a>, in der Rassen wie Chow-Chow und Englische Bulldogge am häufigsten betroffen waren, und unsere eigenen Rasseporträts. Treppen zählen gegen Hunde, die sich schwer tragen lassen, und gegen Rassen mit Neigung zu Rückenproblemen. Beides sind unsere eigenen, vereinfachten Einstufungen und kein tierärztlicher Rat.'],
       ["Wie nutze ich den Report am besten?", "Nutze deine Top 5 und die Live-K.-o.-Filter zur Eingrenzung, prüfe die Gesundheits- und No-Go-Hinweise genau und nimm die ausgedruckte Checkliste mit zum Züchter- oder Tierheimtermin."],
     ], "Rassen-Quiz: häufige Fragen");
     const body = `${cr.html}
-<header class="page-head"><h1>Welche Hunderasse passt zu dir?</h1><p class="lede">Beantworte 14 ehrliche Verhaltens- &amp; Alltagsfragen über ${N} Rassen – und erhalte kostenlos deinen persönlichen Kompatibilitäts-Report mit Radar-Grafik, No-Go-Liste, Züchter-Checkliste &amp; PDF-Export.</p></header>
+<header class="page-head"><h1>Welche Hunderasse passt zu dir?</h1><p class="lede">Finde unter ${N} Rassen deine beste Übereinstimmung, vier weitere zum Kennenlernen und die beliebten Rassen, die du dir gut überlegen solltest. <strong>17 Fragen. Du siehst das ganze Ergebnis sofort: ohne Bezahlung, ohne E-Mail.</strong></p></header>
 <div id="quiz-app"></div>
 <aside class="disclaimer" role="note">Die Treffer basieren auf typischen Rassemerkmalen laut Zuchtverbänden. Einzelne Hunde variieren je nach Erziehung und Genetik stark; lerne den Hund vorab kennen und sprich mit Züchtern, Tierschutz oder Tierarzt. <a href="/de/ueber-die-daten/#haftungsausschluss">Haftungsausschluss</a>.</aside>
 ${faq.html}
@@ -937,7 +938,7 @@ ${faq.html}
     emit(url, page({
       url, current: "/de/rassefinder/",
       title: "Hunderassen-Quiz & Kostenloser PDF-Report (272 Rassen)",
-      description: `Kostenloser 14-Fragen-Hunderassentest über ${N} Rassen: Persönlicher Kompatibilitäts-Report mit Radar-Chart, Top-3-Größenvergleich, No-Go-Liste, Züchter-Checkliste & PDF-Download.`,
+      description: `17 Fragen, ${N} Rassen: dein bester Treffer, vier weitere und beliebte Rassen zum Überlegen. Ganzes Ergebnis sofort, ohne Bezahlung, ohne E-Mail.`,
       body, ld: [cr.ld, faq.ld, { "@type": "WebApplication", name: "Hunderassen-Quiz & PDF-Report", inLanguage: "de", url: L.SITE + url, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" } }],
     }), 0.85, "/breed-quiz/");
   }

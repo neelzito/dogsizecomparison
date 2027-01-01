@@ -1,5 +1,5 @@
 /* Behaviour-First Dog Breed Match Quiz & Editorial PDF Dossier (/breed-quiz/, /de/rassen-quiz/).
- * Scores all 272 breeds across 14 behaviour & lifestyle questions (or renders a Finder shortlist via #shortlist=a,b,c),
+ * Scores all 272 breeds across 17 behaviour & lifestyle questions (or renders a Finder shortlist via #shortlist=a,b,c),
  * building a consultation-grade report with 6-axis SVG radar chart, to-scale lineup, Top 5 behaviour matrix,
  * health/welfare flags, personalised No-Go list, tailored breeder checklist, and A4 vector Print-to-PDF layout. */
 (() => {
@@ -64,6 +64,10 @@
       url: DE ? `/de/rassen/${SLUGS_DE[id] || id}/` : `/breeds/${id}/`,
     };
     b.cabin = cabinOf(b);
+    // 1 = fine, 2 = needs care, 3 = poor fit. Stairs: can the dog be carried, and is its back at risk?
+    const longBack = (mt.f || []).includes("ivdd");
+    b.stairs = wAvg >= 40 || (longBack && wAvg >= 15) ? 3 : wAvg >= 15 || longBack ? 2 : 1;
+    b.heat = mt.h || 1;
     return b;
   });
 
@@ -169,10 +173,25 @@
     copied: "Link kopiert!",
     compareTop: "Top 3 im Größentool →",
     retake: "Quiz neu starten",
-    takeQuiz: "14-Fragen-Quiz starten →",
+    takeQuiz: "17-Fragen-Quiz starten →",
+    freeNote: "Als Nächstes kommt dein ganzes Ergebnis: kostenlos, ohne E-Mail.",
+    quickTitle: "Dein Ergebnis auf einen Blick",
+    quickBest: "Deine beste Übereinstimmung",
+    quickSecond: "Ebenfalls kennenlernen",
+    quickAvoid: "Beliebt, aber gut überlegen",
+    quickMore: "Der ganze Report mit allen fünf Treffern steht direkt darunter.",
+    readyTitle: "Bevor du dir einen Hund holst",
+    readySub: "Diese Punkte gelten für jede Rasse und zählen nicht in die Übereinstimmung. Hake ab, was geklärt ist.",
+    ready: [
+      ["carer", "Jemand kümmert sich um den Hund, wenn ich krank oder verreist bin.", "Frag zwei Menschen in deiner Nähe, bevor der Hund einzieht, und lass sie ihn früh kennenlernen. Eine Hundepension kann die Reserve sein."],
+      ["time", "Ich kann mir für die ersten Wochen Zeit nehmen.", "Ein Welpe muss alle paar Stunden raus und lernt das Alleinbleiben nur in kleinen Schritten. Plane Urlaub ein oder denk über einen erwachsenen Hund nach."],
+      ["fence", "Es gibt einen sicher eingezäunten Platz zum Freilaufen.", "Ein eigener Garten ist kein Muss. Such einen eingezäunten Hundeplatz in der Nähe und nimm bis dahin eine Schleppleine."],
+      ["car", "Der Hund kommt sicher zum Tierarzt und passt ins Auto.", "Miss den Kofferraum aus und vergleiche ihn mit der Boxengröße im Report. Ohne Auto: Prüf die Regeln im Nahverkehr und den Weg zur Praxis."],
+      ["vet", "Eine unerwartete Tierarztrechnung wäre bezahlbar.", "Eine Operation kann mehrere Tausend Euro kosten. Hol vor dem Einzug Angebote für eine OP- oder Krankenversicherung ein oder leg monatlich etwas zurück."],
+    ],
     resSub: (nPass, total, hasVeto) => hasVeto
-      ? `${nPass} von ${total} Rassen erfüllen alle deine Muss-Kriterien – bewertet nach 14 Verhaltens- & Alltagsfaktoren.`
-      : `Alle ${total} Rassen wurden nach deinen 14 Verhaltens- & Alltagsantworten ausgewertet.`,
+      ? `${nPass} von ${total} Rassen erfüllen alle deine Muss-Kriterien – bewertet nach deinen Antworten zu Verhalten & Alltag.`
+      : `Alle ${total} Rassen wurden nach deinen Antworten zu Verhalten & Alltag ausgewertet.`,
     shortSub: (n) => `Direktvergleich deiner ${n} ausgewählten Rassen aus dem Rassefinder – inklusive Verhalten, Gesundheit, Kosten & Checkliste.`,
     radarTitle: "Dein Alltagsprofil vs. Platz 1",
     radarYou: "Dein Profil",
@@ -214,11 +233,11 @@
     person: "Mensch · 175 cm",
     years: "Jahre",
     sizeLabels: { toy: "Sehr klein (<5 kg)", small: "Klein (5–10 kg)", medium: "Mittel (10–25 kg)", large: "Groß (25–45 kg)", giant: "Riesig (45+ kg)" },
-    qShort: { home: "Wohnung", kids: "Kinder", energy: "Aktivität", novice: "Erfahrung", alone: "Alleinbleiben", bark: "Wenig Bellen", prey: "Wenig Jagdtrieb", guard: "Schutztrieb", dogs: "Andere Hunde", train: "Trainierbarkeit", size: "Größe", cabin: "Kabine", shed: "Haaren", groom: "Pflege" },
+    qShort: { home: "Wohnung", kids: "Kinder", energy: "Aktivität", novice: "Erfahrung", alone: "Alleinbleiben", bark: "Wenig Bellen", prey: "Wenig Jagdtrieb", guard: "Schutztrieb", dogs: "Andere Hunde", train: "Trainierbarkeit", size: "Größe", cabin: "Kabine", stairs: "Treppen", heat: "Heiße Sommer", budget: "Budget", shed: "Haaren", groom: "Pflege" },
     mRows: {
       size: "Größe & Gewicht", life: "Lebenserwartung", energy: "Tägliche Bewegung", cost: "Kosten / Monat",
       cabin: "Flugkabine (≤8 kg)", bark: "Bellen", prey: "Jagd-/Hetztrieb", guard: "Wach-/Schutztrieb",
-      dogs: "Mit Hunden", train: "Trainierbarkeit", alone: "Alleinbleiben", shed: "Haaren", groom: "Fellpflege",
+      dogs: "Mit Hunden", train: "Trainierbarkeit", alone: "Alleinbleiben", shed: "Haaren", groom: "Fellpflege", stairs: "Treppen ohne Aufzug", heat: "Hitze-Risiko",
     },
     lvl3: {
       bark: ["Ruhig", "Mittel", "Bellfreudig"],
@@ -229,6 +248,8 @@
       alone: ["Anhänglich", "Mittel", "Eigenständig"],
       shed: ["Wenig", "Mittel", "Stark"],
       groom: ["Einfach", "Mittel", "Aufwendig"],
+      stairs: ["Unproblematisch", "Mit Vorsicht", "Ungünstig"],
+      heat: ["Nicht erhöht", "Erhöht", "Hoch"],
       cabin: { yes: "Ja", some: "Teils", no: "Nein" },
     },
     printFoot: "dogsizecomparison.com/de/rassen-quiz/ · Kostenloser Rassen-Kompatibilitätsreport · Orientierungshilfe, ersetzt keine individuelle Beratung.",
@@ -256,10 +277,25 @@
     copied: "Link copied!",
     compareTop: "Compare Top 3 to Scale →",
     retake: "Retake Quiz",
-    takeQuiz: "Take 14-Question Quiz →",
+    takeQuiz: "Take 17-Question Quiz →",
+    freeNote: "Your full result comes next: free, no email.",
+    quickTitle: "Your result at a glance",
+    quickBest: "Your best match",
+    quickSecond: "Also worth meeting",
+    quickAvoid: "Popular, but think twice",
+    quickMore: "The full report with all five matches is right below.",
+    readyTitle: "Before you get a dog",
+    readySub: "These points apply to every breed and don't count towards your match. Tick off what is sorted.",
+    ready: [
+      ["carer", "Someone can look after the dog if I'm ill or away.", "Ask two people nearby before the dog moves in, and let them get to know each other early. A boarding kennel can be the backup."],
+      ["time", "I can take time for the first few weeks.", "A puppy needs to go out every few hours and learns to be alone only in small steps. Plan some leave, or consider an adult dog."],
+      ["fence", "There is a securely fenced place to run off the lead.", "You don't need your own garden. Look for a fenced dog field nearby and use a long line until then."],
+      ["car", "The dog can get to the vet safely and fits in the car.", "Measure the boot and compare it with the crate size in this report. No car? Check public transport rules and the route to the vet."],
+      ["vet", "I could pay an unexpected vet bill.", "An operation can cost several thousand. Get insurance quotes before the dog moves in, or put some money aside every month."],
+    ],
     resSub: (nPass, total, hasVeto) => hasVeto
-      ? `${nPass} of ${total} breeds pass all your dealbreakers — ranked across 14 behaviour & lifestyle dimensions.`
-      : `All ${total} breeds scored across your 14 behaviour & lifestyle answers — free, instant, no sign-up.`,
+      ? `${nPass} of ${total} breeds pass all your dealbreakers — ranked by your behaviour & lifestyle answers.`
+      : `All ${total} breeds scored against your behaviour & lifestyle answers — free, instant, no sign-up.`,
     shortSub: (n) => `Head-to-head dossier of your ${n} shortlisted breeds from the Breed Finder — behaviour, welfare, costs & checklist.`,
     radarTitle: "Your Target Profile vs. #1 Match",
     radarYou: "Your Profile",
@@ -301,11 +337,11 @@
     person: "Person · 175 cm",
     years: "yrs",
     sizeLabels: { toy: "Toy (<5 kg)", small: "Small (5–10 kg)", medium: "Medium (10–25 kg)", large: "Large (25–45 kg)", giant: "Giant (45+ kg)" },
-    qShort: { home: "Home", kids: "Kids", energy: "Activity", novice: "Experience", alone: "Alone time", bark: "Quietness", prey: "Low prey", guard: "Guarding", dogs: "Other dogs", train: "Trainability", size: "Size", cabin: "Cabin", shed: "Shedding", groom: "Grooming" },
+    qShort: { home: "Home", kids: "Kids", energy: "Activity", novice: "Experience", alone: "Alone time", bark: "Quietness", prey: "Low prey", guard: "Guarding", dogs: "Other dogs", train: "Trainability", size: "Size", cabin: "Cabin", stairs: "Stairs", heat: "Hot summers", budget: "Budget", shed: "Shedding", groom: "Grooming" },
     mRows: {
       size: "Size & Weight", life: "Lifespan", energy: "Daily Exercise", cost: "Est. Monthly Cost",
       cabin: "Airline Cabin (≤8 kg)", bark: "Barking", prey: "Prey / Chase Drive", guard: "Guarding",
-      dogs: "With Other Dogs", train: "Trainability", alone: "Alone Time", shed: "Shedding", groom: "Grooming",
+      dogs: "With Other Dogs", train: "Trainability", alone: "Alone Time", shed: "Shedding", groom: "Grooming", stairs: "Stairs, No Lift", heat: "Heat Risk",
     },
     lvl3: {
       bark: ["Quiet", "Moderate", "Vocal"],
@@ -316,6 +352,8 @@
       alone: ["Velcro", "Moderate", "Independent"],
       shed: ["Low", "Moderate", "Heavy"],
       groom: ["Easy", "Moderate", "High"],
+      stairs: ["Fine", "With care", "Poor fit"],
+      heat: ["Not raised", "Raised", "High"],
       cabin: { yes: "Yes", some: "Some", no: "No" },
     },
     printFoot: "dogsizecomparison.com/breed-quiz/ · Free Personal Breed Compatibility Report · General breed guidance; always meet individual dogs & consult professionals.",
@@ -330,6 +368,16 @@
         { v: "3", label: DE ? "Stadtwohnung oder Etagenwohnung" : "Apartment or city flat", desc: DE ? "Anpassungsfähige, drinnen ruhige Rassen bevorzugt" : "Favours adaptable, calm indoor dogs" },
         { v: "2", label: DE ? "Haus mit kleinem Garten" : "House with a small yard", desc: DE ? "Flexibel für die meisten kleinen bis großen Rassen" : "Works well for most small to large breeds" },
         { v: "1", label: DE ? "Haus mit großem Grundstück oder ländlich" : "Large garden or rural home", desc: DE ? "Auch große Hof-, Wach- und Laufhunde passen" : "Plenty of room for working, guardian, and giant breeds" },
+      ],
+    },
+    {
+      id: "stairs", phase: "life",
+      q: DE ? "Wie kommst du mit dem Hund nach draußen?" : "How will you and the dog get outside?",
+      sub: DE ? "Welpen, alte und kranke Hunde müssen auf der Treppe oft getragen werden. Hunde mit langem Rücken sollten Treppen möglichst meiden." : "Puppies, old dogs and ill dogs often have to be carried on stairs, and long-backed breeds should avoid them where possible.",
+      opts: [
+        { v: "1", label: DE ? "Mehrere Stockwerke ohne Aufzug" : "Several floors, no lift", desc: DE ? "Bevorzugt Hunde, die du notfalls tragen kannst" : "Favours dogs you could carry if you had to" },
+        { v: "2", label: DE ? "Ein Stockwerk oder wenige Stufen" : "One floor or a few steps", desc: DE ? "Sehr schwere Hunde und lange Rücken zählen etwas weniger" : "Very heavy and long-backed dogs count a little less" },
+        { v: "3", label: DE ? "Ebenerdig oder mit Aufzug" : "Ground level, or there is a lift", desc: DE ? "Treppen spielen keine Rolle" : "Stairs make no difference" },
       ],
     },
     {
@@ -370,6 +418,16 @@
         { v: "1", label: DE ? "Fast nie allein (Homeoffice / Familie)" : "Rarely alone (work from home / family)", desc: DE ? "Auch stark menschenbezogene Rassen passen bestens" : "Even close-bonding velcro breeds thrive" },
         { v: "2", label: DE ? "Ein paar Stunden pro Tag (ca. 2–4 Std.)" : "A few hours a day (~2–4 hrs)", desc: DE ? "Ausgewogene Bindung bevorzugt" : "Prefers balanced independence" },
         { v: "3", label: DE ? "Regelmäßig halbtags allein (ca. 4–6 Std.)" : "Regular half-day stretches (~4–6 hrs)", desc: DE ? "Eigenständigere Rassen bekommen einen klaren Vorteil" : "Strongly favours more independent, low-anxiety breeds" },
+      ],
+    },
+    {
+      id: "heat", phase: "life",
+      q: DE ? "Wie heiß wird es bei dir im Sommer?" : "How hot do your summers get?",
+      sub: DE ? "Flache Schnauzen, dichtes Fell und hohes Gewicht erhöhen das Risiko für einen Hitzschlag." : "Flat faces, thick coats and heavy builds raise the risk of heatstroke.",
+      opts: [
+        { v: "1", label: DE ? "Oft über 30 °C oder eine aufgeheizte Wohnung" : "Often above 30 °C (86 °F), or a home that heats up", desc: DE ? "Rassen mit hohem Hitze-Risiko fallen deutlich zurück" : "Breeds with a high heat risk drop well down the list" },
+        { v: "2", label: DE ? "Warm, mit einzelnen heißen Wochen" : "Warm, with a few hot weeks", desc: DE ? "Rassen mit hohem Hitze-Risiko zählen etwas weniger" : "Breeds with a high heat risk count a little less" },
+        { v: "3", label: DE ? "Meist mild, und die Wohnung bleibt kühl" : "Mostly mild, and the home stays cool", desc: DE ? "Hitze spielt keine Rolle" : "Heat makes no difference" },
       ],
     },
     {
@@ -445,6 +503,16 @@
       ],
     },
     {
+      id: "budget", phase: "care",
+      q: DE ? "Wie viel kannst du jeden Monat für den Hund ausgeben?" : "How much can you spend on the dog each month?",
+      sub: DE ? "Futter, Vorsorge, Versicherung, Pflege und Zubehör. Kaufpreis und große Tierarztrechnungen kommen dazu." : "Food, routine vet care, insurance, grooming and supplies. The purchase price and big vet bills come on top.",
+      opts: [
+        { v: "1", label: DE ? "Bis etwa 160 €" : "Up to about $175", desc: DE ? "Bevorzugt kleinere, pflegeleichte Rassen" : "Favours smaller, easy-care breeds" },
+        { v: "2", label: DE ? "Etwa 160 bis 230 €" : "About $175 to $250", desc: DE ? "Passt zu den meisten kleinen bis großen Rassen" : "Covers most small to large breeds" },
+        { v: "3", label: DE ? "Mehr, oder es kommt nicht darauf an" : "More, or it doesn't matter", desc: DE ? "Auch sehr große und pflegeintensive Rassen" : "Includes giant and high-maintenance breeds" },
+      ],
+    },
+    {
       id: "shed", phase: "care",
       q: DE ? "Wie viel Hundehaar im Haushalt ist für dich okay?" : "How much shedding around the house is okay?",
       sub: DE ? "Wenig haarende Rassen verlieren kaum Haare, brauchen aber meist regelmäßige Schur." : "Low-shedding breeds leave less fur on clothes, though most need regular clipping.",
@@ -487,6 +555,12 @@
       tenStr: DE ? `~${tenK.toLocaleString("de-DE")} € (${yrs} J.)` : `~$${tenK.toLocaleString("en-US")} (${yrs} yrs)`,
     };
   }
+
+  // Same bands in both languages: costNumbers() converts dollars to euros, so undo that first.
+  const budgetLevel = (b) => { const usd = costNumbers(b).mid / (DE ? 0.92 : 1); return usd <= 175 ? 1 : usd <= 250 ? 2 : 3; };
+  const NEW_LIMITS = { stairs: (b) => b.stairs, heat: (b) => b.heat, budget: budgetLevel };
+  // Answers that mean "makes no difference" are left out of scoring and the dealbreaker bar.
+  const isNeutral = (id, v) => (id === "cabin" && v === "any") || (Boolean(NEW_LIMITS[id]) && v === "3");
 
   function mainTradeoff(b) {
     const t = b.traits, bh = b.behav, fl = b.meta.f || [];
@@ -551,6 +625,7 @@
       if (id === "guard" && bh.guard !== +v) return false;
       if (id === "dogs" && bh.dogs < +v) return false;
       if (id === "train" && bh.train < +v) return false;
+      if (NEW_LIMITS[id] && NEW_LIMITS[id](b) > +v) return false;
       if (id === "cabin") {
         if (v === "yes" && b.cabin !== "yes") return false;
         if (v === "some" && b.cabin === "no") return false;
@@ -574,6 +649,15 @@
     if (ans.dogs)   { maxPts += 10; const tg = +ans.dogs; pts += bh.dogs >= tg ? 10 : tg - bh.dogs === 1 ? 4 : 0; }
     if (ans.train)  { maxPts += 10; const tg = +ans.train; pts += bh.train >= tg ? 10 : tg - bh.train === 1 ? 4 : 0; }
     if (ans.guard)  { maxPts += 10; const d = Math.abs(bh.guard - +ans.guard); pts += d === 0 ? 10 : d === 1 ? 5 : 0; }
+
+    // Stairs, heat and budget: a limit, so only breeds above it lose points
+    for (const [id, w] of [["stairs", 9], ["heat", 11], ["budget", 11]]) {
+      if (!ans[id] || isNeutral(id, ans[id])) continue;
+      maxPts += w;
+      const over = NEW_LIMITS[id](b) - +ans[id];
+      // Heatstroke can kill, so a high-risk breed in a hot home must not win on its other answers
+      pts += over <= 0 ? w : over === 1 ? w * 0.4 : id === "heat" ? -30 : 0;
+    }
 
     // Size & practical care (~26%)
     const sizes = Array.isArray(ans.size) ? ans.size : [];
@@ -775,6 +859,7 @@
     if (kind === "shed" && ans.shed) return val <= +ans.shed ? "dot-good" : val - +ans.shed === 1 ? "dot-mid" : "dot-warn";
     if (kind === "groom" && ans.groom) return val <= +ans.groom ? "dot-good" : val - +ans.groom === 1 ? "dot-mid" : "dot-warn";
     if (kind === "cabin" && ans.cabin === "yes") return val === "yes" ? "dot-good" : val === "some" ? "dot-mid" : "dot-warn";
+    if (NEW_LIMITS[kind] && ans[kind] && !isNeutral(kind, ans[kind])) return val <= +ans[kind] ? "dot-good" : val - +ans[kind] === 1 ? "dot-mid" : "dot-warn";
     return "dot-neu";
   }
 
@@ -786,6 +871,15 @@
     }
     if (ans.home === "3" && t.apt === 3) {
       out.push(DE ? "Ruhiges, anpassungsfähiges Wesen für deine Wohnung" : "Calm, adaptable indoor temperament suited to apartment living");
+    }
+    if (ans.stairs === "1" && b.stairs === 1) {
+      out.push(DE ? `Mit Ø ${num(round(b.wAvg, b.wAvg < 10 ? 1 : 0))} kg im Treppenhaus notfalls noch zu tragen` : `At ~${round(b.wAvg, b.wAvg < 10 ? 1 : 0)} kg, still light enough to carry upstairs if needed`);
+    }
+    if (ans.heat === "1" && b.heat === 1) {
+      out.push(DE ? "Kein erhöhtes Hitze-Risiko durch flache Schnauze, dichtes Fell oder sehr hohes Gewicht" : "No raised heat risk from a flat face, thick coat or very heavy build");
+    }
+    if (ans.budget && !isNeutral("budget", ans.budget) && budgetLevel(b) <= +ans.budget) {
+      out.push(DE ? `Laufende Kosten passen zu deinem Budget (${costNumbers(b).moStr})` : `Running costs fit your budget (${costNumbers(b).moStr})`);
     }
     if (ans.kids === "3" && t.kids === 3) {
       out.push(DE ? "Sehr geduldig & freundlich für deinen Familienhaushalt mit Kindern" : "Patient, family-friendly temperament for a home with young kids");
@@ -852,6 +946,16 @@
     if (ans.kids === "3" && t.kids === 1) {
       reasons.push(DE ? "Wenig tolerant gegenüber hektischem Kindertrubel" : "Low tolerance for noisy, boisterous young children");
     }
+    const hotClash = ans.heat === "1" && b.heat === 3;
+    if (hotClash) {
+      reasons.unshift(DE ? "Hohes Hitzschlag-Risiko – schwierig bei deinen heißen Sommern" : "High heatstroke risk — a hard match for your hot summers");
+    }
+    if (ans.stairs === "1" && b.stairs === 3) {
+      reasons.push(DE ? `Mit Ø ${num(round(b.wAvg, 0))} kg im Treppenhaus kaum zu tragen, wenn er krank oder alt ist` : `At ~${round(b.wAvg, 0)} kg, very hard to carry upstairs when old or ill`);
+    }
+    if (ans.budget === "1" && budgetLevel(b) === 3) {
+      reasons.push(DE ? `Laufende Kosten von ${costNumbers(b).moStr} liegen klar über deinem Budget` : `Running costs of ${costNumbers(b).moStr} are well above your budget`);
+    }
     if (ans.guard === "1" && bh.guard === 3) {
       reasons.push(DE ? "Starker Schutz- & Territorialtrieb statt offenem Jedermann-Hund" : "Strong guarding & stranger wariness rather than an open extrovert");
     }
@@ -870,7 +974,7 @@
     if (ans.cabin === "yes" && b.cabin === "no") {
       reasons.push(DE ? `Mit Ø ${num(round(b.wAvg, 0))} kg viel zu schwer für die Flugzeugkabine` : `At ~${round(b.wAvg, 0)} kg, far too heavy for airline cabin travel`);
     }
-    if (fl.includes("brachy") && reasons.length < 3) {
+    if (fl.includes("brachy") && !hotClash && reasons.length < 3) {
       reasons.push(DE ? "Kurzschnäuzigkeit (BOAS) birgt Hitze- & Atemwegsrisiken" : "Brachycephalic airway/heat risks require careful health scrutiny");
     }
     return reasons.slice(0, 3);
@@ -923,6 +1027,13 @@
     history.replaceState(null, "", `${location.pathname}#${p.toString()}`);
   }
 
+  function finish() {
+    showingResults = true;
+    saveHash();
+    render();
+    if (root.getBoundingClientRect().top < 0) root.scrollIntoView();
+  }
+
   function render() {
     if (showingResults) return renderResults();
     const q = QUESTIONS[step];
@@ -960,6 +1071,7 @@
             <button type="button" class="btn" id="q-next">${step === QUESTIONS.length - 1 ? T.finish : T.next}</button>
           </div>
         </div>
+        ${step === QUESTIONS.length - 1 ? `<p class="quiz-free">${T.freeNote}</p>` : ""}
       </div>`;
 
     document.getElementById("q-must").addEventListener("change", (e) => {
@@ -984,7 +1096,7 @@
         } else {
           answers[q.id] = val;
           if (step < QUESTIONS.length - 1) { step++; render(); }
-          else { showingResults = true; saveHash(); render(); }
+          else finish();
         }
       });
     });
@@ -997,12 +1109,12 @@
         if (!answers._must.length) delete answers._must;
       }
       if (step < QUESTIONS.length - 1) { step++; render(); }
-      else { showingResults = true; saveHash(); render(); }
+      else finish();
     });
     document.getElementById("q-next").addEventListener("click", () => {
       if (!hasAnswer && !q.multi) delete answers[q.id];
       if (step < QUESTIONS.length - 1) { step++; render(); }
-      else { showingResults = true; saveHash(); render(); }
+      else finish();
     });
   }
 
@@ -1033,7 +1145,7 @@
     // No-Go popular breeds (only in quiz mode when user answered at least 2 questions)
     const answeredIds = QUESTIONS.map((q) => q.id).filter((id) => {
       const v = answers[id];
-      return v && (!Array.isArray(v) || v.length > 0) && !(id === "cabin" && v === "any");
+      return v && (!Array.isArray(v) || v.length > 0) && !isNeutral(id, v);
     });
 
     const noGoList = (!isShortlist && answeredIds.length >= 2)
@@ -1077,7 +1189,7 @@
         [T.mRows.size, top5.map((x) => `<td>${esc(T.sizeLabels[x.b.size].split(" (")[0])}<br><span class="muted small">${Math.round(x.b.hAvg)} cm · ${num(round(x.b.wAvg, x.b.wAvg < 10 ? 1 : 0))} kg</span></td>`)],
         [T.mRows.life, top5.map((x) => `<td>${x.b.life[0]}–${x.b.life[1]} ${T.years}</td>`)],
         [T.mRows.energy, top5.map((x) => cell(T.exMin[x.b.traits.energy - 1], fitClass("energy", x.b.traits.energy, answers)))],
-        [T.mRows.cost, top5.map((x) => `<td>${esc(costNumbers(x.b).moStr)}</td>`)],
+        [T.mRows.cost, top5.map((x) => cell(costNumbers(x.b).moStr, fitClass("budget", budgetLevel(x.b), answers)))],
         [T.mRows.cabin, top5.map((x) => cell(T.lvl3.cabin[x.b.cabin], fitClass("cabin", x.b.cabin, answers)))],
         [T.mRows.bark, top5.map((x) => cell(T.lvl3.bark[x.b.behav.bark - 1], fitClass("bark", x.b.behav.bark, answers)))],
         [T.mRows.prey, top5.map((x) => cell(T.lvl3.prey[x.b.behav.prey - 1], fitClass("prey", x.b.behav.prey, answers)))],
@@ -1087,6 +1199,8 @@
         [T.mRows.alone, top5.map((x) => cell(T.lvl3.alone[x.b.behav.alone - 1], fitClass("alone", x.b.behav.alone, answers)))],
         [T.mRows.shed, top5.map((x) => cell(T.lvl3.shed[x.b.traits.shed - 1], fitClass("shed", x.b.traits.shed, answers)))],
         [T.mRows.groom, top5.map((x) => cell(T.lvl3.groom[x.b.traits.groom - 1], fitClass("groom", x.b.traits.groom, answers)))],
+        [T.mRows.stairs, top5.map((x) => cell(T.lvl3.stairs[x.b.stairs - 1], fitClass("stairs", x.b.stairs, answers)))],
+        [T.mRows.heat, top5.map((x) => cell(T.lvl3.heat[x.b.heat - 1], fitClass("heat", x.b.heat, answers)))],
       ];
       return `
       <section class="card dr-section dr-page-break">
@@ -1113,7 +1227,31 @@
       </section>`;
     };
 
+    // Short answer first: best match, runner-up and the popular breed that fits worst
+    const quick = [];
+    if (!isShortlist && top5.length) {
+      const fit = (x) => personalisedReasons(x.b, answers)[0];
+      quick.push(["best", T.quickBest, top5[0], fit(top5[0])]);
+      if (top5[1]) quick.push(["second", T.quickSecond, top5[1], fit(top5[1])]);
+      if (noGoList[0]) quick.push(["avoid", T.quickAvoid, noGoList[0], clashReasons(noGoList[0].b, answers)[0]]);
+    }
+    const quickHtml = quick.length ? `<section class="card qr no-print">
+      <h2>${T.quickTitle}</h2>
+      <div class="qr-grid">${quick.map(([cls, label, x, why]) => `<article class="qr-card qr-${cls}">
+        <span class="qr-label">${label}</span>
+        <img src="/img/dogs/web/${x.b.id}.webp?v=2" alt="" height="120">
+        <h3><a href="${x.b.url}">${esc(x.b.name)}</a></h3>
+        <span class="qr-pct">${x.pct}% ${T.match}</span>
+        ${why ? `<p>${esc(why)}</p>` : ""}
+      </article>`).join("")}</div>
+      <p class="muted small">${T.quickMore}</p>
+    </section>` : "";
+
+    const readyDone = Array.isArray(answers._ready) ? answers._ready : [];
+    const readyNum = noGoList.length ? 5 : 4;
+
     root.innerHTML = `
+      ${quickHtml}
       <div class="card dr-toolbar no-print">
         <div class="dr-toolbar-l">
           <label class="dr-prep-label">
@@ -1295,10 +1433,24 @@
           </div>
         </section>` : ""}
 
-        <!-- PAGE 6: PRINTABLE BREEDER & SHELTER CHECKLIST -->
+        <!-- READINESS: applies to any dog, not scored -->
+        <section class="card dr-section dr-ready${noGoList.length ? "" : " dr-page-break"}">
+          <div class="dr-sec-head">
+            <span class="dr-sec-num">0${readyNum}</span>
+            <div>
+              <h2>${T.readyTitle}</h2>
+              <p class="muted small">${T.readySub}</p>
+            </div>
+          </div>
+          <ul class="dr-checklist">
+            ${T.ready.map(([id, line, tip]) => `<li><label><input type="checkbox" data-ready="${id}" ${readyDone.indexOf(id) >= 0 ? "checked" : ""}><span><strong>${esc(line)}</strong><span class="dr-ready-tip">${esc(tip)}</span></span></label></li>`).join("")}
+          </ul>
+        </section>
+
+        <!-- LAST PAGE: PRINTABLE BREEDER & SHELTER CHECKLIST -->
         <section class="card dr-section dr-page-break dr-check-sec">
           <div class="dr-sec-head">
-            <span class="dr-sec-num">${noGoList.length ? "05" : "04"}</span>
+            <span class="dr-sec-num">0${readyNum + 1}</span>
             <div>
               <h2>${T.checkTitle}</h2>
               <p class="muted small">${T.checkSub}</p>
@@ -1383,6 +1535,14 @@
         else delete answers._must;
         saveHash();
         renderResults();
+      });
+    });
+
+    root.querySelectorAll("[data-ready]").forEach((box) => {
+      box.addEventListener("change", () => {
+        answers._ready = [...root.querySelectorAll("[data-ready]:checked")].map((x) => x.dataset.ready);
+        if (!answers._ready.length) delete answers._ready;
+        saveHash();
       });
     });
 
